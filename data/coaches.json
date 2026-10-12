@@ -20855,5 +20855,63 @@
     ],
     "ResearchDate": "2026-10-11",
     "ReviewNote": "Record: none attached. The 72-28 figure in the UNW hire PR is the TEAM record during Siddle's 3-year ASSISTANT stint (2014-17), not his own head-coaching record — intentionally NOT attached per the no-fabrication rule. His HC stint (2020-25+) has no clean stated W-L total in the verified sources. Named UNW 13th head coach 2020-03-13 (5-year deal, $300k base). Prior stops all assistant. Education not stated in the verified sources -> empty."
+  },
+  {
+    "School": "Utah Tech",
+    "Conference": "WAC",
+    "Coach Name": "Jon Judkins",
+    "Year": 2020,
+    "Background": [
+      {
+        "Organization": "Snow College",
+        "Role": "Assistant (then Head Coach)",
+        "Start": "1988",
+        "End": "1993"
+      },
+      {
+        "Organization": "Snow College",
+        "Role": "Head Coach",
+        "Start": "1993",
+        "End": "2005",
+        "Record": "284-128",
+        "WinPct": 0.6893
+      },
+      {
+        "Organization": "Utah Tech",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Snow College",
+        "Role": "Head Coach",
+        "Start": "1993",
+        "End": "2005",
+        "Record": "284-128",
+        "WinPct": 0.6893
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "various",
+        "Tournament": "JC/NJCAA (as Snow College HC)",
+        "Result": "12-season run at Snow College (1993-2005); record 284-128.",
+        "School": "Snow College"
+      },
+      {
+        "Season": "2013-18",
+        "Tournament": "PJAC (as Utah Tech HC)",
+        "Result": "Six PJAC championships during his Utah Tech tenure.",
+        "School": "Utah Tech"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jon_Judkins"
+    ],
+    "ResearchDate": "2026-10-11",
+    "ReviewNote": "Snow College stint (12 seasons, 1993-2005) has a clean stated W-L (284-128, 0.6897) per Wikipedia — attached per-stint. Utah Tech stint (2005+ through 2020-21 DI transition) has NO clean W-L total in the verified source (only '11-straight winning seasons, six PJAC champs, eight NCAA D2 appearances') — no Record attached per no-fabrication rule. Brother = Jeff Judkins (former NBA player / former BYU women's HC) is a playing-career/personal link, kept only for disambiguation context if useful, NOT part of his coaching record."
   }
 ]
