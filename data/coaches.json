@@ -21643,5 +21643,84 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Albany 66-102 (.393) is his ONLY head-coaching stop (2021-present, per the record table) \u2014 attached. He was named Albany head coach 2021-03-17 (per the UAlbany hire PR), promoted from Marquette assistant/associate HC (2018-21). Earlier stints \u2014 Charlotte Hornets special assistant 2003-06, Temple asst. director of basketball ops 2006-09, Boston University assistant 2010-11, Temple assistant 2011-16, Connecticut assistant 2016-18, Marquette assistant/associate HC 2018-21 \u2014 were all ASSISTANT / administrative roles, no head-coaching records. The CSV 'Previous School / Role = UConn / Assistant Coach' matches (he was a UConn assistant 2016-18). Education: no college degree stated in the verified source (he played at UMass 1999-2001 and Hampton 2001-2003, but that is a playing career) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI/CIT appearances during his Albany seasons per the record table -> empty array."
+  },
+  {
+    "School": "Arizona",
+    "Conference": "P12",
+    "Coach Name": "Tommy Lloyd",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Gonzaga",
+        "Role": "Administrative Assistant",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Gonzaga",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2021"
+      },
+      {
+        "Organization": "Arizona",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "155-37",
+        "WinPct": 0.8073
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Arizona",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "155-37",
+        "WinPct": 0.8073
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA Division I",
+        "Result": "Sweet 16",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA Division I",
+        "Result": "Sweet 16",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA Division I",
+        "Result": "Sweet 16",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA Division I",
+        "Result": "Final Four",
+        "School": "Arizona"
+      }
+    ],
+    "Sources": [
+      "https://arizonawildcats.com/news/2024/2/2/mens-basketball-lloyd-named-head-coach-of-2024-usa-basketball-u19-national-team.aspx",
+      "https://arizonasports.com/story/3515212/arizona-advances-to-pac-12-semis-with-win-over-stanford/",
+      "https://www.fiba.basketball/en/players/366771-thomas-lloyd",
+      "https://en.wikipedia.org/wiki/Tommy_Lloyd"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Arizona 155-37 (.807) is his ONLY college head-coaching stop (2021-present, per the record table; the infobox 'Overall 155-37 (.807)' matches exactly). He was a Gonzaga assistant 2001-2021 (with an admin assistant stint 2000-01) before becoming Arizona head coach 2021-11; the CSV 'Previous School / Role = Gonzaga / Assistant Coach' matches. Note: Arizona is shown as 'Big 12' in the 2024-present rows of the record table (the team moved to the Big 12 in 2024) and 'Pac-12' for 2021-24; the CSV row is P12 (the conference at the 2021 hire), which is what is recorded here. Education: no college degree stated in the verified source (he played at Walla Walla CC 1993-95, CSU-Pueblo 1995-96, Whitman 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason per the record table: Sweet 16 (2021-22, 2023-24, 2024-25), Round of 64 (2022-23), Final Four (2025-26)."
   }
 ]
