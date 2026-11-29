@@ -21371,5 +21371,112 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Wichita State 48-34 (.585) is his ONLY head-coaching stop (2020-23, per the record table) \u2014 attached. He was promoted to (interim) head coach at Wichita State 2020-11-17 after serving as an assistant there 2014-20; the CSV 'Previous School / Role = Wichita State / Interim / Assistant Coach' matches that. All other stints (Pearl River CC, Pascagoula HS, Okaloosa-Walton CC, South Alabama, Arkansas, Arkansas State, Louisiana Tech) were ASSISTANT roles \u2014 no head-coaching records for those. Education: NOT stated in the verified source \u2014 the Wikipedia infobox lists only birthplace (Pascagoula, MS, 1969) and a playing career at Mississippi; no college degree is cited. Left empty per the no-fabrication rule (do not infer a degree from the playing career). Postseason: NCAA Division I First Four appearance 2020-21 (per the record table)."
+  },
+  {
+    "School": "Wyoming",
+    "Conference": "MWC",
+    "Coach Name": "Jeff Linder",
+    "Year": 2020,
+    "Background": [
+      {
+        "Organization": "Colorado",
+        "Role": "Assistant Director of Basketball Operations",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Emporia State",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Midland",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2006"
+      },
+      {
+        "Organization": "Weber State",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2008"
+      },
+      {
+        "Organization": "San Francisco",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2010"
+      },
+      {
+        "Organization": "Boise State",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2016"
+      },
+      {
+        "Organization": "Northern Colorado",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2020",
+        "Record": "80-50",
+        "WinPct": 0.6154
+      },
+      {
+        "Organization": "Wyoming",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2024",
+        "Record": "63-59",
+        "WinPct": 0.5164
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Northern Colorado",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2020",
+        "Record": "80-50",
+        "WinPct": 0.6154
+      },
+      {
+        "Organization": "Wyoming",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2024",
+        "Record": "63-59",
+        "WinPct": 0.5164
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2017-18",
+        "Tournament": "CIT",
+        "Result": "Champion",
+        "School": "Northern Colorado"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA Division I",
+        "Result": "First Four",
+        "School": "Wyoming"
+      }
+    ],
+    "Sources": [
+      "https://web.archive.org/web/20160129150113/http://www.kauffmansports.com/jeff-linder.php",
+      "https://web.archive.org/web/20170802193157/http://www.broncosports.com/sports/m-baskbl/mtt/jeff_linder_843538.html",
+      "https://issuu.com/usfdonsathletics/docs/usf_mens_bball_media_guide",
+      "https://en.wikipedia.org/wiki/Jeff_Linder"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table \u2014 Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles \u2014 no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain."
   }
 ]
