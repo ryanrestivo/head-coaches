@@ -21478,5 +21478,97 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table \u2014 Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles \u2014 no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain."
+  },
+  {
+    "School": "Abilene Christian",
+    "Conference": "WAC",
+    "Coach Name": "Brette Tanner",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Fort Scott CC",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "2000"
+      },
+      {
+        "Organization": "Fort Scott CC",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2004"
+      },
+      {
+        "Organization": "South Plains JC",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2006"
+      },
+      {
+        "Organization": "Stephen F. Austin",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2008"
+      },
+      {
+        "Organization": "Stephen F. Austin",
+        "Role": "Associate Head Coach",
+        "Start": "2008",
+        "End": "2013"
+      },
+      {
+        "Organization": "Abilene Christian",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Abilene Christian",
+        "Role": "Associate Head Coach",
+        "Start": "2014",
+        "End": "2021"
+      },
+      {
+        "Organization": "Abilene Christian",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "84-81",
+        "WinPct": 0.5091
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Abilene Christian",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "84-81",
+        "WinPct": 0.5091
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "CBI",
+        "Result": "Semifinals",
+        "School": "Abilene Christian"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "CIT",
+        "Result": "Quarterfinals",
+        "School": "Abilene Christian"
+      }
+    ],
+    "Sources": [
+      "https://acusports.com/news/2021/4/14/mens-basketball-brette-tanner-named-17th-head-coach-of-acu-mens-basketball.aspx",
+      "https://www.reporternews.com/story/sports/2021/04/14/acu-fills-mens-basketball-vacancy-associate-coach-brette-tanner/7228252002/",
+      "https://esuhornets.com/news/2020/4/23/alumni-student-athlete-profile-brette-tanner-emporia-state-mens-basketball.aspx",
+      "https://acusports.com/staff-directory/brette-tanner/153",
+      "https://en.wikipedia.org/wiki/Brette_Tanner"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Abilene Christian 84-81 (.509) is his ONLY NCAA D1 head-coaching stop (2021-present, per the record table) \u2014 attached. The Wikipedia infobox lists the career overall as '84-81 (.509) (NCAA)', which matches this single stop. He was promoted from ACU associate head coach (2014-2021) to head coach 2021-04-14 (per the ACU hire PR). Earlier stints: Fort Scott CC assistant 1998-2000 then HEAD COACH 2000-2004 (listed in the infobox as a head-coaching stint) \u2014 but NO W-L total is stated for the Fort Scott CC HC stint in the verified source, so no Record is attached to that Background entry per the no-fabrication rule (it is still listed in Background since it is a real head-coaching stop). South Plains JC (2004-06), Stephen F. Austin (assistant 2006-08, associate HC 2008-13), ACU (assistant 2013-14, associate HC 2014-21) were all assistant/associate roles. Education: no college degree stated in the verified source (he played at Allen County CC 1994-96 and Emporia State 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CBI Semifinals 2021-22 and CIT Quarterfinals 2023-24, both per the record table. The CSV 'Previous School / Role = Abilene Christian / Associate Head Coach' matches."
   }
 ]
