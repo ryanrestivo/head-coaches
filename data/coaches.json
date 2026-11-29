@@ -21570,5 +21570,78 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Abilene Christian 84-81 (.509) is his ONLY NCAA D1 head-coaching stop (2021-present, per the record table) \u2014 attached. The Wikipedia infobox lists the career overall as '84-81 (.509) (NCAA)', which matches this single stop. He was promoted from ACU associate head coach (2014-2021) to head coach 2021-04-14 (per the ACU hire PR). Earlier stints: Fort Scott CC assistant 1998-2000 then HEAD COACH 2000-2004 (listed in the infobox as a head-coaching stint) \u2014 but NO W-L total is stated for the Fort Scott CC HC stint in the verified source, so no Record is attached to that Background entry per the no-fabrication rule (it is still listed in Background since it is a real head-coaching stop). South Plains JC (2004-06), Stephen F. Austin (assistant 2006-08, associate HC 2008-13), ACU (assistant 2013-14, associate HC 2014-21) were all assistant/associate roles. Education: no college degree stated in the verified source (he played at Allen County CC 1994-96 and Emporia State 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CBI Semifinals 2021-22 and CIT Quarterfinals 2023-24, both per the record table. The CSV 'Previous School / Role = Abilene Christian / Associate Head Coach' matches."
+  },
+  {
+    "School": "Albany",
+    "Conference": "AE",
+    "Coach Name": "Dwayne Killings",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Charlotte Hornets",
+        "Role": "Special Assistant Coach",
+        "Start": "2003",
+        "End": "2006"
+      },
+      {
+        "Organization": "Temple",
+        "Role": "Assistant Director of Basketball Operations",
+        "Start": "2006",
+        "End": "2009"
+      },
+      {
+        "Organization": "Boston University",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Temple",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2016"
+      },
+      {
+        "Organization": "Connecticut",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "Marquette",
+        "Role": "Assistant/Associate Head Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "Albany",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "66-102",
+        "WinPct": 0.3929
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Albany",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "66-102",
+        "WinPct": 0.3929
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://ualbanysports.com/news/2021/3/17/UAlbany-Names-Dwayne-Killings-Head-Mens-Basketball-Coach.aspx",
+      "https://goterriers.com/sports/mens-basketball/roster/coaches/dwayne-killings/48",
+      "https://owlsports.com/sports/mens-basketball/roster/coaches/dwayne-killings/710",
+      "https://web.archive.org/web/20160804123112/http://www.uconnhuskies.com/sports/m-baskbl/spec-rel/070616aaa.html",
+      "https://en.wikipedia.org/wiki/Dwayne_Killings"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Albany 66-102 (.393) is his ONLY head-coaching stop (2021-present, per the record table) \u2014 attached. He was named Albany head coach 2021-03-17 (per the UAlbany hire PR), promoted from Marquette assistant/associate HC (2018-21). Earlier stints \u2014 Charlotte Hornets special assistant 2003-06, Temple asst. director of basketball ops 2006-09, Boston University assistant 2010-11, Temple assistant 2011-16, Connecticut assistant 2016-18, Marquette assistant/associate HC 2018-21 \u2014 were all ASSISTANT / administrative roles, no head-coaching records. The CSV 'Previous School / Role = UConn / Assistant Coach' matches (he was a UConn assistant 2016-18). Education: no college degree stated in the verified source (he played at UMass 1999-2001 and Hampton 2001-2003, but that is a playing career) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI/CIT appearances during his Albany seasons per the record table -> empty array."
   }
 ]
