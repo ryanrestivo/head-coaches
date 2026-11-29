@@ -21280,5 +21280,96 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Western Michigan 13-39 (.250) is his ONLY head-coaching stop (2020-22) \u2014 clean stated total from the record table, attached. All prior stints (Jacksonville 1998-2000, Western Michigan assistant 2000-2012, Wright State 2012-2020) were ASSISTANT roles; no head-coaching records for those. Education: no degree/college stated in the verified source (he played at Florida 1992-96, but that is a playing career, not education) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI appearances during his 2 WMU seasons -> empty array. NOTE: bare Wikipedia title 'Clayton_Bates' redirects to Peg Leg Bates (the 1950s tap dancer) \u2014 the correct article is Clayton_Bates_(basketball), which is what was read. He was fired at WMU 2022-03 (detroitnews); the 2020 appointment row is his only HC stop in this dataset."
+  },
+  {
+    "School": "Wichita St.",
+    "Conference": "Amer",
+    "Coach Name": "Isaac Brown",
+    "Year": 2020,
+    "Background": [
+      {
+        "Organization": "Pearl River CC",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "1999"
+      },
+      {
+        "Organization": "Pascagoula HS",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2000"
+      },
+      {
+        "Organization": "Okaloosa-Walton CC",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2002"
+      },
+      {
+        "Organization": "South Alabama",
+        "Role": "Assistant Coach",
+        "Start": "2002",
+        "End": "2007"
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Arkansas State",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Louisiana Tech",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2014"
+      },
+      {
+        "Organization": "Wichita State",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2020"
+      },
+      {
+        "Organization": "Wichita State",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2023",
+        "Record": "48-34",
+        "WinPct": 0.5854
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Wichita State",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2023",
+        "Record": "48-34",
+        "WinPct": 0.5854
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA Division I",
+        "Result": "First Four",
+        "School": "Wichita State"
+      }
+    ],
+    "Sources": [
+      "https://goshockers.com/news/2020/11/17/mens-basketball-isaac-brown-named-interim-head-coach.aspx",
+      "https://www.kansas.com/sports/college/wichita-state/article247255849.html",
+      "https://www.kansas.com/sports/college/wichita-state/article247240549.html",
+      "https://en.wikipedia.org/wiki/Isaac_Brown_(basketball)"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Wichita State 48-34 (.585) is his ONLY head-coaching stop (2020-23, per the record table) \u2014 attached. He was promoted to (interim) head coach at Wichita State 2020-11-17 after serving as an assistant there 2014-20; the CSV 'Previous School / Role = Wichita State / Interim / Assistant Coach' matches that. All other stints (Pearl River CC, Pascagoula HS, Okaloosa-Walton CC, South Alabama, Arkansas, Arkansas State, Louisiana Tech) were ASSISTANT roles \u2014 no head-coaching records for those. Education: NOT stated in the verified source \u2014 the Wikipedia infobox lists only birthplace (Pascagoula, MS, 1969) and a playing career at Mississippi; no college degree is cited. Left empty per the no-fabrication rule (do not infer a degree from the playing career). Postseason: NCAA Division I First Four appearance 2020-21 (per the record table)."
   }
 ]
