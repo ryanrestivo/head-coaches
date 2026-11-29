@@ -21089,5 +21089,141 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Barton County CC 68-28, Northwest Florida State 62-6, East Tennessee State 130-43, Wake Forest 116-84). Southwestern CC HC stint (1991-93) has NO stated W-L total in the verified source -> no Record attached (no-fabrication rule). 'Wichita State' (2013-15) is an ASSISTANT stint (listed in the article's coaching-career TOC between Northwest Florida State and East Tennessee State), not a head-coaching stop. Education: Southern Arkansas 1988 stated; degree not specified -> null (not fabricated). Wake Forest 116-84 is his cumulative record through the 2025-26 season (he is the incumbent HC on this 2020 appointment row)."
+  },
+  {
+    "School": "Western Illinois",
+    "Conference": "Sum",
+    "Coach Name": "Rob Jeter",
+    "Year": 2020,
+    "Background": [
+      {
+        "Organization": "Wisconsin-Platteville",
+        "Role": "Assistant Coach",
+        "Start": "1994",
+        "End": "1998"
+      },
+      {
+        "Organization": "Marquette",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "1999"
+      },
+      {
+        "Organization": "Milwaukee",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Wisconsin",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2005"
+      },
+      {
+        "Organization": "Milwaukee",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2016",
+        "Record": "184-170",
+        "WinPct": 0.5198
+      },
+      {
+        "Organization": "UNLV",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2020"
+      },
+      {
+        "Organization": "Western Illinois",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2023",
+        "Record": "39-45",
+        "WinPct": 0.4643
+      },
+      {
+        "Organization": "Southern Utah",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "35-65",
+        "WinPct": 0.35
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Milwaukee",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2016",
+        "Record": "184-170",
+        "WinPct": 0.5198
+      },
+      {
+        "Organization": "Western Illinois",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2023",
+        "Record": "39-45",
+        "WinPct": 0.4643
+      },
+      {
+        "Organization": "Southern Utah",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "35-65",
+        "WinPct": 0.35
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 32",
+        "School": "Milwaukee"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NIT",
+        "Result": "First round",
+        "School": "Milwaukee"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "CBI",
+        "Result": "First round",
+        "School": "Milwaukee"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "Milwaukee"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "TBC",
+        "Result": "First round",
+        "School": "Western Illinois"
+      }
+    ],
+    "Sources": [
+      "https://goleathernecks.com/news/2020/3/30/mens-basketball-jeter-tabbed-to-run-ship-at-western-illinois.aspx",
+      "https://www.jsonline.com/sports/rob-jeter-fired-as-uwm-mens-basketball-coach-b99689696z1-372401751.html",
+      "https://gophersports.com/sports/mens-basketball/roster/coaches/rob-jeter/1993",
+      "https://mkepanthers.com/sports/mens-basketball/roster/coaches/rob-jeter/19",
+      "https://en.wikipedia.org/wiki/Rob_Jeter"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Milwaukee 184-170, Western Illinois 39-45, Southern Utah 35-65). His career overall is 258-280 (.480) per the infobox. Education: no college/degree stated in the verified source (he played at Wisconsin-Platteville 1987-91, but that is a playing career, not education) -> empty array (no-fabrication rule). Western Illinois 39-45 covers his 2020-23 stint (the appointment row); he was later hired at Southern Utah 2023, included in Background + HeadCoachingRecords for completeness. CSV 'Previous School' listed 'Minnesota / Milwaukee' (assistant 2018-20 + former HC at Milwaukee 2005-16) \u2014 both are reflected."
   }
 ]
