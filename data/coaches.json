@@ -22981,5 +22981,108 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Denver 54-76 (.415) is his only D1 head-coaching stop (2021-2025), from the Wikipedia record table per-stop line 'Denver: 54-76 (.415) 24-44 (.353)' - the four listed seasons (11-21, 15-17, 17-17, 11-21) sum exactly to it. Named Denver head coach March 29, 2021 per the official Denver PR (verified 200); CSV row 'Previous = Stanford / Associate Head Coach' - the Wikipedia infobox lists Stanford 2016-21 as plain assistant (the 2016 gostanford.com hire PR title is 'Wulbrun Named Assistant Coach'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. The Wikipedia infobox's head-coaching-record block also prints '94-46 (.671) (high school)' - that is his Central Catholic HS stint (2002-07); since a complete W-L is stated I attached it to the Background entry (Record/WinPct), but kept HeadCoachingRecords to the D1 Denver stint only, consistent with how other high-school stints are treated in this dataset. After Denver he is back in high school: Sacred Heart Prep (Atherton, CA) head coach 2025-present per the Wikipedia infobox + HoopDirt announcement (200) - Background only, no record (none stated). Stint gaps the article does NOT cover: 1997-2002 and 2007-2011 are not in any verified source I found, so they are left out entirely (no-fabrication). Stints otherwise per the Wikipedia infobox: California asst 1986-93 (under Lou Campanelli per the article), Illinois State asst 1993-97, Central Catholic HS 2002-07, Virginia Tech DBO 2011-12 (official VT PR, 200), UAB asst 2012-16, Stanford asst 2016-21, Denver 2021-25, Sacred Heart Prep 2025-present. Education: infobox 'Cal State Fullerton ('84)' - college and year recorded, degree type not stated anywhere I checked -> null (flag for Ryan). Postseason: no postseason tournament entries in the Denver record table -> empty array. Sources verified from this IP: Wikipedia (200), official Denver PR (200), Denver Post (200), live Denver staff bio (200, URL 301-redirects to new id /821 which I listed), HoopDirt Sacred Heart hire (200); the 2011 Virginia Tech DBO PR (200) was a 6th candidate not needed in the list."
+  },
+  {
+    "School": "East Tennessee St.",
+    "Conference": "SC",
+    "Coach Name": "Desmond Oliver",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Niagara",
+        "Role": "Assistant Coach",
+        "Start": "1994",
+        "End": "1997"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "1998"
+      },
+      {
+        "Organization": "Cornell",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "2000"
+      },
+      {
+        "Organization": "St. Bonaventure",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Rhode Island",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Georgia",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Canisius",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "Charlotte",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2015"
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2021"
+      },
+      {
+        "Organization": "East Tennessee State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "27-37",
+        "WinPct": 0.4219
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "North Tampa Christian Academy HS",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "East Tennessee State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "27-37",
+        "WinPct": 0.4219
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Desmond_Oliver_(basketball)",
+      "https://soconsports.com/news/2021/4/5/desmond-oliver-named-etsu-mens-basketball-head-coach.aspx",
+      "https://etsubucs.com/news/2023/3/10/IMPORTED_STORY_19596.aspx",
+      "https://gousfbulls.com/news/2023/5/12/mens-basketball-usf-mens-basketball-names-desmond-oliver-assistant-coach.aspx",
+      "https://cornellbigred.com/sports/mens-basketball/roster/coaches/desmond-oliver/2190"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "East Tennessee State 27-37 (.422) is his only D1 head-coaching stop (2021-2023), from the Wikipedia record table per-stop line 'East Tennessee State: 27-37 (.422) 15-21 (.417)' - the two listed seasons (15-17, 12-20) sum exactly to it. Named ETSU head coach April 5, 2021 per the official SoCon PR (verified 200); CSV row 'Previous = Tennessee / Assistant Coach' matches. Parted ways with ETSU March 10, 2023 (official ETSU PR, 200), then South Florida assistant 2023-25 (official USF PR, 200), and head boys' basketball coach at North Tampa Christian Academy HS (FL) 2025-present per the Wikipedia infobox (SI announcement corroborates) - the in-progress high-school stint is Background-only with no record. Stints per the Wikipedia infobox and cross-checked verbatim against the official SoCon PR: Niagara 1994-97, Texas A&M 1997-98, Cornell 1998-2000, St. Bonaventure 2000-01, Rhode Island 2001-04, Georgia 2004-09, Canisius 2009-10, Charlotte 2010-15, Tennessee 2015-21 - all consistent. NOTE: his live Cornell staff bio (200) lists him as Cornell assistant coach, which the Wikipedia infobox does not mention at all (it goes USF 2023-25 -> North Tampa Christian 2025-present) - he may hold both jobs or the infobox may be stale; I followed the infobox and flag this for Ryan. Education empty: no degree is stated in the article (playing career was Genesee CC one season then Dominican College NY, both D2/JUCO - excluded). Postseason: no postseason tournament entries in the record table -> empty array. Sources verified from this IP: Wikipedia (200), official SoCon hire PR (200), official ETSU 2023 separation PR (200), official USF 2023 PR (200), live Cornell bio (200). The old ETSU 2021 hire URL from Wikipedia 404s (site restructure); the SoCon PR above is the verified 2021 hire source instead. AP and ESPN hiring stories are real URLs (AP 403 from this IP)."
   }
 ]
