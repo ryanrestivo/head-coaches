@@ -22894,5 +22894,92 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Delaware State 47-106 (.307) is his only D1 head-coaching stop (2021-present), from the Wikipedia record table per-stop line 'Delaware State: 47-106 (.307)' - the five listed seasons (2-26, 6-24, 15-19, 16-14, 8-23, plus 0-0 in progress) sum exactly to it. Named DSU head coach June 4, 2021 per the official DSU PR (verified 200); CSV row 'Previous = Sanford School / High School Head Coach' matches the Wikipedia article exactly (Sanford 1991-2021). The Sanford high-school stint: 30 years as head coach with 571 wins and 8 Delaware state titles (1992, 2002, 2010-12, 2016, 2019, 2021) per the article - included as a Background entry with NO record because the article gives win total and state titles but not a complete W-L record (no-fabrication rule). Pre-Sanford: Wilmington University assistant 1989-90 and Sanford assistant 1990-91 per the infobox. Education from the Wikipedia article: played at Delaware 1984-89 and 'earned a degree in sociology in 1988' (B.S./B.A. not stated - I wrote 'Bachelor's' to avoid fabricating one). He was also on USA Basketball staffs (2017 U16, 2018 U17 World Cup gold, Nike Hoop Summit 2019-20) per the article - not a school stint, so not in Background (noted here only). Postseason: CBI first round 2023-24 per the record table. Sources verified from this IP: Wikipedia (200), official DSU PR (200), live DSU staff bio (200); the Delaware Online hire story is a real URL but 402 (paywall) from this IP, and coachesdatabase.com 403s - the first three sources carry the row."
+  },
+  {
+    "School": "Denver",
+    "Conference": "Sum",
+    "Coach Name": "Jeff Wulbrun",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "California",
+        "Role": "Assistant Coach",
+        "Start": "1986",
+        "End": "1993"
+      },
+      {
+        "Organization": "Illinois State",
+        "Role": "Assistant Coach",
+        "Start": "1993",
+        "End": "1997"
+      },
+      {
+        "Organization": "Central Catholic HS",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2007",
+        "Record": "94-46",
+        "WinPct": 0.6714
+      },
+      {
+        "Organization": "Virginia Tech",
+        "Role": "Director of Basketball Operations",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "UAB",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2016"
+      },
+      {
+        "Organization": "Stanford",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2021"
+      },
+      {
+        "Organization": "Denver",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025",
+        "Record": "54-76",
+        "WinPct": 0.4154
+      },
+      {
+        "Organization": "Sacred Heart Prep",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Cal State Fullerton",
+        "Undergraduate Year": "1984",
+        "Undergraduate Degree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Denver",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025",
+        "Record": "54-76",
+        "WinPct": 0.4154
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jeff_Wulbrun",
+      "https://denverpioneers.com/news/2021/3/29/mens-basketball-denver-names-jeff-wulbrun-head-mens-basketball-coach.aspx",
+      "https://www.denverpost.com/2021/03/29/jeff-wulbrun-named-denver-pioneers-mens-basketball-head-coach/",
+      "https://denverpioneers.com/sports/mens-basketball/roster/coaches/jeff-wulbrun/821",
+      "https://hoopdirt.com/former-denver-head-coach-jeff-wulbrun-takes-over-at-sacred-heart-prep-ca/"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Denver 54-76 (.415) is his only D1 head-coaching stop (2021-2025), from the Wikipedia record table per-stop line 'Denver: 54-76 (.415) 24-44 (.353)' - the four listed seasons (11-21, 15-17, 17-17, 11-21) sum exactly to it. Named Denver head coach March 29, 2021 per the official Denver PR (verified 200); CSV row 'Previous = Stanford / Associate Head Coach' - the Wikipedia infobox lists Stanford 2016-21 as plain assistant (the 2016 gostanford.com hire PR title is 'Wulbrun Named Assistant Coach'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. The Wikipedia infobox's head-coaching-record block also prints '94-46 (.671) (high school)' - that is his Central Catholic HS stint (2002-07); since a complete W-L is stated I attached it to the Background entry (Record/WinPct), but kept HeadCoachingRecords to the D1 Denver stint only, consistent with how other high-school stints are treated in this dataset. After Denver he is back in high school: Sacred Heart Prep (Atherton, CA) head coach 2025-present per the Wikipedia infobox + HoopDirt announcement (200) - Background only, no record (none stated). Stint gaps the article does NOT cover: 1997-2002 and 2007-2011 are not in any verified source I found, so they are left out entirely (no-fabrication). Stints otherwise per the Wikipedia infobox: California asst 1986-93 (under Lou Campanelli per the article), Illinois State asst 1993-97, Central Catholic HS 2002-07, Virginia Tech DBO 2011-12 (official VT PR, 200), UAB asst 2012-16, Stanford asst 2016-21, Denver 2021-25, Sacred Heart Prep 2025-present. Education: infobox 'Cal State Fullerton ('84)' - college and year recorded, degree type not stated anywhere I checked -> null (flag for Ryan). Postseason: no postseason tournament entries in the Denver record table -> empty array. Sources verified from this IP: Wikipedia (200), official Denver PR (200), Denver Post (200), live Denver staff bio (200, URL 301-redirects to new id /821 which I listed), HoopDirt Sacred Heart hire (200); the 2011 Virginia Tech DBO PR (200) was a 6th candidate not needed in the list."
   }
 ]
