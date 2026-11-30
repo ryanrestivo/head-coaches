@@ -23761,5 +23761,84 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Hofstra CAA, Previous = Hofstra / Assistant Coach' matches: named the 13th Hofstra head coach April 7, 2021 (official PR, full text verified) after eight seasons on the staff - special assistant 2013-14 (ESPN: 'returned to Hofstra in 2013 as a special assistant to Mihalich. He was promoted to assistant coach in 2014'; Hofstra Chronicle: 'the assistant coaching position he has held with the Pride since 2014'), then assistant 2014-21; the gohofstra bio's own Coaching Career line collapses this to 'Assistant Coach (2013-21)'. Replaced Joe Mihalich (transitioned to an advisory role; Mike Farrelly was acting HC in 2020-21, 13-10). Record 105-63 (CAA 59-31) attached: the stated TOTAL in the gohofstra bio's year-by-year table (21-11, 25-10, 20-13, 15-18, 24-11 - sums exactly) and the Wikipedia record table ('Hofstra: 105-63 (.625)'); still current as of this research date (Wikipedia '2021-present', gohofstra bio 'enters year six', and a Nov 5, 2026 game vs Princeton) so End null; the live sports-reference page shows 107-68 including early 2026-27 games. Postseason as HC: NIT Second Round 2022-23 (Wikipedia table; CAA regular-season champions that year) and NCAA Round of 64 in 2025-26 (Wikipedia table; gohofstra bio: 'the Pride captured the Coastal Athletic Association Championship and earned the program's first NCAA Tournament berth since 2001 after posting 24 victories'); CAA tournament champion 2026 is a conference-tournament result - omitted per the national-postseason-only convention. Education: gohofstra bio states 'Hofstra University, 2000, BS in interdisciplinary studies'. The 2018-19 NIT berth (27 wins, CAA regular-season title) and the 2019-20 NCAA Tournament berth (CAA tournament champions) were during his ASSISTANT stint (team results) - excluded. EXCLUDED, flag if you want it: 2010-13 Golden State Warriors NBA scout (front-office, not a coaching role - dropped per the coaching-only rubric). Playing career (Hofstra 1996-2000, 2,015 points, No. 10 retired, 2000 NBA Draft 1st round 20th overall, 2003 NBA champion with San Antonio) is a playing career - excluded per the rubric. Sources: gohofstra bio (full text via search; /2028 page also live), Wikipedia (full text), official 2021-04-08 appointment PR (full text), ESPN 2021 (full text), CAA PR 2021-04-07 (snippet)."
+  },
+  {
+    "School": "IU Indy (IUPUI)",
+    "Conference": "Horz",
+    "Coach Name": "Matt Crenshaw",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Kentucky Colonels (ABA)",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2006"
+      },
+      {
+        "Organization": "IUPUI",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2011"
+      },
+      {
+        "Organization": "IUPUI",
+        "Role": "Associate Head Coach",
+        "Start": "2011",
+        "End": "2018"
+      },
+      {
+        "Organization": "Ball State",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "IUPUI",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "14-79",
+        "WinPct": 0.1505
+      },
+      {
+        "Organization": "Delaware State (women's)",
+        "Role": "Assistant Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "UIC (women's)",
+        "Role": "Associate Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "IUPUI",
+        "Undergraduate Year": 2004,
+        "Undergraduate Degree": "(degree type not stated)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "IUPUI",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "14-79",
+        "WinPct": 0.1505
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://iuindyjags.com/news/2024/3/6/mens-basketball-iupui-athletics-announces-leadership-change-in-mens-basketball-program.aspx",
+      "https://news.iu.edu/live/news/27587-jaguars-alumnus-matt-crenshaw-named-head-mens",
+      "https://ballstatesports.com/sports/mens-basketball/roster/coaches/matt-crenshaw/1383",
+      "https://en.wikipedia.org/wiki/Matt_Crenshaw",
+      "https://uicflames.com/staff-directory/matt-crenshaw/2640"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 IU Indy (IUPUI) Horz, Previous = Ball State / Assistant Coach' matches: named the 10th IUPUI head coach April 13, 2021 (official IU News PR + Ball State PR, both full text verified) coming off three seasons as a Ball State assistant (joined October 2018). IUPUI HC record 14-79 attached: stated in the official IUPUI 2024-03-06 announcement ('He exits with a 14-79 head coaching record with the IUPUI program') and confirmed by Wikipedia ('Crenshaw was fired after the 2023-24 ending with a record of 14-79'); relieved of duties effective immediately 2024-03-06. No per-season split is stated in my sources (a third-party site says 3-26 for 2021-22 - not used) and no NCAA/NIT/CBI appearance as HC is stated in any source -> PostseasonExperience intentionally empty. Career since: assistant coach at Delaware State WOMEN'S basketball 2025-26 (UIC bio: 'most recently serving as an assistant coach at Delaware State during the 2025-26 season'; DSU bio: 'welcomed Matthew Crenshaw to the Women's Basketball coaching staff in September 2025') and currently Associate Head Coach at UIC WOMEN'S basketball, named June 9, 2026 (UIC staff bio, full text verified) -> End null. Background: IUPUI assistant 2006-11 (Wikipedia: 'hired as an assistant coach in 2006, and promoted him to associate head coach in 2011'; UIC bio: 'assistant coach (2006-11)'), IUPUI associate head coach 2011-18 (UIC bio: 'associate head coach (2011-18)'; Ball State 2018 PR: 'the last seven as the Jaguars' associate head coach'), Ball State assistant 2018-21. Team results during his IUPUI assistant/associate stint (2010 CBI first-ever postseason win, 2007-08 26-7, George Hill's development) and Ball State stint (MAC West division title 2019-20, MAC's best scoring defense) are excluded per the head-coach-only postseason convention. Kentucky Colonels (ABA) assistant 2005-06 appears only in the Wikipedia career history - included and flagged. Education: IUPUI 2004 (all sources; degree type not stated - not fabricated). Playing career (IUPUI 2000-04: 510 career assists, 2003 Mid-Con title buzzer-beater + first NCAA Tournament berth, No. 21 retired, two-time IUPUI Hall of Fame; six years US Navy before college; pro: Slovakia national champion, Poland, ABA) is a playing career - excluded per the rubric. Sources: IUPUI 2024-03-06 announcement (full text), Ball State bio (full text), UIC bio (full text), Wikipedia (full text), IU News 2021-04-13 PR (snippet)."
   }
 ]
