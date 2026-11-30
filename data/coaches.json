@@ -24320,5 +24320,119 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Jacksonville ASUn, Previous = Florida / Assistant' matches: named the 17th head coach in program history on March 25, 2021 (Wikipedia) replacing Tony Jasick (fired after 2020-21); left after six seasons at Florida (2015-21) under Mike White (Gators page: 123-75, four straight NCAA trips, a win in each). CURRENT as of research date: JU staff page says 'enters his sixth year as head coach in 2026-27', Busting Brackets (Oct 19, 2026) ranks him in the 2026-27 ASUN, and live sports-reference shows a 2026-27 row (2-5). Attached record 83-82 (.503) = the live sports-reference career total including the in-progress 2026-27 season (81-77 through 2025-26 per the JU list page + JU staff page 'seventh all-time in wins with 81' + Busting Brackets '81-77'; 2026-27 is 2-5 through Nov 30, 2026). Season-by-season per Wikipedia table + sports-reference + JU staff: 21-10 (2021-22, Joe B. Hall Award, 15-0 home, ASUN Championship game), 13-16 (2022-23, no tournament), 16-17 (2023-24, ASUN semis), 19-14 (2024-25, CBI QF - first postseason since 2016-17), 12-20 (2025-26, ASUN tournament berth), +2-5 (2026-27 in progress). Background per JU staff timeline + Wikipedia + Gators page: SC GA 2009-10, KSU asst 2010-12, Charleston asst 2012-13, Toledo asst 2013-14, Louisiana Tech asst 2014-15 (White's staff; the 27-9 C-USA-title season is a team result - excluded), Florida asst 2015-21, JU HC 2021-present. Education per JU staff + Gators page: Kent State 2009, bachelor's in business marketing. ANOMALY FLAGGED: an @coachmincy X search snippet reads 'honor to be the head men's basketball coach here at Arkansas State' - but the JU staff page, the Oct 2026 Busting Brackets article and the live sports-reference 2026-27 row all confirm he is still the JU head coach in 2026-27; I treated the snippet as a stale/garbled search artifact. VERIFY if this looks off. Sources: JU staff directory (full text), Wikipedia (full text), sports-reference live page (full table), Florida Gators staff page (full text), JU head-coach list (full table)."
+  },
+  {
+    "School": "Lamar",
+    "Conference": "WAC",
+    "Coach Name": "Alvin Brooks",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Lamar",
+        "Role": "Assistant Coach",
+        "Start": "1981",
+        "End": "1986"
+      },
+      {
+        "Organization": "Houston",
+        "Role": "Assistant Coach",
+        "Start": "1986",
+        "End": "1993"
+      },
+      {
+        "Organization": "Houston",
+        "Role": "Head Coach",
+        "Start": "1993",
+        "End": "1998",
+        "Record": "54-84",
+        "WinPct": 0.3913
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "UTEP",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2004"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2007"
+      },
+      {
+        "Organization": "Kentucky",
+        "Role": "Director of Operations",
+        "Start": "2007",
+        "End": "2009"
+      },
+      {
+        "Organization": "Houston",
+        "Role": "Associate/Assistant Coach",
+        "Start": "2010",
+        "End": "2021"
+      },
+      {
+        "Organization": "Lamar",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "62-95",
+        "WinPct": 0.3949
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Lamar",
+        "Undergraduate Year": 1982,
+        "Undergraduate Degree": "(degree type not stated)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Houston",
+        "Role": "Head Coach",
+        "Start": "1993",
+        "End": "1998",
+        "Record": "54-84",
+        "WinPct": 0.3913
+      },
+      {
+        "Organization": "Lamar",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "62-95",
+        "WinPct": 0.3949
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "Southland Tournament",
+        "Result": "Championship game",
+        "School": "Lamar"
+      }
+    ],
+    "Sources": [
+      "https://lamarcardinals.com/sports/mens-basketball/roster/coaches/alvin-brooks/2740",
+      "https://www.southland.org/news/2021/4/1/mens-basketball-lamar-legend-alvin-brooks-returns-to-guide-basketball-program.aspx",
+      "https://www.beaumontenterprise.com/sports/lamar/article/lamar-university-parts-ways-men-s-basketball-21953031.php",
+      "https://uhcougars.com/news/2010/4/12/alvin_brooks_returns_to_men_s_basketball_staff_as_associate_coach.aspx",
+      "https://www.espn.com/mens-college-basketball/story/_/id/48253385/mens-college-basketball-coaching-changes-tracker-2026-2027-hirings-firings"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Lamar WAC, Previous = Houston / Associate Head Coach' matches: named the 12th head coach in program history on April 1, 2021 (Lamar + Southland PRs, full texts), replacing Tic Price (fired after seven seasons); came off Houston's 2021 Final Four run as an assistant (11 seasons at UH 2010-21 under Dickey then Sampson - team result, not attached to him). WAC conference label matches: the Beaumont Enterprise hire article says Lamar 'will leave the Southland next season to compete in the Western Athletic Conference'. NOT CURRENT: fired March 3, 2026 (ESPN 2026-27 coaching-changes tracker + Beaumont Enterprise) after 2025-26's 12-19 (7-15 Southland) season; Jordan Fee hired March 14, 2026. Lamar 62-95 (.395) over five seasons attached (Beaumont Enterprise '62-95 record over five years'; Wikipedia and sports-reference both show Lamar 62-95); 2021-22 = first 20-win season since 2018-19 (Lamar bio: 'won 20 games'), 2022-23 = 19 wins, 2024-25 Southland Championship game (Beaumont Enterprise). Earlier head-coaching record Houston 1993-98 = 54-84 attached (Texas Tech 1999 PR + sports-reference + Wikipedia; the career total 116-179 = 54+62 / 84+95 checks out). Background per UH 2010 PR + Texas Tech 1999 PR + Southland PR + Beaumont Enterprise: Lamar assistant 1981-86 (START-YEAR DISCREPANCY: UH PR says 1982, three other sources say 1981 - used 1981; the team W-L during that stint also varies 109-44/114-37/115-44 by source - team record, not attached), Houston assistant 1986-93 (7 seasons, 142-73), Houston HC 1993-98 (first Black HC in UH history per Lamar University press), Texas Tech asst 1999-01, North Texas asst 2001-03, UTEP asst 2003-04, Texas A&M asst 2004-07, Kentucky director of operations 2007-09 (listed staff stop - included with that title), Houston associate/assistant 2010-21, Lamar HC 2021-26. Education: Lamar 1982 (Lamar University press 'In 1982, Brooks graduated from Lamar'; degree type not stated). Postseason as HC: only the 2024-25 Southland final is stated in my sources; the Houston 1993-98 postseason is not stated in my sources - none attached. Sources: Lamar bio (full text), Southland PR (full text), Beaumont Enterprise firing (full text), UH 2010 PR (full text), ESPN 2026-27 tracker (full text); sports-reference + Wikipedia corroborate (not in top-5)."
   }
 ]
