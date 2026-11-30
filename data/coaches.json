@@ -23410,5 +23410,90 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "Named EMU's 30th head coach April 12, 2021 (official EMU PR, content verified via fetch); CSV row 'Previous = Lakeland Magic / NBA G League Head Coach' matches his 2017-21 stint exactly. Career per the official EMU bio 'Stan Heath File' table + Wikipedia infobox, which agree line-by-line: Ypsilanti Lincoln HS 1987-88, Hillsdale 1988-89, Albion 1989-91 (per EMU narrative also JV head coach), Wayne State 1991-94 (per EMU narrative associate head coach 1994), Bowling Green 1994-96, Michigan State 1996-2001 (2000 national championship as assistant), Kent State 2001-02, Arkansas 2002-07, South Florida 2007-14, Boston College 2014-17 assistant, Lakeland Magic 2017-21, Eastern Michigan 2021-26. Per-stop records attached ONLY where a source states a clean total: Kent State 30-6 (the 2001-02 season per the EMU table - his single KC season; MAC reg-season + tournament titles, Elite Eight), Arkansas 82-71 (stated in the EMU bio AND the USF bio as 'overall record of 82-71'; the five table seasons 9-19, 21-14, 18-12, 12-16, 22-10 sum exactly to it), Lakeland 94-63 (stated in the EMU 2021 PR '94-63 (.599) in four seasons' and the Wikipedia infobox '94-63 (.599) (NBA G League)'). FLAGS: (1) South Florida 2007-14 - the EMU bio lists all seven seasons (12-20, 12-19, 22-13, 10-23, 20-13, 9-22, 12-19) but states NO stint total; per the 'a number I had to add up myself is NOT attachable' rule no Record is attached (the table's sum would be 97-129 - say the word if you want it). (2) Eastern Michigan - the attached 31-62 is the EMU bio's own stated figure ('Through three seasons, Heath holds a 31-62 record at EMU', 2024-25 bio); the stint ran through 2026 per the Wikipedia infobox (2021-2026, page updated 2026-10-30) and a WXYZ 'agreed to part ways' post, and the final EMU total is NOT stated in any source I have (Wikipedia's NCAA overall 266-306 aggregates all college stops) - so 31-62 is a PARTIAL (through 2023-24) record and End 2026 is from Wikipedia. (3) The Lakeland stint is professional (NBA G League) head coaching - included under the head-coaching-record rule with its stated 94-63; drop that entry if the dataset should be college-only. (4) Lincoln HS 1987-88 - the EMU table says 'Assistant Coach' but the narrative says 'Heath began his coaching career at the prep level, working for one season (1987-88)'; I kept the table's title. Education per the EMU bio: EMU B.S. social science 1988; Wayne State M.S. sports administration 1993. Postseason per the EMU table/PR: Kent Elite Eight 2002; Arkansas NCAA first rounds 2006 + 2007; USF NIT first round 2010 + NCAA second round 2012; Lakeland G League championship 2021. Sources verified from this IP: EMU bio (200), Wikipedia (200), EMU PR text (200 via search fetch). The ESPN/AP hire article and the USF 2009 bio PDF are real URLs, unverified from this IP (paywall/redirect risk)."
+  },
+  {
+    "School": "Eastern Washington",
+    "Conference": "BSky",
+    "Coach Name": "David Riley",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Graduate Assistant / Director of Basketball Operations",
+        "Start": "2011",
+        "End": "2014"
+      },
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2021"
+      },
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "62-38",
+        "WinPct": 0.62
+      },
+      {
+        "Organization": "Washington State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Whitworth University",
+        "Undergraduate Year": 2011,
+        "Undergraduate Degree": "Mathematical Economics (degree type not stated)"
+      },
+      {
+        "Undergraduate College": "Eastern Washington",
+        "Undergraduate Year": 2013,
+        "Undergraduate Degree": "Master's (Physical Education, Sport Administration)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "62-38",
+        "WinPct": 0.62
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "The Basketball Tournament (TBC)",
+        "Result": "First Round",
+        "School": "Eastern Washington"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Second Round (beat Washington State in R1; lost to Oklahoma State in R2)",
+        "School": "Eastern Washington"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "College Basketball Crown",
+        "Result": "Postseason berth",
+        "School": "Washington State"
+      }
+    ],
+    "Sources": [
+      "https://goeags.com/sports/mens-basketball/roster/coaches/david-riley/79",
+      "https://wsucougars.com/sports/mens-basketball/roster/coaches/david-riley/4708",
+      "https://wsucougars.com/news/2024/4/2/mens-basketball-david-riley-named-cougar-basketball-head-coach",
+      "https://goeags.com/news/2024/4/3/mens-basketball-riley-departs-for-washington-st.aspx",
+      "https://en.wikipedia.org/wiki/David_Riley_(basketball)"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Eastern Washington BSky, Previous = Eastern Washington / Associate Head Coach' matches: goeags bio says 'promoted to the role of head coach in 2021 after 10 seasons as an assistant in the program' (ahead of the 2021-22 campaign). EWU HC record 62-38 attached: stated in the WSU hire PR (2024-04-02, '62-38 (.600)' - their .600 is a typo, 62/100 = .620), the EWU departure article (2024-04-03, '62-38 overall record at Eastern, going 42-14 in Big Sky games'), HeraldNet ('62-38 (42-14 Big Sky)'), and the Wikipedia infobox ('62-38 (.620)'); the three season records 18-16 (2021-22, goeags table), 23-11 (2022-23, goeags table), 21-11 (2023-24, WSU PR) sum exactly to 62-38. DISCREPANCY FLAG: KSL and ESPN (AP copy, 2024-04) say '62-30' - treated as a typo, every official source says 62-38. Washington State 2024-present: no clean WSU-only stated total in the verified bios (WSU bio gives the 4-season D-I aggregate '81-53' = 62-38 + 19-15, and 19-15 for 2024-25 with a College Basketball Crown berth) - per the no-fabrication rule no Record attached and it is NOT in HeadCoachingRecords; he was still at WSU per the fetched bio (2025-26 preview) so End null. Background per the WSU bio Coaching Summary (GA 2011-13, DOBO 2013-14, Assistant 2014-21) + goeags bio (2011-14 GA/DOBO, 2014-21 assistant) - consistent, collapsed to 2011-2014 + 2014-2021. Postseason as HC: 2021-22 TBC R1 + 2022-23 NIT R2 (goeags table 'TBC R1' / 'NIT R2' + full bio detail), 2024-25 College Basketball Crown (WSU bio). 2023-24 EWU postseason = his third appearance per the WSU bio but the tournament name is not stated in my sources - omitted. The 2015 and 2021 NCAA Tournament berths at EWU were during his ASSISTANT stints (team results) - intentionally excluded. Education per both bios: Whitworth 2011 (degree in mathematical economics; degree type B.A./B.S. not stated - not fabricated), EWU master's 2013 (physical education / sport administration). Honors context: Big Sky COY 2022-23 + 2023-24, Joe B. Hall Award finalist 2021-22. Sources verified from this IP: goeags bio (200), WSU bio (200), WSU hire PR + EWU departure article (200 via search fetch), Wikipedia (real URL, snippet-verified)."
   }
 ]
