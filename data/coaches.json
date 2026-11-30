@@ -24833,5 +24833,130 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Maryland B10, Previous = Maryland / Interim Head Coach' - real-world event per NBC + CBS + AP + Wikipedia: Manning was hired as a Maryland ASSISTANT in April 2021 (CBS News/AP; reuniting with former Kansas teammate Mark Turgeon), then named INTERIM head coach on December 3, 2021 when Turgeon stepped down with 8 games in (5-3) - 'complete and utter shock' (AP). He finished the season 15-17 team record (his 24-game share: 10-14 per the sports-reference Maryland coaches table 'Danny Manning 2022 2022 1 24 10 14'), with seven Quad 1&2 wins incl. four top-25 (CBS). He did NOT become Maryland's full-time head coach (the 2022-23 full-time hire is a different, later event - not this row). Attached Maryland 10-14 (.4167) as his stated interim share. Career per CBS + NBC + cubuffs bio + sports-reference (consistent): Kansas assistant nine years (Wikipedia 'nine years on the staff at Kansas' - I dated it 1999-2008, approximate from the nine-year count; team results there: 1 national title, two Final Fours, five Elite Eights, eight Big 12 regular-season titles, five Big 12 tournament titles, 12 NBA draft picks coached), Tulsa HC 2012-14 = 38-29 (godeacs '38-29 (.567)' + sports-reference 'Tulsa (38-29)'), Wake Forest HC 2014-20 = 78-111 (CBS '78-111 and 30-80 in the ACC' + sports-reference 'Wake Forest (78-111)'), ESPN analyst 2020-21 (CBS 'spent the past year as an ESPN analyst' - non-coaching stop, noted not attached), Maryland asst 2021-22, Maryland interim HC 2021-22. GAP FLAGGED: the 2008-2012 span between his Kansas assistant stint and the Tulsa hire is not documented in my sources (Wikipedia has a 'USA Basketball' section and usab.com lists him as staff - international/association work, not attached as a coaching stop). Postseason as HC: only the single Wake Forest NCAA appearance is stated (CBS 'leading them to one NCAA Tournament appearance') - attached with the season left unspecified because none of my sources says which one. Education: Kansas 1988 (four-year player, 1988 No. 1 NBA pick, all-time KU scorer 2,951 points - playing career per the coaching-only rule); degree type not stated in my sources. After Maryland (out of scope for the 2021 row, noted for completeness): associate head coach at Louisville for two years, then on the Colorado staff (247sports + cubuffs). Sources: NBC (full text), CBS (full text), CBS News (full text), AP (full text), Wikipedia (full text); godeacs/cubuffs bios + sports-reference corroborate (not in top-5)."
+  },
+  {
+    "School": "McNeese St.",
+    "Conference": "Slnd",
+    "Coach Name": "John Aiken",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "New England",
+        "Role": "Assistant Coach (Division III)",
+        "Start": "2007",
+        "End": "2008"
+      },
+      {
+        "Organization": "Belhaven",
+        "Role": "Assistant Coach (NAIA)",
+        "Start": "2008",
+        "End": "2012"
+      },
+      {
+        "Organization": "Belhaven",
+        "Role": "Head Coach (NAIA)",
+        "Start": "2012",
+        "End": "2014",
+        "Record": "30-33",
+        "WinPct": 0.4762
+      },
+      {
+        "Organization": "UT Martin",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2016"
+      },
+      {
+        "Organization": "Nicholls St.",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "McNeese St.",
+        "Role": "Associate Head Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "McNeese St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "22-45",
+        "WinPct": 0.3284
+      },
+      {
+        "Organization": "UT Martin",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "South Alabama",
+        "Role": "Assistant Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Southern Maine",
+        "Undergraduate Year": 2008,
+        "Undergraduate Degree": "B.A., Economics"
+      },
+      {
+        "Graduate College": "Belhaven",
+        "Graduate Year": 2013,
+        "Graduate Degree": "Master's, Sports Leadership (Belhaven PR says 'Sports Administration')"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Belhaven",
+        "Role": "Head Coach (NAIA)",
+        "Start": "2012",
+        "End": "2014",
+        "Record": "30-33",
+        "WinPct": 0.4762
+      },
+      {
+        "Organization": "McNeese St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "22-45",
+        "WinPct": 0.3284
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2013-14",
+        "Tournament": "NAIA Division I",
+        "Result": "National Tournament",
+        "School": "Belhaven"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "Southland Tournament",
+        "Result": "First Southland Tournament victory since 2015",
+        "School": "McNeese St."
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "Southland Tournament",
+        "Result": "Semifinals (loss to Texas A&M-Corpus Christi)",
+        "School": "McNeese St."
+      }
+    ],
+    "Sources": [
+      "https://mcneesesports.com/news/2023/3/8/mens-basketball-mcneese-parts-ways-with-mbb-head-coach-john-aiken/",
+      "https://apnews.com/article/mcneese-state-john-aiken-fired-44ef30ee6a849d44e462037044fb8c64",
+      "https://blazers.belhaven.edu/news/2021/3/11/mens-basketball-former-belhaven-assistant-and-head-coach-named-head-coach-at-mcneese-state.aspx",
+      "https://usajaguars.com/sports/mens-basketball/roster/coaches/john-aiken/2717",
+      "https://en.wikipedia.org/wiki/John_Aiken_(basketball)"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 McNeese St. Slnd, Previous = McNeese State / Associate Head Coach' matches: promoted to head coach on March 11, 2021, the 11th in school history, when Heath Schroyer left the sideline to become McNeese AD (Belhaven PR + McNeese PR + AP); Aiken had been associate head coach under Schroyer 2018-21 (also on his staffs at UT Martin 2014-16). NOT CURRENT: fired/not retained on March 8, 2023, with a year left on his contract (paid through April 15, 2024) after 2022-23's 11-23 - the most losses in a season in school history (McNeese PR + AP); McNeese then hired Will Wade (American Press + Forbes). McNeese record 22-45 (.328) = 11-22 (2021-22, 4-10 SLC, 7th) + 11-23 (2022-23, 6-12 SLC, 8th) - every source agrees (McNeese PR, AP, Wikipedia, sports-reference, American Press). Postseason as HC per McNeese PR + UTM bio + USA bio: 2021-22 first Southland Tournament win since 2015; 2022-23 Southland semifinals (loss to Texas A&M-Corpus Christi, which went to the NCAA). NAIA head-coaching record Belhaven 2012-14 = 30-33 (.476, third all-time in program history per Belhaven PR) = 12-18 + 18-15 (Wikipedia table); 2013-14 NAIA Division I national tournament (Belhaven PR + UTM bio); as an assistant at Belhaven the team made the NAIA national tournaments in 2010 and 2012 (team results, noted). Background per the South Alabama 'Aiken File' (full coaching-experience list) + Wikipedia + UTM bio: New England (D-III) asst 2007-08, Belhaven asst 2008-12, Belhaven HC 2012-14, UT Martin asst 2014-16 (under Schroyer; team's 13-win 2014-15 turnaround, back-to-back postseasons, program's first four D-I postseason wins - team results), Nicholls asst 2016-18 (under Richie Riley; 35 wins + 2017-18 Southland regular-season title, 21-11 - team results), McNeese AHC 2018-21, McNeese HC 2021-23, UT Martin asst 2024-25 (second stint - Wikipedia says '2024-2026', the USA bio says 'the 2024-25 season'; used 2024-25), South Alabama asst 2026-present (joined June 2026, reuniting with Riley; USA bio + al.com). Pre-college HS assistant roles (Cheverus, Greater Portland Christian) excluded - dataset is collegiate. Education: Southern Maine B.A. Economics 2008 (USA bio + UTM bio; FLAG: sports-reference says 2006); Belhaven master's 2013 (USA bio 'sports leadership' / Belhaven PR 'Sports Administration' / UTM bio 'sports leadership' - flagged the two wordings). Sources: McNeese 2023-03-08 PR (full text), AP (full text), Belhaven 2021-03-11 PR (full text), USA bio + Aiken File (full text), Wikipedia (full text); UTM bio + al.com + American Press + Forbes + sports-reference corroborate (not in top-5)."
   }
 ]
