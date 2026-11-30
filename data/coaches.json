@@ -23229,5 +23229,186 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "FOUR head-coaching stints, each with a source-printed per-stop total from the Wikipedia record table (all seasons sum exactly): Wartburg 10-14 (.417, 1996-97, D3), SIU Edwardsville 88-59 (.599, 2002-07, D2), Evansville 184-175 (.513, 2007-18, D1 MVA), Eastern Illinois 54-110 (.329, 2021-present, D1 OVC); the table's 'Total: 336-358' line corroborates all four (10+88+184+54 wins, 14+59+175+110 losses). UNUSUAL FOR THIS DATASET: I included the D3 (Wartburg) and D2 (SIU Edwardsville) stints in HeadCoachingRecords because complete per-stop W-L is stated in the source - if the dataset is meant to be D1-only, drop the first two entries and I'll re-commit. Named EIU head coach March 31, 2021 per the official EIU PR (verified 200); CSV row 'Previous = Clemson / Special Assistant to HC' - the Wikipedia infobox says Clemson 2018-21 'asst. to the HC' and the 2018 ESPN piece is the Clemson-staff hire story; I used 'Assistant Coach' (flag if 'Special Assistant' is the exact title you want). His 2014-15 CIT championship with Evansville is in PostseasonExperience (per the record table). Postseason otherwise per the table's Postseason column (no D1 postseason for the EIU seasons so far). Education empty: the article's 'graduated in 1983' line is about his HIGH SCHOOL career (2,986 career points, 3rd in Illinois state history) - he then played at Indiana 1983-85 and Evansville 1986-88 (both excluded as playing); no college degree is stated. Stints otherwise per the Wikipedia infobox, cross-checked against the official EIU PR and the 2018 ESPN Clemson hire story (202 redirect, real URL). Sources verified from this IP: Wikipedia (200), official EIU PR (200), ESPN (202, real URL); the Courier-Press hire story is a real URL but 402 (paywall) from this IP; the old Clemson profile (clemsontigers.com/coaches/marty-simmons) 404s - excluded."
+  },
+  {
+    "School": "Eastern Michigan",
+    "Conference": "MAC",
+    "Coach Name": "Stan Heath",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Ypsilanti Lincoln H.S.",
+        "Role": "Assistant Coach",
+        "Start": "1987",
+        "End": "1988"
+      },
+      {
+        "Organization": "Hillsdale",
+        "Role": "Assistant Coach",
+        "Start": "1988",
+        "End": "1989"
+      },
+      {
+        "Organization": "Albion",
+        "Role": "Assistant Coach",
+        "Start": "1989",
+        "End": "1991"
+      },
+      {
+        "Organization": "Wayne State",
+        "Role": "Assistant Coach",
+        "Start": "1991",
+        "End": "1994"
+      },
+      {
+        "Organization": "Bowling Green",
+        "Role": "Assistant Coach",
+        "Start": "1994",
+        "End": "1996"
+      },
+      {
+        "Organization": "Michigan State",
+        "Role": "Assistant Coach",
+        "Start": "1996",
+        "End": "2001"
+      },
+      {
+        "Organization": "Kent State",
+        "Role": "Head Coach",
+        "Start": "2001",
+        "End": "2002",
+        "Record": "30-6",
+        "WinPct": 0.8333
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2007",
+        "Record": "82-71",
+        "WinPct": 0.5359
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2014"
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2017"
+      },
+      {
+        "Organization": "Lakeland Magic",
+        "Role": "Head Coach (G League)",
+        "Start": "2017",
+        "End": "2021",
+        "Record": "94-63",
+        "WinPct": 0.5987
+      },
+      {
+        "Organization": "Eastern Michigan",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "31-62",
+        "WinPct": 0.3333
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Eastern Michigan University",
+        "Undergraduate Year": 1988,
+        "Undergraduate Degree": "B.S. (Social Science)"
+      },
+      {
+        "Undergraduate College": "Wayne State University",
+        "Undergraduate Year": 1993,
+        "Undergraduate Degree": "M.S. (Sports Administration)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Kent State",
+        "Role": "Head Coach",
+        "Start": "2001",
+        "End": "2002",
+        "Record": "30-6",
+        "WinPct": 0.8333
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2007",
+        "Record": "82-71",
+        "WinPct": 0.5359
+      },
+      {
+        "Organization": "Lakeland Magic",
+        "Role": "Head Coach (G League)",
+        "Start": "2017",
+        "End": "2021",
+        "Record": "94-63",
+        "WinPct": 0.5987
+      },
+      {
+        "Organization": "Eastern Michigan",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "31-62",
+        "WinPct": 0.3333
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2001-02",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Kent State"
+      },
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Arkansas"
+      },
+      {
+        "Season": "2006-07",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Arkansas"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "South Florida"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "South Florida"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NBA G League",
+        "Result": "Champion (franchise's first)",
+        "School": "Lakeland Magic"
+      }
+    ],
+    "Sources": [
+      "https://emueagles.com/sports/mens-basketball/roster/coaches/stan-heath/2224",
+      "https://emueagles.com/news/2021/4/12/welcome-home-stan-heath-named-emu-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Stan_Heath",
+      "https://www.espn.com/mens-college-basketball/story/_/id/31245029/eastern-michigan-hires-alum-stan-heath-new-men-basketball-coach",
+      "https://gousfbulls.com/documents/download/2009/11/10/654913.pdf"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "Named EMU's 30th head coach April 12, 2021 (official EMU PR, content verified via fetch); CSV row 'Previous = Lakeland Magic / NBA G League Head Coach' matches his 2017-21 stint exactly. Career per the official EMU bio 'Stan Heath File' table + Wikipedia infobox, which agree line-by-line: Ypsilanti Lincoln HS 1987-88, Hillsdale 1988-89, Albion 1989-91 (per EMU narrative also JV head coach), Wayne State 1991-94 (per EMU narrative associate head coach 1994), Bowling Green 1994-96, Michigan State 1996-2001 (2000 national championship as assistant), Kent State 2001-02, Arkansas 2002-07, South Florida 2007-14, Boston College 2014-17 assistant, Lakeland Magic 2017-21, Eastern Michigan 2021-26. Per-stop records attached ONLY where a source states a clean total: Kent State 30-6 (the 2001-02 season per the EMU table - his single KC season; MAC reg-season + tournament titles, Elite Eight), Arkansas 82-71 (stated in the EMU bio AND the USF bio as 'overall record of 82-71'; the five table seasons 9-19, 21-14, 18-12, 12-16, 22-10 sum exactly to it), Lakeland 94-63 (stated in the EMU 2021 PR '94-63 (.599) in four seasons' and the Wikipedia infobox '94-63 (.599) (NBA G League)'). FLAGS: (1) South Florida 2007-14 - the EMU bio lists all seven seasons (12-20, 12-19, 22-13, 10-23, 20-13, 9-22, 12-19) but states NO stint total; per the 'a number I had to add up myself is NOT attachable' rule no Record is attached (the table's sum would be 97-129 - say the word if you want it). (2) Eastern Michigan - the attached 31-62 is the EMU bio's own stated figure ('Through three seasons, Heath holds a 31-62 record at EMU', 2024-25 bio); the stint ran through 2026 per the Wikipedia infobox (2021-2026, page updated 2026-10-30) and a WXYZ 'agreed to part ways' post, and the final EMU total is NOT stated in any source I have (Wikipedia's NCAA overall 266-306 aggregates all college stops) - so 31-62 is a PARTIAL (through 2023-24) record and End 2026 is from Wikipedia. (3) The Lakeland stint is professional (NBA G League) head coaching - included under the head-coaching-record rule with its stated 94-63; drop that entry if the dataset should be college-only. (4) Lincoln HS 1987-88 - the EMU table says 'Assistant Coach' but the narrative says 'Heath began his coaching career at the prep level, working for one season (1987-88)'; I kept the table's title. Education per the EMU bio: EMU B.S. social science 1988; Wayne State M.S. sports administration 1993. Postseason per the EMU table/PR: Kent Elite Eight 2002; Arkansas NCAA first rounds 2006 + 2007; USF NIT first round 2010 + NCAA second round 2012; Lakeland G League championship 2021. Sources verified from this IP: EMU bio (200), Wikipedia (200), EMU PR text (200 via search fetch). The ESPN/AP hire article and the USF 2009 bio PDF are real URLs, unverified from this IP (paywall/redirect risk)."
   }
 ]
