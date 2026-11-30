@@ -23495,5 +23495,113 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Eastern Washington BSky, Previous = Eastern Washington / Associate Head Coach' matches: goeags bio says 'promoted to the role of head coach in 2021 after 10 seasons as an assistant in the program' (ahead of the 2021-22 campaign). EWU HC record 62-38 attached: stated in the WSU hire PR (2024-04-02, '62-38 (.600)' - their .600 is a typo, 62/100 = .620), the EWU departure article (2024-04-03, '62-38 overall record at Eastern, going 42-14 in Big Sky games'), HeraldNet ('62-38 (42-14 Big Sky)'), and the Wikipedia infobox ('62-38 (.620)'); the three season records 18-16 (2021-22, goeags table), 23-11 (2022-23, goeags table), 21-11 (2023-24, WSU PR) sum exactly to 62-38. DISCREPANCY FLAG: KSL and ESPN (AP copy, 2024-04) say '62-30' - treated as a typo, every official source says 62-38. Washington State 2024-present: no clean WSU-only stated total in the verified bios (WSU bio gives the 4-season D-I aggregate '81-53' = 62-38 + 19-15, and 19-15 for 2024-25 with a College Basketball Crown berth) - per the no-fabrication rule no Record attached and it is NOT in HeadCoachingRecords; he was still at WSU per the fetched bio (2025-26 preview) so End null. Background per the WSU bio Coaching Summary (GA 2011-13, DOBO 2013-14, Assistant 2014-21) + goeags bio (2011-14 GA/DOBO, 2014-21 assistant) - consistent, collapsed to 2011-2014 + 2014-2021. Postseason as HC: 2021-22 TBC R1 + 2022-23 NIT R2 (goeags table 'TBC R1' / 'NIT R2' + full bio detail), 2024-25 College Basketball Crown (WSU bio). 2023-24 EWU postseason = his third appearance per the WSU bio but the tournament name is not stated in my sources - omitted. The 2015 and 2021 NCAA Tournament berths at EWU were during his ASSISTANT stints (team results) - intentionally excluded. Education per both bios: Whitworth 2011 (degree in mathematical economics; degree type B.A./B.S. not stated - not fabricated), EWU master's 2013 (physical education / sport administration). Honors context: Big Sky COY 2022-23 + 2023-24, Joe B. Hall Award finalist 2021-22. Sources verified from this IP: goeags bio (200), WSU bio (200), WSU hire PR + EWU departure article (200 via search fetch), Wikipedia (real URL, snippet-verified)."
+  },
+  {
+    "School": "Fordham",
+    "Conference": "A10",
+    "Coach Name": "Kyle Neptune",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Villanova",
+        "Role": "Video Coordinator",
+        "Start": "2008",
+        "End": "2010"
+      },
+      {
+        "Organization": "Niagara",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Hofstra",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2013"
+      },
+      {
+        "Organization": "Villanova",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2021"
+      },
+      {
+        "Organization": "Fordham",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2022",
+        "Record": "16-16",
+        "WinPct": 0.5
+      },
+      {
+        "Organization": "Villanova",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025",
+        "Record": "54-47",
+        "WinPct": 0.5347
+      },
+      {
+        "Organization": "Charlotte Hornets",
+        "Role": "Assistant Coach (NBA)",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Lehigh University",
+        "Undergraduate Year": 2007,
+        "Undergraduate Degree": "Journalism (degree type not stated)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Fordham",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2022",
+        "Record": "16-16",
+        "WinPct": 0.5
+      },
+      {
+        "Organization": "Villanova",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025",
+        "Record": "54-47",
+        "WinPct": 0.5347
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "Battle 4 Atlantis",
+        "Result": "Champion (2023)",
+        "School": "Villanova"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Villanova"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Villanova"
+      }
+    ],
+    "Sources": [
+      "https://fordhamsports.com/staff-directory/kyle-neptune/1479",
+      "https://fordhamsports.com/news/2022/4/20/mens-basketball-kyle-neptune-steps-down-as-fordham-head-mens-basketball-coach.aspx",
+      "https://villanova.com/sports/mens-basketball/roster/coaches/kyle-neptune/4075",
+      "https://villanova.com/news/2025/3/15/villanova-announces-leadership-change-in-mens-basketball-program.aspx",
+      "https://en.wikipedia.org/wiki/Kyle_Neptune"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Fordham A10, Previous = Villanova / Assistant Coach' matches: named Fordham head coach March 30, 2021 (Fordham staff bio, verified 200 live) after eight seasons as a Villanova assistant (2013-21). Fordham record 16-16 (8-10 A10, 8th) attached - stated in the Fordham departure PR (2022-04-20, verified full text), the Villanova roster bio, and the Wikipedia record table; Joe B. Hall Award finalist that season. Villanova HC 2022-25: 54-47 (.535) attached - stated in the official Villanova 2025-03-15 announcement ('In three seasons, Neptune posted a 54-47 record (.535), including a 19-14 mark in 2024-25'); season split 17-17 (2022-23), 18-16 (2023-24), 19-14 (2024-25) per the Wikipedia table and sports-reference (which agree). DISCREPANCY FLAG: the Wikipedia prose says '51-47' once in one sentence - treated as a typo (the Wikipedia table, the official Villanova PR, and sports-reference all say 54-47). sports-reference carries an asterisk note 'Overall W-L adjusted to 0-16' on the 2021-22 Fordham season (possible forfeit/vacate adjustment) - every official source still says 16-16, so 16-16 is attached; flag if you want that looked into. Background per Fordham bio + Wikipedia + Villanova announcements: Villanova video coordinator 2008-10 (2009 Final Four staff), Niagara assistant 2010-13 (2012-13: 19-14, NIT bid - team result as assistant, excluded), Hofstra assistant summer 2013 for a few months (stated in the Fordham and Villanova bios, omitted by Wikipedia - included, flag), Villanova assistant 2013-21 (part of the 2016 + 2018 national-championship staffs - team results, excluded), Fordham HC 2021-22, Villanova HC 2022-25 (fired 2025-03-15), Charlotte Hornets NBA assistant 2025-present (agreed 2025-08-29 per Wikipedia + The Villanovan; End null). Education per the Fordham magazine profile: Lehigh 2007, degree in journalism (B.A./B.S. type not stated - not fabricated). Postseason as HC (national events only, per batch convention): 2023 Battle 4 Atlantis championship + NIT first round (2022-23, Villanova roster bio + Wikipedia table) and NIT first round (2023-24, 'trips to the National Invitation Tournament' in the Villanova bio, plural). 2021-22 A10 Tournament quarterfinals (first since 2007) is a conference-tournament result - omitted for consistency with the national-postseason-only convention; say the word if you want it. Sources verified live 200: Fordham staff bio, Villanova 2025-03-15 PR; the other three (Fordham departure PR, Villanova roster bio, Wikipedia) verified via full-text search results."
   }
 ]
