@@ -23926,5 +23926,153 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Indiana B10, Previous = New York Knicks / NBA Assistant Coach' matches: the IU bio says he 'returned to the Knicks as an assistant coach in 2020-21 before taking the job at Indiana in March of 2021'; named the 30th IU head coach March 28, 2021 (official IU bio) replacing Archie Miller; first former Hoosiers player to lead the team since Lou Watson (1965, USA Today). Record 82-53 (41-39 Big Ten) attached: the official IU bio's career table (21-14, 23-12, 19-14, 19-13 - sums exactly) and stated by SI ('82-53 as Indiana head coach') and CBS. Timeline: stepped down 2025-02-07 (announced) but coached the rest of 2024-25 (SI); CBS's in-progress 14-9 (Feb 2025) + the final 19-13 (IU table) reconcile with iustv's '77-49' mid-season figure (63-40 through 2023-24 + 14-9 = 77-49). NBA background per the IU bio ('22 seasons coaching in the NBA... nine seasons as the head coach of the Atlanta Hawks and New York Knicks... coaching career began in 1996-97... two decades and seven franchise[s]... part of the Detroit Pistons coaching staff for their NBA Title in 2004') + iustv (Hawks 2004-10, Knicks 2012-14). NBA head-coaching record 315-365 (Hawks+Knix combined, statscrew) is NOT attached - no per-stint NBA W-L totals in my sources (no-fabrication rule). The 2014-2020 assistant gap entry rests on a 2020-era Bleacher Report line ('spent the last four years as an assistant on Doc Rivers' staff') - flagged as the weakest-sourced entry; drop it if you want strictly sourced years only. After Indiana: hired by the Sacramento Kings (SI, March 2025, Doug Christie's staff) -> End null (no source states a later move). Postseason as HC: NCAA R64 2021-22 (First Four, IU table + 247sports detail), NCAA R32 2022-23 (beat Kent State 71-60, lost to Miami 85-69, IU table + 247sports); no postseason 2023-24 or 2024-25 (IU table blank). Education left EMPTY: my sources do not state a degree (he played at IU 1976-80 - a playing career, excluded per the rubric; not used to infer a degree). Sources: IU official bio (full text via search), ESPN/CBS/iustv/SI (full text); the 247sports tenure recap (full text) is extra corroboration, not in the top-5."
+  },
+  {
+    "School": "Indiana St.",
+    "Conference": "MVC",
+    "Coach Name": "Josh Schertz",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Florida Atlantic",
+        "Role": "Graduate Assistant",
+        "Start": "1998",
+        "End": "1999"
+      },
+      {
+        "Organization": "Lynn",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Queens (NC)",
+        "Role": "Associate Head Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "High Point",
+        "Role": "Associate Head Coach",
+        "Start": "2003",
+        "End": "2008"
+      },
+      {
+        "Organization": "Lincoln Memorial",
+        "Role": "Head Coach (Division II)",
+        "Start": "2008",
+        "End": "2021",
+        "Record": "337-69",
+        "WinPct": 0.83
+      },
+      {
+        "Organization": "Indiana St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "66-40",
+        "WinPct": 0.6226
+      },
+      {
+        "Organization": "Saint Louis",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "48-21",
+        "WinPct": 0.6957
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Florida Atlantic",
+        "Undergraduate Year": 2000,
+        "Undergraduate Degree": "(degree type not stated)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Lincoln Memorial",
+        "Role": "Head Coach (Division II)",
+        "Start": "2008",
+        "End": "2021",
+        "Record": "337-69",
+        "WinPct": 0.83
+      },
+      {
+        "Organization": "Indiana St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "66-40",
+        "WinPct": 0.6226
+      },
+      {
+        "Organization": "Saint Louis",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "48-21",
+        "WinPct": 0.6957
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA Division II",
+        "Result": "National Runner-Up",
+        "School": "Lincoln Memorial"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA Division II",
+        "Result": "Final Four",
+        "School": "Lincoln Memorial"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA Division II",
+        "Result": "Sweet 16",
+        "School": "Lincoln Memorial"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA Division II",
+        "Result": "Final Four",
+        "School": "Lincoln Memorial"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "CBI",
+        "Result": "Quarterfinals (first D-I postseason win in program history since 2001)",
+        "School": "Indiana St."
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "Runner-up (championship game)",
+        "School": "Indiana St."
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Saint Louis"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Saint Louis"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Josh_Schertz",
+      "https://gosycamores.com/news/2021/3/17/indiana-state-announces-josh-schertz-as-next-mens-basketball-coach.aspx",
+      "https://slubillikens.com/news/2024/4/6/mens-basketball-josh-schertz-named-billikens-head-coach.aspx",
+      "https://gosycamores.com/sports/mens-basketball/roster/coaches/josh-schertz/875",
+      "https://mvc-sports.com/news/2024/3/6/arch-madness-josh-schertz-of-indiana-state-named-mvc-coach-of-the-year.aspx"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Indiana St. MVC, Previous = Lincoln Memorial / Head Coach (D-II)' matches: named ISU's 26th head coach March 17, 2021 (official ISU PR, full text) replacing Greg Lansing, after a 13-year D-II head-coaching stint at Lincoln Memorial. ISU record 66-40 (.623) attached: Wikipedia table ('Indiana State: 66-40 (.623)'), the Saint Louis hire PR ('amassing a 66-40 record'), and sports-reference; season split 11-20 (2021-22) + 23-13 (2022-23) + 32-7 (2023-24) sums exactly; 2023-24 = MVC regular-season champions (first since 2000), MVC COY + Hugh Durham Award 2024 (MVC PR + SLU PR + sports-reference). Left for Saint Louis April 6, 2024 (official SLU PR). Lincoln Memorial D-II record 337-69 (.830) attached: Wikipedia table + SLU PR ('remarkable 337-69 record') + ISU bio; NOTE the original 2021-03-17 ISU PR says 336-68 (one game earlier in the 2020-21 season) - 337-69 is the final figure in all later sources. Saint Louis 2024-present: 48-21 (.696) through 2025-26 (Wikipedia table: 19-15 + 29-6; 2025-26 A-10 regular-season champions + NCAA Round of 32); STILL CURRENT (Wikipedia '2024-present'; 2026-27 in progress - Wikipedia shows 2-0, live sports-reference shows 4-3) so End null and the attached 48-21 is through 2025-26 only. Career overall 451-130 (.776) per Wikipedia (one newer snapshot: 453-130 incl. early 2026-27). Background per SLU PR + Wikipedia: FAU 1998-99 (SLU PR says GA 1998-99; Wikipedia says student assistant 1999-2000 - discrepancy flagged, used the SLU PR years), Lynn 1999-2001 (ISU PR calls the Lynn role 'recruiting coordinator'; Wikipedia says assistant - used assistant), Queens NC associate HC 2001-03, High Point associate HC 2003-08 (ISU PR: 'four seasons at High Point University as the associate head coach'). D-II postseason: the Wikipedia table has the full 10-appearance season-by-season list (18-9 per the infobox); I attached the four peak finishes (2016 National Runner-Up, 2017 Final Four, 2018 Sweet 16, 2021 Final Four) + all D-I postseason (CBI QF 2022-23, NIT final 2023-24, NIT R1 2024-25, NCAA R32 2025-26). Education: FAU 2000 (SLU PR '2000 graduate of Florida Atlantic'; degree type not stated); he ALSO has a master's in education from Lynn (SLU PR) but no year is stated in any source - left out of the Education array rather than fabricate a year (flag). Sources: Wikipedia (full text incl. complete record tables), ISU 2021-03-17 PR (full text), SLU 2024-04-06 PR (full text), ISU roster bio (full text), MVC COY PR (full text)."
   }
 ]
