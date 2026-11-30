@@ -25874,5 +25874,44 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "Note: sports-reference's page cache shows Ridder's current school as Mercer (36-37) after Tennessee Martin (48-47) - his departure date from UT Martin was not in the sources I retrieved, so I did not assert a specific year."
+  },
+  {
+    "School": "Texas",
+    "Conference": "B12",
+    "Coach Name": "Chris Beard",
+    "Year": 2021,
+    "Background": [
+      "Born February 18, 1973; University of Texas graduate (1995) (sports-reference + Ole Miss bio)",
+      "Texas Tech (Big 12) 2016-21: 112-55 (.671) as the 17th head coach in program history (named April 15, 2016); program's first Elite Eight (2018); 2019 NCAA runner-up; 2019 AP National Coach of the Year; Big 12 Coach of the Year 2018 and 2019; 2018-19 Big 12 regular-season champions (Wikipedia + Texas Tech bio + sports-reference)",
+      "NAMED THE 25TH HEAD COACH AT THE UNIVERSITY OF TEXAS in April 2021 (Wikipedia + Texas bio)",
+      "2021-22 at Texas: 22-12, NCAA Round of 32 (won over Virginia Tech) - the Longhorns' first tournament win since 2013-14; all five starters earned All-Big 12; Texas led the Big 12 in scoring defense (60.6 ppg) (Texas bio + Ole Miss bio)",
+      "2022-23 at Texas: 7-1 before being FIRED on January 5, 2023, less than a month after a December 2022 arrest on a felony domestic-violence charge (later dismissed); finished his Texas career at 29-13 (Wikipedia + statesmanjournal + dallasnews + KXAN)",
+      "Ole Miss (SEC) 2023-present: named the 23rd head coach in program history on March 13, 2023; 2023-24: 20-12 with a 13-0 non-conference start (tied program record for longest win streak); 2024-25: 24-9, 2025 NCAA Sweet 16, 2025 Jim Phelan National Coach of the Year; 2025-26: first team seeded 15 or higher to reach the 2026 SEC Tournament semifinals (beat 10-seed Texas, 7-seed Georgia, No. 2 Alabama; lost in OT to 3-seed Arkansas) (Ole Miss bios + sports-reference)",
+      "Before D1 head coaching: JC/ABA stops (Fort Scott CC 1999-2000: 19-12; Seminole State 2000-01: 25-6; South Carolina Warriors (ABA) 2011-12: 31-2; McMurry 2012-13: 19-10; Angelo State 2013-15: 47-15) and Little Rock 2015-16: 30-5 (Sun Belt regular-season + tournament champions, upset No. 5 Purdue in the NCAA Tournament) (Texas Tech bio + Wikipedia + Ole Miss bio)"
+    ],
+    "Education": [
+      "Alma mater: University of Texas (1995) (sports-reference + Ole Miss bio)"
+    ],
+    "HeadCoachingRecords": [
+      "Little Rock (Sun Belt) 2015-16: 30-5 (regular-season + tournament champions)",
+      "Texas Tech (Big 12) 2016-21: 112-55 (.671)",
+      "University of Texas (Big 12) 2021-23: 29-13 (.689) - 2021-22: 22-12 (NCAA R32), 2022-23: 7-1 (fired Jan 5, 2023)",
+      "Ole Miss (SEC) 2023-present: 62-44 through 2024-25 (20-12, 24-9) per sports-reference; 2025-26 in progress (Ole Miss bios + sports-reference)",
+      "NCAA D1 career: 296-142 (.676) as of the Ole Miss bios; 13-6 all-time at the NCAA Tournament including a perfect 6-0 in opening-round games (Ole Miss bio)"
+    ],
+    "PostseasonExperience": [
+      "2019 NCAA National Championship game - runner-up (Texas Tech) (Wikipedia + Texas Tech bio)",
+      "2018 NCAA Elite Eight (Texas Tech, first in program history) (Wikipedia + Texas Tech bio)",
+      "2022 NCAA Round of 32 (University of Texas) (Wikipedia + Texas bio)",
+      "2025 NCAA Sweet 16 (Ole Miss) (Ole Miss bio)"
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Chris_Beard_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/chris-beard-1.html",
+      "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/chris-beard/3057",
+      "https://olemissports.com/sports/mens-basketball/roster/coaches/chris-beard/1142",
+      "https://texastech.com/sports/mens-basketball/roster/coaches/chris-beard/2375"
+    ],
+    "ResearchDate": "2026-11-30"
   }
 ]
