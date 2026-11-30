@@ -25556,5 +25556,46 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (NAME NOT FOUND + CONFERENCE MISMATCH): no college-basketball coach named 'Jamelle Hoard' exists in any source I could find (searches: 'Jamelle Hoard basketball coach' -> zero results; 'Jamelle Hoard' -> only unrelated same/near-name people: Jamelle Elliott - Cincinnati women's HC 2009-18 then UConn assistant/AD, Jaylen Hoard - G-League player, Jamelle Holieway - Oklahoma football QB 1988). ALSO: there was NO Northern Arizona head-coach change in 2021 - Shane Burcar was named the 26th head coach in program history on March 25, 2020 after serving as interim head coach in 2019-20 (NAU PR + Wikipedia + staff page), and is STILL the head coach in 2026-27, now in his eighth season (87-138 through 2024-25 per sports-reference); the 2020-21 and 2021-22 Wikipedia season pages both list Burcar as head coach. CONFERENCE MISMATCH too: Northern Arizona basketball has been a BIG SKY member since 2012-13, not the MWC - the row's conference is inconsistent with NAU as well. Per the no-fabrication rule I attached the CSV values as-is and left Background/Education/HeadCoachingRecords/PostseasonExperience EMPTY rather than invent a coach or substitute a different one. Context for the reviewer: the Hoopville 2020-21 coaching-changes list shows Mark Madsen as the NEW head coach at UTAH VALLEY (not at NAU) - and no 2021 MWC hire whose previous role was 'Northern Arizona head coach' appears in any source I retrieved. Searches run (2026-11-30): 'Jamelle Hoard Northern Arizona head coach record 2021-2024', 'Jamelle Hoard bio career Northern Kentucky coach', 'Jamelle Hoard basketball coach', 'Jamelle Hoard', 'Northern Arizona basketball names head coach 2021 replaces Mark Madsen'. Recommendation: verify the intended coach/school/conference against the CSV's source document; the row likely needs correcting or deletion."
+  },
+  {
+    "School": "Oakland",
+    "Conference": "Slnd",
+    "Coach Name": "Chris Beard",
+    "Year": 2021,
+    "Background": [
+      "Head coach at Little Rock (Sun Belt) 2015-16: 30-5, Sun Belt regular-season and tournament champion; upset No. 5 Purdue in the 2016 NCAA Tournament (Wikipedia + sports-reference + Ole Miss bio)",
+      "Head coach at Texas Tech (Big 12) 2016-21: 112-55 (.671); program's first-ever Elite Eight (2018); 2019 NCAA runner-up; 2019 AP National Coach of the Year; Big 12 Coach of the Year 2018 and 2019 (Wikipedia + Texas Tech bio + sports-reference)",
+      "Head coach at University of Texas (Big 12) 2021-23: hired April 2021 as the 25th head coach in program history; 2021-22: 22-12 (NCAA R32; first Longhorn tournament win since 2013-14); 2022-23: 7-1; fired January 5, 2023 after a December 2022 arrest on a felony domestic-violence charge (later dismissed) (Wikipedia + Texas bio + statesmanjournal + dallasnews)",
+      "Head coach at Ole Miss (SEC) 2023-present: named the 23rd head coach in program history on March 13, 2023; 2023-24: 20-12 with a 13-0 non-conference start (tied program record for longest win streak); 2024-25: 24-9, 2025 NCAA Sweet 16, 2025 Jim Phelan National Coach of the Year; 2025-26: first team seeded 15 or higher to reach the 2026 SEC Tournament semifinals (beat 10-seed Texas, 7-seed Georgia, No. 2 Alabama; lost in OT to 3-seed Arkansas) (Ole Miss bios x3 + sports-reference)"
+    ],
+    "Education": [
+      "Alma mater: University of Texas (1995) (sports-reference + Ole Miss bio)"
+    ],
+    "HeadCoachingRecords": [
+      "Fort Scott Community College (JC) 1999-2000: 19-12 (Texas Tech bio)",
+      "Seminole State College (JC) 2000-2001: 25-6 (Texas Tech bio + Wikipedia)",
+      "South Carolina Warriors (ABA) 2011-12: 31-2 (Texas Tech bio + Wikipedia)",
+      "McMurry University 2012-13: 19-10 (Texas Tech bio + Wikipedia)",
+      "Angelo State 2013-15: 47-15 (Texas Tech bio + Wikipedia)",
+      "Little Rock 2015-16: 30-5 (Sun Belt regular-season + tournament champions)",
+      "Texas Tech 2016-21: 112-55 (.671)",
+      "University of Texas 2021-23: 29-13 (.689)",
+      "Ole Miss 2023-present: 62-44 through 2024-25 (20-12 in 2023-24, 24-9 in 2024-25 per sports-reference); 2025-26 in progress"
+    ],
+    "PostseasonExperience": [
+      "2019 NCAA National Championship game - runner-up (Texas Tech) (Wikipedia + Texas Tech bio)",
+      "2018 NCAA Elite Eight (Texas Tech, first in program history) (Wikipedia + Texas Tech bio)",
+      "2022 NCAA Round of 32 (University of Texas) (Wikipedia + Texas bio)",
+      "2025 NCAA Sweet 16 (Ole Miss) (Ole Miss bio)"
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Chris_Beard_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/chris-beard-1.html",
+      "https://olemissports.com/sports/mens-basketball/roster/coaches/chris-beard/1142",
+      "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/chris-beard/3057",
+      "https://texastech.com/sports/mens-basketball/roster/coaches/chris-beard/2375"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + CONFERENCE DO NOT MATCH THE 2021 BEARD MOVE): the coach + year + previous cells (Chris Beard, 2021, previous = Texas / Head Coach) point at exactly one documented event - Beard's APRIL 2021 HIRE AT THE UNIVERSITY OF TEXAS as the 25th head coach in program history (Wikipedia + Texas bio). In that event his actual previous school was TEXAS TECH (2016-21, 112-55), not Texas - so the row's 'previous' cell is off by one word (Texas vs Texas Tech) and its school cell should read 'Texas', not 'Oakland'. 'Oakland' (Golden Grizzlies / Horizon League) and 'Slnd' (not a D1 conference) match no documented 2021 move in Beard's career and no Beard-Oakland connection appears in any source retrieved. Record attached with the CSV values as-is plus his full documented career (correct regardless of which school cell is right). If the row intends the 2021 hire out of a Texas head-coaching job, the intended school is almost certainly 'University of Texas' with previous 'Texas Tech'; the 'Oakland' + 'Slnd' cells look corrupted. Searches run (2026-11-30): 'Chris Beard Baylor head coach record 2021-2026', 'Chris Beard Texas record fired 2021 Baylor bio career', 'Chris Beard 2021 head coach hired Texas previous', 'Chris Beard coach bio career record'. (The earlier working hypothesis of a 2021 Baylor hire is not supported by any source retrieved - per all of them, the only 2021 Beard move is Texas Tech -> University of Texas.)"
   }
 ]
