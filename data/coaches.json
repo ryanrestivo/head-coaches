@@ -25843,5 +25843,36 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "Row interpretation: 'Head Coach (Transitioned to D1)' - no new hire involved; Tauer (HC since 2011) led the program from the DIII MIAC into the D1 Summit League for 2021-22. The row captures that transition event."
+  },
+  {
+    "School": "Tennessee Martin",
+    "Conference": "OVC",
+    "Coach Name": "Ryan Ridder",
+    "Year": 2021,
+    "Background": [
+      "NAMED HEAD COACH AT TENNESSEE MARTIN on March 30, 2021, becoming the 12th head coach in the program's men's basketball history; introduced at UT Martin on April 7, 2021 (utm.edu PR + utmsports PR)",
+      "Bethune-Cookman (MEAC) 2017-21: 48-45 (.516) overall, 31-17 in conference; the most wins (48) in the program's first three years as a D1 coach; BCU suspended all athletics for the 2020-21 season (BCU PR + Commercial Appeal + UTM PR)",
+      "Prior D2 head coaching stop: Daytona State (Falcons) - 95-28 overall with four straight Mid-Florida Conference regular-season titles and back-to-back conference coach of the year honors (Wikipedia Ryan Ridder + Mercer bio)",
+      "At the time of hire: 143-73 as a collegiate head coach (UTM PR + utm.edu PR)",
+      "Current: head coach at Mercer University (mercerbears.com staff directory; sports-reference lists Mercer as his most recent school)"
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      "Daytona State (D-II) : 95-28, four straight MFC regular-season titles, back-to-back MFC coach of the year (Wikipedia)",
+      "Bethune-Cookman 2017-21: 48-45 (.516), 31-17 MEAC (Wikipedia + BCU PR + Commercial Appeal)",
+      "Tennessee Martin 2021-26: 48-47 per sports-reference (2021-22 through 2025-26)",
+      "Mercer 2026-present (sports-reference lists 36-37; career at major schools: 132-129, .506) (sports-reference + mercerbears.com)"
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://news.utm.edu/2021-03-30/ridder-named-12th-head-coach-in-mens-basketball-history/",
+      "https://utmsports.com/news/2021-04-07/mens-basketball-ryan-ridder-introduced-as-head-mens-basketball-coach",
+      "https://www.sports-reference.com/cbb/coaches/ryan-ridder-1.html",
+      "https://en.wikipedia.org/wiki/Ryan_Ridder",
+      "https://mercerbears.com/staff-directory/ryan-ridder/2637",
+      "https://bcuathletics.com/news/2021-03-30/-bcuathletics-announces-change-in-head-mens-basketball-position.aspx"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "Note: sports-reference's page cache shows Ridder's current school as Mercer (36-37) after Tennessee Martin (48-47) - his departure date from UT Martin was not in the sources I retrieved, so I did not assert a specific year."
   }
 ]
