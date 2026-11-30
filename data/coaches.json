@@ -24434,5 +24434,97 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Lamar WAC, Previous = Houston / Associate Head Coach' matches: named the 12th head coach in program history on April 1, 2021 (Lamar + Southland PRs, full texts), replacing Tic Price (fired after seven seasons); came off Houston's 2021 Final Four run as an assistant (11 seasons at UH 2010-21 under Dickey then Sampson - team result, not attached to him). WAC conference label matches: the Beaumont Enterprise hire article says Lamar 'will leave the Southland next season to compete in the Western Athletic Conference'. NOT CURRENT: fired March 3, 2026 (ESPN 2026-27 coaching-changes tracker + Beaumont Enterprise) after 2025-26's 12-19 (7-15 Southland) season; Jordan Fee hired March 14, 2026. Lamar 62-95 (.395) over five seasons attached (Beaumont Enterprise '62-95 record over five years'; Wikipedia and sports-reference both show Lamar 62-95); 2021-22 = first 20-win season since 2018-19 (Lamar bio: 'won 20 games'), 2022-23 = 19 wins, 2024-25 Southland Championship game (Beaumont Enterprise). Earlier head-coaching record Houston 1993-98 = 54-84 attached (Texas Tech 1999 PR + sports-reference + Wikipedia; the career total 116-179 = 54+62 / 84+95 checks out). Background per UH 2010 PR + Texas Tech 1999 PR + Southland PR + Beaumont Enterprise: Lamar assistant 1981-86 (START-YEAR DISCREPANCY: UH PR says 1982, three other sources say 1981 - used 1981; the team W-L during that stint also varies 109-44/114-37/115-44 by source - team record, not attached), Houston assistant 1986-93 (7 seasons, 142-73), Houston HC 1993-98 (first Black HC in UH history per Lamar University press), Texas Tech asst 1999-01, North Texas asst 2001-03, UTEP asst 2003-04, Texas A&M asst 2004-07, Kentucky director of operations 2007-09 (listed staff stop - included with that title), Houston associate/assistant 2010-21, Lamar HC 2021-26. Education: Lamar 1982 (Lamar University press 'In 1982, Brooks graduated from Lamar'; degree type not stated). Postseason as HC: only the 2024-25 Southland final is stated in my sources; the Houston 1993-98 postseason is not stated in my sources - none attached. Sources: Lamar bio (full text), Southland PR (full text), Beaumont Enterprise firing (full text), UH 2010 PR (full text), ESPN 2026-27 tracker (full text); sports-reference + Wikipedia corroborate (not in top-5)."
+  },
+  {
+    "School": "Loyola Chicago",
+    "Conference": "MVC",
+    "Coach Name": "Drew Valentine",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Michigan State",
+        "Role": "Graduate Manager",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Oakland",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "Loyola Chicago",
+        "Role": "Assistant Coach (defensive coordinator)",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Loyola Chicago",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "96-78",
+        "WinPct": 0.5517
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Oakland",
+        "Undergraduate Year": 2013,
+        "Undergraduate Degree": "(degree type not stated)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Loyola Chicago",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "96-78",
+        "WinPct": 0.5517
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "MVC Tournament",
+        "Result": "Champion",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "Semifinals",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "A-10 Tournament",
+        "Result": "Second Round (OT loss to Davidson)",
+        "School": "Loyola Chicago"
+      }
+    ],
+    "Sources": [
+      "https://loyolaramblers.com/staff-directory/drew-valentine/205",
+      "https://mvc-sports.com/news/2021/4/5/loyola-names-drew-valentine-head-mens-basketball-coach.aspx",
+      "https://www.sports-reference.com/cbb/coaches/drew-valentine-1.html",
+      "https://en.wikipedia.org/wiki/Drew_Valentine",
+      "https://loyolaramblers.com/news/2026/3/13/mens-basketball-ramblers-season-ends-in-overtime-battle-vs-davidson.aspx"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Loyola Chicago MVC, Previous = Loyola Chicago / Assistant Coach' matches: named the 17th head coach in program history April 5, 2021 (MVC PR + Loyola), promoted from within Porter Moser's staff (assistant/defensive coordinator 2017-21, four seasons, 99-36 team record incl. the 2018 Final Four and 2021 Sweet 16 - team results as assistant, not attached); Moser then left for Oklahoma (that's CSV row 292). At 29, believed the youngest active D-I head coach (MVC PR + Loyola bio). CURRENT: 'enters his sixth season in 2026-27 and 10th overall year with the Ramblers' (Loyola bio) + live sports-reference 2026-27 row (4-3 through Nov 30, 2026). Attached 96-78 (.552) = the live sports-reference career total INCLUDING the in-progress 2026-27 season; clean five-season total through 2025-26 is 92-75 (25-8, 10-21, 23-10, 25-12, 9-24 - all individually stated; the Wikipedia table total 94-75 includes the 2026-27 2-0 snapshot). Season highlights per Loyola bio + Wikipedia + Loyola PR: 2021-22 = program record 25 wins by a first-year HC, AP No. 22, MVC tournament champions, NCAA R64; 2022-23 = 10-21, his first losing season ever (Loyola Phoenix profile); 2023-24 = A-10 regular-season co-champions (15-3), NIT R1, 4th-largest win improvement in the NCAA; 2024-25 = NIT semifinals, program record 17 home wins (25-12); 2025-26 = 9-24, season ended in the A-10 tournament second round (OT loss to Davidson, official Loyola PR). Conference: hired into the MVC (2021-22, 13-5 MVC, T-2nd); Loyola moved to the A-10 beginning 2022-23 (sports-reference rows, 2025-26 team page 'fourth-year members of the Atlantic 10'). Background per Loyola bio + MVC PR: Michigan State graduate manager 2013-15 (two seasons under Tom Izzo; 53-21 team record, two Sweet 16s, 2015 Final Four - team results), Oakland assistant 2015-17 (two seasons; 48 wins + two postseasons, Kay Felder development - team results), Loyola assistant/DC 2017-21; the MVC PR's 'eight seasons on coaching staffs' = 2+2+4 exactly. Education: Oakland 2013 (sports-reference 'Alma Mater: Oakland (2013)'; degree type not stated in my sources). Sources: Loyola staff bio (full text), MVC PR (full text), sports-reference live page (full table), Wikipedia (full text), Loyola 2026-03-13 PR (full text); Loyola Phoenix 2023 profile + BURS Sept 2026 corroborate (not in top-5)."
   }
 ]
