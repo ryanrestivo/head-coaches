@@ -24074,5 +24074,141 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Indiana St. MVC, Previous = Lincoln Memorial / Head Coach (D-II)' matches: named ISU's 26th head coach March 17, 2021 (official ISU PR, full text) replacing Greg Lansing, after a 13-year D-II head-coaching stint at Lincoln Memorial. ISU record 66-40 (.623) attached: Wikipedia table ('Indiana State: 66-40 (.623)'), the Saint Louis hire PR ('amassing a 66-40 record'), and sports-reference; season split 11-20 (2021-22) + 23-13 (2022-23) + 32-7 (2023-24) sums exactly; 2023-24 = MVC regular-season champions (first since 2000), MVC COY + Hugh Durham Award 2024 (MVC PR + SLU PR + sports-reference). Left for Saint Louis April 6, 2024 (official SLU PR). Lincoln Memorial D-II record 337-69 (.830) attached: Wikipedia table + SLU PR ('remarkable 337-69 record') + ISU bio; NOTE the original 2021-03-17 ISU PR says 336-68 (one game earlier in the 2020-21 season) - 337-69 is the final figure in all later sources. Saint Louis 2024-present: 48-21 (.696) through 2025-26 (Wikipedia table: 19-15 + 29-6; 2025-26 A-10 regular-season champions + NCAA Round of 32); STILL CURRENT (Wikipedia '2024-present'; 2026-27 in progress - Wikipedia shows 2-0, live sports-reference shows 4-3) so End null and the attached 48-21 is through 2025-26 only. Career overall 451-130 (.776) per Wikipedia (one newer snapshot: 453-130 incl. early 2026-27). Background per SLU PR + Wikipedia: FAU 1998-99 (SLU PR says GA 1998-99; Wikipedia says student assistant 1999-2000 - discrepancy flagged, used the SLU PR years), Lynn 1999-2001 (ISU PR calls the Lynn role 'recruiting coordinator'; Wikipedia says assistant - used assistant), Queens NC associate HC 2001-03, High Point associate HC 2003-08 (ISU PR: 'four seasons at High Point University as the associate head coach'). D-II postseason: the Wikipedia table has the full 10-appearance season-by-season list (18-9 per the infobox); I attached the four peak finishes (2016 National Runner-Up, 2017 Final Four, 2018 Sweet 16, 2021 Final Four) + all D-I postseason (CBI QF 2022-23, NIT final 2023-24, NIT R1 2024-25, NCAA R32 2025-26). Education: FAU 2000 (SLU PR '2000 graduate of Florida Atlantic'; degree type not stated); he ALSO has a master's in education from Lynn (SLU PR) but no year is stated in any source - left out of the Education array rather than fabricate a year (flag). Sources: Wikipedia (full text incl. complete record tables), ISU 2021-03-17 PR (full text), SLU 2024-04-06 PR (full text), ISU roster bio (full text), MVC COY PR (full text)."
+  },
+  {
+    "School": "Iowa St.",
+    "Conference": "B12",
+    "Coach Name": "T.J. Otzelberger",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Iowa St.",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2013"
+      },
+      {
+        "Organization": "Washington",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Iowa St.",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "South Dakota State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2019",
+        "Record": "70-33",
+        "WinPct": 0.6796
+      },
+      {
+        "Organization": "UNLV",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2021",
+        "Record": "29-30",
+        "WinPct": 0.4915
+      },
+      {
+        "Organization": "Iowa St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "124-53",
+        "WinPct": 0.7006
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "South Dakota State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2019",
+        "Record": "70-33",
+        "WinPct": 0.6796
+      },
+      {
+        "Organization": "UNLV",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2021",
+        "Record": "29-30",
+        "WinPct": 0.4915
+      },
+      {
+        "Organization": "Iowa St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "124-53",
+        "WinPct": 0.7006
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "South Dakota State"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "South Dakota State"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "South Dakota State"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Iowa St."
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Iowa St."
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Iowa St."
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament appearance (one of five straight; specific result not stated in my sources)",
+        "School": "Iowa St."
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (staff page lists Sweet 16s in 2022, 2024, 2026)",
+        "School": "Iowa St."
+      }
+    ],
+    "Sources": [
+      "https://cyclones.com/staff-directory/t-j-otzelberger/658",
+      "https://lasvegassun.com/news/2021/mar/16/otzelberger-out-unlv-coach-among-favorites-to-land",
+      "https://unlvrebels.com/news/2021/3/18/mens-basketball-t-j-otzelberger-returns-to-iowa-state-to-lead-the-cyclones.aspx",
+      "https://usatoday.com/story/sports/ncaab/big12/2021-03-18/tj-otzelberger-hired-iowa-state-cyclones-basketball/4750790001",
+      "https://www.espn.com/mens-college-basketball/story/_/id/48628452/iowa-state-otzelberger-agrees-10-year-extension-raise"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Iowa St. B12, Previous = UNLV / Head Coach' matches: named the 21st ISU head coach March 18, 2021 (cyclones staff page: 'returned home as the 21st head men's basketball coach in Iowa State history on March 18, 2021') replacing Steve Prohm (fired after the 2-22 season); resigned from UNLV same day (official UNLV PR). Iowa St. current as of research date: cyclones staff page says 'in his sixth season', 'In just five years at the helm... a 124-53 record and five trips to the NCAA Tournament', best overall (.701) and conference (.587) winning percentages in school history; ESPN (2026): 10-year extension + 2025-26 29-8 with a Sweet 16. Attached 124-53 (the stated five-season figure through 2025-26) with End null; NOTE the 2024-25 season W-L is not individually stated in my sources (124-53 minus the stated 22-13, 19-14, 29-2023-24 and 29-8-2025-26 implies 25-10, but that's a subtraction I did - not attached anywhere). UNLV 29-30 attached (cyclones staff table: 17-15, 12-15; Las Vegas Sun: '29-30 overall and 20-16 in the Mountain West'; the Mountain West figure there is a typo for 20-16 vs 12-6+8-10=20-16, fine). South Dakota State 70-33 attached (cyclones staff table: 18-17, 28-7, 24-9 = 70-33; USA Today: 'helmed South Dakota State for three seasons... two NCAA tournaments while winning the Summit League regular-season championship all three seasons'). Background per Las Vegas Sun + UNLV PR: ISU assistant 2006-10 (McDermott) + 2010-13 (Hoiberg) collapsed to 2006-13, Washington assistant 2013-15, ISU assistant 2015-16 (under Prohm; the 23-12 Sweet 16 season was his as an assistant - team result, excluded). Postseason as HC per the cyclones staff table + staff page: SDSU 2016-17/2017-18 NCAA First Round + 2018-19 NIT First Round; ISU 2021-22 Sweet 16, 2022-23 First Round, 2023-24 Sweet 16, 2025-26 Sweet 16 ('multiple Sweet 16s (2022, 2024, 2026)'); 2024-25 = one of the 'five trips to the NCAA Tournament' but the specific result is not in my sources - entry included with that caveat. Education: no degree stated in any source I have -> empty (no-fabrication). Sources: cyclones staff directory (full text), Las Vegas Sun 2021-03-16 (full text), UNLV 2021-03-18 PR (full text), USA Today 2021-03-18 (full text), ESPN 2026 extension (full text); sports-reference corroborates (not in top-5)."
   }
 ]
