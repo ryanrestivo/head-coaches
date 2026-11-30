@@ -23603,5 +23603,95 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Fordham A10, Previous = Villanova / Assistant Coach' matches: named Fordham head coach March 30, 2021 (Fordham staff bio, verified 200 live) after eight seasons as a Villanova assistant (2013-21). Fordham record 16-16 (8-10 A10, 8th) attached - stated in the Fordham departure PR (2022-04-20, verified full text), the Villanova roster bio, and the Wikipedia record table; Joe B. Hall Award finalist that season. Villanova HC 2022-25: 54-47 (.535) attached - stated in the official Villanova 2025-03-15 announcement ('In three seasons, Neptune posted a 54-47 record (.535), including a 19-14 mark in 2024-25'); season split 17-17 (2022-23), 18-16 (2023-24), 19-14 (2024-25) per the Wikipedia table and sports-reference (which agree). DISCREPANCY FLAG: the Wikipedia prose says '51-47' once in one sentence - treated as a typo (the Wikipedia table, the official Villanova PR, and sports-reference all say 54-47). sports-reference carries an asterisk note 'Overall W-L adjusted to 0-16' on the 2021-22 Fordham season (possible forfeit/vacate adjustment) - every official source still says 16-16, so 16-16 is attached; flag if you want that looked into. Background per Fordham bio + Wikipedia + Villanova announcements: Villanova video coordinator 2008-10 (2009 Final Four staff), Niagara assistant 2010-13 (2012-13: 19-14, NIT bid - team result as assistant, excluded), Hofstra assistant summer 2013 for a few months (stated in the Fordham and Villanova bios, omitted by Wikipedia - included, flag), Villanova assistant 2013-21 (part of the 2016 + 2018 national-championship staffs - team results, excluded), Fordham HC 2021-22, Villanova HC 2022-25 (fired 2025-03-15), Charlotte Hornets NBA assistant 2025-present (agreed 2025-08-29 per Wikipedia + The Villanovan; End null). Education per the Fordham magazine profile: Lehigh 2007, degree in journalism (B.A./B.S. type not stated - not fabricated). Postseason as HC (national events only, per batch convention): 2023 Battle 4 Atlantis championship + NIT first round (2022-23, Villanova roster bio + Wikipedia table) and NIT first round (2023-24, 'trips to the National Invitation Tournament' in the Villanova bio, plural). 2021-22 A10 Tournament quarterfinals (first since 2007) is a conference-tournament result - omitted for consistency with the national-postseason-only convention; say the word if you want it. Sources verified live 200: Fordham staff bio, Villanova 2025-03-15 PR; the other three (Fordham departure PR, Villanova roster bio, Wikipedia) verified via full-text search results."
+  },
+  {
+    "School": "George Mason",
+    "Conference": "A10",
+    "Coach Name": "Kim English",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Tulsa",
+        "Role": "Director of Player Development",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "Tulsa",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2017"
+      },
+      {
+        "Organization": "Colorado",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2019"
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "George Mason",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "34-29",
+        "WinPct": 0.5397
+      },
+      {
+        "Organization": "Providence",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2026",
+        "Record": "48-52",
+        "WinPct": 0.48
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Missouri",
+        "Undergraduate Year": 2012,
+        "Undergraduate Degree": "General Studies (degree type not stated)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "George Mason",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "34-29",
+        "WinPct": 0.5397
+      },
+      {
+        "Organization": "Providence",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2026",
+        "Record": "48-52",
+        "WinPct": 0.48
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "NIT berth",
+        "School": "Providence"
+      }
+    ],
+    "Sources": [
+      "https://gomason.com/sports/mens-basketball/roster/coaches/kim-english/956",
+      "https://gomason.com/news/2021/3/23/mens-basketball-george-mason-names-kim-english-mens-basketball-head-coach.aspx",
+      "https://friars.com/sports/mens-basketball/roster/coaches/kim-english/1235",
+      "https://en.wikipedia.org/wiki/Kim_English_(basketball)",
+      "https://stats.ncaa.org/people/2567878"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 George Mason A10, Previous = Tennessee / Assistant Coach' matches: named the 11th GMU head coach March 23, 2021 (official GMU PR, full text verified) coming from Tennessee, where he was an assistant under Rick Barnes (hired April 2019). GMU record 34-29 (.540) attached: stated by the AP wire ('34-29 in two seasons at George Mason'), the Providence Journal ('He finished 34-29 with the Patriots, including 20-13 in 2022-23'), NBC Sports, the Wikipedia record table, and stats.ncaa.org; season split 14-16 (2021-22) + 20-13 (2022-23) per the Wikipedia table and stats.ncaa.org (14+20=34, 16+13=29 sums exactly). Left for Providence (16th head coach, March 23, 2023, friars.com bio verified live 200). Providence 2023-26 record 48-52 (.480) attached: stated in the stats.ncaa.org coaching summary ('Providence | 3 | 48-52 (.480)'); tenure end 2026 per the Wikipedia career history ('2023-2026: Providence'). Current-status FLAG: Wikipedia prose says that in April 2026 he was hired as an assistant at North Carolina under Michael Malone and 'later that month, he informed UNC that he no longer wished to pursue the position' - so as of this research date his current employer is UNKNOWN; no current Background entry added. Postseason: 2023-24 NIT berth at Providence (friars.com bio: 'the Friars earned six quad one victories and advanced to the NIT', 21-14 first season); no NCAA/NIT/CBI appearance is stated for his GMU seasons or Providence 2024-25/2025-26 in my sources - conference-tournament results (A-10 second round 2021-22, quarterfinal 2022-23) omitted per the national-postseason-only convention. Background per the Tennessee 'English File' + GMU/Providence bios: Tulsa 2015-16 director of player development (the 2016 NCAA Tournament bid was as assistant staff - team result, excluded), Tulsa assistant 2016-17, Colorado assistant 2017-19 (NIT quarterfinal 2019 was as an assistant - excluded), Tennessee assistant 2019-21 (NCAA No. 5 seed 2021 was as an assistant - excluded). Education: 'degree in general studies from Missouri in 2012' (all official bios; B.A./B.S. type not stated - not fabricated). Playing career (Missouri 2008-12, 2012 NBA Draft 44th overall, Detroit Pistons 2012-13, two years overseas, brief Chicago Bulls stint 2014) is a playing career - excluded per the coaching-only rubric. Sources verified live 200: GMU roster bio, Providence roster bio; the GMU PR, Wikipedia, stats.ncaa.org and the AP/NBC/ProJ articles verified via full-text search results."
   }
 ]
