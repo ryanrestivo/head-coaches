@@ -25044,5 +25044,141 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Minnesota B10, Previous = Xavier / Assistant Coach' matches: named the 18th head coach in program history on March 22, 2021 (gophersports bio + Wikipedia), replacing Richard Pitino (fired March 15, 2021 after eight seasons); first-time head coach (ESPN), coming off three seasons as an assistant at Xavier (ESPN + Star Tribune). NOT CURRENT: fired March 13, 2025 at ~1-2 a.m., hours after the 72-64 first-round loss to Northwestern in the Big Ten tournament (NYT/Athletic + ESPN + CBS + USA Today + Fox9 + Star Tribune); ~$2.92M buyout with two contract years left; 0 NCAA Tournament appearances in four seasons; 22-57 in Big Ten play; never won a Big Ten season; best year 2023-24 (19-15, the only above-.500 season, NIT win). Record per every source (ESPN, NYT, CBS, Star Tribune, USA Today, Fox9, 247sports, Wikipedia, sports-reference, basketballquant - all agree): 13-17 (2021-22, 4-16 Big Ten) + 9-22 (2022-23, 2-17) + 19-15 (2023-24, 9-11) + 15-17 (2024-25, 7-13) = 56-71 (.441). Background: 16 assistant seasons at Dayton, Pan American, Northern Iowa and Nebraska (Fox9 - NO YEARS in any of my sources for these four stops, attached with null Start/End rather than guess, FLAGGED), then Minnesota assistant 2013-18 under Pitino (Star Tribune 'three years... from 2013-18' - the dates; NYT + ESPN say 'five seasons' on Pitino's staff - 2013-14 through 2017-18 is five seasons, consistent; used 2013-18), Xavier assistant 3 seasons 2018-21 (ESPN + Star Tribune), Minnesota HC 2021-25, Orlando Magic (NBA) assistant 2025-present (Wikipedia: 'currently an assistant coach for the Orlando Magic'). Postseason as HC: only the 2023-24 NIT appearance with one win (MPR 'a spot in the NIT'; Fox9 'won a game in the NIT'); 1-4 all-time in the Big Ten tournament (NYT) - no notable result, not attached. Education: played at Northwestern then Minnesota (Wikipedia) - degree type/year not stated in any of my sources, so the Education array is intentionally empty (no-fabrication). Sources: gophersports bio (full text), NYT/Athletic (full text), ESPN (full text), Star Tribune (full text), Wikipedia (full text); CBS + USA Today + Fox9 + MPR + 247sports + sports-reference + basketballquant corroborate (not in top-5)."
+  },
+  {
+    "School": "Miami (FL)",
+    "Conference": "ACC",
+    "Coach Name": "Jim Larranaga",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Davidson",
+        "Role": "Assistant Coach",
+        "Start": "1971",
+        "End": "1976"
+      },
+      {
+        "Organization": "American International",
+        "Role": "Head Coach (Division II)",
+        "Start": "1977",
+        "End": "1979"
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Assistant Coach",
+        "Start": "1979",
+        "End": "1986"
+      },
+      {
+        "Organization": "Bowling Green",
+        "Role": "Head Coach",
+        "Start": "1986",
+        "End": "1997",
+        "Record": "169-145",
+        "WinPct": 0.5382
+      },
+      {
+        "Organization": "George Mason",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2011",
+        "Record": "273-164",
+        "WinPct": 0.6247
+      },
+      {
+        "Organization": "Miami (FL)",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2024",
+        "Record": "274-174",
+        "WinPct": 0.6116
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Providence",
+        "Undergraduate Year": 1971,
+        "Undergraduate Degree": "B.A., Economics"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "American International",
+        "Role": "Head Coach (Division II)",
+        "Start": "1977",
+        "End": "1979"
+      },
+      {
+        "Organization": "Bowling Green",
+        "Role": "Head Coach",
+        "Start": "1986",
+        "End": "1997",
+        "Record": "169-145",
+        "WinPct": 0.5382
+      },
+      {
+        "Organization": "George Mason",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2011",
+        "Record": "273-164",
+        "WinPct": 0.6247
+      },
+      {
+        "Organization": "Miami (FL)",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2024",
+        "Record": "274-174",
+        "WinPct": 0.6116
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "1997",
+        "Tournament": "MAC",
+        "Result": "Regular season champion",
+        "School": "Bowling Green"
+      },
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA",
+        "Result": "Final Four (defeated Michigan State, North Carolina, Wichita State, UConn)",
+        "School": "George Mason"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NIT",
+        "Result": "Second round",
+        "School": "Miami (FL)"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "ACC Tournament",
+        "Result": "Champions (program's first ACC Tournament title)",
+        "School": "Miami (FL)"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight (program's first Elite Eight)",
+        "School": "Miami (FL)"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Final Four (program's first Final Four)",
+        "School": "Miami (FL)"
+      }
+    ],
+    "Sources": [
+      "https://miamihurricanes.com/news/2011-04-22/205542032-2",
+      "https://miamihurricanes.com/news/2024-12-26/jim-larranaga-ums-all-time-winningest-head-mens-basketball-coach-steps-down",
+      "http://www.umsportshalloffame.com/jim-larrantildeaga.html",
+      "https://www.sports-reference.com/cbb/coaches/jim-larranaga-1.html",
+      "https://en.wikipedia.org/wiki/Jim_Larra%C3%B1aga"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW: the row reads '2021, Miami (FL), ACC, Jim Larranaga, Miami (FL), Head Coach', but NO head-coach change happened at Miami in 2021. The only Larranaga Miami HC event is his HIRING on April 22, 2011 (Miami PR: '12th head coach of the men's basketball program', coming from George Mason; his previous HC job was George Mason, not Miami). The row's Year (2021) and Previous (Miami/Head Coach) fields look like data-entry errors (2011 mistyped as 2021; previous mislabeled) - I attached the CSV values as-is per the row and did NOT guess the intended event. Career per Miami 2011 hiring PR + UM Sports Hall of Fame bio + sports-reference + Wikipedia (all consistent): Davidson assistant 1971-76 (also freshman coach 47-12; team: three SoCon regular-season titles, an NIT under Terry Holland), Belgian pro player-coach 1976-77 (professional - excluded per the collegiate scope), American International (D-II) HC 1977-79 (two seasons per Miami PR; win-loss NOT stated in my sources - attached without Record, FLAGGED), Virginia assistant 1979-86 (team: Final Fours 1981 and 1984, three ACC regular-season titles, four NCAAs, coached Ralph Sampson - team results), Bowling Green HC 1986-97 = 169-145 (.538, sports-reference, 1988-89 adjusted for a forfeit; UM HoF bio says 170-144 - the unadjusted figure) with a 1997 MAC regular-season title and three NIT trips, George Mason HC 1997-2011 = 273-164 (.625) with 13 consecutive winning seasons, four CAA regular-season titles (1999, 2000, 2006, 2011), three CAA tournament titles (1999, 2001, 2008), five NCAAs (1999, 2001, 2006, 2008, 2011) and the 2006 Final Four (beat Michigan State, North Carolina, Wichita State, UConn; 2006 Clair Bee COY; two-time CAA COY), Miami HC 2011-24 = 274-174 (.612, 448 games) incl. 126-116 ACC - all four sources agree on 274-174. Season-by-season 2013-24 from the sports-reference table (verified sum: 2011-12 + 2012-13 + 2013-25 must total 274-174; the 2011-12 and 2012-13 rows were truncated in my extract - 2011-12 per the Wikipedia seasons list is 20-13, NIT second round). Departure: stepped down December 26, 2024 after 4-8 to start 2024-25 (Miami PR + Wikipedia + sports-reference all show his 2024-25 as 4-8/12 games through Dec 26); associate head coach Bill Courtney went interim through 2024-25 (3-16), then Jai Lucas was hired for 2025-26 (26-9 early 2026 - out of scope, noted). Postseason as HC attached: 1997 MAC title (Bowling Green, UM HoF), 2005-06 NCAA Final Four (George Mason, Miami PR + Wikipedia), 2012 NIT second round (Wikipedia seasons list), 2013 ACC Tournament title (Miami PR + Wikipedia), 2022 Elite Eight + 2023 Final Four (Miami PR + Wikipedia seasons list); also noted: 5 Miami NCAA appearances incl. 2015-16/2016-17/2017-18 (results not in my sources), four Sweet 16s, two ACC regular-season titles (2013, 2023), eight 20-win seasons - Miami's all-time winningest coach (Miami PR + UM HoF). Education: Providence 1971, B.A. Economics (four-year letterman; 1971 NBA draft sixth round by Detroit - playing career, not attached per coaching-only rule). Career totals: 744-505 (.596) all schools per Wikipedia; 716-483 (.597) major schools per sports-reference. Sources: Miami 2011-04-22 PR (full text), Miami 2024-12-26 PR (full text), UM Sports Hall of Fame bio (full text), sports-reference (full text), Wikipedia (full text); cbbcoachdb + Miami seasons list + staff page corroborate (not in top-5)."
   }
 ]
