@@ -23693,5 +23693,73 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 George Mason A10, Previous = Tennessee / Assistant Coach' matches: named the 11th GMU head coach March 23, 2021 (official GMU PR, full text verified) coming from Tennessee, where he was an assistant under Rick Barnes (hired April 2019). GMU record 34-29 (.540) attached: stated by the AP wire ('34-29 in two seasons at George Mason'), the Providence Journal ('He finished 34-29 with the Patriots, including 20-13 in 2022-23'), NBC Sports, the Wikipedia record table, and stats.ncaa.org; season split 14-16 (2021-22) + 20-13 (2022-23) per the Wikipedia table and stats.ncaa.org (14+20=34, 16+13=29 sums exactly). Left for Providence (16th head coach, March 23, 2023, friars.com bio verified live 200). Providence 2023-26 record 48-52 (.480) attached: stated in the stats.ncaa.org coaching summary ('Providence | 3 | 48-52 (.480)'); tenure end 2026 per the Wikipedia career history ('2023-2026: Providence'). Current-status FLAG: Wikipedia prose says that in April 2026 he was hired as an assistant at North Carolina under Michael Malone and 'later that month, he informed UNC that he no longer wished to pursue the position' - so as of this research date his current employer is UNKNOWN; no current Background entry added. Postseason: 2023-24 NIT berth at Providence (friars.com bio: 'the Friars earned six quad one victories and advanced to the NIT', 21-14 first season); no NCAA/NIT/CBI appearance is stated for his GMU seasons or Providence 2024-25/2025-26 in my sources - conference-tournament results (A-10 second round 2021-22, quarterfinal 2022-23) omitted per the national-postseason-only convention. Background per the Tennessee 'English File' + GMU/Providence bios: Tulsa 2015-16 director of player development (the 2016 NCAA Tournament bid was as assistant staff - team result, excluded), Tulsa assistant 2016-17, Colorado assistant 2017-19 (NIT quarterfinal 2019 was as an assistant - excluded), Tennessee assistant 2019-21 (NCAA No. 5 seed 2021 was as an assistant - excluded). Education: 'degree in general studies from Missouri in 2012' (all official bios; B.A./B.S. type not stated - not fabricated). Playing career (Missouri 2008-12, 2012 NBA Draft 44th overall, Detroit Pistons 2012-13, two years overseas, brief Chicago Bulls stint 2014) is a playing career - excluded per the coaching-only rubric. Sources verified live 200: GMU roster bio, Providence roster bio; the GMU PR, Wikipedia, stats.ncaa.org and the AP/NBC/ProJ articles verified via full-text search results."
+  },
+  {
+    "School": "Hofstra",
+    "Conference": "CAA",
+    "Coach Name": "Speedy Claxton",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Hofstra",
+        "Role": "Special Assistant Coach",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Hofstra",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2021"
+      },
+      {
+        "Organization": "Hofstra",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "105-63",
+        "WinPct": 0.625
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Hofstra University",
+        "Undergraduate Year": 2000,
+        "Undergraduate Degree": "B.S. (Interdisciplinary Studies)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Hofstra",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "105-63",
+        "WinPct": 0.625
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Hofstra"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64 (first NCAA Tournament berth since 2001)",
+        "School": "Hofstra"
+      }
+    ],
+    "Sources": [
+      "https://gohofstra.com/sports/mens-basketball/roster/coaches/speedy-claxton/2028",
+      "https://en.wikipedia.org/wiki/Speedy_Claxton",
+      "https://news.hofstra.edu/2021/04/08/past-present-future-claxton-to-lead-the-mens-basketball-program",
+      "https://espn.com/mens-college-basketball/story/_/id/31216277/speedy-claxton-promoted-head-coach-hofstra-pride",
+      "https://caasports.com/news/2021/4/7/speedy-claxton-named-new-hofstra-mens-basketball-head-coach.aspx"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Hofstra CAA, Previous = Hofstra / Assistant Coach' matches: named the 13th Hofstra head coach April 7, 2021 (official PR, full text verified) after eight seasons on the staff - special assistant 2013-14 (ESPN: 'returned to Hofstra in 2013 as a special assistant to Mihalich. He was promoted to assistant coach in 2014'; Hofstra Chronicle: 'the assistant coaching position he has held with the Pride since 2014'), then assistant 2014-21; the gohofstra bio's own Coaching Career line collapses this to 'Assistant Coach (2013-21)'. Replaced Joe Mihalich (transitioned to an advisory role; Mike Farrelly was acting HC in 2020-21, 13-10). Record 105-63 (CAA 59-31) attached: the stated TOTAL in the gohofstra bio's year-by-year table (21-11, 25-10, 20-13, 15-18, 24-11 - sums exactly) and the Wikipedia record table ('Hofstra: 105-63 (.625)'); still current as of this research date (Wikipedia '2021-present', gohofstra bio 'enters year six', and a Nov 5, 2026 game vs Princeton) so End null; the live sports-reference page shows 107-68 including early 2026-27 games. Postseason as HC: NIT Second Round 2022-23 (Wikipedia table; CAA regular-season champions that year) and NCAA Round of 64 in 2025-26 (Wikipedia table; gohofstra bio: 'the Pride captured the Coastal Athletic Association Championship and earned the program's first NCAA Tournament berth since 2001 after posting 24 victories'); CAA tournament champion 2026 is a conference-tournament result - omitted per the national-postseason-only convention. Education: gohofstra bio states 'Hofstra University, 2000, BS in interdisciplinary studies'. The 2018-19 NIT berth (27 wins, CAA regular-season title) and the 2019-20 NCAA Tournament berth (CAA tournament champions) were during his ASSISTANT stint (team results) - excluded. EXCLUDED, flag if you want it: 2010-13 Golden State Warriors NBA scout (front-office, not a coaching role - dropped per the coaching-only rubric). Playing career (Hofstra 1996-2000, 2,015 points, No. 10 retired, 2000 NBA Draft 1st round 20th overall, 2003 NBA champion with San Antonio) is a playing career - excluded per the rubric. Sources: gohofstra bio (full text via search; /2028 page also live), Wikipedia (full text), official 2021-04-08 appointment PR (full text), ESPN 2021 (full text), CAA PR 2021-04-07 (snippet)."
   }
 ]
