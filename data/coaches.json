@@ -24739,5 +24739,99 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Marquette BE, Previous = Texas / Head Coach' matches: named the 18th head coach at Marquette on March 26, 2021 (gomarquette bio + Wikipedia), replacing Steve Wojciechowski (fired March 19, 2021 after seven seasons); left after six seasons at Texas (2015-21). CURRENT: 'sixth-year head coach' for 2026-27 (gomarquette bio + 2026-27 prospectus + Marquette Wikipedia page). Attached Marquette 114-65 = live sports-reference total INCLUDING 2026-27 (4-4 through mid-season); the clean five-season total through 2025-26 is 110-61 - confirmed by Marquette's own 2026-27 prospectus ('382-203 entering the 2026-27 campaign' = 163+109+110 wins, 56+86+61 losses); NOTE the Marquette Wikipedia page's '110-60' total is a one-loss summation error vs its own season-by-season table (13+7+10+11+20=61). Season-by-season (all stated, consistent across gomarquette + Wikipedia + sports-reference + prospectus): VCU 27-9, 28-12, 29-7, 27-9, 26-9, 26-10 = 163-56; Texas 20-13, 11-22, 19-15, 21-16, 19-12, 19-8 = 109-86; Marquette 19-13, 29-7, 27-10, 23-11, 12-20 = 110-61. Career 386-207 per the live sports-reference page (= 382-203 + 4-4 in 2026-27) checks out. Postseason as HC per the prospectus table + Wikipedia + sports-reference + gomarquette bio: VCU CBI champ 2009-10, 2011 NCAA Final Four (from the First Four), 2012/2013 R32, 2014/2015 R64 (five NCAA trips per gomarquette); Texas NCAA R64 2016, 2018 (OT loss to Nevada), NIT champion 2019, 2020-21 Big 12 tournament champion + NCAA R64; Marquette 2021-22 NCAA R64 (loss to UNC), 2022-23 first-ever Big East regular-season + tournament titles (team-record 29 wins; national COY from NABC/USBWA/AP + unanimous Big East COY), NCAA R32, 2023-24 Big East final (loss to UConn) + first Sweet 16 since 2012-13, 2024-25 NCAA R64 (loss to New Mexico), 2025-26 = 12-20 with no postseason (incl. Senior Day win over #4 UConn). Background per the VCU 'Shaka Smart File' (coaching-experience list with per-season team W-Ls, which I did not attach as they are team records): California (PA) asst 1999-2001, Dayton asst 2001-2003, Akron asst 2003-2006, Clemson asst 2006-2008, Florida asst 2008-2009, VCU HC 2009-15, Texas HC 2015-21, Marquette HC 2021-present. Education per the VCU file: Kenyon 1999 magna cum laude bachelor's in history; California (PA) 2001 master's in social science. Sources: gomarquette bio (full text), gomarquette 2026-27 prospectus (full text), VCU 'Shaka Smart File' (full text), Wikipedia (full text), sports-reference live (full table); texaslonghorns bio + VCU record book + out-coached corroborate (not in top-5)."
+  },
+  {
+    "School": "Maryland",
+    "Conference": "B10",
+    "Coach Name": "Danny Manning",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Kansas",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2008"
+      },
+      {
+        "Organization": "Tulsa",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2014",
+        "Record": "38-29",
+        "WinPct": 0.5672
+      },
+      {
+        "Organization": "Wake Forest",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2020",
+        "Record": "78-111",
+        "WinPct": 0.4127
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Interim Head Coach",
+        "Start": "2021",
+        "End": "2022",
+        "Record": "10-14",
+        "WinPct": 0.4167
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Kansas",
+        "Undergraduate Year": 1988,
+        "Undergraduate Degree": "(degree type not stated)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Tulsa",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2014",
+        "Record": "38-29",
+        "WinPct": 0.5672
+      },
+      {
+        "Organization": "Wake Forest",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2020",
+        "Record": "78-111",
+        "WinPct": 0.4127
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Interim Head Coach",
+        "Start": "2021",
+        "End": "2022",
+        "Record": "10-14",
+        "WinPct": 0.4167
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "one season during 2014-20 (specific season not stated in my sources)",
+        "Tournament": "NCAA",
+        "Result": "Tournament appearance (the one in his six Wake Forest seasons)",
+        "School": "Wake Forest"
+      }
+    ],
+    "Sources": [
+      "https://nbcsports.com/college-basketball/news/turgeon-out-as-maryland-head-coach-manning-interim",
+      "https://cbssports.com/college-basketball/news/maryland-and-mark-turgeon-agree-to-part-ways-after-a-5-3-start-to-his-11th-season-as-coach-of-terrapins",
+      "https://www.cbsnews.com/baltimore/news/maryland-hires-ex-wake-coach-danny-manning-as-assistant",
+      "https://apnews.com/article/sports-basketball-mens-college-basketball-college-basketball-maryland-f3875e02ef0498fc7cb8001378a538ee",
+      "https://en.wikipedia.org/wiki/Danny_Manning"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Maryland B10, Previous = Maryland / Interim Head Coach' - real-world event per NBC + CBS + AP + Wikipedia: Manning was hired as a Maryland ASSISTANT in April 2021 (CBS News/AP; reuniting with former Kansas teammate Mark Turgeon), then named INTERIM head coach on December 3, 2021 when Turgeon stepped down with 8 games in (5-3) - 'complete and utter shock' (AP). He finished the season 15-17 team record (his 24-game share: 10-14 per the sports-reference Maryland coaches table 'Danny Manning 2022 2022 1 24 10 14'), with seven Quad 1&2 wins incl. four top-25 (CBS). He did NOT become Maryland's full-time head coach (the 2022-23 full-time hire is a different, later event - not this row). Attached Maryland 10-14 (.4167) as his stated interim share. Career per CBS + NBC + cubuffs bio + sports-reference (consistent): Kansas assistant nine years (Wikipedia 'nine years on the staff at Kansas' - I dated it 1999-2008, approximate from the nine-year count; team results there: 1 national title, two Final Fours, five Elite Eights, eight Big 12 regular-season titles, five Big 12 tournament titles, 12 NBA draft picks coached), Tulsa HC 2012-14 = 38-29 (godeacs '38-29 (.567)' + sports-reference 'Tulsa (38-29)'), Wake Forest HC 2014-20 = 78-111 (CBS '78-111 and 30-80 in the ACC' + sports-reference 'Wake Forest (78-111)'), ESPN analyst 2020-21 (CBS 'spent the past year as an ESPN analyst' - non-coaching stop, noted not attached), Maryland asst 2021-22, Maryland interim HC 2021-22. GAP FLAGGED: the 2008-2012 span between his Kansas assistant stint and the Tulsa hire is not documented in my sources (Wikipedia has a 'USA Basketball' section and usab.com lists him as staff - international/association work, not attached as a coaching stop). Postseason as HC: only the single Wake Forest NCAA appearance is stated (CBS 'leading them to one NCAA Tournament appearance') - attached with the season left unspecified because none of my sources says which one. Education: Kansas 1988 (four-year player, 1988 No. 1 NBA pick, all-time KU scorer 2,951 points - playing career per the coaching-only rule); degree type not stated in my sources. After Maryland (out of scope for the 2021 row, noted for completeness): associate head coach at Louisville for two years, then on the Colorado staff (247sports + cubuffs). Sources: NBC (full text), CBS (full text), CBS News (full text), AP (full text), Wikipedia (full text); godeacs/cubuffs bios + sports-reference corroborate (not in top-5)."
   }
 ]
