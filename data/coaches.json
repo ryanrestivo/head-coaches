@@ -26256,5 +26256,33 @@
       "https://www.ksl.com/article/sports/utah-state-aggies/utah-state-names-umbcs-ryan-odom-as-new-mens-basketball-coach/50140411"
     ],
     "ResearchDate": "2026-11-30"
+  },
+  {
+    "School": "Valparaiso",
+    "Conference": "Horizon",
+    "Coach Name": "Dwayne Stephens",
+    "Year": 2021,
+    "Background": [
+      "CSV row claims Dwayne Stephens became the Valparaiso head coach in 2021 after being head coach at UNC Greensboro - this could NOT be verified; the evidence found contradicts it (see ReviewNote)",
+      "The only Dwayne Stephens in the search results is the Michigan State alum ('93) and Tom Izzo's longtime associate head coach (13th season in 2015-16, 19th in 2021-22); he was hired in April 2022 as Western Michigan's 15th head coach (after Clayton Bates' resignation) and was FIRED after the 2026 season (42-84 in four seasons; replaced by Kahil Fennell) - no UNC Greensboro or Valparaiso tenure anywhere in his record (Wikipedia Dwayne Stephens + WMU bio + USA Today 2026 + NYT Athletic 2021 + MSU game notes)",
+      "Valparaiso's actual 2021-22 head coach was MATT LOTTICH (14-18 in 2021-22 per sports-reference), who had been promoted to head coach in April 2016 and was fired after the 2022-23 season with a seven-season record of 108-117 (11-21 in 2022-23); Roger Powell Jr. was hired in April 2023 (Wikipedia Valpo + AP/SD Union-Tribune + ESPN + valpoathletics.com)",
+      "Conference mismatch as well: the CSV says 'Horizon', but Valparaiso left the Horizon League in 2017 to join the MVC - in 2021 they were a Missouri Valley Conference member (Wikipedia Valpo)"
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Valparaiso_Beacons_men%27s_basketball",
+      "https://www.sports-reference.com/cbb/schools/valparaiso",
+      "https://www.sandiegouniontribune.com/2023-04-07/valparaiso-brings-back-roger-powell-jr-as-beacons-new-coach",
+      "https://www.espn.com/mens-college-basketball/story/_/id/36105070/valparaiso-set-hire-gonzaga-roger-powell-jr-sources-say",
+      "https://en.wikipedia.org/wiki/Dwayne_Stephens",
+      "https://wmubroncos.com/sports/mens-basketball/roster/coaches/dwayne-stephens/4911",
+      "https://www.usatoday.com/story/sports/ncaab/2026-03-08/college-basketball-coach-fired-full-updated-list-ncaa-coaching-changes-2026/88787150007/",
+      "https://www.theonlycolors.com/2024-12-29/24330347/the-coach-izzo-tree/",
+      "https://www.nytimes.com/athletic/2378282/2021-02-18/juwan-howard-college-basketball-alum-coach-jeff-capel-duke-kara-lawson-tennessee-mark-pope-kentucky/"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + PREVIOUS DO NOT MATCH): no 2021 hire of 'Dwayne Stephens' at Valparaiso was found, and no evidence that any Dwayne Stephens was ever UNC Greensboro's head coach. Valpo's 2021-22 head coach was Matt Lottich (14-18). The best-known Dwayne Stephens (Izzo's Michigan State associate HC) went to Western Michigan in April 2022 - a 2022 hire, at the wrong school. UNCG's 2020s head coach appears to have been Mike Jones (USA Today 2026). Possibly a name mix-up or a bad row; the actual 2021 Valpo hire should be confirmed before this record is used."
   }
 ]
