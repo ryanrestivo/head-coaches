@@ -22360,5 +22360,141 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Three D1 head-coaching stops, each with a source-printed per-stop total from the Wikipedia record table: UTEP 82-52 (.612, seasons 14-17/19-14/23-14/26-7 sum exactly), Auburn 49-75 (.395, 11-20/15-16/9-23/14-16 sum exactly), Central Michigan 49-75 (.395, 7-23/10-21/18-14/14-17 sum exactly). The table's own 'Total: 180-202' line corroborates all three (the infobox's 166-185 overall is stale/inconsistent - I used the per-stop lines, which the seasons back up). Named CMU head coach April 23, 2021 per the official CMU PR (verified 200); CSV row 'Previous = Kentucky / Associate Head Coach' - the Wikipedia infobox lists Kentucky 2014-21 as assistant and the CMU PR says 'last seven seasons as a member of John Calipari's staff'; I used 'Assistant Coach' to match the infobox/CSV (the article calls his 2014-15 role 'Special Assistant'). Fired April 3, 2025 (ESPN). Post-2025: Incarnate Word assistant (Oct 2025) and Murray State associate head coach (2026-present) per the Wikipedia infobox, corroborated by his live UIW staff bio (200). Postseason per the record table's Postseason column (all at UTEP): CBI first round 2007-08, CBI runner-up 2008-09 (official PR: 'CBI Final'), NCAA first round 2009-10; no postseason lines for Auburn or CMU seasons. Education discrepancy: the article narrative says 'He graduated in 1993 with a degree in Sports Management' (UMass) but the infobox says 'University of Massachusetts Amherst (1998)' - I used the narrative's 1993 + Sports Management and flag the 1998 infobox date for Ryan to decide. Memphis stint years: infobox 2000-2006, article 'starting in the 2000-01 season', official PR says 'coached from 2001-06' - I used 2000-2006 (infobox) - flag if you prefer 2001. UMass 1995-98 stint: GA (1995-96) then assistant; recorded as one Assistant Coach stint per the infobox. Sources verified from this IP: official CMU PR (200), Wikipedia (200), ESPN firing (202 redirect, real URL), UIW staff bio (200); the old UTEP 2006 hire PR (utepathletics.cstv.com) is dead and the UIW 2025 news release 404s - excluded."
+  },
+  {
+    "School": "Charleston",
+    "Conference": "CAA",
+    "Coach Name": "Pat Kelsey",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Elder HS",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "2001"
+      },
+      {
+        "Organization": "Wake Forest",
+        "Role": "Director of Basketball Operations",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Wake Forest",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Associate Head Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Winthrop",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2021",
+        "Record": "186-95",
+        "WinPct": 0.6619
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "75-27",
+        "WinPct": 0.7353
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "58-20",
+        "WinPct": 0.7436
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Xavier University",
+        "Undergraduate Year": "1998",
+        "Undergraduate Degree": "Bachelor's (Business Administration & Marketing)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Winthrop",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2021",
+        "Record": "186-95",
+        "WinPct": 0.6619
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "75-27",
+        "WinPct": 0.7353
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "58-20",
+        "WinPct": 0.7436
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "Winthrop"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "Winthrop"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "Charleston"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "Charleston"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "Louisville"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 32",
+        "School": "Louisville"
+      }
+    ],
+    "Sources": [
+      "https://cofcsports.com/news/2021/3/25/kelsey-named-mens-basketball-head-coach-at-college-of-charleston.aspx",
+      "https://cofcsports.com/news/2024/3/28/mens-basketball-kelsey-steps-down-as-head-coach.aspx",
+      "https://gocards.com/news/2024/3/28/mens-basketball-cardinals-hire-pat-kelsey-to-lead-mens-basketball-program",
+      "https://en.wikipedia.org/wiki/Pat_Kelsey",
+      "https://apnews.com/article/stony-brook-charletson-basketball-score-03ed508fc9c70ce43eed7747e125464f"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Three D1 head-coaching stops, each with a source-printed per-stop total from the Wikipedia record table: Winthrop 186-95 (.662, nine listed seasons sum exactly), Charleston 75-27 (.735, 17-15/31-4/27-8 sum exactly), Louisville 58-20 (.744, 27-8/24-11/in-progress 7-1 sum exactly); the table's 'Total: 319-142' line corroborates all three. Named CofC head coach March 25, 2021 per the official CofC PR (verified 200); CSV row 'Previous = Winthrop / Head Coach' matches. Steps down at CofC March 28, 2024 (official PR, 200) and hired at Louisville the same day (official Louisville PR, 200). Stints per the Wikipedia infobox and cross-checked against the official CofC PR: Wake Forest DBO 2001-04 + assistant 2004-09 (PR says exactly this), Xavier associate HC 2009-2011 (PR says '2009-12'; I used the infobox's 2009-2011 since Winthrop starts 2012 - the 2011-12 overlap is just the straddling season, flag if you want 2012). Elder HS assistant 1998-2001 is a high-school stint from the infobox, included for completeness, no records (none stated). Education from the official CofC PR: 'graduated cum laude in 1998 from Xavier University with a bachelor's degree in business administration and marketing' (degree type B.S./B.A. not stated - I wrote 'Bachelor's' to avoid fabricating one). Postseason per the record table's Postseason column: Winthrop NCAA R64 2016-17 and 2020-21 (2019-20 was marked 'NCAA Canceled' in the table - not a run, so excluded), Charleston NCAA R64 2022-23 and 2023-24 (back-to-back CAA tournament titles per the AP game recap), Louisville NCAA R64 2024-25 and R32 2025-26. Sources verified from this IP: three official PRs (200 each) and Wikipedia (200); the AP CAA-championship recap is a real URL but 403 from this IP (bot block)."
   }
 ]
