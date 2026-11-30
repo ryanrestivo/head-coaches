@@ -26080,5 +26080,40 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "Data conflict: Wikipedia's 'List of UNLV Runnin' Rebels head coaches' shows Kruger at 58-40 (2021-2025), but ESPN, sports-reference and LVSportsBiz all show 76-55, and the four-season sum (18-14 + 19-13 + 21-13 + 18-15) equals 76-55 - I used the latter."
+  },
+  {
+    "School": "UT Arlington",
+    "Conference": "SB",
+    "Coach Name": "Greg Young",
+    "Year": 2021,
+    "Background": [
+      "Howard Payne University (1986) graduate; Master's in Education from Texas Wesleyan (1990); 35-year coaching veteran with deep Texas roots (UT Arlington PR + UT Arlington quick facts)",
+      "UT Arlington sidelines for 12 seasons: assistant coach (2009-13) and ASSOCIATE HEAD COACH (2013-21); in that span UTA went 219-165, made four postseason appearances (2012 NIT, 2013 CIT, 2016 CIT, 2017 NIT), won the 2011-12 Southland regular-season title, reached the 2013 WAC Tournament championship game, won the 2017 Sun Belt regular-season title, and made back-to-back Sun Belt Tournament championship games (2018, 2019) (UT Arlington PR + Southland.org)",
+      "NAMED THE NINTH HEAD COACH IN UT ARLINGTON HISTORY on April 5, 2021, replacing Chris Ogden, who departed (for an assistant role at Texas) (UT Arlington PR + Wikipedia + Troy bio)",
+      "2021-22: 11-18 (7-10 Sun Belt, 9th) - first D1 season as head coach; David Azore earned Sun Belt First Team and NABC All-District First Team honors; a program-record six overtime games (Southland.org + sports-reference + Wikipedia)",
+      "2022-23: LET GO with six regular-season games remaining (9-16 overall, 4-8 WAC; Royce Johnson finished the season 2-5); finished his UTA career at 20-34 (.370) (Wikipedia + sports-reference + Southland.org + UT Arlington records page)",
+      "Prior D1-adjacent head coaching: 10 seasons as a junior-college head coach (Lamar CC 1994-98, Hill College 1998-2000, Jacksonville College 2005-09 - 21-10 in 2008-09, Region XIV Coach of the Year): 168-139 (.547); also recruiting coordinator at Texas State (2000-05) and an assistant at Eastern New Mexico (1991-94; helped produce the Greyhounds' first-ever NCAA Tournament appearance, a DII Sweet Sixteen) (UT Arlington PR + Southland.org)",
+      "Since UTA: General Manager of Basketball for the Southland Conference (joined May 2023) and currently associate head coach at Troy University (Southland.org + Troy bio)"
+    ],
+    "Education": [
+      "Howard Payne University (1986) - B.S. in Physical Education (UT Arlington PR + sports-reference)",
+      "Texas Wesleyan (1990) - Master's in Education (UT Arlington PR)"
+    ],
+    "HeadCoachingRecords": [
+      "JUCO head coaching career (10 seasons): 168-139 (.547) (UT Arlington PR + Southland.org + UT Arlington quick facts)",
+      "UT Arlington 2021-23: 20-34 (.370) - 2021-22: 11-18 (7-10 Sun Belt, 9th), 2022-23: 9-16 (4-8 WAC, let go with 6 games remaining) (sports-reference + Wikipedia + UT Arlington records page)"
+    ],
+    "PostseasonExperience": [
+      "As UTA assistant / associate HC (12 seasons): four postseason appearances - 2012 NIT, 2013 CIT, 2016 CIT, 2017 NIT; 2011-12 Southland regular-season champions; 2013 WAC Tournament championship game; 2017 Sun Belt regular-season champions; 2018 and 2019 Sun Belt Tournament championship games (UT Arlington PR + Southland.org)"
+    ],
+    "Sources": [
+      "https://utamavs.com/news/2021-04-05/mens-basketball-greg-young-named-ut-arlington-head-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Greg_Young_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/greg-young-4.html",
+      "https://www.southland.org/staff.aspx?staff=56",
+      "https://troytrojans.com/sports/mens-basketball/roster/coaches/greg-young/1888",
+      "https://utamavs.com/sports/mens-basketball/coaches/overall"
+    ],
+    "ResearchDate": "2026-11-30"
   }
 ]
