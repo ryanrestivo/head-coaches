@@ -22588,5 +22588,137 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "NAME MISMATCH: the CSV row spells the coach 'Gerald Gillian' but every official source spells it 'Gerald GILLION' (Wikipedia, CSU, FSU, LIU, Samford sites). I kept the CSV spelling in the Coach Name field to preserve the CSV join key - flag for Ryan to fix the CSV (or JSON) consistently. Chicago State 31-64 (.326) is his only D1 head-coaching stop (2021-2024), from the Wikipedia record table per-stop line 'Chicago State: 31-64 (.326)' - the three listed seasons (7-25 2021-22 WAC, 11-20 2022-23, 13-19 2023-24) sum exactly to it. Named head coach July 19, 2021 per the official CSU PR (verified 200); resigned April 2024 and joined LIU as associate HC (official LIU PR, 200), then Florida State assistant 2025 (official FSU bio, 200). CSV 'Previous = Chicago State / Assistant Coach' DISAGREES with all sources - the official bios and the CSU PR all put him at Samford (assistant, 2020-21) immediately before becoming CSU head coach; there is no Chicago State assistant stint in any source I could find - flag for Ryan. Stints per the Wikipedia infobox + official CSU/FSU bios (all consistent): Northeast HS HC 2008-13 (high school, no records - none stated), FIU DBO 2013-14, South Florida special assistant 2014-17 (I wrote the role as 'Special Assistant' to stay faithful to the source wording), Tennessee Tech assistant 2017-19, Samford assistant 2020-21, Chicago State HC 2021-24, LIU associate HC 2024-25, FSU assistant 2025-present. His 2019-20 stint with Team Breakdown (AAU program director) is not a school, so it is not in Background (noted here only). Education: official bios say 'bachelor's degree in social science from Florida State University in 2008' (B.S./B.A. not stated - I wrote 'Bachelor's' to avoid fabricating one). Postseason: CBI quarterfinals 2023-24 per the Wikipedia record table (the infobox's 'Tournaments 1-1 (CBI)' matches a two-game CBI run). Sources verified from this IP: Wikipedia (200), official CSU PR (200), HoopDirt announcement (200), official LIU PR (200), official FSU bio (200); Samford bio (200) was a 6th candidate I didn't need to list."
+  },
+  {
+    "School": "Cincinnati",
+    "Conference": "Amer",
+    "Coach Name": "Wes Miller",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Elon",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2009"
+      },
+      {
+        "Organization": "High Point",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021",
+        "Record": "185-135",
+        "WinPct": 0.5781
+      },
+      {
+        "Organization": "Cincinnati",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "100-74",
+        "WinPct": 0.5747
+      },
+      {
+        "Organization": "Charlotte",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "University of North Carolina",
+        "Undergraduate Year": "2007",
+        "Undergraduate Degree": "Bachelor's (Political Science)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021",
+        "Record": "185-135",
+        "WinPct": 0.5781
+      },
+      {
+        "Organization": "Cincinnati",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "100-74",
+        "WinPct": 0.5747
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2015-16",
+        "Tournament": "CBI",
+        "Result": "Quarterfinals",
+        "School": "UNC Greensboro"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "UNC Greensboro"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "UNC Greensboro"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "UNC Greensboro"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA Division I",
+        "Result": "Round of 64",
+        "School": "UNC Greensboro"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Cincinnati"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Cincinnati"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "CBC",
+        "Result": "Quarterfinals",
+        "School": "Cincinnati"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Wes_Miller",
+      "https://gobearcats.com/news/2021/4/14/mens-basketball-wes-miller-named-mens-basketball-head-coach.aspx",
+      "https://gobearcats.com/news/2026/3/19/cincinnati-athletics-announces-wes-miller-separation-agreement",
+      "https://charlotte49ers.com/news/2026/3/23/mens-basketball-wes-miller-named-head-coach-of-charlotte-49ers-mens-basketball",
+      "https://web.archive.org/web/20180919200608/http://www.uncgspartans.com/ViewArticle.dbml?DB_OEM_ID=32200&ATCLID=209255390"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Two D1 head-coaching stops with source-printed per-stop totals from the Wikipedia record table: UNC Greensboro 185-135 (.578, ten listed seasons 2011-12 through 2020-21 sum exactly) and Cincinnati 100-74 (.575, five listed seasons 2021-22 through 2025-26 sum exactly; the table splits the Cincinnati stint into an AAC 2021-23 subhead and a Big 12 2023-26 subhead that together make the single 100-74 stint line); the table's 'Total: 285-209' line corroborates both. Named Cincinnati head coach April 14, 2021 per the official Bearcats PR (verified 200); CSV row 'Previous = UNC Greensboro / Head Coach' matches. Separation agreement with Cincinnati announced March 19, 2026 (official PR, 200) and named Charlotte 49ers head coach March 23, 2026 (official PR, 200) - recorded as the current (in-progress, no record yet) Charlotte stint. The article notes he was interim HC at UNCG mid-2010-11 after Mike Dement's mid-season retirement, then made permanent - I kept the record table's 2011-2021 framing (the 2010-11 season straddles the boundary; nothing is attachable to the interim partial season). Stints per the Wikipedia infobox: Elon asst 2008-09, High Point asst 2009-10, UNCG asst 2010-11, UNCG HC 2011-21, Cincinnati HC 2021-26, Charlotte HC 2026-present. Education from the Wikipedia article: played at James Madison then walked on at UNC (2005 national championship team) and 'graduated in 2007 with a bachelor's degree in political science' (B.S./B.A. not stated - I wrote 'Bachelor's' to avoid fabricating one); his post-grad BBL season in London (2007-08) is playing, excluded. Postseason per the record table's Postseason column: CBI quarterfinals 2015-16, NIT first round 2016-17, NCAA R64 2017-18, NIT second round 2018-19, NCAA R64 2020-21 (all UNCG), and NIT quarterfinals 2022-23, NIT quarterfinals 2023-24, CBC quarterfinals 2024-25 (all Cincinnati). Sources verified from this IP: Wikipedia (200), three official PRs (200 each), plus the archived UNCG 2018 coach bio (Wayback, 200) as a 5th."
   }
 ]
