@@ -26284,5 +26284,41 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + PREVIOUS DO NOT MATCH): no 2021 hire of 'Dwayne Stephens' at Valparaiso was found, and no evidence that any Dwayne Stephens was ever UNC Greensboro's head coach. Valpo's 2021-22 head coach was Matt Lottich (14-18). The best-known Dwayne Stephens (Izzo's Michigan State associate HC) went to Western Michigan in April 2022 - a 2022 hire, at the wrong school. UNCG's 2020s head coach appears to have been Mike Jones (USA Today 2026). Possibly a name mix-up or a bad row; the actual 2021 Valpo hire should be confirmed before this record is used."
+  },
+  {
+    "School": "Western Carolina",
+    "Conference": "SC",
+    "Coach Name": "Justin Gray",
+    "Year": 2021,
+    "Background": [
+      "Wake Forest (2011-15): four-year starter, 16.2 ppg, 319 career threes (2nd in school history at the time); sophomore-season teammate of Chris Paul (Winthrop bio)",
+      "Winthrop assistant 2019-21 (under Pat Kelsey): 47-12 over two seasons, back-to-back Big South regular-season AND tournament championships; 2019-20: 24-10 with an NCAA bid, 2020-21: 23-2 with a No. 12 NCAA seed and first-round loss (Winthrop bio + justingraycamps.com + catamountsports.com + Wikipedia)",
+      "HIRED AS WESTERN CAROLINA HEAD COACH in 2021 (the mirror-image move of Mark Prosser leaving WCU for Winthrop - see the Winthrop/Prosser row); 'led Western Carolina to consecutive winning seasons for the first time in 13 years' (Wikipedia CCU 2024-25 + myhorrynews)",
+      "Western Carolina 2021-24 (three seasons): 2021-22: 16-13 (8-8 SoCon, a winning season), 2023-24: 22-11 (SoCon Tournament semifinals + CBI - the program's first postseason appearance since 2016) (citizen-times + Coastal Carolina bio)",
+      "Named Coastal Carolina's NINTH DIVISION I HEAD COACH on March 12, 2024 (taking over after Cliff Ellis retired in December 2023, with an interim coach finishing that season) (Coastal Carolina bio + myhorrynews + ESPN)",
+      "Coastal Carolina: 2024-25: 10-22 (3-15 Sun Belt); 2025-26: 19-13 (11-7, tied for 2nd in the Sun Belt, No. 3 seed) - 'one of the nation's top turnarounds'; in his third season (2026-27) (Wikipedia + Coastal Carolina staff directory)"
+    ],
+    "Education": [
+      "Wake Forest (2011-15) (Winthrop bio + Wikipedia)"
+    ],
+    "HeadCoachingRecords": [
+      "Western Carolina 2021-24: three seasons - 2021-22: 16-13 (8-8 SoCon), 2023-24: 22-11 (SoCon Tournament semifinals, CBI) (citizen-times + Coastal Carolina bio)",
+      "Coastal Carolina (Sun Belt) 2024-present: 2024-25: 10-22, 2025-26: 19-13 (Wikipedia + Coastal Carolina staff directory)"
+    ],
+    "PostseasonExperience": [
+      "As Winthrop assistant: 2019-20 NCAA Tournament (24-10 team), 2020-21 No. 12 seed, first-round loss (justingraycamps.com + Wikipedia)",
+      "Western Carolina 2023-24: SoCon Tournament semifinals + College Basketball Invitational (program's first postseason since 2016) (Coastal Carolina bio)"
+    ],
+    "Sources": [
+      "https://catamountsports.com/sports/mens-basketball/roster/coaches/justin-gray/1466",
+      "https://goccusports.com/staff-directory/justin-gray/1809",
+      "https://www.citizen-times.com/story/sports/college/2024-03-11/coastal-carolina-hires-western-carolina-justin-gray-coach-mens-college-basketball-sun-belt/72935830007/",
+      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Coastal_Carolina_Chanticleers_men%27s_basketball_team",
+      "https://en.wikipedia.org/wiki/Justin_Gray_(basketball)",
+      "https://winthropeagles.com/sports/mens-basketball/roster/coaches/justin-gray/1110",
+      "https://myhorrynews.com/sports/college/coastal-carolina-wins-tight-battle-over-western-michigan-in-justin-grays-debut-as-coach/article_bee83092-9b1d-11ef-8ef9-4352cde0a82a.html",
+      "https://espn.com/mens-college-basketball/story/_/id/39727048/gardner-webb-tim-craft-hired-western-carolina-head-coach"
+    ],
+    "ResearchDate": "2026-11-30"
   }
 ]
