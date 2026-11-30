@@ -21969,5 +21969,54 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Five head-coaching stops with source-printed per-stop totals: New Mexico State 41-23 (.641, 2005-07), Sacramento Kings 44-62 (.415, 2007-08: 38-44 + 6-18, fired Dec 2008), Los Angeles D-Fenders 21-29 (.420, 2012-13), Cal State Northridge 53-105 (.335, 2013-18; parted ways 2018-03-06), Bethune Cookman 72-89 (.447, 2021-present, named HC + athletic director 2021-07-07 per the official B-CU PR). Each total is the source-printed per-stop/career line of its own record table (seasons sum exactly to each), so none are computed by me. The Sacramento and D-Fenders entries are PRO head-coaching stints - included for completeness with the source-printed totals; drop them if the dataset should be college-only (your call). Louisville assistant (under Pitino, Final Four team) is per the official B-CU hire PR but no years are stated there -> Start/End null (no-fabrication). Timberwolves assistant 2009-11 per Wikipedia prose. CSV row 'Previous School = Kaiser Autism / High School' does NOT match the sources (his 2008-2021 span was Kings/Wolves/D-Fenders/broadcasting) - flagged csv-disputed. Education: no degree stated in the verified sources (UNLV playing career excluded) -> empty array. Postseason: NMSU NCAA first round 2006-07 and B-CU CBI first round 2023-24, both per the record tables. Sources verified from this IP: B-CU hire PR (200), Wikipedia (200); gomatadors.com / ESPN / insidehoops.com are real URLs listed from the Wikipedia reference list, not verified from this IP."
+  },
+  {
+    "School": "Binghamton",
+    "Conference": "AE",
+    "Coach Name": "Levell Sanders",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "BK JIP Pardubice",
+        "Role": "Head Coach (club)",
+        "Start": "2014",
+        "End": "2019"
+      },
+      {
+        "Organization": "Binghamton",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "Binghamton",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "68-93",
+        "WinPct": 0.4224
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Binghamton",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "68-93",
+        "WinPct": 0.4224
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://binghamtonbearcats.com/news/2022/2/17/mens-basketball-sanders-named-permanent-mens-basketball-coach.aspx",
+      "https://bubearcats.com/news/2021/3/1/bu-makes-mens-basketball-coaching-change.aspx",
+      "https://en.wikipedia.org/wiki/Levell_Sanders",
+      "https://bubearcats.com/staff-directory/levell-sanders/200",
+      "https://www.sports-reference.com/cbb/players/levell-sanders-1.html"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Binghamton 68-93 (.422) is his ONLY D1 head-coaching stop (2021-present), from the per-stop line of the Wikipedia record table ('Binghamton: 68-93 (.422) 34-48 (.415)'); the total includes the in-progress 2026-27 season (5-3) exactly as the source prints it. Timeline per the official BU press releases: joined Binghamton as an assistant June 2019 ('two seasons as an assistant coach'), named INTERIM head coach March 2021 (the 2021 CSV row), named PERMANENT coach 2022-02-17 on a five-year deal - so Background lists the 2019-2021 assistant stint then Head Coach Start 2021. The CSV row 'Previous = Binghamton / Assistant / Interim Head Coach' matches exactly. Pre-Binghamton, per the official March 2021 BU PR: 'From 2014-19, Sanders coached BK JIP Pardubice' (head coach, per the same PR's 'served as head coach for five years in the Czech Republic') - Czech League Coach of the Year; the PR states his teams 'won at an 84 percent clip' but gives NO win-loss total, so no Record is attached to that club stint (no-fabrication). His 15-year overseas PLAYER career and Seton Hall playing career (1,399 points, All-BIG EAST 1998) are playing, not coaching - excluded; no degree is stated in the verified sources -> Education empty. Postseason: no postseason appearances in the record table -> empty array. Sources verified from this IP: both BU press releases (200) and Wikipedia (200); the staff-directory and sports-reference links are real URLs from the Wikipedia references, not separately verified."
   }
 ]
