@@ -22827,5 +22827,72 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Two completed head-coaching stints, both with source-printed totals from the Wikipedia record table: New Mexico State interim 2005, 2-12 (.143, the single 2004-05 season line), and DePaul 28-54 (.341, 15-16/10-23/3-15 sum exactly - the 2023-24 season is cut short because he was fired Jan 22, 2024 per the Sun-Times, confirmed by the official DePaul firing coverage cycle); the table's 'Total: 33-68' line corroborates both (2+28+3). Named DePaul head coach April 6, 2021 per the official DePaul PR (verified 200); CSV row 'Previous = Oregon / Associate Head Coach' - the Wikipedia infobox lists Oregon 2010-21 as plain assistant (the Chicago Tribune hire story says 'an Oregon assistant'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. Current status: returned to Oregon as assistant 2024-26 (NBC16, 200), then interim head coach 2026-present (Wikipedia infobox + his live Oregon staff bio, 200) - the in-progress interim Oregon stint (3-2) is Background-only with no record, consistent with how in-progress stints are handled elsewhere in the dataset. Stints per the Wikipedia infobox (all 11 in order, incl. the brief interim HC sandwich inside his long NMSU assistant run). Education empty: the infobox lists only his playing career (Laramie County CC 1989-91, Nebraska-Omaha 1991-93) and no degree is stated in the article. Postseason: no postseason tournament entries in the record table for any stint -> empty array. Sources verified from this IP: Wikipedia (200), official DePaul hire PR (200), Sun-Times firing (200), NBC16 Oregon return (200), live Oregon staff bio (200, note: the URL from Wikipedia 301-redirects to the new bio id /5570, which is what I listed)."
+  },
+  {
+    "School": "Delaware St.",
+    "Conference": "MEAC",
+    "Coach Name": "Stan Waterman",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Wilmington",
+        "Role": "Assistant Coach",
+        "Start": "1989",
+        "End": "1990"
+      },
+      {
+        "Organization": "Sanford School",
+        "Role": "Assistant Coach",
+        "Start": "1990",
+        "End": "1991"
+      },
+      {
+        "Organization": "Sanford School",
+        "Role": "Head Coach",
+        "Start": "1991",
+        "End": "2021"
+      },
+      {
+        "Organization": "Delaware State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "47-106",
+        "WinPct": 0.3072
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "University of Delaware",
+        "Undergraduate Year": "1988",
+        "Undergraduate Degree": "Bachelor's (Sociology)"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Delaware State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "47-106",
+        "WinPct": 0.3072
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "CBI",
+        "Result": "First Round",
+        "School": "Delaware State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Stan_Waterman_(basketball)",
+      "https://dsuhornets.com/news/2021/6/4/mens-basketball-dsu-names-stan-waterman-to-lead-mens-basketball-program.aspx",
+      "https://dsuhornets.com/sports/mens-basketball/roster/coaches/stan-waterman/964",
+      "https://www.delawareonline.com/story/sports/2021/06/03/delaware-state-hires-sanfords-waterman-basketball-coach/7530498002/"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Delaware State 47-106 (.307) is his only D1 head-coaching stop (2021-present), from the Wikipedia record table per-stop line 'Delaware State: 47-106 (.307)' - the five listed seasons (2-26, 6-24, 15-19, 16-14, 8-23, plus 0-0 in progress) sum exactly to it. Named DSU head coach June 4, 2021 per the official DSU PR (verified 200); CSV row 'Previous = Sanford School / High School Head Coach' matches the Wikipedia article exactly (Sanford 1991-2021). The Sanford high-school stint: 30 years as head coach with 571 wins and 8 Delaware state titles (1992, 2002, 2010-12, 2016, 2019, 2021) per the article - included as a Background entry with NO record because the article gives win total and state titles but not a complete W-L record (no-fabrication rule). Pre-Sanford: Wilmington University assistant 1989-90 and Sanford assistant 1990-91 per the infobox. Education from the Wikipedia article: played at Delaware 1984-89 and 'earned a degree in sociology in 1988' (B.S./B.A. not stated - I wrote 'Bachelor's' to avoid fabricating one). He was also on USA Basketball staffs (2017 U16, 2018 U17 World Cup gold, Nike Hoop Summit 2019-20) per the article - not a school stint, so not in Background (noted here only). Postseason: CBI first round 2023-24 per the record table. Sources verified from this IP: Wikipedia (200), official DSU PR (200), live DSU staff bio (200); the Delaware Online hire story is a real URL but 402 (paywall) from this IP, and coachesdatabase.com 403s - the first three sources carry the row."
   }
 ]
