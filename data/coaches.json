@@ -25180,5 +25180,179 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW: the row reads '2021, Miami (FL), ACC, Jim Larranaga, Miami (FL), Head Coach', but NO head-coach change happened at Miami in 2021. The only Larranaga Miami HC event is his HIRING on April 22, 2011 (Miami PR: '12th head coach of the men's basketball program', coming from George Mason; his previous HC job was George Mason, not Miami). The row's Year (2021) and Previous (Miami/Head Coach) fields look like data-entry errors (2011 mistyped as 2021; previous mislabeled) - I attached the CSV values as-is per the row and did NOT guess the intended event. Career per Miami 2011 hiring PR + UM Sports Hall of Fame bio + sports-reference + Wikipedia (all consistent): Davidson assistant 1971-76 (also freshman coach 47-12; team: three SoCon regular-season titles, an NIT under Terry Holland), Belgian pro player-coach 1976-77 (professional - excluded per the collegiate scope), American International (D-II) HC 1977-79 (two seasons per Miami PR; win-loss NOT stated in my sources - attached without Record, FLAGGED), Virginia assistant 1979-86 (team: Final Fours 1981 and 1984, three ACC regular-season titles, four NCAAs, coached Ralph Sampson - team results), Bowling Green HC 1986-97 = 169-145 (.538, sports-reference, 1988-89 adjusted for a forfeit; UM HoF bio says 170-144 - the unadjusted figure) with a 1997 MAC regular-season title and three NIT trips, George Mason HC 1997-2011 = 273-164 (.625) with 13 consecutive winning seasons, four CAA regular-season titles (1999, 2000, 2006, 2011), three CAA tournament titles (1999, 2001, 2008), five NCAAs (1999, 2001, 2006, 2008, 2011) and the 2006 Final Four (beat Michigan State, North Carolina, Wichita State, UConn; 2006 Clair Bee COY; two-time CAA COY), Miami HC 2011-24 = 274-174 (.612, 448 games) incl. 126-116 ACC - all four sources agree on 274-174. Season-by-season 2013-24 from the sports-reference table (verified sum: 2011-12 + 2012-13 + 2013-25 must total 274-174; the 2011-12 and 2012-13 rows were truncated in my extract - 2011-12 per the Wikipedia seasons list is 20-13, NIT second round). Departure: stepped down December 26, 2024 after 4-8 to start 2024-25 (Miami PR + Wikipedia + sports-reference all show his 2024-25 as 4-8/12 games through Dec 26); associate head coach Bill Courtney went interim through 2024-25 (3-16), then Jai Lucas was hired for 2025-26 (26-9 early 2026 - out of scope, noted). Postseason as HC attached: 1997 MAC title (Bowling Green, UM HoF), 2005-06 NCAA Final Four (George Mason, Miami PR + Wikipedia), 2012 NIT second round (Wikipedia seasons list), 2013 ACC Tournament title (Miami PR + Wikipedia), 2022 Elite Eight + 2023 Final Four (Miami PR + Wikipedia seasons list); also noted: 5 Miami NCAA appearances incl. 2015-16/2016-17/2017-18 (results not in my sources), four Sweet 16s, two ACC regular-season titles (2013, 2023), eight 20-win seasons - Miami's all-time winningest coach (Miami PR + UM HoF). Education: Providence 1971, B.A. Economics (four-year letterman; 1971 NBA draft sixth round by Detroit - playing career, not attached per coaching-only rule). Career totals: 744-505 (.596) all schools per Wikipedia; 716-483 (.597) major schools per sports-reference. Sources: Miami 2011-04-22 PR (full text), Miami 2024-12-26 PR (full text), UM Sports Hall of Fame bio (full text), sports-reference (full text), Wikipedia (full text); cbbcoachdb + Miami seasons list + staff page corroborate (not in top-5)."
+  },
+  {
+    "School": "Missouri St.",
+    "Conference": "Slnd",
+    "Coach Name": "Cuonzo Martin",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Purdue",
+        "Role": "Assistant Coach (Associate 2007-08)",
+        "Start": "2000",
+        "End": "2008"
+      },
+      {
+        "Organization": "Missouri St.",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2011",
+        "Record": "61-41",
+        "WinPct": 0.598
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2014",
+        "Record": "63-41",
+        "WinPct": 0.6058
+      },
+      {
+        "Organization": "California",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2017",
+        "Record": "62-39",
+        "WinPct": 0.6139
+      },
+      {
+        "Organization": "Missouri",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022",
+        "Record": "78-77",
+        "WinPct": 0.5032
+      },
+      {
+        "Organization": "Missouri St.",
+        "Role": "Head Coach (second tenure)",
+        "Start": "2024",
+        "End": null,
+        "Record": "25-41",
+        "WinPct": 0.3788
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Purdue",
+        "Undergraduate Year": 2000,
+        "Undergraduate Degree": "B.S., Restaurant, Hotel, Institutional and Tourism Management"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Missouri St.",
+        "Role": "Head Coach (first tenure)",
+        "Start": "2008",
+        "End": "2011",
+        "Record": "61-41",
+        "WinPct": 0.598
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2014",
+        "Record": "63-41",
+        "WinPct": 0.6058
+      },
+      {
+        "Organization": "California",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2017",
+        "Record": "62-39",
+        "WinPct": 0.6139
+      },
+      {
+        "Organization": "Missouri",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022",
+        "Record": "78-77",
+        "WinPct": 0.5032
+      },
+      {
+        "Organization": "Missouri St.",
+        "Role": "Head Coach (second tenure)",
+        "Start": "2024",
+        "End": null,
+        "Record": "25-41",
+        "WinPct": 0.3788
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2009-10",
+        "Tournament": "CIT (CollegeInsider.com)",
+        "Result": "Champions",
+        "School": "Missouri St."
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NIT",
+        "Result": "Second round",
+        "School": "Missouri St."
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "MVC",
+        "Result": "Regular season champions (program's first MVC regular-season title; 2011 MVC Coach of the Year)",
+        "School": "Missouri St."
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "NIT",
+        "Result": "Tournament appearance (back-to-back NITs in first two Tennessee seasons)",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (First Four; wins over Iowa, UMass, Mercer - most NCAA wins in program history)",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "No. 4 seed (highest in program history)",
+        "School": "California"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NIT",
+        "Result": "Tournament appearance",
+        "School": "California"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Missouri"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Missouri"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "Conference USA Tournament",
+        "Result": "Semifinals (upset top-seeded Liberty in quarterfinals)",
+        "School": "Missouri St."
+      }
+    ],
+    "Sources": [
+      "https://missouristatebears.com/sports/mens-basketball/roster/coaches/cuonzo-martin/1405",
+      "https://en.wikipedia.org/wiki/Cuonzo_Martin",
+      "https://www.espn.com/mens-college-basketball/story/_/id/39808779/cuonzo-martin-nearing-return-missouri-state-coach",
+      "https://sports-reference.com/cbb/coaches/cuonzo-martin-1.html",
+      "https://en.wikipedia.org/wiki/List_of_Missouri_State_Bears_basketball_head_coaches"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW: the row reads '2021, Missouri St., Slnd, Cuonzo Martin, Missouri State, Associate Head Coach' but Martin had NO Missouri State connection in 2021 - he was head coach at MISSOURI in 2020-21 (16-10, NCAA R64) until his dismissal on March 11, 2022 ($6M buyout). His Missouri State stints are 2008-2011 (first, HC) and 2024-present (second, HC, announced March 27, 2024 - replacing Dana Ford). 'Associate Head Coach' matches no documented MSU role of his, and in 2021 Missouri State was in the MVC, not the Southland - the row's Year, Conference and Previous fields are all inconsistent with his documented history (it most plausibly intends the March 27, 2024 return, whose real 'previous' would be Missouri/Head Coach). Attached the CSV values as-is per the row and flagged for human review. CURRENT as of research date: Missouri State head coach, third season of his second tenure (MSU bio: 'Now in the third season of his second tenure at MoState -- and sixth year overall with the Bears'). Career (as he began 2026-27): 289-239 (.547), 16 DI HC seasons, nine postseasons (4 NCAA, 4 NIT, 1 CIT title), 59 college graduates (MSU bio). Both-tenure MSU total 86-82 (MSU bio '86-82 in his previous five seasons'; sports-reference '168 games 86-82 .512') = 61-41 (2008-11: 11-20, 24-12, 26-9) + 25-41 (2024-25: 9-23 MVC + 2025-26: 16-18 Conference USA, C-USA tournament semifinals). Missouri State moved MVC -> Conference USA for 2025-26 (MSU bio + Wikipedia season table). Tennessee 63-41 (.606): back-to-back NITs 2012-13/2013-14, 2013-14 NCAA Sweet 16 with 24-13 (MSU bio + secsportsfan). California 62-39 (.614): 2015-16 23-11 NCAA No. 4 seed, 2016-17 21-13 NIT (MSU bio). Missouri 78-77 (.503, five seasons): 2017-18 20-13 NCAA R64, 2018-19 15-17, 2019-20 15-16, 2020-21 16-10 NCAA R64, 2021-22 12-21 (Wikipedia table + MSU bio + ESPN all agree on 78-77; ESPN: 'dismissed from Missouri after the 2021-22 season... $6 million in buyout money'; during his 2023-24 year off he worked the podcast 'It All Counts' - ESPN). Background: Purdue assistant 2000-2008 (eight seasons under Keady then Painter, associate 2007-08, mentored Robbie Hummel - MSU bio); West Lafayette HS assistant one season (pre-college, excluded per scope, noted). USA Basketball: 2011 FISU World University Games Junior staff (international staff, noted not attached). Education: Purdue 2000, B.S. Restaurant, Hotel, Institutional and Tourism Management (earned after his playing/pro career - MSU bio). Playing career (not attached per coaching-only rule): 1995 first-team All-Big Ten at Purdue (18.4 ppg), team 1994 Elite Eight, 1995 NBA Draft 57th pick (Atlanta), four pro years (Hawks, Bucks, Grizzlies), 1997 Italian league leading scorer. Sources: MSU bio (full text), Wikipedia (full text), ESPN (full text), sports-reference (full text), MSU coaches list (full text); Volopedia + Mizzou bio + calbears + ussportscamps + Martin_Record.pdf corroborate (not in top-5)."
   }
 ]
