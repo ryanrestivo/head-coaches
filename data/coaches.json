@@ -21843,5 +21843,131 @@
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Austin Peay 21-39 (.350) is his ONLY head-coaching stop (2021-2023), from the per-stop summary line of the Wikipedia record table ('Austin Peay: 21-39 (.350) 11-25 (.306)'); the listed seasons (12-17, 9-22) sum exactly to the stated total. He was fired after 2 seasons (per the Clarksville Now firing article cited by Wikipedia, 2023-03-06), so End: 2023. Duke stints per the infobox: assistant 2009-12 and 2013-18 (named assistant 2013-03-27 per the GoDuke PR; the 2012-13 gap is unstated in the source - not filled in), associate HC 2018-21 (promoted 2018 per the Charlotte Observer article; the CSV row 'Duke / Associate Head Coach' matches). Howard associate HC 2025-present per the infobox (hubison.com bio cited by Wikipedia). No head-coaching record attaches to Duke or Howard (assistant/associate roles). Education: Duke 1996-2001 is his PLAYING career (undrafted 2001); no degree is stated in the verified sources -> empty array (no-fabrication rule). Postseason: no postseason appearances during his Austin Peay seasons per the record table -> empty array. Sources verified from this IP: APSU hire PR (200), Wikipedia (200), both GoDuke PRs (200); the Charlotte Observer link is a real URL but unreachable from this IP (connection failure)."
+  },
+  {
+    "School": "Bethune Cookman",
+    "Conference": "SWAC",
+    "Coach Name": "Reggie Theus",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Louisville",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "New Mexico State",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2007",
+        "Record": "41-23",
+        "WinPct": 0.6406
+      },
+      {
+        "Organization": "Sacramento Kings",
+        "Role": "Head Coach (NBA)",
+        "Start": "2007",
+        "End": "2008",
+        "Record": "44-62",
+        "WinPct": 0.4151
+      },
+      {
+        "Organization": "Minnesota Timberwolves",
+        "Role": "Assistant Coach (NBA)",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Los Angeles D-Fenders",
+        "Role": "Head Coach (D-League)",
+        "Start": "2012",
+        "End": "2013",
+        "Record": "21-29",
+        "WinPct": 0.42
+      },
+      {
+        "Organization": "Cal State Northridge",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2018",
+        "Record": "53-105",
+        "WinPct": 0.3354
+      },
+      {
+        "Organization": "Bethune Cookman",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "72-89",
+        "WinPct": 0.4472
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "New Mexico State",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2007",
+        "Record": "41-23",
+        "WinPct": 0.6406
+      },
+      {
+        "Organization": "Sacramento Kings",
+        "Role": "Head Coach (NBA)",
+        "Start": "2007",
+        "End": "2008",
+        "Record": "44-62",
+        "WinPct": 0.4151
+      },
+      {
+        "Organization": "Los Angeles D-Fenders",
+        "Role": "Head Coach (D-League)",
+        "Start": "2012",
+        "End": "2013",
+        "Record": "21-29",
+        "WinPct": 0.42
+      },
+      {
+        "Organization": "Cal State Northridge",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2018",
+        "Record": "53-105",
+        "WinPct": 0.3354
+      },
+      {
+        "Organization": "Bethune Cookman",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "72-89",
+        "WinPct": 0.4472
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2006-07",
+        "Tournament": "NCAA Division I",
+        "Result": "First round",
+        "School": "New Mexico State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "CBI",
+        "Result": "First Round",
+        "School": "Bethune Cookman"
+      }
+    ],
+    "Sources": [
+      "https://bcuathletics.com/news/2021/7/7/mens-basketball-former-nba-star-reggie-theus-named-b-cus-athletic-director-mens-head-basketball-coach.aspx",
+      "https://en.wikipedia.org/wiki/Reggie_Theus",
+      "http://www.gomatadors.com/sports/m-baskbl/2012-13/releases/20130403wqorey",
+      "https://www.espn.com/mens-college-basketball/story/_/id/22671296/csu-northridge-matadors-parting-ways-men-basketball-coach-reggie-theus",
+      "http://www.insidehoops.com/blog/?p=11176"
+    ],
+    "ResearchDate": "2026-11-29",
+    "ReviewNote": "Five head-coaching stops with source-printed per-stop totals: New Mexico State 41-23 (.641, 2005-07), Sacramento Kings 44-62 (.415, 2007-08: 38-44 + 6-18, fired Dec 2008), Los Angeles D-Fenders 21-29 (.420, 2012-13), Cal State Northridge 53-105 (.335, 2013-18; parted ways 2018-03-06), Bethune Cookman 72-89 (.447, 2021-present, named HC + athletic director 2021-07-07 per the official B-CU PR). Each total is the source-printed per-stop/career line of its own record table (seasons sum exactly to each), so none are computed by me. The Sacramento and D-Fenders entries are PRO head-coaching stints - included for completeness with the source-printed totals; drop them if the dataset should be college-only (your call). Louisville assistant (under Pitino, Final Four team) is per the official B-CU hire PR but no years are stated there -> Start/End null (no-fabrication). Timberwolves assistant 2009-11 per Wikipedia prose. CSV row 'Previous School = Kaiser Autism / High School' does NOT match the sources (his 2008-2021 span was Kings/Wolves/D-Fenders/broadcasting) - flagged csv-disputed. Education: no degree stated in the verified sources (UNLV playing career excluded) -> empty array. Postseason: NMSU NCAA first round 2006-07 and B-CU CBI first round 2023-24, both per the record tables. Sources verified from this IP: B-CU hire PR (200), Wikipedia (200); gomatadors.com / ESPN / insidehoops.com are real URLs listed from the Wikipedia reference list, not verified from this IP."
   }
 ]
