@@ -24958,5 +24958,91 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 McNeese St. Slnd, Previous = McNeese State / Associate Head Coach' matches: promoted to head coach on March 11, 2021, the 11th in school history, when Heath Schroyer left the sideline to become McNeese AD (Belhaven PR + McNeese PR + AP); Aiken had been associate head coach under Schroyer 2018-21 (also on his staffs at UT Martin 2014-16). NOT CURRENT: fired/not retained on March 8, 2023, with a year left on his contract (paid through April 15, 2024) after 2022-23's 11-23 - the most losses in a season in school history (McNeese PR + AP); McNeese then hired Will Wade (American Press + Forbes). McNeese record 22-45 (.328) = 11-22 (2021-22, 4-10 SLC, 7th) + 11-23 (2022-23, 6-12 SLC, 8th) - every source agrees (McNeese PR, AP, Wikipedia, sports-reference, American Press). Postseason as HC per McNeese PR + UTM bio + USA bio: 2021-22 first Southland Tournament win since 2015; 2022-23 Southland semifinals (loss to Texas A&M-Corpus Christi, which went to the NCAA). NAIA head-coaching record Belhaven 2012-14 = 30-33 (.476, third all-time in program history per Belhaven PR) = 12-18 + 18-15 (Wikipedia table); 2013-14 NAIA Division I national tournament (Belhaven PR + UTM bio); as an assistant at Belhaven the team made the NAIA national tournaments in 2010 and 2012 (team results, noted). Background per the South Alabama 'Aiken File' (full coaching-experience list) + Wikipedia + UTM bio: New England (D-III) asst 2007-08, Belhaven asst 2008-12, Belhaven HC 2012-14, UT Martin asst 2014-16 (under Schroyer; team's 13-win 2014-15 turnaround, back-to-back postseasons, program's first four D-I postseason wins - team results), Nicholls asst 2016-18 (under Richie Riley; 35 wins + 2017-18 Southland regular-season title, 21-11 - team results), McNeese AHC 2018-21, McNeese HC 2021-23, UT Martin asst 2024-25 (second stint - Wikipedia says '2024-2026', the USA bio says 'the 2024-25 season'; used 2024-25), South Alabama asst 2026-present (joined June 2026, reuniting with Riley; USA bio + al.com). Pre-college HS assistant roles (Cheverus, Greater Portland Christian) excluded - dataset is collegiate. Education: Southern Maine B.A. Economics 2008 (USA bio + UTM bio; FLAG: sports-reference says 2006); Belhaven master's 2013 (USA bio 'sports leadership' / Belhaven PR 'Sports Administration' / UTM bio 'sports leadership' - flagged the two wordings). Sources: McNeese 2023-03-08 PR (full text), AP (full text), Belhaven 2021-03-11 PR (full text), USA bio + Aiken File (full text), Wikipedia (full text); UTM bio + al.com + American Press + Forbes + sports-reference corroborate (not in top-5)."
+  },
+  {
+    "School": "Minnesota",
+    "Conference": "B10",
+    "Coach Name": "Ben Johnson",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Dayton",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Pan American",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Nebraska",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2018"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025",
+        "Record": "56-71",
+        "WinPct": 0.4409
+      },
+      {
+        "Organization": "Orlando Magic (NBA)",
+        "Role": "Assistant Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025",
+        "Record": "56-71",
+        "WinPct": 0.4409
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "One win (first round)",
+        "School": "Minnesota"
+      }
+    ],
+    "Sources": [
+      "https://gophersports.com/sports/mens-basketball/roster/coaches/ben-johnson/3522",
+      "https://www.nytimes.com/athletic/6200356/2025-03-13/minnesota-fires-ben-johnson-mens-basketball",
+      "https://www.espn.com/mens-college-basketball/story/_/id/44233217/minnesota-fires-coach-ben-johnson-four-seasons",
+      "https://www.startribune.com/ben-johnson-minnesota-gophers-basketball-fired/601235126",
+      "https://en.wikipedia.org/wiki/Ben_Johnson_(basketball)"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Minnesota B10, Previous = Xavier / Assistant Coach' matches: named the 18th head coach in program history on March 22, 2021 (gophersports bio + Wikipedia), replacing Richard Pitino (fired March 15, 2021 after eight seasons); first-time head coach (ESPN), coming off three seasons as an assistant at Xavier (ESPN + Star Tribune). NOT CURRENT: fired March 13, 2025 at ~1-2 a.m., hours after the 72-64 first-round loss to Northwestern in the Big Ten tournament (NYT/Athletic + ESPN + CBS + USA Today + Fox9 + Star Tribune); ~$2.92M buyout with two contract years left; 0 NCAA Tournament appearances in four seasons; 22-57 in Big Ten play; never won a Big Ten season; best year 2023-24 (19-15, the only above-.500 season, NIT win). Record per every source (ESPN, NYT, CBS, Star Tribune, USA Today, Fox9, 247sports, Wikipedia, sports-reference, basketballquant - all agree): 13-17 (2021-22, 4-16 Big Ten) + 9-22 (2022-23, 2-17) + 19-15 (2023-24, 9-11) + 15-17 (2024-25, 7-13) = 56-71 (.441). Background: 16 assistant seasons at Dayton, Pan American, Northern Iowa and Nebraska (Fox9 - NO YEARS in any of my sources for these four stops, attached with null Start/End rather than guess, FLAGGED), then Minnesota assistant 2013-18 under Pitino (Star Tribune 'three years... from 2013-18' - the dates; NYT + ESPN say 'five seasons' on Pitino's staff - 2013-14 through 2017-18 is five seasons, consistent; used 2013-18), Xavier assistant 3 seasons 2018-21 (ESPN + Star Tribune), Minnesota HC 2021-25, Orlando Magic (NBA) assistant 2025-present (Wikipedia: 'currently an assistant coach for the Orlando Magic'). Postseason as HC: only the 2023-24 NIT appearance with one win (MPR 'a spot in the NIT'; Fox9 'won a game in the NIT'); 1-4 all-time in the Big Ten tournament (NYT) - no notable result, not attached. Education: played at Northwestern then Minnesota (Wikipedia) - degree type/year not stated in any of my sources, so the Education array is intentionally empty (no-fabrication). Sources: gophersports bio (full text), NYT/Athletic (full text), ESPN (full text), Star Tribune (full text), Wikipedia (full text); CBS + USA Today + Fox9 + MPR + 247sports + sports-reference + basketballquant corroborate (not in top-5)."
   }
 ]
