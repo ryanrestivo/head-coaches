@@ -24210,5 +24210,115 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Iowa St. B12, Previous = UNLV / Head Coach' matches: named the 21st ISU head coach March 18, 2021 (cyclones staff page: 'returned home as the 21st head men's basketball coach in Iowa State history on March 18, 2021') replacing Steve Prohm (fired after the 2-22 season); resigned from UNLV same day (official UNLV PR). Iowa St. current as of research date: cyclones staff page says 'in his sixth season', 'In just five years at the helm... a 124-53 record and five trips to the NCAA Tournament', best overall (.701) and conference (.587) winning percentages in school history; ESPN (2026): 10-year extension + 2025-26 29-8 with a Sweet 16. Attached 124-53 (the stated five-season figure through 2025-26) with End null; NOTE the 2024-25 season W-L is not individually stated in my sources (124-53 minus the stated 22-13, 19-14, 29-2023-24 and 29-8-2025-26 implies 25-10, but that's a subtraction I did - not attached anywhere). UNLV 29-30 attached (cyclones staff table: 17-15, 12-15; Las Vegas Sun: '29-30 overall and 20-16 in the Mountain West'; the Mountain West figure there is a typo for 20-16 vs 12-6+8-10=20-16, fine). South Dakota State 70-33 attached (cyclones staff table: 18-17, 28-7, 24-9 = 70-33; USA Today: 'helmed South Dakota State for three seasons... two NCAA tournaments while winning the Summit League regular-season championship all three seasons'). Background per Las Vegas Sun + UNLV PR: ISU assistant 2006-10 (McDermott) + 2010-13 (Hoiberg) collapsed to 2006-13, Washington assistant 2013-15, ISU assistant 2015-16 (under Prohm; the 23-12 Sweet 16 season was his as an assistant - team result, excluded). Postseason as HC per the cyclones staff table + staff page: SDSU 2016-17/2017-18 NCAA First Round + 2018-19 NIT First Round; ISU 2021-22 Sweet 16, 2022-23 First Round, 2023-24 Sweet 16, 2025-26 Sweet 16 ('multiple Sweet 16s (2022, 2024, 2026)'); 2024-25 = one of the 'five trips to the NCAA Tournament' but the specific result is not in my sources - entry included with that caveat. Education: no degree stated in any source I have -> empty (no-fabrication). Sources: cyclones staff directory (full text), Las Vegas Sun 2021-03-16 (full text), UNLV 2021-03-18 PR (full text), USA Today 2021-03-18 (full text), ESPN 2026 extension (full text); sports-reference corroborates (not in top-5)."
+  },
+  {
+    "School": "Jacksonville",
+    "Conference": "ASun",
+    "Coach Name": "Jordan Mincy",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "South Carolina",
+        "Role": "Graduate Assistant",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "Kent State",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2012"
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Toledo",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Louisiana Tech",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2015"
+      },
+      {
+        "Organization": "Florida",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2021"
+      },
+      {
+        "Organization": "Jacksonville",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "83-82",
+        "WinPct": 0.503
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Kent State",
+        "Undergraduate Year": 2009,
+        "Undergraduate Degree": "B.S., Business Marketing"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Jacksonville",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "83-82",
+        "WinPct": 0.503
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "ASUN Tournament",
+        "Result": "Championship (first final appearance since 2009)",
+        "School": "Jacksonville"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "ASUN Tournament",
+        "Result": "Semifinals (lost to Stetson)",
+        "School": "Jacksonville"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "ASUN Tournament",
+        "Result": "Quarterfinal win, Semifinal loss",
+        "School": "Jacksonville"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "CBI",
+        "Result": "Quarterfinals",
+        "School": "Jacksonville"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "ASUN Tournament",
+        "Result": "Tournament berth (result not stated in my sources)",
+        "School": "Jacksonville"
+      }
+    ],
+    "Sources": [
+      "https://judolphins.com/staff-directory/jordan-mincy/259",
+      "https://en.wikipedia.org/wiki/Jordan_Mincy",
+      "https://www.sports-reference.com/cbb/coaches/jordan-mincy-1.html",
+      "https://floridagators.com/sports/mens-basketball/roster/coaches/jordan-mincy/1203",
+      "https://en.wikipedia.org/wiki/List_of_Jacksonville_Dolphins_men's_basketball_head_coaches"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV row '2021 Jacksonville ASUn, Previous = Florida / Assistant' matches: named the 17th head coach in program history on March 25, 2021 (Wikipedia) replacing Tony Jasick (fired after 2020-21); left after six seasons at Florida (2015-21) under Mike White (Gators page: 123-75, four straight NCAA trips, a win in each). CURRENT as of research date: JU staff page says 'enters his sixth year as head coach in 2026-27', Busting Brackets (Oct 19, 2026) ranks him in the 2026-27 ASUN, and live sports-reference shows a 2026-27 row (2-5). Attached record 83-82 (.503) = the live sports-reference career total including the in-progress 2026-27 season (81-77 through 2025-26 per the JU list page + JU staff page 'seventh all-time in wins with 81' + Busting Brackets '81-77'; 2026-27 is 2-5 through Nov 30, 2026). Season-by-season per Wikipedia table + sports-reference + JU staff: 21-10 (2021-22, Joe B. Hall Award, 15-0 home, ASUN Championship game), 13-16 (2022-23, no tournament), 16-17 (2023-24, ASUN semis), 19-14 (2024-25, CBI QF - first postseason since 2016-17), 12-20 (2025-26, ASUN tournament berth), +2-5 (2026-27 in progress). Background per JU staff timeline + Wikipedia + Gators page: SC GA 2009-10, KSU asst 2010-12, Charleston asst 2012-13, Toledo asst 2013-14, Louisiana Tech asst 2014-15 (White's staff; the 27-9 C-USA-title season is a team result - excluded), Florida asst 2015-21, JU HC 2021-present. Education per JU staff + Gators page: Kent State 2009, bachelor's in business marketing. ANOMALY FLAGGED: an @coachmincy X search snippet reads 'honor to be the head men's basketball coach here at Arkansas State' - but the JU staff page, the Oct 2026 Busting Brackets article and the live sports-reference 2026-27 row all confirm he is still the JU head coach in 2026-27; I treated the snippet as a stale/garbled search artifact. VERIFY if this looks off. Sources: JU staff directory (full text), Wikipedia (full text), sports-reference live page (full table), Florida Gators staff page (full text), JU head-coach list (full table)."
   }
 ]
