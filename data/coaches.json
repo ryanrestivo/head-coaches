@@ -26675,5 +26675,30 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (COACH + PREVIOUS DO NOT MATCH): Steve Wojciechowski was never a Wisconsin head coach and was never hired at Drake. The known Steve Wojciechowski (Duke/Marquette HC 2014-21, fired Mar 2021) was out of college coaching in 2022 and later went to the G League/NBA. Drake's 2021-22 head coach was Darian DeVries (25-11), and Drake plays in the MVC, not the Big East. Likely a name/school mix-up in the source data; the actual 2022 Drake hire should be confirmed before this record is used."
+  },
+  {
+    "School": "Florida Atlantic",
+    "Conference": "CUSA",
+    "Coach Name": "Mike Anderson",
+    "Year": 2022,
+    "Background": [
+      "CSV row claims Mike Anderson (formerly a UAB head coach) became the FAU head coach in 2022 - NO SUCH HIRE was found, and Mike Anderson was never a head coach at Florida Atlantic (see ReviewNote)",
+      "FAU's ACTUAL head coach in 2021-22 (and 2018-24 overall) was DUSTY MAY (hired March 22, 2018): 2022-23: 35-4 with C-USA regular-season AND tournament championships, a first-ever AP Top-25 ranking, a 20-game winning streak, and the program's first-ever FINAL FOUR (defeated Kansas State 79-76 in the Elite Eight; lost 72-71 to San Diego State), 2023-24: 25-9 (NCAA first round, lost to Northwestern); May left after 2023-24 to become Michigan's head coach (five-year, $18.75M deal); JOHN JAKUS (Baylor assistant) was hired March 27, 2024 (Wikipedia FAU + sports-reference FAU coaches + Wikipedia St. John's)",
+      "Mike Anderson (born December 12, 1959, Birmingham, AL) head-coached at UAB (2002-06, 89-41, 2004 C-USA Coach of the Year, 2004 NCAA Sweet 16 upset over Kentucky), Missouri (2006-11, 111-57, 2008-09 NABC Coach of the Year, 2009 Elite Eight), Arkansas (2011-19, 169-102, 2014-15: 27-9), and St. John's (2019-23, 68-56, 2020-21 Big East Coach of the Year; fired March 10, 2023); he was at ST. JOHN'S during the 2021-22 season, not at FAU (Wikipedia + sports-reference + St. John's PR + AP)",
+      "The 'Previous: UAB, Head Coach' part of the row DOES match Anderson's real career (UAB 2002-06), which suggests the row garbles a real Anderson fact with the wrong school/year (sports-reference)"
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Florida_Atlantic_Owls_men%27s_basketball",
+      "https://www.sports-reference.com/cbb/schools/florida-atlantic/men/coaches.html",
+      "https://en.wikipedia.org/wiki/Mike_Anderson_%28basketball%2C_born_1959%29",
+      "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html",
+      "https://apnews.com/st-johns-hires-mike-anderson-as-basketball-coach-21ee6e760092469bb0505c174a93cecd",
+      "https://www.stjohns.edu/news-media/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + YEAR DO NOT MATCH): Mike Anderson was never a Florida Atlantic head coach; FAU's 2018-24 head coach was Dusty May (2022-23: 35-4, 2023 Final Four). Anderson's real career: UAB 2002-06, Missouri 2006-11, Arkansas 2011-19, St. John's 2019-23 (fired). The 'from UAB HC' detail fits Anderson, but the FAU/2022 combination appears garbled; confirm the intended coach and school before this record is used."
   }
 ]
