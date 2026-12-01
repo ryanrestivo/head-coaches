@@ -26556,5 +26556,39 @@
       "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/govandals.com/documents/2022-12-18/MBB_Release9.pdf"
     ],
     "ResearchDate": "2026-11-30"
+  },
+  {
+    "School": "Chattanooga",
+    "Conference": "SC",
+    "Coach Name": "Dan Earl",
+    "Year": 2022,
+    "Background": [
+      "Assistant career: Penn State (2006-11) and ASSOCIATE HEAD COACH AT NAVY (2011-12 through 2016-17) (ESPN)",
+      "VMI 2017-22 (six seasons): led the Keydets to competitiveness in a stacked SoCon; sixth season 13-12 (7-7 SoCon); contract extended through 2025 before his departure (hoopdirt + ESPN)",
+      "HIRED AT CHATTANOOGA in 2022 (replacing Lamont Paris, who had led the Mocs 2017-21; reports in March 2022 had Earl 'in line' to the job) (Reddit r/CollegeBasketball + gomocs overall records page)",
+      "Chattanooga 2022-25 (four seasons; 2022-2025 per gomocs): 62-37 (.626) overall in his first three seasons including 34-20 (.629) in SoCon play (local3news)",
+      "2025: SoCon COACH OF THE YEAR (local3news) and 2025 TSWA COACH OF THE YEAR - the first Chattanooga head coach to win the TSWA men's postseason coaching honor since the award began in 1996 (gomocs)",
+      "Still at Chattanooga: ENTERING HIS FIFTH SEASON (2026-27) with 81 career wins at the school (Rodney Knuppel X post, March 2026)"
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      "VMI (SoCon) 2017-22: six seasons; 13-12 (7-7 SoCon) in the 2021-22 season (hoopdirt + ESPN)",
+      "Chattanooga (SoCon) 2022-present: 2022-25 (four seasons); 62-37 (.626) through 2024-25, 34-20 (.629) SoCon (local3news + gomocs)",
+      "81 career wins at Chattanooga entering the 2026-27 season (Rodney Knuppel X post)"
+    ],
+    "PostseasonExperience": [
+      "2025 SoCon Coach of the Year (local3news)",
+      "2025 TSWA Coach of the Year (first Chattanooga HC to earn it since 1996) (gomocs)"
+    ],
+    "Sources": [
+      "https://www.local3news.com/local-sports/dan-earl-wins-socon-coach-of-the-year-while-four-earn-postseason-honors/article_18264b4c-fa11-11ef-b187-172180ec60e2.html",
+      "https://gomocs.com/sports/mens-basketball/coaches/overall",
+      "https://gomocs.com/sports/mens-basketball/coaches/year",
+      "https://www.espn.com.au/mens-college-basketball/story/_/id/12680027/dan-earl-named-basketball-coach-vmi-keydets",
+      "https://hoopdirt.com/vmi-basketball-coach-dan-earl-contract-extended-through-2025/",
+      "https://gomocs.com/news/2025-04-22/mens-basketball-mens-basketballs-dan-earl-named-2025-tswa-coach-of-the-year",
+      "https://www.reddit.com/r/CollegeBasketball/comments/tsa37n/vmis_dan_earl_in_line_to_the_next_head_coach_at/"
+    ],
+    "ResearchDate": "2026-11-30"
   }
 ]
