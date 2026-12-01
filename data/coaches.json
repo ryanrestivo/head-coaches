@@ -26749,5 +26749,36 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + PREVIOUS DO NOT MATCH): Matt Lottich was never a Xavier head coach and was never hired at IUPUI. His real career: Valparaiso assistant 2013-16, Valparaiso head coach 2016-23 (108-117, fired Mar 23, 2023), then Missouri special assistant, Brown associate HC, GCU assistant/associate HC. IUPUI's 2022-24 head coach was Matt Crenshaw (14-79), and IUPUI is in the Horizon League, not the MVC. The row appears garbled; confirm the intended coach and school before this record is used."
+  },
+  {
+    "School": "Davidson",
+    "Conference": "A10",
+    "Coach Name": "Matt McKillop",
+    "Year": 2022,
+    "Background": [
+      "Matt McKillop, born March 22, 1983; played at Davidson 2002-06 under his father Bob McKillop (117 games, 8.2 ppg, two NCAA Tournaments; started 98 of 117 games; among the school's all-time leaders in 3-pointers made/attempted and 3-point percentage) (Wikipedia + Davidson official + sports-reference)",
+      "Coaching career: EMORY assistant coach 2007-08 (under former Wildcat guard Jason Zimmerman; the 2007-08 Eagles played the nation's second-toughest schedule, including the program's first-ever win over a No. 1 team, 81-76 OT over Rochester); then joined his father's staff at DAVIDSON as an assistant in 2008 and was promoted to ASSOCIATE HEAD COACH before the 2016-17 season - 14 seasons on the Wildcat bench by the end of 2021-22, involved in recruiting, scheduling, video/scouting, analytics, and community, and part of a staff that won 294 games and advanced to postseason play 11 times (5 NCAA, 5 NIT, 1 CBI) (Davidson official)",
+      "NAMED DAVIDSON'S 19TH HEAD MEN'S BASKETBALL COACH on June 17, 2022 (announced by AD Chris Clunie), succeeding his FATHER Bob McKillop, who retired the same day after 33 seasons (634-380; 23 conference championships; 10 NCAA Tournaments; 2008 NABC National Coach of the Year; Naismith Hall of Fame nominee) (Davidson official + davidson.edu)",
+      "Davidson as head coach: 2022-23: 16-16 (8-10 A-10, T-8th; non-conference wins over South Carolina and San Francisco), 2023-24: 15-17 (5-13, T-13th; wins over Charlotte and Maryland in the Asheville Championship), 2024-25: 17-16 (6-12), 2025-26: 20-14 (10-8, the first 20-win season of his tenure); in his 5th season as head coach for 2026-27 (Davidson official bio/staff directory + sports-reference + cbbcoachdb + Wikipedia)"
+    ],
+    "Education": [
+      "Davidson (2006) (sports-reference + Davidson official)"
+    ],
+    "HeadCoachingRecords": [
+      "Davidson (A-10) 2022-present: 2022-23: 16-16 (.500), 2023-24: 15-17 (.469), 2024-25: 17-16 (.515), 2025-26: 20-14 (.588); 68-63 through four seasons (Davidson official + sports-reference + cbbcoachdb + Wikipedia)"
+    ],
+    "PostseasonExperience": [
+      "As Davidson head coach through 2025-26: 0-1 (NIT) per Wikipedia's career summary; his 14 assistant/associate seasons on his father's staff included 11 postseason appearances (5 NCAA, 5 NIT, 1 CBI) (Wikipedia + Davidson official)"
+    ],
+    "Sources": [
+      "https://davidsonwildcats.com/news/2022/6/17/mens-basketball-mckillop",
+      "https://davidsonwildcats.com/sports/mens-basketball/roster/coaches/matt-mckillop/2150",
+      "https://www.davidson.edu/news/2022/06/17/mckillop-announces-retirement-after-33-years-davidsons-head-coach",
+      "https://davidsonwildcats.com/staff-directory/matt-mckillop/97",
+      "https://en.wikipedia.org/wiki/Matt_McKillop",
+      "https://www.sports-reference.com/cbb/coaches/matt-mckillop-1.html",
+      "https://cbbcoachdb.com/school/davidson"
+    ],
+    "ResearchDate": "2026-11-30"
   }
 ]
