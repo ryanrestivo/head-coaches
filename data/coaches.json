@@ -26724,5 +26724,30 @@
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL DOES NOT MATCH): Darian DeVries never coached at Grand Canyon. GCU's 2020-26 head coach was Bryce Drew (hired March 2020 from Vanderbilt; 2022-23: 24-12, WAC tournament title). DeVries' real career: Drake 2018-24 (150-55), West Virginia 2024-25 (19-13), Indiana from 2025-26. The 'from Drake HC' detail fits DeVries, but the Grand Canyon/2022 combination appears garbled; confirm the intended coach and school before this record is used."
+  },
+  {
+    "School": "IUPUI",
+    "Conference": "MVC",
+    "Coach Name": "Matt Lottich",
+    "Year": 2022,
+    "Background": [
+      "CSV row claims Matt Lottich (formerly a Xavier head coach) became the IUPUI head coach in 2022 - NO SUCH HIRE was found, and Lottich was never a head coach at Xavier or IUPUI (see ReviewNote)",
+      "IUPUI's ACTUAL head coach in 2021-22 (and 2022-24 overall) was MATT CRENSHAW (14-79 in three years; per the sports-reference IUPUI coaching list: Crenshaw 2022-2024, preceded by Byron Rimm 2020-21, Jason Gardner 2015-19, Ron Hunter 1999-2011)",
+      "Matt Lottich (born July 29, 1982, Stanford, 2004) was an assistant at Valparaiso (2013-16) and then the VALPARAISO head coach for seven seasons, 2016-23 (108-117, .480; 2016-17: 24-9 Horizon League regular-season champion and NIT berth; MVC runner-up in 2019-20; 2021-22: 14-18; 2022-23: 11-21), FIRED March 23, 2023; he then became Missouri's special assistant (2023-24), Brown's associate head coach (2024-25), and Grand Canyon's assistant/associate head coach (2025-26, currently in his second GCU season) - he was at VALPO in 2022, not at IUPUI or Xavier (Valpo official press release + Wikipedia + GCU official + Missouri official + sports-reference)",
+      "Conference mismatch as well: the CSV says 'MVC', but IUPUI (IU Indianapolis) is a Horizon League member, not MVC (sports-reference IUPUI coaches page)"
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/schools/iupui/men/coaches.html",
+      "https://www.sports-reference.com/cbb/coaches/matt-lottich-1.html",
+      "https://en.wikipedia.org/wiki/Matt_Lottich",
+      "https://www.valpotorch.com/sports/article_1f6bd1f4-caa9-11ed-a724-d3ddf913ab7a.html",
+      "https://gculopes.com/sports/mens-basketball/roster/coaches/matt-lottich/2398",
+      "https://mutigers.com/staff/matt-lottich"
+    ],
+    "ResearchDate": "2026-11-30",
+    "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + PREVIOUS DO NOT MATCH): Matt Lottich was never a Xavier head coach and was never hired at IUPUI. His real career: Valparaiso assistant 2013-16, Valparaiso head coach 2016-23 (108-117, fired Mar 23, 2023), then Missouri special assistant, Brown associate HC, GCU assistant/associate HC. IUPUI's 2022-24 head coach was Matt Crenshaw (14-79), and IUPUI is in the Horizon League, not the MVC. The row appears garbled; confirm the intended coach and school before this record is used."
   }
 ]
