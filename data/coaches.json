@@ -36957,5 +36957,104 @@
       "https://www.sports-reference.com/cbb/coaches/cornelius-jackson-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Maryland Eastern Shore",
+    "Conference": "MEAC",
+    "Coach Name": "Cleo Hill Jr.",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Nebraska",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "2000"
+      },
+      {
+        "Organization": "Shaw",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2002"
+      },
+      {
+        "Organization": "Cheyney",
+        "Role": "Head Coach",
+        "Start": "2003",
+        "End": "2008"
+      },
+      {
+        "Organization": "Shaw",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2015"
+      },
+      {
+        "Organization": "Winston-Salem State",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024"
+      },
+      {
+        "Organization": "Maryland Eastern Shore",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Cheyney",
+        "Role": "Head Coach",
+        "Start": "2003",
+        "End": "2008"
+      },
+      {
+        "Organization": "Shaw",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2015",
+        "Record": "116-67",
+        "WinPct": 0.6339
+      },
+      {
+        "Organization": "Winston-Salem State",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024"
+      },
+      {
+        "Organization": "Maryland Eastern Shore",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2010-11",
+        "Tournament": "CIAA",
+        "Result": "Conference Champions",
+        "School": "Shaw"
+      },
+      {
+        "Season": "2019-20",
+        "Tournament": "CIAA",
+        "Result": "Conference Champions",
+        "School": "Winston-Salem State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "CIAA",
+        "Result": "Conference Champions",
+        "School": "Winston-Salem State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Cleo_Hill_Jr.",
+      "https://umeshawksports.com/news/2024/6/1/mens-basketball-cleo-hill-jr-named-head-mens-basketball-coach-at-the-university-of-maryland-eastern-shore.aspx?print=true",
+      "https://goupstate.com/story/sports/college/2024/07/16/umes-basketball-teams-new-coaches-malikah-willis-cleo-hill-jr/74310512007"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
