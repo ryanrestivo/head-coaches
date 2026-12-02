@@ -35605,5 +35605,122 @@
       "https://www.sports-reference.com/cbb/coaches/dru-joyce-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Eastern Washington",
+    "Conference": "BSky",
+    "Coach Name": "Dan Monson",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "UAB",
+        "Role": "Assistant Coach",
+        "Start": "1986",
+        "End": "1988"
+      },
+      {
+        "Organization": "Gonzaga",
+        "Role": "Assistant Coach",
+        "Start": "1988",
+        "End": "1997"
+      },
+      {
+        "Organization": "Gonzaga",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "1999"
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2006"
+      },
+      {
+        "Organization": "Long Beach State",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2024"
+      },
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Idaho",
+        "UndergraduateYear": 1985,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Gonzaga",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "1999",
+        "Record": "52-17",
+        "WinPct": 0.7536
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2006",
+        "Record": "118-106",
+        "WinPct": 0.5268
+      },
+      {
+        "Organization": "Long Beach State",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2024",
+        "Record": "275-273",
+        "WinPct": 0.5018
+      },
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "24-41",
+        "WinPct": 0.3692
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "1998-99",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Gonzaga"
+      },
+      {
+        "Season": "2004-05",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Minnesota"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Long Beach State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Long Beach State"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/dan-monson-1.html",
+      "https://en.wikipedia.org/wiki/Dan_Monson",
+      "https://goeags.com/news/2024/4/12/mens-basketball-dan-monson-named-mens-basketballs-head-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
