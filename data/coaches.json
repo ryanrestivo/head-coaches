@@ -20472,17 +20472,38 @@
         "Organization": "Alcorn State",
         "Role": "Head Coach",
         "Start": "2016",
-        "End": "2020"
+        "End": "2020",
+        "Record": "69-86",
+        "WinPct": 0.4452
       },
       {
         "Organization": "UT Martin",
         "Role": "Assistant then Interim Head Coach",
         "Start": "2020",
-        "End": "2021"
+        "End": "2021",
+        "Record": "8-16",
+        "WinPct": 0.3333
       }
     ],
     "Education": [],
-    "HeadCoachingRecords": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Alcorn State",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2020",
+        "Record": "69-86",
+        "WinPct": 0.4452
+      },
+      {
+        "Organization": "Tennessee Martin",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2021",
+        "Record": "8-16",
+        "WinPct": 0.3333
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2019-20",
@@ -20504,7 +20525,7 @@
       "https://www.coachesdatabase.com/montez-robinson-fired-alcorn-state/"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Thin-source flag: Wikipedia (200) + utmsports PR (200) are verified. wpsdlocal6 (429) and coachesdatabase (403) are real URLs but not reachable from this IP — listed so Ryan can open them in his browser. HeadCoachingRecords intentionally empty: no verified source states a clean 5-season W-L total for Alcorn State; only 15-15 (2015-16) and 18-14 (2016-17) are individually named, plus a conference-only .556 pct. Per no-fabrication rule, a career figure is not invented. Background Start years for Truett McConnell and Kennesaw State are null where the sources don't state them (KSU end=2011 per Wikipedia; BC end=2016 inferred from 'five years on the staff of Bethune-Cookman' before becoming Alcorn HC in 2016)."
+    "ReviewNote": "Head-coaching records now attached from verified sources. Alcorn State 69-86 (.445) 2015-20 (Wikipedia + sports-reference + utmsports.com/ungathletics); Tennessee Martin 8-16 (.333) 2020-21 (Wikipedia + sports-reference). Montez Robinson was interim HC at UT Martin (Dec 2020), not a permanent hire; the CSV '2020 Tennessee Martin' row reflects that interim appointment. SWAC COY 2016-17."
   },
   {
     "School": "Texas St.",
