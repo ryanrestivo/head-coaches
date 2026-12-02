@@ -37056,5 +37056,115 @@
       "https://goupstate.com/story/sports/college/2024/07/16/umes-basketball-teams-new-coaches-malikah-willis-cleo-hill-jr/74310512007"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Mercer",
+    "Conference": "SoCon",
+    "Coach Name": "Ryan Ridder",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Embry-Riddle",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "Campbell",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Daytona State",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2017"
+      },
+      {
+        "Organization": "Bethune-Cookman",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Tennessee Martin",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Mercer",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Embry-Riddle",
+        "UndergraduateYear": 2008,
+        "UndergraduateDegree": "B.S. Aerospace Studies"
+      },
+      {
+        "Graduate College": "California (Pa.)",
+        "GraduateYear": 2009,
+        "GraduateDegree": "M.S. Sport Management"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Daytona State",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2017",
+        "Record": "95-28",
+        "WinPct": 0.7724
+      },
+      {
+        "Organization": "Bethune-Cookman",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2021",
+        "Record": "48-45",
+        "WinPct": 0.5161
+      },
+      {
+        "Organization": "Tennessee Martin",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "48-47",
+        "WinPct": 0.5053
+      },
+      {
+        "Organization": "Mercer",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "33-32",
+        "WinPct": 0.5077
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2017-18",
+        "Tournament": "MEAC",
+        "Result": "Conference Champions",
+        "School": "Bethune-Cookman"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "OVC",
+        "Result": "Conference Co-Champions",
+        "School": "Tennessee Martin"
+      }
+    ],
+    "Sources": [
+      "https://mercerbears.com/sports/mens-basketball/roster/coaches/ryan-ridder/3332",
+      "https://www.sports-reference.com/cbb/coaches/ryan-ridder-1.html",
+      "https://mercerbears.com/news/2024/3/15/mens-basketball-mercer-announces-ryan-ridder-as-mens-basketball-head-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
