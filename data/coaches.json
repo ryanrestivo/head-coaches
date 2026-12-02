@@ -40586,5 +40586,62 @@
       "https://basketballquant.com/coaches/mike-scott"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Campbell",
+    "Conference": "CAA",
+    "Coach Name": "John Andrzejek",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Florida",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Campbell",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Associate Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Campbell",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026",
+        "Record": "16-18",
+        "WinPct": 0.4706
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "CAA",
+        "Result": "Tournament Semifinals",
+        "School": "Campbell"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "National Championship (as Florida assistant)",
+        "School": "Florida"
+      }
+    ],
+    "Sources": [
+      "https://gocamels.com/sports/mens-basketball/roster/coaches/john-andrzejek/1441",
+      "https://en.wikipedia.org/wiki/John_Andrzejek",
+      "https://floridagators.com/sports/mens-basketball/roster/coaches/john-andrzejek/1903"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
