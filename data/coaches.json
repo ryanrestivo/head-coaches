@@ -16762,7 +16762,13 @@
         "Note": "NCAA DII career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northern State",
+        "UndergraduateYear": 1996,
+        "UndergraduateDegree": "B.S. Secondary Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2008-10",
@@ -16782,7 +16788,8 @@
       "https://bhsuathletics.com/documents/2022/9/22/2022-23_MBB_Record_Book.pdf",
       "https://dsuathletics.com/sports/football/roster/sam-sather/7085",
       "https://fightinghawks.com/news/2019/12/21/mens-basketball-north-dakota-holds-off-nebraska-75-74.aspx",
-      "https://fightinghawks.com/news/2019/5/30/sather-named-head-mens-basketball-coach.aspx"
+      "https://fightinghawks.com/news/2019/5/30/sather-named-head-mens-basketball-coach.aspx",
+      "https://nsuwolves.com/sports/mens-basketball/roster/coaches/paul-sather/259"
     ],
     "ResearchDate": "2026-09-05"
   },
