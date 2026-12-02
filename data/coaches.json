@@ -48211,5 +48211,126 @@
       "https://en.wikipedia.org/wiki/Griff_Aldrich"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Providence",
+    "Conference": "BE",
+    "Coach Name": "Bryan Hodgson",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Fredonia State",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Jamestown CC",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Midland College",
+        "Role": "Volunteer Assistant",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Midland College",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2015"
+      },
+      {
+        "Organization": "Buffalo",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2019"
+      },
+      {
+        "Organization": "Alabama",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2023"
+      },
+      {
+        "Organization": "Arkansas State",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Providence",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Fredonia State",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Arkansas State",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025",
+        "Record": "45-28",
+        "WinPct": 0.6164
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026",
+        "Record": "25-9",
+        "WinPct": 0.7353
+      },
+      {
+        "Organization": "Providence",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "5-3",
+        "WinPct": 0.625
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "CBI",
+        "Result": "Tournament",
+        "School": "Arkansas State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "Tournament",
+        "School": "Arkansas State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "South Florida"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Hodgson",
+      "https://friars.com/staff-directory/bryan-hodgson/676",
+      "https://apnews.com/article/providence-preview-bryan-hodgson-55d9babaeaa2736c7f44313afb3202b8"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
