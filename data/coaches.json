@@ -46404,5 +46404,114 @@
       "https://www.creightonian.com/2026/04/huss-takes-reins-as-head-coach/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Dartmouth",
+    "Conference": "Ivy",
+    "Coach Name": "Brett MacConnell",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Delaware Valley College",
+        "Role": "Associate Head Coach",
+        "Start": "2008",
+        "End": "2010"
+      },
+      {
+        "Organization": "Holy Family University",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Saint Peter's University",
+        "Role": "Director of Basketball Operations",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "Princeton",
+        "Role": "Director of Basketball Operations",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Princeton",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2018"
+      },
+      {
+        "Organization": "Princeton",
+        "Role": "Associate Head Coach",
+        "Start": "2018",
+        "End": "2025"
+      },
+      {
+        "Organization": "Stanford",
+        "Role": "Assistant Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Dartmouth",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Rutgers",
+        "UndergraduateYear": 2008,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Dartmouth",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Princeton"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "Ivy League",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "Princeton"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "Ivy League",
+        "Result": "Regular Season Champion",
+        "School": "Princeton"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "Ivy League",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "Princeton"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "Ivy League",
+        "Result": "Regular Season Champion",
+        "School": "Princeton"
+      }
+    ],
+    "Sources": [
+      "https://dartmouthsports.com/sports/mens-basketball/roster/coaches/brett-macconnell/10639",
+      "https://dartmouthsports.com/news/2026/3/30/athletics-brett-macconnell-named-head-coach-of-mens-basketball-program",
+      "https://www.thedartmouth.com/article/2026/04/a-new-era-for-mens-basketball-new-head-coach-brett-macconnell"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
