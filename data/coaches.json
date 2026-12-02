@@ -48553,5 +48553,138 @@
       "https://bustingbrackets.com/from-division-iii-to-the-nba-nevada-smith-s-remarkable-journey-to-siena-basketball"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "South Florida",
+    "Conference": "Amer",
+    "Coach Name": "Chris Mack",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Wake Forest",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2018"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2022"
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Xavier",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2018",
+        "Record": "215-97",
+        "WinPct": 0.6891
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2022"
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026",
+        "Record": "45-20",
+        "WinPct": 0.6923
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "3-2",
+        "WinPct": 0.6
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Louisville"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Chris_Mack_(basketball)",
+      "https://forbes.com/sites/adamzagoria/2026/03/25/south-florida-names-chris-mack-head-coach",
+      "https://apnews.com/article/south-florida-coach-chris-mack-hired-e4caa10634cd18cc4a280384c14d7d5c"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
