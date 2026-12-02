@@ -15717,7 +15717,13 @@
         "End": "2024"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Southeastern Louisiana",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2022-23",
@@ -15731,7 +15737,8 @@
       "http://12thman.com/coaches.aspx?path=mbball&amp;rc=428",
       "http://georgiadogs.com/staff.aspx?staff=2545",
       "http://goracers.com/coaches.aspx?rc=319",
-      "https://cofcsports.com/coaches.aspx?rc=267"
+      "https://cofcsports.com/coaches.aspx?rc=267",
+      "https://gousfbulls.com/sports/mens-basketball/roster/coaches/amir-abdur-rahim/4932"
     ],
     "ResearchDate": "2026-09-05"
   },
