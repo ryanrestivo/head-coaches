@@ -47525,5 +47525,178 @@
       "https://bigten.org/news/2026/7/11/boynton-jr-named-head-coach-of-men-s-basketball-program-071126-60163.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Mississippi Valley St.",
+    "Conference": "SWAC",
+    "Coach Name": "Mike Davis",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Wichita Falls Texans / Chicago Rockers",
+        "Role": "Assistant Coach",
+        "Start": "1990",
+        "End": "1995"
+      },
+      {
+        "Organization": "Alabama",
+        "Role": "Assistant Coach",
+        "Start": "1995",
+        "End": "1997"
+      },
+      {
+        "Organization": "Indiana",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "2000"
+      },
+      {
+        "Organization": "Indiana",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2006"
+      },
+      {
+        "Organization": "UAB",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2012"
+      },
+      {
+        "Organization": "Texas Southern",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2018"
+      },
+      {
+        "Organization": "Detroit Mercy",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024"
+      },
+      {
+        "Organization": "Memphis",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "Mississippi Valley St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Thomas Edison St.",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Indiana",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2006",
+        "Record": "115-79",
+        "WinPct": 0.5928
+      },
+      {
+        "Organization": "UAB",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2012",
+        "Record": "122-73",
+        "WinPct": 0.6256
+      },
+      {
+        "Organization": "Texas Southern",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2018",
+        "Record": "115-89",
+        "WinPct": 0.5637
+      },
+      {
+        "Organization": "Detroit Mercy",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024",
+        "Record": "60-119",
+        "WinPct": 0.3352
+      },
+      {
+        "Organization": "Mississippi Valley St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "0-6",
+        "WinPct": 0.0
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2000-01",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Indiana"
+      },
+      {
+        "Season": "2001-02",
+        "Tournament": "NCAA",
+        "Result": "Final Four",
+        "School": "Indiana"
+      },
+      {
+        "Season": "2002-03",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Indiana"
+      },
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Indiana"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "UAB"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas Southern"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas Southern"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas Southern"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas Southern"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/mike-davis-6.html",
+      "https://mvsusports.com/sports/mens-basketball/roster/coaches/mike-davis/700",
+      "https://mvsusports.com/news/2026/4/29/general-mississippi-valley-state-names-mike-davis-head-mens-basketball-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
