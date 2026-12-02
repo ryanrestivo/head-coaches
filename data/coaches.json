@@ -44336,5 +44336,58 @@
       "https://www.sports-reference.com/cbb/coaches/alex-jensen-2.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "VCU",
+    "Conference": "A10",
+    "Coach Name": "Phil Martelli Jr.",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Bryant",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2025"
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Bryant",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2025",
+        "Record": "43-25",
+        "WinPct": 0.6324
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "28-8",
+        "WinPct": 0.7778
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "A10",
+        "Result": "Regular Season Champion",
+        "School": "VCU"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Phil_Martelli_Jr.",
+      "https://vcuathletics.com/staff-directory/phil-martelli-jr-/783",
+      "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
