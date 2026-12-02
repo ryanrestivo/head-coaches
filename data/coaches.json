@@ -21752,7 +21752,13 @@
         "WinPct": 0.8073
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Whitman",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.S. Biology"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Arizona",
