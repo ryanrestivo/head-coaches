@@ -40719,5 +40719,94 @@
       "https://www.ferrisstatebulldogs.com/sports/mbkb/2024-25/releases/20250414lomuyu"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Chicago St.",
+    "Conference": "NEC",
+    "Coach Name": "Landon Bussie",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Xavier (LA)",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Prairie View A&M",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2020"
+      },
+      {
+        "Organization": "Alcorn State",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2025"
+      },
+      {
+        "Organization": "Chicago St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Xavier (LA)",
+        "UndergraduateYear": 2010,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Alcorn State",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2025",
+        "Record": "66-83",
+        "WinPct": 0.443
+      },
+      {
+        "Organization": "Chicago St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "7-25",
+        "WinPct": 0.2188
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Alcorn State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Alcorn State"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "SWAC",
+        "Result": "Regular Season Champion",
+        "School": "Alcorn State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "SWAC",
+        "Result": "Regular Season Champion",
+        "School": "Alcorn State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Landon_Bussie",
+      "https://www.gocsucougars.com/sports/mens-basketball/roster/coaches/landon-bussie/822",
+      "https://www.sports-reference.com/cbb/coaches/landon-bussie-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
