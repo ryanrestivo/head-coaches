@@ -36919,5 +36919,43 @@
       "https://www.baltimoresun.com/2024/03/31/loyola-maryland-josh-loeffler-mens-basketball/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Marshall",
+    "Conference": "SB",
+    "Coach Name": "Cornelius Jackson",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Marshall",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2024"
+      },
+      {
+        "Organization": "Marshall",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Marshall",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "43-30",
+        "WinPct": 0.589
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://herdzone.com/sports/mens-basketball/roster/coaches/cornelius-corny-jackson/2242",
+      "https://en.wikipedia.org/wiki/Cornelius_Jackson",
+      "https://www.sports-reference.com/cbb/coaches/cornelius-jackson-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
