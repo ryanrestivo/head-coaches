@@ -24211,7 +24211,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Indiana",
+        "UndergraduateYear": 1980,
+        "UndergraduateDegree": null
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Indiana",
@@ -24241,7 +24247,8 @@
       "https://espn.com/mens-college-basketball/story/_/id/43738178/mike-woodson-step-indiana-season-end",
       "https://cbssports.com/college-basketball/news/mike-woodson-to-resign-at-indiana-hoosiers-coach-to-step-down-when-season-ends",
       "https://iustv.com/article/2025/02/mike-woodson-to-step-down-following-2024-25-season",
-      "https://si.com/college/indiana/basketball/mike-woodson-pens-thank-you-to-indiana-fans-players-and-more-via-social-media-post-01jtvkkrawa9"
+      "https://si.com/college/indiana/basketball/mike-woodson-pens-thank-you-to-indiana-fans-players-and-more-via-social-media-post-01jtvkkrawa9",
+      "https://en.wikipedia.org/wiki/Mike_Woodson"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV row '2021 Indiana B10, Previous = New York Knicks / NBA Assistant Coach' matches: the IU bio says he 'returned to the Knicks as an assistant coach in 2020-21 before taking the job at Indiana in March of 2021'; named the 30th IU head coach March 28, 2021 (official IU bio) replacing Archie Miller; first former Hoosiers player to lead the team since Lou Watson (1965, USA Today). Record 82-53 (41-39 Big Ten) attached: the official IU bio's career table (21-14, 23-12, 19-14, 19-13 - sums exactly) and stated by SI ('82-53 as Indiana head coach') and CBS. Timeline: stepped down 2025-02-07 (announced) but coached the rest of 2024-25 (SI); CBS's in-progress 14-9 (Feb 2025) + the final 19-13 (IU table) reconcile with iustv's '77-49' mid-season figure (63-40 through 2023-24 + 14-9 = 77-49). NBA background per the IU bio ('22 seasons coaching in the NBA... nine seasons as the head coach of the Atlanta Hawks and New York Knicks... coaching career began in 1996-97... two decades and seven franchise[s]... part of the Detroit Pistons coaching staff for their NBA Title in 2004') + iustv (Hawks 2004-10, Knicks 2012-14). NBA head-coaching record 315-365 (Hawks+Knix combined, statscrew) is NOT attached - no per-stint NBA W-L totals in my sources (no-fabrication rule). The 2014-2020 assistant gap entry rests on a 2020-era Bleacher Report line ('spent the last four years as an assistant on Doc Rivers' staff') - flagged as the weakest-sourced entry; drop it if you want strictly sourced years only. After Indiana: hired by the Sacramento Kings (SI, March 2025, Doug Christie's staff) -> End null (no source states a later move). Postseason as HC: NCAA R64 2021-22 (First Four, IU table + 247sports detail), NCAA R32 2022-23 (beat Kent State 71-60, lost to Miami 85-69, IU table + 247sports); no postseason 2023-24 or 2024-25 (IU table blank). Education left EMPTY: my sources do not state a degree (he played at IU 1976-80 - a playing career, excluded per the rubric; not used to infer a degree). Sources: IU official bio (full text via search), ESPN/CBS/iustv/SI (full text); the 247sports tenure recap (full text) is extra corroboration, not in the top-5."
