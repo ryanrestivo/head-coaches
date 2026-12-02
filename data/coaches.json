@@ -9766,7 +9766,13 @@
         "Note": "college HC career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Seton Hall",
+        "UndergraduateYear": 1996,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2022-24",
@@ -9792,7 +9798,8 @@
       "http://www.espn.com/mens-college-basketball/story/_/id/22862828/dan-hurley-leaves-rhode-island-become-uconn-men-basketball-coach",
       "https://ecelebritymirror.com/entertainment/dan-hurley-wife-andrea-hurley/",
       "https://nypost.com/2018/11/05/dan-hurley-talks-like-the-perfect-coach-for-difficult-uconn-job/",
-      "https://nypost.com/2021/03/01/andrea-hurley-gives-look-into-world-of-ncaa-basketball-wags/"
+      "https://nypost.com/2021/03/01/andrea-hurley-gives-look-into-world-of-ncaa-basketball-wags/",
+      "https://www.sports-reference.com/cbb/coaches/dan-hurley-1.html"
     ],
     "ResearchDate": "2026-09-05"
   },
