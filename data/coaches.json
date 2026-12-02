@@ -49748,5 +49748,55 @@
       "https://www.basketball-reference.com/coaches/canalka99c.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Western Michigan",
+    "Conference": "MAC",
+    "Coach Name": "Kahil Fennell",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Portland State",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "UT Rio Grande Valley",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Western Michigan",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UT Rio Grande Valley",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026",
+        "Record": "35-29",
+        "WinPct": 0.5469
+      },
+      {
+        "Organization": "Western Michigan",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Kahil_Fennell",
+      "https://wmubroncos.com/news/2026/3/21/mens-basketball-western-michigan-names-ben-jobe-national-coach-of-the-year-finalist-kahil-fennell-head-mens-basketball-coach.aspx",
+      "https://wmubroncos.com/news/2026/10/31/new-era-of-mens-basketball-begins-monday-night-at-old-dominion.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
