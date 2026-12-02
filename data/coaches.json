@@ -43493,5 +43493,88 @@
       "https://www.sports-reference.com/cbb/coaches/lennie-acuff-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "South Dakota St.",
+    "Conference": "Sum",
+    "Coach Name": "Bryan Petersen",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Iowa State",
+        "Role": "Graduate Assistant",
+        "Start": "2009",
+        "End": "2012"
+      },
+      {
+        "Organization": "Kirkwood CC",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Kirkwood CC",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2019"
+      },
+      {
+        "Organization": "South Dakota St.",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2025"
+      },
+      {
+        "Organization": "South Dakota St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Iowa State",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Kirkwood CC",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2019",
+        "Record": "157-38",
+        "WinPct": 0.8051
+      },
+      {
+        "Organization": "South Dakota St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "14-18",
+        "WinPct": 0.4375
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2015-16",
+        "Tournament": "NJCAA",
+        "Result": "Champion",
+        "School": "Kirkwood CC"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NJCAA",
+        "Result": "Champion",
+        "School": "Kirkwood CC"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Petersen_(basketball)",
+      "https://gojacks.com/sports/mens-basketball/roster/coaches/bryan-petersen/2802",
+      "https://www.sports-reference.com/cbb/coaches/bryan-petersen-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
