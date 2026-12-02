@@ -41331,5 +41331,57 @@
       "https://fanstake.com/coaches/2cb4b3c3597a/mike-magpayo"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Grambling St.",
+    "Conference": "SWAC",
+    "Coach Name": "Patrick Crarey II",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Florida A&M",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Grambling St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "La Sierra",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Florida A&M",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "14-17",
+        "WinPct": 0.4516
+      },
+      {
+        "Organization": "Grambling St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "17-22",
+        "WinPct": 0.4359
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Patrick_Crarey_II",
+      "https://www.sports-reference.com/cbb/coaches/patrick-crarey-1.html",
+      "https://gsutigers.com/staff-directory/patrick-crarey/413"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
