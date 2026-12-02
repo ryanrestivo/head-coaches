@@ -38298,5 +38298,78 @@
       "https://nytimes.com/athletic/5375398/2024/03/28/andy-enfield-coach-smu"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Sacramento St.",
+    "Conference": "BSky",
+    "Coach Name": "Michael Czepil",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Nicholls State",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Werribee Devils",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "UC Riverside",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "Sacramento State",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Sacramento State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Nicholls State",
+        "UndergraduateYear": 2010,
+        "UndergraduateDegree": "B.A. Journalism"
+      },
+      {
+        "Graduate College": "Nicholls State",
+        "GraduateYear": null,
+        "GraduateDegree": "M.A. Educational Leadership"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Werribee Devils",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "Sacramento State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "7-25",
+        "WinPct": 0.2188
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Michael_Czepil",
+      "https://hornetsports.com/news/2024/5/22/mens-basketball-david-patrick-resigns-to-accept-job-at-lsu-michael-czepil-named-interim-head-coach.aspx",
+      "https://hornetsports.com/news/2024/9/19/mens-basketball-a-new-era-begins-coach-czepil-ready-to-take-the-helm-of-hornet-basketball.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
