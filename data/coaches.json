@@ -32491,7 +32491,7 @@
     "ResearchDate": "2026-12-01"
   },
   {
-    "School": "Wichita State",
+    "School": "Wichita St.",
     "Conference": "Amer",
     "Coach Name": "Paul Mills",
     "Year": 2023,
@@ -32554,8 +32554,8 @@
         "Role": "Head Coach",
         "Start": "2023",
         "End": null,
-        "Record": "65-47",
-        "WinPct": 0.5804
+        "Record": "58-46",
+        "WinPct": 0.5577
       }
     ],
     "PostseasonExperience": [
