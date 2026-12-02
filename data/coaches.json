@@ -18341,7 +18341,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Cincinnati",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2003-06",
@@ -18363,7 +18369,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Mick_Cronin_(basketball)"
+      "https://en.wikipedia.org/wiki/Mick_Cronin_(basketball)",
+      "https://uclabruins.com/staff/mick-cronin"
     ],
     "ResearchDate": "2026-09-05"
   },
