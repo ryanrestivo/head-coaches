@@ -38371,5 +38371,131 @@
       "https://hornetsports.com/news/2024/9/19/mens-basketball-a-new-era-begins-coach-czepil-ready-to-take-the-helm-of-hornet-basketball.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Saint Louis",
+    "Conference": "A10",
+    "Coach Name": "Josh Schertz",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Lynn",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Queens (NC)",
+        "Role": "Associate Head Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "High Point",
+        "Role": "Associate Head Coach",
+        "Start": "2003",
+        "End": "2008"
+      },
+      {
+        "Organization": "Lincoln Memorial",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2021"
+      },
+      {
+        "Organization": "Indiana State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Saint Louis",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Florida Atlantic",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": null
+      },
+      {
+        "Graduate College": "Lynn",
+        "GraduateYear": null,
+        "GraduateDegree": "M.A. Education"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Lincoln Memorial",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2021",
+        "Record": "337-69",
+        "WinPct": 0.83
+      },
+      {
+        "Organization": "Indiana State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "66-40",
+        "WinPct": 0.6226
+      },
+      {
+        "Organization": "Saint Louis",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "48-21",
+        "WinPct": 0.6957
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA D-II",
+        "Result": "National Runner-up",
+        "School": "Lincoln Memorial"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA D-II",
+        "Result": "Final Four",
+        "School": "Lincoln Memorial"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "CBI",
+        "Result": "Quarterfinals",
+        "School": "Indiana State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "Runner-up",
+        "School": "Indiana State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Saint Louis"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Saint Louis"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Josh_Schertz",
+      "https://slubillikens.com/sports/mens-basketball/roster/coaches/josh-schertz/2122",
+      "https://www.sports-reference.com/cbb/coaches/josh-schertz-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
