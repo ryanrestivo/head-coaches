@@ -33722,5 +33722,158 @@
       "https://gojacks.com/news/2016/4/4/nagy-resigns-as-mens-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "New Mexico",
+    "Conference": "MWC",
+    "Coach Name": "Richard Pitino",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Charleston",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2005"
+      },
+      {
+        "Organization": "Northeastern",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2006"
+      },
+      {
+        "Organization": "Duquesne",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2009"
+      },
+      {
+        "Organization": "Florida",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Associate Head Coach",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "FIU",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2021"
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Providence College",
+        "UndergraduateYear": 2005,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "FIU",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013",
+        "Record": "18-14",
+        "WinPct": 0.5625
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2021",
+        "Record": "141-123",
+        "WinPct": 0.5341
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025",
+        "Record": "88-49",
+        "WinPct": 0.6423
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "20-19",
+        "WinPct": 0.5128
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2013-14",
+        "Tournament": "NIT",
+        "Result": "Champion",
+        "School": "Minnesota"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Minnesota"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "MWC",
+        "Result": "Regular-Season + Tournament Champion + COY",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "New Mexico"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Richard_Pitino",
+      "https://www.sports-reference.com/cbb/coaches/richard-pitino-1.html",
+      "https://golobos.com/news/2021/03/16/richard-pitino-named-lobo-mens-basketball-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
