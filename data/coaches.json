@@ -42585,5 +42585,58 @@
       "https://goracers.com/documents/download/2025/11/10/_03__11-11-25_MSUNotes_SMU.pdf"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "N.C. State",
+    "Conference": "ACC",
+    "Coach Name": "Will Wade",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "McNeese State",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "N.C. State",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "McNeese State",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025",
+        "Record": "50-9",
+        "WinPct": 0.8475
+      },
+      {
+        "Organization": "N.C. State",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "20-14",
+        "WinPct": 0.5882
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "NC State"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/will-wade-1.html",
+      "https://en.wikipedia.org/wiki/Will_Wade",
+      "https://www.si.com/college/ncstate/looking-at-will-wade-s-record-in-the-ncaa-tournament"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
