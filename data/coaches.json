@@ -45513,5 +45513,108 @@
       "https://bustingbrackets.com/evan-bradds-coached-in-the-nba-and-at-duke-before-turning-32-and-now-belmont-s-future-is-in-his-hands-basketball"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Boston College",
+    "Conference": "ACC",
+    "Coach Name": "Luke Murray",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Quinnipiac",
+        "Role": "Director of Operations",
+        "Start": "2007",
+        "End": "2008"
+      },
+      {
+        "Organization": "Post",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2009"
+      },
+      {
+        "Organization": "Arizona",
+        "Role": "Graduate Assistant",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "Wagner",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Towson",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "Rhode Island",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2018"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "UConn",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2026"
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Fairfield University",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Boston College",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "National Champion",
+        "School": "UConn"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "National Champion",
+        "School": "UConn"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Luke_Murray",
+      "https://bceagles.com/news/2026/3/26/boston-college-names-luke-murray-to-lead-mens-basketball",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bceagles.com/documents/2026/11/3/2026-27_MEDIA_GUIDE.pdf"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
