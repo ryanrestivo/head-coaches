@@ -34712,5 +34712,75 @@
       "https://goredbirds.com/staff-directory/ryan-pedon/3616"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Jackson St.",
+    "Conference": "SWAC",
+    "Coach Name": "Mo Williams",
+    "Year": 2022,
+    "Background": [
+      {
+        "Organization": "Cal State Northridge",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2020"
+      },
+      {
+        "Organization": "Alabama State",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2022"
+      },
+      {
+        "Organization": "Jackson St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Alabama",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": null
+      },
+      {
+        "Graduate College": "Union Institute & University",
+        "GraduateYear": 2016,
+        "GraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Alabama State",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2022",
+        "Record": "13-35",
+        "WinPct": 0.2708
+      },
+      {
+        "Organization": "Jackson St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": null,
+        "Record": "57-75",
+        "WinPct": 0.4318
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "SWAC",
+        "Result": "Tournament Championship Game",
+        "School": "Jackson St."
+      }
+    ],
+    "Sources": [
+      "https://gojsutigers.com/sports/mens-basketball/roster/coaches/mo-williams/237",
+      "https://www.sports-reference.com/cbb/coaches/mo-williams-1.html",
+      "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
