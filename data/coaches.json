@@ -14070,7 +14070,13 @@
         "Note": "NCAA career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of San Diego",
+        "UndergraduateYear": 1987,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2015-19",
@@ -14090,7 +14096,8 @@
       "http://arizonasports.com/74/1619681/ASU-AD-expects-assistant-Musselman-to-draw-interest-from-other-schools",
       "http://collegebasketballtalk.nbcsports.com/2013/05/06/eric-musselman-promoted-to-associate-head-coach-at-arizona-state/",
       "http://emuss.blogspot.com/",
-      "http://emuss.blogspot.com/2008/07/finding-right-schemes-for-your-team.html"
+      "http://emuss.blogspot.com/2008/07/finding-right-schemes-for-your-team.html",
+      "https://en.wikipedia.org/wiki/Eric_Musselman"
     ],
     "ResearchDate": "2026-09-05"
   },
