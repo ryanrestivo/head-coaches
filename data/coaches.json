@@ -44983,5 +44983,132 @@
       "https://goxavier.com/news/2025/4/1/mens-basketball-richard-pitino-introduced-as-sedler-family-mens-basketball-head-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Akron",
+    "Conference": "MAC",
+    "Coach Name": "Dustin Ford",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Jackson High School",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2005"
+      },
+      {
+        "Organization": "Western Carolina",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2008"
+      },
+      {
+        "Organization": "Ohio",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2012"
+      },
+      {
+        "Organization": "Illinois",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2017"
+      },
+      {
+        "Organization": "Akron",
+        "Role": "Associate Head Coach",
+        "Start": "2017",
+        "End": "2026"
+      },
+      {
+        "Organization": "Akron",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Ohio",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Akron",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2009-10",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Ohio"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Ohio"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Akron"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Akron"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Akron"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Akron"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Akron"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Akron"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Akron"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Akron"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Dustin_Ford",
+      "https://gozips.com/sports/mens-basketball/roster/coaches/dustin-ford/1242",
+      "https://ydr.com/story/sports/college/zips/2026/03/30/dustin-ford-hired-akron-zips-basketball-coach/89374506007"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
