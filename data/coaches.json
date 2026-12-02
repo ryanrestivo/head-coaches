@@ -42498,5 +42498,92 @@
       "https://cbssports.com/college-basketball/news/minnesota-hires-niko-medved-colorado-state-coach-returns-home-to-minneapolis-following-mountain-west-success"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Murray St.",
+    "Conference": "MVC",
+    "Coach Name": "Ryan Miller",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Memphis",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2006"
+      },
+      {
+        "Organization": "Pepperdine",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2012"
+      },
+      {
+        "Organization": "Auburn",
+        "Role": "Associate Head Coach",
+        "Start": "2012",
+        "End": "2014"
+      },
+      {
+        "Organization": "UNLV",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2016"
+      },
+      {
+        "Organization": "TCU",
+        "Role": "Assistant Head Coach",
+        "Start": "2016",
+        "End": "2021"
+      },
+      {
+        "Organization": "Creighton",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2025"
+      },
+      {
+        "Organization": "Murray St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Northern State",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Murray St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "20-13",
+        "WinPct": 0.6061
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Murray State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ryan_Miller_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/ryan-miller-4.html",
+      "https://goracers.com/documents/download/2025/11/10/_03__11-11-25_MSUNotes_SMU.pdf"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
