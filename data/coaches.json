@@ -36473,5 +36473,88 @@
       "https://www.sports-reference.com/cbb/coaches/matthew-graves-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "James Madison",
+    "Conference": "SB",
+    "Coach Name": "Preston Spradlin",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Kentucky",
+        "Role": "Graduate Assistant",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Morehead State",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2016"
+      },
+      {
+        "Organization": "Morehead State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2024"
+      },
+      {
+        "Organization": "James Madison",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Alice Lloyd",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Morehead State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2024",
+        "Record": "160-121",
+        "WinPct": 0.5694
+      },
+      {
+        "Organization": "James Madison",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "38-27",
+        "WinPct": 0.5846
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Morehead State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Morehead State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Morehead State"
+      }
+    ],
+    "Sources": [
+      "https://jmusports.com/sports/mens-basketball/roster/coaches/preston-spradlin/5089",
+      "https://jmusports.com/news/2024/3/29/mens-basketball-james-madison-welcomes-preston-spradlin-as-mens-basketball-head-coach",
+      "https://jmusports.com/news/2025/4/25/look-back-at-the-2024-25-jmu-mens-basketball-season"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
