@@ -41609,5 +41609,91 @@
       "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Iona",
+    "Conference": "MAAC",
+    "Coach Name": "Dan Geriot",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Princeton",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "Campbell",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Cleveland Cavaliers",
+        "Role": "Video Coordinator",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "Cleveland Cavaliers",
+        "Role": "Player Development Coach",
+        "Start": "2018",
+        "End": "2019"
+      },
+      {
+        "Organization": "Cleveland Cavaliers",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "Canton/Cleveland Charge",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "Cleveland Cavaliers",
+        "Role": "Assistant Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "New Orleans Pelicans",
+        "Role": "Assistant Coach / Director of Player Development",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Iona",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Richmond",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Iona",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "18-14",
+        "WinPct": 0.5625
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/dan-geriot-1.html",
+      "https://ionagaels.com/sports/mens-basketball/roster/coaches/dan-geriot/1705",
+      "https://en.wikipedia.org/wiki/Iona_Gaels_men%27s_basketball"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
