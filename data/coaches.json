@@ -43653,5 +43653,98 @@
       "https://sports-reference.com/cbb/coaches/bryan-hodgson-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Stephen F. Austin",
+    "Conference": "Slnd",
+    "Coach Name": "Matt Braeuer",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Wichita State",
+        "Role": "Graduate Assistant",
+        "Start": "2008",
+        "End": "2010"
+      },
+      {
+        "Organization": "Midland College",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Video Coordinator",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "Sam Houston State",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2016"
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Director of Basketball Operations",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2023"
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Stephen F. Austin",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Wichita State",
+        "UndergraduateYear": 2008,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Stephen F. Austin",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "28-6",
+        "WinPct": 0.8235
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Stephen F. Austin"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "Southland",
+        "Result": "Regular Season Champion",
+        "School": "Stephen F. Austin"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Matt_Braeuer",
+      "https://sfajacks.com/sports/mens-basketball/roster/coaches/matt-braeuer/1208",
+      "https://www.sports-reference.com/cbb/schools/stephen-f-austin/men/coaches.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
