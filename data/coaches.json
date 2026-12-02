@@ -37712,5 +37712,50 @@
       "https://nola.com/tncms/asset/editorial/07ed45fc-0659-11ef-9eaf-87237fb76e97"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Ohio St.",
+    "Conference": "B10",
+    "Coach Name": "Jake Diebler",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Ohio State",
+        "Role": "Associate / Interim Head Coach",
+        "Start": "2019",
+        "End": "2024"
+      },
+      {
+        "Organization": "Ohio State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Ohio State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "51-34",
+        "WinPct": 0.6
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Ohio State"
+      }
+    ],
+    "Sources": [
+      "https://ohiostatebuckeyes.com/sports/mens-basketball/roster/coaches/jake-diebler/2426",
+      "https://en.wikipedia.org/wiki/Jake_Diebler",
+      "https://www.sports-reference.com/cbb/coaches/jake-diebler-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
