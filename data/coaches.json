@@ -41954,5 +41954,43 @@
       "https://www.sports-reference.com/cbb/schools/lipscomb/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Longwood",
+    "Conference": "BSth",
+    "Coach Name": "Ronnie Thomas",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Longwood",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2025"
+      },
+      {
+        "Organization": "Longwood",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Longwood",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "16-16",
+        "WinPct": 0.5
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://longwoodlancers.com/sports/mens-basketball/roster/coaches/ronnie-thomas/1366",
+      "https://en.wikipedia.org/wiki/Ronnie_Thomas_(basketball)",
+      "https://bigsouthsports.com/news/2025/3/24/longwood-announces-ronnie-thomas-as-new-mens-basketball-head-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
