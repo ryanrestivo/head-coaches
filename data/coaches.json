@@ -49323,5 +49323,63 @@
       "https://kcroos.com/sports/mens-basketball/roster/coaches/mark-turgeon/1378"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "UNC Greensboro",
+    "Conference": "SC",
+    "Coach Name": "Jerod Haase",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "UAB",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2016"
+      },
+      {
+        "Organization": "Stanford",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2026"
+      },
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UAB",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2016",
+        "Record": "80-53",
+        "WinPct": 0.6015
+      },
+      {
+        "Organization": "Stanford",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2026",
+        "Record": "126-127",
+        "WinPct": 0.498
+      },
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jerod_Haase",
+      "https://www.sports-reference.com/cbb/coaches/jerod-haase-1.html",
+      "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1118"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
