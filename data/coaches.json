@@ -44780,5 +44780,49 @@
       "https://www.sports-reference.com/cbb/coaches/ross-hodge-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Wofford",
+    "Conference": "SC",
+    "Coach Name": "Kevin Giltner",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Virginia Tech",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2025"
+      },
+      {
+        "Organization": "Wofford",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Wofford",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Wofford",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "19-13",
+        "WinPct": 0.5938
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Kevin_Giltner",
+      "https://woffordterriers.com/sports/mens-basketball/roster/coaches/kevin-giltner/1478",
+      "https://www.sports-reference.com/cbb/coaches/kevin-giltner-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
