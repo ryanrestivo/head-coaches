@@ -46679,5 +46679,57 @@
       "https://miamiherald.com/sports/college/conference-usa/florida-international-university/article315233953.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Georgia St.",
+    "Conference": "SB",
+    "Coach Name": "Jon Cremins",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Spartanburg Methodist",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Georgia State",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Georgia St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Spartanburg Methodist",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026",
+        "Record": "55-11",
+        "WinPct": 0.8333
+      },
+      {
+        "Organization": "Georgia St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "3-5",
+        "WinPct": 0.375
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jon_Cremins",
+      "https://georgiastatesports.com/staff-directory/jon-cremins/787",
+      "https://www.sports-reference.com/cbb/coaches/jon-cremins-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
