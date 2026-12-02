@@ -6447,7 +6447,13 @@
         "Note": "combined NCAA career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Kansas State",
+        "UndergraduateYear": 1986,
+        "UndergraduateDegree": "B.S. Radio and Television Communications"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2013-16",
