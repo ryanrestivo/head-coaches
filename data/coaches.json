@@ -35954,5 +35954,114 @@
       "https://gobulldogs.com/documents/download/2025/10/22/2025-26_MBB_Note.pdf"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Gardner Webb",
+    "Conference": "BSth",
+    "Coach Name": "Jeremy Luther",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "North Greenville",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "2000"
+      },
+      {
+        "Organization": "Windsor Academy",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Mercer",
+        "Role": "Graduate Assistant",
+        "Start": "2001",
+        "End": "2002"
+      },
+      {
+        "Organization": "Mercer",
+        "Role": "Assistant Coach",
+        "Start": "2002",
+        "End": "2007"
+      },
+      {
+        "Organization": "Newberry",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2009"
+      },
+      {
+        "Organization": "Armstrong Atlantic",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2013"
+      },
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2017"
+      },
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Associate Head Coach",
+        "Start": "2017",
+        "End": "2024"
+      },
+      {
+        "Organization": "Gardner Webb",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "North Greenville",
+        "UndergraduateYear": 1999,
+        "UndergraduateDegree": "B.A. English"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Newberry",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2009",
+        "Record": "33-24",
+        "WinPct": 0.5789
+      },
+      {
+        "Organization": "Armstrong Atlantic",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2013",
+        "Record": "51-56",
+        "WinPct": 0.4766
+      },
+      {
+        "Organization": "Gardner Webb",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "15-49",
+        "WinPct": 0.2344
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament (as associate head coach, first in school history)",
+        "School": "Gardner Webb"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jeremy_Luther",
+      "https://gwusports.com/news/2024/3/27/mens-basketball-gardner-webb-president-dr-william-m-downs-names-jeremy-luther-head-mens-basketball-coach",
+      "https://gwusports.com/sports/mens-basketball/roster/coaches/jeremy-luther/1302"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
