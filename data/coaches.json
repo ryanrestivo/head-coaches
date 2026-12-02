@@ -34782,5 +34782,82 @@
       "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Kansas St.",
+    "Conference": "B12",
+    "Coach Name": "Jerome Tang",
+    "Year": 2022,
+    "Background": [
+      {
+        "Organization": "Baylor",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2017"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Associate Head Coach",
+        "Start": "2017",
+        "End": "2022"
+      },
+      {
+        "Organization": "Kansas St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2026"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Assistant Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Baylor",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013",
+        "Record": "2-0",
+        "WinPct": 1.0
+      },
+      {
+        "Organization": "Kansas St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2026",
+        "Record": "71-57",
+        "WinPct": 0.5547
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "Naismith",
+        "Result": "Coach of the Year",
+        "School": "Kansas St."
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Kansas St."
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Kansas St."
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jerome_Tang",
+      "https://kstatesports.com/sports/mens-basketball/roster/coaches/jerome-tang/2820",
+      "https://www.sports-reference.com/cbb/coaches/jerome-tang-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
