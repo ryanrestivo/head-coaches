@@ -42764,5 +42764,88 @@
       "https://www.sports-reference.com/cbb/coaches/ted-hotaling-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "New Mexico",
+    "Conference": "MWC",
+    "Coach Name": "Eric Olen",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "UC San Diego",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2013"
+      },
+      {
+        "Organization": "UC San Diego",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2025"
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Spring Hill",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UC San Diego",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2025",
+        "Record": "240-119",
+        "WinPct": 0.6685
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "26-11",
+        "WinPct": 0.7027
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA D-I",
+        "Result": "Round of 64",
+        "School": "UC San Diego"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "Big West",
+        "Result": "Regular Season Champion",
+        "School": "UC San Diego"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "Big West",
+        "Result": "Tournament Champion",
+        "School": "UC San Diego"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "Semifinals",
+        "School": "New Mexico"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Eric_Olen",
+      "https://www.sports-reference.com/cbb/coaches/eric-olen-1.html",
+      "https://golobos.com/staff/eric-olen"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
