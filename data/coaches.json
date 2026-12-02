@@ -6653,7 +6653,13 @@
         "Note": "combined college HC career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Massachusetts",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.B.A. Real Estate and Finance"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2017-18",
