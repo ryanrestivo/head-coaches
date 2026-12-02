@@ -34049,5 +34049,122 @@
       "https://thesundevils.com/sports/mens-basketball/roster/coaches/rashon-burno/3219"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Oklahoma",
+    "Conference": "B12",
+    "Coach Name": "Porter Moser",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Little Rock",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2003"
+      },
+      {
+        "Organization": "Illinois St.",
+        "Role": "Head Coach",
+        "Start": "2003",
+        "End": "2007"
+      },
+      {
+        "Organization": "Loyola Chicago",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021"
+      },
+      {
+        "Organization": "Oklahoma",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Creighton",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Little Rock",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2003",
+        "Record": "54-34",
+        "WinPct": 0.6136
+      },
+      {
+        "Organization": "Illinois St.",
+        "Role": "Head Coach",
+        "Start": "2003",
+        "End": "2007",
+        "Record": "51-67",
+        "WinPct": 0.4322
+      },
+      {
+        "Organization": "Loyola Chicago",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021",
+        "Record": "188-141",
+        "WinPct": 0.5714
+      },
+      {
+        "Organization": "Oklahoma",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "95-75",
+        "WinPct": 0.5588
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2014-15",
+        "Tournament": "CBI",
+        "Result": "Champion",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "MVC",
+        "Result": "Regular-Season + Tournament Champion + COY",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Final Four",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "MVC",
+        "Result": "Regular-Season + Tournament Champion",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Loyola Chicago"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Oklahoma"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/porter-moser-1.html",
+      "https://loyolaramblers.com/news/2021/4/3/mens-basketball-porter-moser-named-head-mens-basketball-coach-at-oklahoma.aspx",
+      "https://soonersports.com/sports/mens-basketball/roster/coaches/porter-moser/1241"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
