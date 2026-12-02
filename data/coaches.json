@@ -36556,5 +36556,70 @@
       "https://jmusports.com/news/2025/4/25/look-back-at-the-2024-25-jmu-mens-basketball-season"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Kentucky",
+    "Conference": "SEC",
+    "Coach Name": "Mark Pope",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Utah Valley",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2019"
+      },
+      {
+        "Organization": "BYU",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2024"
+      },
+      {
+        "Organization": "Kentucky",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "BYU",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2024",
+        "Record": "110-52",
+        "WinPct": 0.679
+      },
+      {
+        "Organization": "Kentucky",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "46-26",
+        "WinPct": 0.6389
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "BYU"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Kentucky"
+      }
+    ],
+    "Sources": [
+      "https://ukathletics.com/sports/mbball/roster/coach/mark-pope/",
+      "https://en.wikipedia.org/wiki/Mark_Pope",
+      "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
