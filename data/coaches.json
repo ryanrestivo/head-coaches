@@ -39641,5 +39641,65 @@
       "https://www.sports-reference.com/cbb/coaches/dave-moore-2.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "West Virginia",
+    "Conference": "B12",
+    "Coach Name": "Darian DeVries",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2024"
+      },
+      {
+        "Organization": "West Virginia",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Indiana",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2024",
+        "Record": "150-55",
+        "WinPct": 0.7317
+      },
+      {
+        "Organization": "West Virginia",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "19-13",
+        "WinPct": 0.5938
+      },
+      {
+        "Organization": "Indiana",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "26-14",
+        "WinPct": 0.65
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://wvusports.com/news/2024/3/24/mens-basketball-devries-named-west-virginia-head-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Darian_DeVries",
+      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
