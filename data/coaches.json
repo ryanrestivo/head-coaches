@@ -35386,5 +35386,64 @@
       "https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Detroit Mercy",
+    "Conference": "Horz",
+    "Coach Name": "Mark Montgomery",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Northern Illinois",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2024"
+      },
+      {
+        "Organization": "Michigan State",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2024"
+      },
+      {
+        "Organization": "Detroit Mercy",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Northern Illinois",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2024",
+        "Record": "126-179",
+        "WinPct": 0.4131
+      },
+      {
+        "Organization": "Detroit Mercy",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "25-46",
+        "WinPct": 0.3521
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Northern Illinois"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/mark-montgomery-1.html",
+      "https://en.wikipedia.org/wiki/Mark_Montgomery_(basketball)",
+      "https://detroittitans.com/sports/mens-basketball/roster/coaches/mark-montgomery/1575"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
