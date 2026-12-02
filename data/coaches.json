@@ -36308,5 +36308,70 @@
       "https://athletics.uindy.edu/news/2024/3/25/mens-basketball-corsaro-steps-down-to-lead-crosstown-iu-indianapolis.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Illinois Chicago",
+    "Conference": "MVC",
+    "Coach Name": "Rob Ehsan",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "UAB",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2020"
+      },
+      {
+        "Organization": "Stanford",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Illinois Chicago",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UAB",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2020",
+        "Record": "76-57",
+        "WinPct": 0.5714
+      },
+      {
+        "Organization": "Illinois Chicago",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "36-30",
+        "WinPct": 0.5455
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2018-19",
+        "Tournament": "CBI",
+        "Result": "First Round",
+        "School": "UAB"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Illinois Chicago"
+      }
+    ],
+    "Sources": [
+      "https://sports-reference.com/cbb/coaches/rob-ehsan-1.html",
+      "https://uicflames.com/staff-directory/rob-ehsan/2555",
+      "https://en.wikipedia.org/wiki/Ehsan,_Robert"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
