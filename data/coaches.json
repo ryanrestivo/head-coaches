@@ -38548,5 +38548,65 @@
       "https://www.espn.com/mens-college-basketball/story/_/id/48278903/sources-syracuse-hire-gerry-mcnamara-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "South Florida",
+    "Conference": "Amer",
+    "Coach Name": "Ben Fletcher",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Troy",
+        "Role": "Student Assistant",
+        "Start": "2003",
+        "End": "2005"
+      },
+      {
+        "Organization": "Troy",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2019"
+      },
+      {
+        "Organization": "Kennesaw State",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2023"
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Troy University",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Sport and Fitness Management"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ben_Fletcher_%28basketball%29",
+      "https://gousfbulls.com/news/2024/10/29/mens-basketball-south-florida-athletics-names-interim-head-mens-basketball-coach.aspx?print=true",
+      "https://wusf.org/text/sports/2024-10-29/usf-names-ben-fletcher-interim-basketball-coach-after-abdur-rahim-death"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
