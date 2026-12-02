@@ -45708,5 +45708,74 @@
       "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Cal Baptist",
+    "Conference": "BW",
+    "Coach Name": "Kyle Getter",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "VCU",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Notre Dame",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Cal Baptist",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Hanover College",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Cal Baptist",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "1-3",
+        "WinPct": 0.25
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "National Champion",
+        "School": "Virginia"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA",
+        "Result": "Final Four",
+        "School": "VCU"
+      }
+    ],
+    "Sources": [
+      "https://cbulancers.com/documents/download/2026/10/22/1_NF.pdf",
+      "https://cbulancers.com/sports/mens-basketball/coaches/overall",
+      "https://www.sports-reference.com/cbb/schools/california-baptist/men"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
