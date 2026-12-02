@@ -44389,5 +44389,158 @@
       "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Villanova",
+    "Conference": "BE",
+    "Coach Name": "Kevin Willard",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Boston Celtics",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "2001"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2007"
+      },
+      {
+        "Organization": "Iona",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Seton Hall",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2022"
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025"
+      },
+      {
+        "Organization": "Villanova",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Pittsburgh",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Iona",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2010",
+        "Record": "45-49",
+        "WinPct": 0.4787
+      },
+      {
+        "Organization": "Seton Hall",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2022",
+        "Record": "225-161",
+        "WinPct": 0.5829
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025",
+        "Record": "65-39",
+        "WinPct": 0.625
+      },
+      {
+        "Organization": "Villanova",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "24-9",
+        "WinPct": 0.7273
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2015-16",
+        "Tournament": "Big East",
+        "Result": "Tournament Champion",
+        "School": "Seton Hall"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Seton Hall"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Seton Hall"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Seton Hall"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Seton Hall"
+      },
+      {
+        "Season": "2019-20",
+        "Tournament": "Big East",
+        "Result": "Regular Season Champion",
+        "School": "Seton Hall"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Seton Hall"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Maryland"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Maryland"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Villanova"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Kevin_Willard",
+      "https://villanova.com/sports/mens-basketball/roster/coaches/kevin-willard/4566",
+      "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
