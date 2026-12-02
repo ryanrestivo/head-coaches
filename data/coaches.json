@@ -44542,5 +44542,126 @@
       "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Virginia",
+    "Conference": "ACC",
+    "Coach Name": "Ryan Odom",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Charlotte",
+        "Role": "Interim Head Coach",
+        "Start": "2015",
+        "End": "2015"
+      },
+      {
+        "Organization": "Lenoir-Rhyne",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2016"
+      },
+      {
+        "Organization": "UMBC",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Utah State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Lenoir-Rhyne",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2016"
+      },
+      {
+        "Organization": "UMBC",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Utah State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "44-25",
+        "WinPct": 0.6377
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025",
+        "Record": "52-21",
+        "WinPct": 0.7123
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "30-6",
+        "WinPct": 0.8333
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Lenoir-Rhyne"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "UMBC"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Utah State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "VCU"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Virginia"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ryan_Odom",
+      "https://virginiasports.com/sports/mbball/roster/season/2026-27/staff/ryan-odom",
+      "https://sports-reference.com/cbb/coaches/ryan-odom-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
