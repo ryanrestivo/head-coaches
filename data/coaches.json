@@ -39435,5 +39435,72 @@
       "https://www.sports-reference.com/cbb/schools/virginia/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Washington",
+    "Conference": "B10",
+    "Coach Name": "Danny Sprinkle",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Montana State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023"
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Washington",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Montana State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023",
+        "Record": "81-43",
+        "WinPct": 0.6532
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024",
+        "Record": "28-7",
+        "WinPct": 0.8
+      },
+      {
+        "Organization": "Washington",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "29-35",
+        "WinPct": 0.4531
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Utah State"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html",
+      "https://gohuskies.com/sports/mens-basketball/roster/coaches/danny-sprinkle/6793",
+      "https://en.wikipedia.org/wiki/Danny_Sprinkle"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
