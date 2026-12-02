@@ -31634,23 +31634,122 @@
     "Coach Name": "Todd Phillips",
     "Year": 2023,
     "Background": [
-      "Todd Phillips, born November 25, 1973 in Boise, Idaho; a 1999 Lewis-Clark State graduate (a B.S. in education/kinesiology) + a 2003 University of Utah graduate (an M.S. in education administration); a Snow College (1995-97) + Lewis-Clark State (1997-99) player (UVU official + Wikipedia + SR)",
-      "Coaching career: WESTMINSTER COLLEGE (Utah) assistant (2000-08); SALT LAKE COMMUNITY COLLEGE assistant (2008-11) then HEAD COACH (2011-19, eight seasons): 205-58 (.779), 82-32 in the Scenic West - the 2016 NJCAA NATIONAL TITLE (as a No. 13 seed, a 31-8 season + nine straight wins to clinch the title), the 2016 NJCAA COY, a three-time Scenic West COY (2013, 2015 + 2018), four Scenic West tournament titles (2013, 2014, 2016 + 2018) + two Scenic West regular-season titles (2013 + 2018), four NJCAA Tournament appearances + four Region 18 titles (UVU official + Wikipedia + SR)",
-      "UTAH VALLEY ASSISTANT (2019-21) + ASSOCIATE HEAD COACH (2021-23, under Mark Madsen) - helped lead the Wolverines to two WAC REGULAR-SEASON TITLES (2020-21 + 2022-23) + a 70-51 record over four seasons; the 2022-23 squad posted a school-record 28 wins (28-9, 15-3 WAC) + a nation-best 12 road wins + the 2023 NIT SEMIFINALS (a first for the program; over New Mexico, Colorado + Cincinnati) + a No. 10 CollegeInsider.com Mid-Major finish + the program's highest-ever end-of-season NET (58) + KenPom (64) rankings; coached the forwards + centers (center Aziz Bandaogo finished 3rd nationally in blocks (106) + 4th in rebounds (383), a WAC Defensive POY + WAC Newcomer of the Year + First-Team All-WAC) (UVU official + Wikipedia)",
-      "NAMED THE FOURTH HEAD COACH IN UTAH VALLEY MEN'S BASKETBALL'S DIVISION I HISTORY on April 6, 2023 (announced by athletic director Dr. Jared Sumsion, after Madsen accepted the head-coaching position at Cal) (UVU official + Wikipedia)",
-      "Utah Valley (WAC): 2023-24: 16-16 (.500, 11-9, T-4th) - a program record for most wins by a first-year head coach (the most since UVU became a full D-I member in July 2009) + the most WAC wins by a first-year head coach + a seven-of-eight finish (incl. a road sweep of Tarleton State + Abilene Christian) + a runner-up finish at the 2023 Jacksonville Classic + a 4-2 in-state record (wins over Weber State, Utah Tech + two over Southern Utah) + Osiris Grady (WAC All-Freshman); 2024-25: 25-9 (.735, 15-1, 1st) - the WAC REGULAR-SEASON TITLE (an outright) + an NIT first round + a top-defensive team (5th nationally in blocks per game at 5.6, 25th in defensive rebounds at 27.35, 41st in rebounds at 38.21; led the WAC in FG% (46.8%), assists (15.6) + rebound margin (+4.9)) + a perfect 12-0 at the UCCU Center + the 2024-25 WAC COY + a Hugh Durham Award FINALIST; 2025-26: 25-9 (.735, 15-1, 1st) - the WAC regular-season title (an outright) + the WAC Tournament title + an NIT; 66-34 (.660), 40-14 in the WAC - the best winning percentage among Utah Valley head coaches in the program's D-I era; signed a contract extension in September 2026 through the 2029-30 season (UVU official + Wikipedia + SR + Fanstake)"
+      {
+        "Organization": "Westminster College (Utah)",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2008"
+      },
+      {
+        "Organization": "Salt Lake Community College",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2011"
+      },
+      {
+        "Organization": "Salt Lake Community College",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2019"
+      },
+      {
+        "Organization": "Utah Valley",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "Utah Valley",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Utah Valley",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
     ],
     "Education": [
-      "Lewis-Clark State (1999, B.S. education/kinesiology); University of Utah (2003, M.S. education administration) (UVU official + Wikipedia + SR)"
+      {
+        "Undergraduate College": "Lewis-Clark State",
+        "Undergraduate Year": 1999,
+        "Undergraduate Degree": "B.S. (Education / Kinesiology)"
+      },
+      {
+        "Graduate College": "University of Utah",
+        "Graduate Year": 2003,
+        "Graduate Degree": "M.S. (Education Administration)"
+      }
     ],
     "HeadCoachingRecords": [
-      "Salt Lake Community College (Scenic West / NJCAA) 2011-2019: 205-58 (.779), 82-32 in the Scenic West - the 2016 NJCAA NATIONAL TITLE + the 2016 NJCAA COY + three Scenic West COYs + four Scenic West tournament titles + two Scenic West regular-season titles (UVU official + Wikipedia + SR)",
-      "Utah Valley (WAC) 2023-present: 2023-24: 16-16 (T-4th; a program record for most wins by a first-year HC), 2024-25: 25-9 (1st; the WAC regular-season title + an NIT first round + the 2024-25 WAC COY + a Hugh Durham finalist), 2025-26: 25-9 (1st; the WAC regular-season + tournament titles + an NIT); 66-34 (.660), 40-14 in the WAC (UVU official + Wikipedia + SR + Fanstake)"
+      {
+        "Organization": "Salt Lake Community College",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2019",
+        "Record": "205-58",
+        "WinPct": 0.7795
+      },
+      {
+        "Organization": "Utah Valley",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "66-34",
+        "WinPct": 0.66
+      }
     ],
     "PostseasonExperience": [
-      "Utah Valley: the 2024-25 + 2025-26 WAC REGULAR-SEASON TITLES + the 2025 WAC TOURNAMENT TITLE + the 2025 + 2026 NITs (UVU official + Wikipedia + SR)",
-      "On staff (Utah Valley under Madsen): the 2020-21 + 2022-23 WAC regular-season titles + the 2023 NIT SEMIFINALS (a first for the program) (UVU official + Wikipedia)",
-      "Salt Lake Community College: the 2016 NJCAA NATIONAL TITLE (as a No. 13 seed) + the 2016 NJCAA COY (UVU official + Wikipedia)"
+      {
+        "Season": "2015-16",
+        "Tournament": "NJCAA",
+        "Result": "Champion + COY",
+        "School": "Salt Lake Community College"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "WAC",
+        "Result": "Regular-Season Champion (on staff)",
+        "School": "Utah Valley"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "WAC",
+        "Result": "Regular-Season Champion (on staff)",
+        "School": "Utah Valley"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Semifinal (on staff)",
+        "School": "Utah Valley"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "WAC",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Utah Valley"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "WAC",
+        "Result": "Regular-Season + Tournament Champion",
+        "School": "Utah Valley"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Utah Valley"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Utah Valley"
+      }
     ],
     "Sources": [
       "https://gouvu.com/sports/mens-basketball/roster/coaches/todd-phillips/2541",
