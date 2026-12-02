@@ -40542,5 +40542,49 @@
       "https://www.sports-reference.com/cbb/coaches/jamion-christian-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Cal St. Bakersfield",
+    "Conference": "BW",
+    "Coach Name": "Mike Scott",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Cal State Bakersfield",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2022"
+      },
+      {
+        "Organization": "Cal State Bakersfield",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2025"
+      },
+      {
+        "Organization": "Cal St. Bakersfield",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Cal St. Bakersfield",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "8-24",
+        "WinPct": 0.25
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.turnto23.com/news/in-your-neighborhood/bakersfield/csub-mens-basketball-head-coach-rod-barnes-steps-down",
+      "https://www.turnto23.com/news/in-your-neighborhood/bakersfield/csub-athletics-sees-many-transitions-as-president-forms-commission-to-address-improvements-to-programs",
+      "https://basketballquant.com/coaches/mike-scott"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
