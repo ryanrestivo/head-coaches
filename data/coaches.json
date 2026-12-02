@@ -13907,7 +13907,13 @@
         "Note": "college career (Buffalo + Alabama)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Maranatha Baptist",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "B.S. Math Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2017-19",
@@ -13927,7 +13933,8 @@
       "http://ubbulls.com/sports/mbkb/2014-15/releases/20150409blnaj3",
       "http://ubbulls.com/sports/mbkb/2015-16/releases/20160518me5frl",
       "http://www.buffalonews.com/20130619/ub_hoops_hires_oats_as_assistant.html",
-      "http://www.detroitnews.com/story/sports/college/2015/04/16/ex-romulus-coach-oats-realizes-lifelong-dream-with-buffalo-job/25892763/"
+      "http://www.detroitnews.com/story/sports/college/2015/04/16/ex-romulus-coach-oats-realizes-lifelong-dream-with-buffalo-job/25892763/",
+      "https://en.wikipedia.org/wiki/Nate_Oats"
     ],
     "ResearchDate": "2026-09-05"
   },
