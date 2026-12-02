@@ -684,7 +684,14 @@
       "http://www.denverpost.com/colleges/ci_29636497/rodney-billups-named-denver-pioneers-mens-basketball-coach",
       "http://www.nba.com/dleague/news/draft_board.html"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Denver",
+        "UndergraduateYear": 2005,
+        "UndergraduateDegree": "B.S. Business Management"
+      }
+    ]
   },
   {
     "School": "Detroit Mercy",
