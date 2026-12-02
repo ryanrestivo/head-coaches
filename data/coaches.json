@@ -35216,5 +35216,175 @@
       "https://en.wikipedia.org/wiki/Jon_Jaques"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "DePaul",
+    "Conference": "BE",
+    "Coach Name": "Chris Holtmann",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Geneva",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "1999"
+      },
+      {
+        "Organization": "Taylor",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2003"
+      },
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2008"
+      },
+      {
+        "Organization": "Ohio",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2010"
+      },
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2017"
+      },
+      {
+        "Organization": "Ohio State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024"
+      },
+      {
+        "Organization": "DePaul",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Taylor",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Psychology"
+      },
+      {
+        "Graduate College": "Ball State",
+        "GraduateYear": 2000,
+        "GraduateDegree": "M.S. Athletic Administration"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2013",
+        "Record": "44-54",
+        "WinPct": 0.449
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2017",
+        "Record": "70-31",
+        "WinPct": 0.6931
+      },
+      {
+        "Organization": "Ohio State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024",
+        "Record": "137-86",
+        "WinPct": 0.6143
+      },
+      {
+        "Organization": "DePaul",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "30-36",
+        "WinPct": 0.4545
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2012-13",
+        "Tournament": "CIT",
+        "Result": "First Round",
+        "School": "Gardner-Webb"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Butler"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Butler"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Sweet Sixteen",
+        "School": "Butler"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Ohio State"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Ohio State"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Ohio State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Ohio State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "CBC",
+        "Result": "First Round",
+        "School": "DePaul"
+      }
+    ],
+    "Sources": [
+      "https://depaulbluedemons.com/staff-directory/chris-holtmann/269",
+      "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/667",
+      "https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
