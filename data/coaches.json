@@ -20275,7 +20275,13 @@
         "Note": "NCAA D1 career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northern State",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2023-24",
@@ -20295,7 +20301,8 @@
       "https://s3.amazonaws.com/nsuwolvesathletics.com/documents/2019/6/28/MBasketball_Records_2019Update.pdf",
       "https://uncbears.com/news/2020/3/20/steve-smiley-named-unc-mens-basketball-head-coach.aspx",
       "https://uncbears.com/sports/mens-basketball/roster/coaches/steve-smiley/569",
-      "https://weberstatesports.com/sports/mens-basketball/roster/coaches/steve-smiley/388"
+      "https://weberstatesports.com/sports/mens-basketball/roster/coaches/steve-smiley/388",
+      "https://uncbears.com/sports/mens-basketball/roster/coaches/steve-smiley/3631"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Played at Northern State (two-time all-state HS: Pomona HS, Arvada CO)."
