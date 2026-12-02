@@ -8322,7 +8322,13 @@
         "WinPct": 0.736
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Minnesota",
+        "UndergraduateYear": 1982,
+        "UndergraduateDegree": "B.S. Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2022-23",
