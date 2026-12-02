@@ -10664,7 +10664,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Central Michigan",
+        "UndergraduateYear": 1989,
+        "UndergraduateDegree": "B.S. Parks and Recreation"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2002-03",
@@ -10684,7 +10690,8 @@
       "http://aol.sportingnews.com/ncaa-basketball/story/2012-03-05/tyler-zeller-north-carolina-draymond-green-michigan-state-jae-crowder-marquette-",
       "http://btn.com/2012/03/02/big-ten-race-is-sprint-to-the-finish/",
       "http://indiana.scout.com/2/752034.html",
-      "http://iuhoosiers.cstv.com/sports/m-baskbl/mtt/crean_tom00.html"
+      "http://iuhoosiers.cstv.com/sports/m-baskbl/mtt/crean_tom00.html",
+      "https://en.wikipedia.org/wiki/Tom_Crean_(basketball_coach)"
     ],
     "ResearchDate": "2026-09-05"
   },
