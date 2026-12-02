@@ -46592,5 +46592,92 @@
       "https://apnews.com/article/eastern-michigan-coach-donlon-afcf2c5eb30a25ba829dc709b7ef1da9"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "FIU",
+    "Conference": "CUSA",
+    "Coach Name": "Joey Cantens",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "USC",
+        "Role": "Director of Scouting/Video Operations",
+        "Start": "2014",
+        "End": "2015"
+      },
+      {
+        "Organization": "Indiana University of Pennsylvania",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "Florida Gulf Coast",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "Daytona State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026"
+      },
+      {
+        "Organization": "FIU",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Daytona State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "121-41",
+        "WinPct": 0.7469
+      },
+      {
+        "Organization": "FIU",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NJCAA",
+        "Result": "South Atlantic District Quarterfinals",
+        "School": "Daytona State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NJCAA",
+        "Result": "First Round",
+        "School": "Daytona State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NJCAA",
+        "Result": "Quarterfinals",
+        "School": "Daytona State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NJCAA",
+        "Result": "Second Round",
+        "School": "Daytona State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Joey_Cantens",
+      "https://fiusports.com/sports/mens-basketball/roster/coaches/joey-cantens/3476",
+      "https://miamiherald.com/sports/college/conference-usa/florida-international-university/article315233953.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
