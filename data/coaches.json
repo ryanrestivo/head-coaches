@@ -41383,5 +41383,76 @@
       "https://gsutigers.com/staff-directory/patrick-crarey/413"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "High Point",
+    "Conference": "BSth",
+    "Coach Name": "Flynn Clayman",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "High Point",
+        "Role": "Associate Head Coach / Offensive Coordinator",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "High Point",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Southern Utah",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2023",
+        "Record": "2-1",
+        "WinPct": 0.6667
+      },
+      {
+        "Organization": "High Point",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "31-5",
+        "WinPct": 0.8611
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "CBI",
+        "Result": "Semifinals",
+        "School": "Southern Utah"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "High Point"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "Big South",
+        "Result": "Tournament Champion",
+        "School": "High Point"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "Big South",
+        "Result": "Regular Season Champion",
+        "School": "High Point"
+      }
+    ],
+    "Sources": [
+      "https://highpointpanthers.com/sports/mens-basketball/roster/coaches/flynn-clayman/1539",
+      "https://en.wikipedia.org/wiki/Flynn_Clayman",
+      "https://sports-reference.com/cbb/coaches/flynn-clayman-2.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
