@@ -35034,7 +35034,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Wooster",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "B.S. Communications"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Illinois St.",
