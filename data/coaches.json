@@ -39184,5 +39184,96 @@
       "https://digg.com/sports/2vqyaqaw"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Utah St.",
+    "Conference": "MWC",
+    "Coach Name": "Jerrod Calhoun",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Fairmont State",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2017"
+      },
+      {
+        "Organization": "Youngstown State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024"
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Cincinnati",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Fairmont State",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2017",
+        "Record": "124-38",
+        "WinPct": 0.7654
+      },
+      {
+        "Organization": "Youngstown State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024",
+        "Record": "118-106",
+        "WinPct": 0.5268
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026",
+        "Record": "55-15",
+        "WinPct": 0.7857
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA D-II",
+        "Result": "National Runner-Up",
+        "School": "Fairmont State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Youngstown State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Utah State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Utah State"
+      }
+    ],
+    "Sources": [
+      "https://utahstateaggies.com/news/2024/3/30/mens-basketball-jerrod-calhoun-named-head-mens-basketball-coach-at-utah-state-university.aspx",
+      "https://en.wikipedia.org/wiki/Jerrod_Calhoun",
+      "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
