@@ -34633,5 +34633,84 @@
       "https://georgiadogs.com/sports/mens-basketball/roster/coaches/jonas-hayes/3778"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Illinois St.",
+    "Conference": "MVC",
+    "Coach Name": "Ryan Pedon",
+    "Year": 2022,
+    "Background": [
+      {
+        "Organization": "Miami (Ohio)",
+        "Role": "Graduate Assistant",
+        "Start": "2000",
+        "End": "2002"
+      },
+      {
+        "Organization": "Kent State",
+        "Role": "Director of Basketball Operations",
+        "Start": "2002",
+        "End": "2005"
+      },
+      {
+        "Organization": "Miami (Ohio)",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2010"
+      },
+      {
+        "Organization": "Toledo",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Illinois",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "Ohio State",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2022"
+      },
+      {
+        "Organization": "Illinois St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Illinois St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Second Round (as Ohio State assistant)",
+        "School": "Ohio State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ryan_Pedon",
+      "https://news.illinoisstate.edu/2022/03/ryan-pedon-named-head-coach-of-illinois-state-mens-basketball",
+      "https://goredbirds.com/staff-directory/ryan-pedon/3616"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
