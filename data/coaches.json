@@ -34525,5 +34525,113 @@
       "https://bigskyconf.com/news/2021/4/16/jase-coburn-named-portland-state-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Georgia St.",
+    "Conference": "SB",
+    "Coach Name": "Jonas Hayes",
+    "Year": 2022,
+    "Background": [
+      {
+        "Organization": "Morehouse",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2006"
+      },
+      {
+        "Organization": "South Carolina State",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Belmont Abbey",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2012"
+      },
+      {
+        "Organization": "Georgia",
+        "Role": "Operations Coordinator",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Georgia",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2018"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Interim Head Coach",
+        "Start": "2022",
+        "End": "2022"
+      },
+      {
+        "Organization": "Georgia St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2026"
+      },
+      {
+        "Organization": "Georgia",
+        "Role": "Assistant Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Georgia",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.S. Child and Family Development"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2022",
+        "Record": "4-0",
+        "WinPct": 1.0
+      },
+      {
+        "Organization": "Georgia St.",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2026",
+        "Record": "48-78",
+        "WinPct": 0.381
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NIT",
+        "Result": "Champion",
+        "School": "Xavier"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jonas_Hayes",
+      "https://georgiastatesports.com/news/2022/4/6/jonas-hayes-named-to-lead-panther-mens-basketball-program.aspx",
+      "https://goxavier.com/sports/mens-basketball/roster/coaches/jonas-hayes/3560",
+      "https://georgiadogs.com/sports/mens-basketball/roster/coaches/jonas-hayes/3778"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
