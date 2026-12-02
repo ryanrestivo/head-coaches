@@ -45457,5 +45457,61 @@
       "https://www.sports-reference.com/cbb/schools/ball-state/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Belmont",
+    "Conference": "MVC",
+    "Coach Name": "Evan Bradds",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "NBA",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Duke",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Belmont",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Belmont",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Belmont",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Belmont",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "5-3",
+        "WinPct": 0.625
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Evan_Bradds",
+      "https://belmontbruins.com/staff-directory/evan-bradds/463",
+      "https://bustingbrackets.com/evan-bradds-coached-in-the-nba-and-at-duke-before-turning-32-and-now-belmont-s-future-is-in-his-hands-basketball"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
