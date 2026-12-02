@@ -1578,9 +1578,17 @@
       "https://en.wikipedia.org/wiki/Tubby_Smith",
       "https://web.archive.org/web/20150513020723/http://www.ukathletics.com/sports/m-baskbl/mtt/smith_tubby00.html",
       "https://www.espn.com/mens-college-basketball/news/story?id=2681321",
-      "http://www.cbssports.com/collegebasketball/blog/eye-on-college-basketball/21948116/tubby-smith-out-at-minnesota"
+      "http://www.cbssports.com/collegebasketball/blog/eye-on-college-basketball/21948116/tubby-smith-out-at-minnesota",
+      "https://www.sports-reference.com/cbb/coaches/tubby-smith-1.html"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "High Point",
+        "UndergraduateYear": 1973,
+        "UndergraduateDegree": null
+      }
+    ]
   },
   {
     "School": "Milwaukee",
