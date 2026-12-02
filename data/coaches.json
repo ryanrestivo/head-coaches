@@ -39358,5 +39358,82 @@
       "https://vucommodores.com/staff/mbb-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Virginia",
+    "Conference": "ACC",
+    "Coach Name": "Ron Sanchez",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Washington State",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2009"
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Associate Head Coach",
+        "Start": "2009",
+        "End": "2018"
+      },
+      {
+        "Organization": "Charlotte",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2023"
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Associate Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Interim Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "SUNY Oneonta",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Charlotte",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2023",
+        "Record": "72-78",
+        "WinPct": 0.48
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "15-17",
+        "WinPct": 0.4688
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "CBI",
+        "Result": "Champions",
+        "School": "Charlotte"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/ron-sanchez-1.html",
+      "https://virginiasports.com/staff/ron-sanchez-2",
+      "https://www.sports-reference.com/cbb/schools/virginia/men/coaches.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
