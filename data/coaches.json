@@ -48165,5 +48165,51 @@
       "https://en.wikipedia.org/wiki/Oregon_State_Beavers_men%27s_basketball"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Pepperdine",
+    "Conference": "WCC",
+    "Coach Name": "Griff Aldrich",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Longwood",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Pepperdine",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Longwood",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026",
+        "Record": "127-100",
+        "WinPct": 0.5595
+      },
+      {
+        "Organization": "Pepperdine",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "6-3",
+        "WinPct": 0.6667
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://pepperdinewaves.com/staff-directory/griff-aldrich/490",
+      "https://www.pepperdine.edu/newsroom/articles/griff-aldrich-named-pepperdine-head-mens-basketball-coach-2026.htm",
+      "https://en.wikipedia.org/wiki/Griff_Aldrich"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
