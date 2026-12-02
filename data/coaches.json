@@ -31765,31 +31765,183 @@
     "Coach Name": "Ryan Odom",
     "Year": 2023,
     "Background": [
-      "Ryan Odom, born July 11, 1974 in Durham, N.C. (his father Dave Odom was a high school coach + the former head coach at Wake Forest + South Carolina + a UVA assistant (1982-89)); raised in Charlottesville, Va. (a ball boy in University Hall, present for Virginia's 1984 Final Four run); a 1992 Richard J. Reynolds HS (Winston-Salem, N.C.) graduate + a 1996 Hampden-Sydney graduate (economics) (Wikipedia)",
-      "Hampden-Sydney player (1992-96): a four-year starting point guard under Tony Shaver (a senior-year captain), led the Tigers to the 1995 NCAA Division III Elite Eight + the school's all-time 3-point field goals + 4th in assists; still holds the school records for most 3-pointers in a season (82, 1994-95) + most consecutive games with a 3-pointer (24, 1995-96) (Wikipedia)",
-      "Coaching career: SOUTH FLORIDA GA (1996-97); FURMAN assistant (1997-99); UNC ASHEVILLE assistant (1999-2000); AMERICAN assistant (2000-03); VIRGINIA TECH assistant (2003-10, seven years under Seth Greenberg); CHARLOTTE assistant (five years) + interim head coach (2015) (Wikipedia)",
-      "LENOIR-RHYNE head coach (2015-16): 21-10 (14-8, 4th) - the NCAA Division II SWEET 16 in his only season (Wikipedia)",
-      "UMBC head coach (2016-21): 97-60 (.618), 50-28 (.641) - 2016-17: 21-13 (5th; the CIT semifinal, the program's first postseason win), 2017-18: 25-11 (2nd; the 2018 AMERICA EAST TOURNAMENT TITLE + a 74-54 win over No. 1 Virginia - the FIRST NCAA ROUND OF 64 WIN EVER BY A MEN'S NO. 16 SEED + the 2018 HUGH DURHAM AWARD), 2018-19: 21-13 (3rd; the America East final), 2019-20: 16-17 (4th), 2020-21: 14-6 (T-1st; the 2021 America East regular-season title + the 2021 AMERICA EAST COY + the 2017 JOE B. HALL AWARD) (Wikipedia)",
-      "UTAH STATE head coach (2021-23): 44-25 (.638), 21-15 (.583) in the MWC - 2021-22: 18-16 (8-10, 7th; an NIT first round), 2022-23: 26-9 (13-5, T-2nd; the 2023 NCAA R64) (Wikipedia)",
-      "NAMED THE VCU RAMS' MEN'S BASKETBALL COACH in March 2023 (Wikipedia)",
-      "VCU (Atlantic 10): 2023-24: 24-14 (11-7, T-4th) - the NIT QUARTERFINALS (a win over No. 1 Villanova at home + a loss to No. 2 Utah) + a roster rebuild (Joe Bamisile + Max Shulga led the scoring); 2024-25: 28-7 (15-3, T-1st) - the ATLANTIC 10 REGULAR-SEASON + TOURNAMENT TITLES + a No. 11 NCAA seed (a loss to No. 6 BYU) + No. 1 in the nation in defensive effective field goal percentage + 18 of their final 20 games; 52-21 (.712), 26-10 (.722) in the A-10 (Wikipedia)",
-      "Left VCU in March 2025 (named the University of Virginia men's basketball coach; 30-6 in his first season there, the most wins for a first-year ACC coach since Bill Guthridge at North Carolina in 1997-98) (Wikipedia)"
+      {
+        "Organization": "South Florida",
+        "Role": "Graduate Assistant",
+        "Start": "1996",
+        "End": "1997"
+      },
+      {
+        "Organization": "Furman",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "1999"
+      },
+      {
+        "Organization": "UNC Asheville",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2000"
+      },
+      {
+        "Organization": "American",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2003"
+      },
+      {
+        "Organization": "Virginia Tech",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2010"
+      },
+      {
+        "Organization": "Charlotte",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2015"
+      },
+      {
+        "Organization": "Charlotte",
+        "Role": "Interim Head Coach",
+        "Start": "2015",
+        "End": "2015"
+      },
+      {
+        "Organization": "Lenoir-Rhyne",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "UMBC",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2021"
+      },
+      {
+        "Organization": "Utah State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
     ],
     "Education": [
-      "Hampden-Sydney (1996, economics) (Wikipedia)"
+      {
+        "Undergraduate College": "Hampden-Sydney",
+        "Undergraduate Year": 1996,
+        "Undergraduate Degree": "B.A. (Economics)"
+      }
     ],
     "HeadCoachingRecords": [
-      "Lenoir-Rhyne (South Atlantic / D-II) 2015-2016: 21-10 (14-8, 4th) - an NCAA D-II SWEET 16 (Wikipedia)",
-      "UMBC (America East) 2016-2021: 21-13 (5th; a CIT semifinal), 25-11 (2nd; the 2018 America East T title + a first-ever No. 16 seed R64 win over No. 1 Virginia + the 2018 Hugh Durham), 21-13 (3rd; the America East final), 16-17 (4th), 14-6 (T-1st; the 2021 America East regular-season title + COY); 97-60 (.618), 50-28 (.641) (Wikipedia)",
-      "Utah State (MWC) 2021-2023: 18-16 (7th; an NIT first round), 26-9 (T-2nd; a 2023 NCAA R64); 44-25 (.638), 21-15 (.583) (Wikipedia)",
-      "VCU (Atlantic 10) 2023-2025: 24-14 (T-4th; an NIT quarterfinal), 28-7 (T-1st; the A-10 regular-season + tournament titles + a No. 11 NCAA seed); 52-21 (.712), 26-10 (.722) (Wikipedia)",
-      "Virginia (ACC) 2025-present: 2025-26: 30-6 (15-3, 2nd) - an NCAA R32 + the most wins for a first-year ACC coach since 1997-98 (Wikipedia)"
+      {
+        "Organization": "Lenoir-Rhyne",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2016",
+        "Record": "21-10",
+        "WinPct": 0.6774
+      },
+      {
+        "Organization": "UMBC",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2021",
+        "Record": "97-60",
+        "WinPct": 0.6178
+      },
+      {
+        "Organization": "Utah State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "44-25",
+        "WinPct": 0.6377
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025",
+        "Record": "52-21",
+        "WinPct": 0.7123
+      },
+      {
+        "Organization": "Virginia",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "30-6",
+        "WinPct": 0.8333
+      }
     ],
     "PostseasonExperience": [
-      "VCU: the 2025 ATLANTIC 10 REGULAR-SEASON AND TOURNAMENT TITLES + the 2025 NCAA R64 (a No. 11 seed) + a 2024 NIT QUARTERFINAL (a win over No. 1 Villanova) (Wikipedia)",
-      "Utah State: the 2023 NCAA R64 (a No. 10 seed) (Wikipedia)",
-      "UMBC: the 2018 AMERICA EAST TOURNAMENT TITLE + a 2018 NCAA R32 (a 74-54 win over No. 1 Virginia, a first-ever No. 16 seed R64 win) + the 2017 CIT semifinal (the program's first postseason win) (Wikipedia)",
-      "Lenoir-Rhyne: a 2016 NCAA D-II SWEET 16 (Wikipedia)"
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA D-II",
+        "Result": "Sweet 16",
+        "School": "Lenoir-Rhyne"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "CIT",
+        "Result": "Semifinal",
+        "School": "UMBC"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "America East",
+        "Result": "Tournament Champion + COY",
+        "School": "UMBC"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Round of 64 (No. 16 seed beat No. 1 Virginia)",
+        "School": "UMBC"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "America East",
+        "Result": "Regular-Season Champion + COY",
+        "School": "UMBC"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Utah State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "Quarterfinal",
+        "School": "VCU"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "Atlantic 10",
+        "Result": "Regular-Season + Tournament Champion",
+        "School": "VCU"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "VCU"
+      }
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Ryan_Odom",
