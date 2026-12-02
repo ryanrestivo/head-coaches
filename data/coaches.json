@@ -44065,5 +44065,43 @@
       "https://www.sports-reference.com/cbb/coaches/bucky-mcmillan-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "UC Riverside",
+    "Conference": "BW",
+    "Coach Name": "Gus Argenal",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "UC Riverside",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2025"
+      },
+      {
+        "Organization": "UC Riverside",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UC Riverside",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "14-25",
+        "WinPct": 0.359
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Gus_Argenal",
+      "https://gohighlanders.com/staff-directory/gus-argenal/490",
+      "https://www.sports-reference.com/cbb/coaches/gus-argenal-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
