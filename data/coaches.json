@@ -45946,5 +45946,188 @@
       "https://www.sports-reference.com/cbb/coaches/jimmie-williams-2.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Charleston",
+    "Conference": "CAA",
+    "Coach Name": "John Groce",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Taylor",
+        "Role": "Assistant Coach",
+        "Start": "1993",
+        "End": "1996"
+      },
+      {
+        "Organization": "NC State",
+        "Role": "Assistant Coach",
+        "Start": "1996",
+        "End": "2000"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Ohio State",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2008"
+      },
+      {
+        "Organization": "Ohio",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2012"
+      },
+      {
+        "Organization": "Illinois",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2017"
+      },
+      {
+        "Organization": "Akron",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2026"
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Taylor (IN)",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Ohio",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2012",
+        "Record": "85-56",
+        "WinPct": 0.6028
+      },
+      {
+        "Organization": "Illinois",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2017",
+        "Record": "95-75",
+        "WinPct": 0.5588
+      },
+      {
+        "Organization": "Akron",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2026",
+        "Record": "197-94",
+        "WinPct": 0.677
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "5-2",
+        "WinPct": 0.7143
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Ohio"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Ohio"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Ohio"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Illinois"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Akron"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Akron"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Akron"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Akron"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Akron"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "MAC",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "Akron"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Akron"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "MAC",
+        "Result": "Tournament Champion",
+        "School": "Akron"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/John_Groce",
+      "https://www.sports-reference.com/cbb/coaches/john-groce-1.html",
+      "https://cofcsports.com/news/2026/3/30/mens-basketball-john-groce-named-head-coach-of-charleston-basketball"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
