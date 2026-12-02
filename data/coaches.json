@@ -36621,5 +36621,97 @@
       "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Long Beach St.",
+    "Conference": "BW",
+    "Coach Name": "Chris Acker",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Citrus College",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2013"
+      },
+      {
+        "Organization": "West Los Angeles College",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Hawaii",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "Boise State",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2019"
+      },
+      {
+        "Organization": "San Diego State",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2024"
+      },
+      {
+        "Organization": "Long Beach St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "University of Phoenix",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": "B.S. Human Services Management"
+      },
+      {
+        "Graduate College": "Concordia University Irvine",
+        "GraduateYear": null,
+        "GraduateDegree": "M.S. Athletic Administration"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "West Los Angeles College",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Long Beach St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "7-25",
+        "WinPct": 0.2188
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "National Championship Game (as SDSU assistant)",
+        "School": "San Diego State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (as SDSU assistant)",
+        "School": "San Diego State"
+      }
+    ],
+    "Sources": [
+      "https://longbeachstate.com/news/2024/4/2/mens-basketball-chris-acker-selected-as-the-new-head-mens-basketball-coach-at-long-beach-state",
+      "https://en.wikipedia.org/wiki/Chris_Acker",
+      "https://longbeachstate.com/documents/download/2025/10/15/25-26_Preseason_Prospectus.pdf"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
