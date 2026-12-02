@@ -39784,5 +39784,100 @@
       "https://catamountsports.com/sports/2020/7/14/mensbasketball-coaching-record.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Western Kentucky",
+    "Conference": "CUSA",
+    "Coach Name": "Hank Plona",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Providence",
+        "Role": "Graduate Assistant",
+        "Start": "2007",
+        "End": "2009"
+      },
+      {
+        "Organization": "Arkansas-Fort Smith",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "Indian Hills CC",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "South Plains College",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2015"
+      },
+      {
+        "Organization": "Indian Hills CC",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2023"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Providence",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Indian Hills CC",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2023",
+        "Record": "225-35",
+        "WinPct": 0.8654
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "35-29",
+        "WinPct": 0.5469
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NJCAA",
+        "Result": "Final Four",
+        "School": "Indian Hills CC"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NJCAA",
+        "Result": "3rd Round",
+        "School": "Indian Hills CC"
+      }
+    ],
+    "Sources": [
+      "https://wkusports.com/news/2024/4/2/hank-plona-named-western-kentucky-head-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Hank_Plona",
+      "https://www.sports-reference.com/cbb/coaches/hank-plona-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
