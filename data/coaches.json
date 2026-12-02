@@ -17344,7 +17344,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Saint Mary's",
+        "UndergraduateYear": 2008,
+        "UndergraduateDegree": "B.A."
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2024-25",
@@ -17358,7 +17364,8 @@
       "http://smcgaels.com/news/2008/8/8/Todd_Golden_Signs_Professional_Contract_to_Play_With_Maccabi_Haifa_Heat.aspx",
       "http://smcgaels.cstv.com/sports/m-baskbl/mtt/golden_todd00.html",
       "https://247sports.com/college/auburn/Article/Auburns-Todd-Golden-wont-quit-and-wont-lose-37710524/",
-      "https://247sports.com/college/auburn/Article/Bruce-Pearl-adds-Todd-Golden-to-Auburn-staff-186293/"
+      "https://247sports.com/college/auburn/Article/Bruce-Pearl-adds-Todd-Golden-to-Auburn-staff-186293/",
+      "https://www.sports-reference.com/cbb/coaches/todd-golden-1.html"
     ],
     "ResearchDate": "2026-09-05"
   },
