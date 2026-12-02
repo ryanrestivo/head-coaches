@@ -47117,5 +47117,88 @@
       "https://apnews.com/article/lsu-will-wade-coach-e2d346efb0d0f3b01b7151cc9b22ac8a"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Lamar",
+    "Conference": "Slnd",
+    "Coach Name": "Jordan Fee",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Nova Southeastern",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2023"
+      },
+      {
+        "Organization": "Nova Southeastern",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2023"
+      },
+      {
+        "Organization": "Gannon",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Florida Atlantic",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2025"
+      },
+      {
+        "Organization": "Florida Atlantic",
+        "Role": "Associate Head Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Lamar",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Gannon",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024",
+        "Record": "32-3",
+        "WinPct": 0.9143
+      },
+      {
+        "Organization": "Lamar",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "4-2",
+        "WinPct": 0.6667
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite Eight",
+        "School": "Gannon"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "Tournament",
+        "School": "Florida Atlantic"
+      }
+    ],
+    "Sources": [
+      "https://lamarcardinals.com/sports/mens-basketball/roster/coaches/jordan-fee/3301",
+      "https://lamarcardinals.com/news/2026/3/31/mens-basketball-lu-holds-introductory-press-conference-for-jordan-fee.aspx",
+      "https://www.lamaruniversitypress.com/2026/03/fee-named-mens-hoops-coach.php"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
