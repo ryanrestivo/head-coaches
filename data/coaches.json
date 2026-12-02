@@ -33875,5 +33875,80 @@
       "https://golobos.com/news/2021/03/16/richard-pitino-named-lobo-mens-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "North Carolina",
+    "Conference": "ACC",
+    "Coach Name": "Hubert Davis",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "North Carolina",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2021"
+      },
+      {
+        "Organization": "North Carolina",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "North Carolina",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "North Carolina",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "125-54",
+        "WinPct": 0.6983
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "National Championship Game (Runner-up)",
+        "School": "North Carolina"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "ACC",
+        "Result": "Regular-Season Champion + COY",
+        "School": "North Carolina"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "North Carolina"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "North Carolina"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "North Carolina"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Hubert_Davis",
+      "https://www.sports-reference.com/cbb/coaches/hubert-davis-1.html",
+      "https://goheels.com/sports/mens-basketball/roster/coaches/hubert-davis/4538"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
