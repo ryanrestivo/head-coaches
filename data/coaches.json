@@ -45777,5 +45777,116 @@
       "https://www.sports-reference.com/cbb/schools/california-baptist/men"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Cal St. Bakersfield",
+    "Conference": "BW",
+    "Coach Name": "Todd Lee",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Southwestern CC",
+        "Role": "Assistant Coach",
+        "Start": "1986",
+        "End": "1989"
+      },
+      {
+        "Organization": "San Diego",
+        "Role": "Assistant Coach",
+        "Start": "1989",
+        "End": "1992"
+      },
+      {
+        "Organization": "Rapid City Thrillers",
+        "Role": "Assistant Coach",
+        "Start": "1992",
+        "End": "1994"
+      },
+      {
+        "Organization": "Cal State Bakersfield",
+        "Role": "Assistant Coach",
+        "Start": "1994",
+        "End": "1997"
+      },
+      {
+        "Organization": "UC Irvine",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "2005"
+      },
+      {
+        "Organization": "Kentucky Wesleyan",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2013"
+      },
+      {
+        "Organization": "Grand Canyon",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2018"
+      },
+      {
+        "Organization": "South Dakota",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2022"
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Assistant Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "USC",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "Cal St. Bakersfield",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Kentucky Wesleyan",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2013"
+      },
+      {
+        "Organization": "South Dakota",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2022",
+        "Record": "66-52",
+        "WinPct": 0.5593
+      },
+      {
+        "Organization": "Cal St. Bakersfield",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "1996-97",
+        "Tournament": "NCAA D-II",
+        "Result": "National Champion",
+        "School": "Cal State Bakersfield"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Todd_Lee",
+      "https://gorunners.com/staff-directory/todd-lee/1543",
+      "https://espn.com/mens-college-basketball/story/_/id/48258968/amid-scandal-csub-looks-hire-usc-todd-lee-sources-say"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
