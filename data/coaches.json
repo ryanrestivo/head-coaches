@@ -41242,5 +41242,94 @@
       "https://sports-reference.com/cbb/coaches/luke-loucks-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Fordham",
+    "Conference": "A10",
+    "Coach Name": "Mike Magpayo",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Columbia",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2014"
+      },
+      {
+        "Organization": "Campbell",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2017"
+      },
+      {
+        "Organization": "San Francisco",
+        "Role": "Director of Basketball Operations",
+        "Start": "2017",
+        "End": "2018"
+      },
+      {
+        "Organization": "UC Riverside",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2020"
+      },
+      {
+        "Organization": "UC Riverside",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2025"
+      },
+      {
+        "Organization": "Fordham",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "UC Santa Barbara",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UC Riverside",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2025",
+        "Record": "89-63",
+        "WinPct": 0.5855
+      },
+      {
+        "Organization": "Fordham",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "17-15",
+        "WinPct": 0.5312
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "UC Riverside"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "Big West",
+        "Result": "Coach of the Year",
+        "School": "UC Riverside"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/mike-magpayo-1.html",
+      "https://en.wikipedia.org/wiki/Mike_Magpayo",
+      "https://fanstake.com/coaches/2cb4b3c3597a/mike-magpayo"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
