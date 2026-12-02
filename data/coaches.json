@@ -36170,5 +36170,55 @@
       "https://hamptonpirates.com/news/2024/3/15/mens-basketball-ivan-thomas-named-new-head-mens-basketball-coach-at-hampton-university.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Houston Christian",
+    "Conference": "Slnd",
+    "Coach Name": "Craig Doty",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Graceland",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2018"
+      },
+      {
+        "Organization": "Emporia State",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024"
+      },
+      {
+        "Organization": "Houston Christian",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Emporia State",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024",
+        "Record": "97-76",
+        "WinPct": 0.5607
+      },
+      {
+        "Organization": "Houston Christian",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Craig_Doty",
+      "https://hcuhuskies.com/sports/mens-basketball/roster/coaches/craig-doty/1327",
+      "https://hoopdirt.com/official-doty-named-head-basketball-coach-at-houston-christian/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
