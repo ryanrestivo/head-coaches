@@ -32398,5 +32398,96 @@
       "https://apnews.com/article/oklahoma-state-basketball-coach-steve-lutz-hired-09d23433f3d7313460ac22ffc1c5fa57"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Bucknell",
+    "Conference": "Pat",
+    "Coach Name": "John Griffin",
+    "Year": 2023,
+    "Background": [
+      {
+        "Organization": "Indiana Pacers",
+        "Role": "Video Coordinator",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Rider",
+        "Role": "Director of Basketball Operations",
+        "Start": "2012",
+        "End": "2012"
+      },
+      {
+        "Organization": "Rider",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Bucknell",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2019"
+      },
+      {
+        "Organization": "Saint Joseph's",
+        "Role": "Associate Head Coach",
+        "Start": "2019",
+        "End": "2023"
+      },
+      {
+        "Organization": "Bucknell",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Bucknell",
+        "Undergraduate Year": 2008,
+        "Undergraduate Degree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Bucknell",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Tournament (on staff)",
+        "School": "Bucknell"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament (on staff)",
+        "School": "Bucknell"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "Patriot League",
+        "Result": "Regular-Season + Tournament Champion (on staff)",
+        "School": "Bucknell"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "Patriot League",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Bucknell"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/John_Griffin_III",
+      "https://bucknellbison.com/news/2023/3/21/mens-basketball-john-griffin-iii-08-named-mens-basketball-head-coach-at-bucknell",
+      "https://bucknellbison.com/staff-directory/john-griffin-iii/401"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
