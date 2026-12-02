@@ -40850,5 +40850,74 @@
       "https://hoopdirt.com/cleveland-state-finalists/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Colorado St.",
+    "Conference": "MWC",
+    "Coach Name": "Ali Farokhmanesh",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Nebraska",
+        "Role": "Graduate Assistant",
+        "Start": "2014",
+        "End": "2016"
+      },
+      {
+        "Organization": "Nebraska",
+        "Role": "Director of Player Development",
+        "Start": "2016",
+        "End": "2017"
+      },
+      {
+        "Organization": "Drake",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2018"
+      },
+      {
+        "Organization": "Colorado State",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2025"
+      },
+      {
+        "Organization": "Colorado St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Northern Iowa",
+        "UndergraduateYear": 2010,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Colorado St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "25-16",
+        "WinPct": 0.6098
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Colorado State"
+      }
+    ],
+    "Sources": [
+      "https://csurams.com/documents/download/2026/1/30/GM22-Wyoming.pdf",
+      "https://en.wikipedia.org/wiki/Ali_Farokhmanesh",
+      "https://www.sports-reference.com/cbb/coaches/ali-farokhmanesh-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
