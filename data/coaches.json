@@ -6517,7 +6517,13 @@
         "End": "2021"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "NC State",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "B.S. Parks, Recreation and Tourism"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2017-18",
@@ -6527,7 +6533,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Archie_Miller"
+      "https://en.wikipedia.org/wiki/Archie_Miller",
+      "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 → Indiana 2014-2018 → Memphis 2018-2021 is well-documented; specific records/titles not extracted — flagged for Ryan to verify."
