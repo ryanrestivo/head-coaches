@@ -40063,5 +40063,62 @@
       "https://www.gillettenewsrecord.com/opinion/editorials/article_084a94e3-0c11-51a6-b096-fec5ac3b7056.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Youngstown St.",
+    "Conference": "Horz",
+    "Coach Name": "Ethan Faulkner",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Youngstown State",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2022"
+      },
+      {
+        "Organization": "Youngstown State",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Youngstown St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Northern Kentucky",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Youngstown St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "36-30",
+        "WinPct": 0.5455
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "Horizon",
+        "Result": "Championship Game",
+        "School": "Youngstown State"
+      }
+    ],
+    "Sources": [
+      "https://ysusports.com/news/2024/4/1/mens-basketball-ethan-faulkner-named-youngstown-state-head-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Ethan_Faulkner",
+      "https://sports-reference.com/cbb/coaches/ethan-faulkner-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
