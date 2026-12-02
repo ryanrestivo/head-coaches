@@ -19347,7 +19347,13 @@
         "Note": "NCAA DII career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Louisville",
+        "UndergraduateYear": 1978,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2010-11",
@@ -19373,7 +19379,8 @@
       "https://athletics.bellarmine.edu/news/2011/3/26/MBB_0326110919.aspx",
       "https://athletics.bellarmine.edu/news/2022/5/12/mens-basketball-doug-davenport-named-coach-in-waiting-at-bellarmine.aspx",
       "https://athletics.bellarmine.edu/sports/mens-basketball/coaches",
-      "https://gocards.com/news/2005/4/29/Davenport_Departs_to_Become_Bellarmine_s_Head_Coach.aspx"
+      "https://gocards.com/news/2005/4/29/Davenport_Departs_to_Become_Bellarmine_s_Head_Coach.aspx",
+      "https://en.wikipedia.org/wiki/Scott_Davenport"
     ],
     "ResearchDate": "2026-09-05"
   },
