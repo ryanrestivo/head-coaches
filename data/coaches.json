@@ -34859,5 +34859,110 @@
       "https://www.sports-reference.com/cbb/coaches/jerome-tang-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "San Francisco",
+    "Conference": "WCC",
+    "Coach Name": "Chris Gerlufsen",
+    "Year": 2022,
+    "Background": [
+      {
+        "Organization": "Washington College",
+        "Role": "Graduate Assistant",
+        "Start": "1998",
+        "End": "1999"
+      },
+      {
+        "Organization": "Southwestern",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2000"
+      },
+      {
+        "Organization": "The Citadel",
+        "Role": "Graduate Assistant",
+        "Start": "2000",
+        "End": "2002"
+      },
+      {
+        "Organization": "The Citadel",
+        "Role": "Assistant Coach",
+        "Start": "2002",
+        "End": "2006"
+      },
+      {
+        "Organization": "Hartford",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2013"
+      },
+      {
+        "Organization": "Hartford",
+        "Role": "Associate Head Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "San Diego",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2019"
+      },
+      {
+        "Organization": "Hawaii",
+        "Role": "Acting Head Coach",
+        "Start": "2019",
+        "End": "2019"
+      },
+      {
+        "Organization": "Hawaii",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "San Francisco",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "San Francisco",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Randolph-Macon College",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.A. Business and Economics"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "San Francisco",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": null,
+        "Record": "85-51",
+        "WinPct": 0.625
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Tournament (as associate head coach)",
+        "School": "San Francisco"
+      }
+    ],
+    "Sources": [
+      "https://usfdons.com/sports/mens-basketball/roster/coaches/chris-gerlufsen/875",
+      "https://usfdons.com/sports/mens-basketball/roster/coaches/chris-gerlufsen/1069",
+      "https://usfdons.com/sports/mens-basketball/roster/coaches/chris-gerlufsen/1200"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
