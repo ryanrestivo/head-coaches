@@ -7146,7 +7146,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Alice Lloyd",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-21",
@@ -7160,7 +7166,8 @@
       "http://collegebasketball.ap.org/article/sean-woods-resigns-morehead-state-mens-basketball-coach",
       "http://www.msueagles.com/coaches.aspx?rc=494",
       "http://www.msueagles.com/news/2017/3/28/preston-spradlin-formally-introduced-as-mens-basketball-head-coach.aspx",
-      "https://msueagles.com/sports/mens-basketball/roster/coaches/preston-spradlin/1039"
+      "https://msueagles.com/sports/mens-basketball/roster/coaches/preston-spradlin/1039",
+      "https://jmusports.com/staff-directory/preston-spradlin/6023"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "CSV lists 2017 hire; wiki shows Morehead HC 2016-24. Discrepancy noted."
