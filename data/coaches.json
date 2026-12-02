@@ -41992,5 +41992,73 @@
       "https://bigsouthsports.com/news/2025/3/24/longwood-announces-ronnie-thomas-as-new-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Louisiana",
+    "Conference": "SB",
+    "Coach Name": "Quannas White",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Oklahoma",
+        "Role": "Graduate Assistant",
+        "Start": "2003",
+        "End": "2004"
+      },
+      {
+        "Organization": "Tulane",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2016"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2017"
+      },
+      {
+        "Organization": "Houston",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2023"
+      },
+      {
+        "Organization": "Houston",
+        "Role": "Associate Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Louisiana",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Oklahoma",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Louisiana",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "11-22",
+        "WinPct": 0.3333
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Quannas_White",
+      "https://www.sports-reference.com/cbb/coaches/quannas-white-1.html",
+      "https://everycollegecoach.com/coaches/quannas-white/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
