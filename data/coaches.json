@@ -47791,5 +47791,49 @@
       "https://en.wikipedia.org/wiki/List_of_NC_State_Wolfpack_men's_basketball_head_coaches"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "North Carolina",
+    "Conference": "ACC",
+    "Coach Name": "Michael Malone",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Denver Nuggets",
+        "Role": "Head Coach (NBA)",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Sacramento Kings",
+        "Role": "Head Coach (NBA)",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "North Carolina",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "North Carolina",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "1-0",
+        "WinPct": 1.0
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.sportingnews.com/us/ncaa-basketball/news/north-carolina-hiring-michael-malone-tar-heels/3e80a30abfe052f28a8244f6",
+      "https://www.forbes.com/sites/adamzagoria/2026/04/06/north-carolina-to-hire-former-nba-championship-coach-michael-malone/",
+      "https://africa.espn.com/mens-college-basketball/story/_/id/48413731/michael-malone-north-carolina-how-nba-college-coaches-recruits"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
