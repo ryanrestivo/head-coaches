@@ -47920,5 +47920,151 @@
       "https://niuhuskies.com/news/2026/3/17/mens-basketball-matt-majkrzak-named-niu-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Northern Iowa",
+    "Conference": "MVC",
+    "Coach Name": "Kyle Green",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Hamline",
+        "Role": "Assistant Coach",
+        "Start": "1993",
+        "End": "1995"
+      },
+      {
+        "Organization": "Southwest Minnesota State",
+        "Role": "Assistant Coach",
+        "Start": "1995",
+        "End": "1997"
+      },
+      {
+        "Organization": "Augustana College",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "2000"
+      },
+      {
+        "Organization": "Western Colorado",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "Marquette",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2004"
+      },
+      {
+        "Organization": "Lewis",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2006"
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2011"
+      },
+      {
+        "Organization": "Wisconsin-Eau Claire",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2017"
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Associate Head Coach",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Iowa State",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2026"
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Hamline",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": null
+      },
+      {
+        "Undergraduate College": "St. Thomas",
+        "UndergraduateYear": 1999,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Western Colorado",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2001",
+        "Record": "10-17",
+        "WinPct": 0.3704
+      },
+      {
+        "Organization": "Lewis",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2006",
+        "Record": "23-31",
+        "WinPct": 0.4259
+      },
+      {
+        "Organization": "Wisconsin-Eau Claire",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2012",
+        "Record": "15-10",
+        "WinPct": 0.6
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "4-5",
+        "WinPct": 0.4444
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "Big 12",
+        "Result": "Tournament Champion",
+        "School": "Iowa State"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/kyle-green-2.html",
+      "https://unipanthers.com/sports/mens-basketball/roster/coaches/kyle-green/1386",
+      "https://unipanthers.com/documents/download/2026/10/23/2026-27_UNI_Men_s_Basketball_Media_Guide.pdf"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
