@@ -46244,5 +46244,108 @@
       "https://charlotte49ers.com/documents/download/2026/11/2/2026CLTMBBNotes_GM01ISU.pdf"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Cincinnati",
+    "Conference": "B12",
+    "Coach Name": "Jerrod Calhoun",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Cincinnati",
+        "Role": "Student Assistant",
+        "Start": "2003",
+        "End": "2004"
+      },
+      {
+        "Organization": "West Virginia",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2012"
+      },
+      {
+        "Organization": "Fairmont State",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2017"
+      },
+      {
+        "Organization": "Youngstown State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024"
+      },
+      {
+        "Organization": "Utah State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "Cincinnati",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Cincinnati",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Fairmont State",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2017",
+        "Record": "124-40",
+        "WinPct": 0.7561
+      },
+      {
+        "Organization": "Youngstown State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024",
+        "Record": "118-96",
+        "WinPct": 0.5514
+      },
+      {
+        "Organization": "Utah State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026",
+        "Record": "55-15",
+        "WinPct": 0.7857
+      },
+      {
+        "Organization": "Cincinnati",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Utah State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Utah State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jerrod_Calhoun",
+      "https://gobearcats.com/staff/jerrod-calhoun",
+      "https://foxsports.com/stories/college-basketball/cincinnati-hires-alum-jerrod-calhoun-as-mens-basketball-coach-ncaa"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
