@@ -32862,5 +32862,75 @@
       "https://apnews.com/article/byu-basketball-kevin-young-suns-big12-0301cdd69615f6788fd12fb34e4c3fb1"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Cal Poly",
+    "Conference": "BW",
+    "Coach Name": "Mike DeGeorge",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Eureka College",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Cornell College",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Rhodes",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2018"
+      },
+      {
+        "Organization": "Colorado Mesa",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024"
+      },
+      {
+        "Organization": "Cal Poly",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Rhodes",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2018",
+        "Record": "110-96",
+        "WinPct": 0.534
+      },
+      {
+        "Organization": "Colorado Mesa",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2024",
+        "Record": "141-43",
+        "WinPct": 0.7663
+      },
+      {
+        "Organization": "Cal Poly",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://rhodeslynx.com/news/2018/5/8/mens-basketball-mike-degeorge-resigns-to-take-over-dii-colorado-mesa.aspx",
+      "https://hoopdirt.com/daily-dirt-3-25-24/",
+      "https://www.yahoo.com/news/bidding-farewell-coach-mike-degeorge-045323683.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
