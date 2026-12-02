@@ -40808,5 +40808,47 @@
       "https://www.sports-reference.com/cbb/coaches/landon-bussie-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Cleveland St.",
+    "Conference": "Horz",
+    "Coach Name": "Rob Summers",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Missouri",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Cleveland State",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2025"
+      },
+      {
+        "Organization": "Cleveland St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Cleveland St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://horizoneroundtable.com/2025/04/12/new-head-coach-rob-summers-ready-to-b-u-i-l-d-on-vikings-recent-success/",
+      "https://fieldlevelmedia.com/ncaab/head-coaches-reunite-as-cleveland-state-visits-missouri/",
+      "https://hoopdirt.com/cleveland-state-finalists/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
