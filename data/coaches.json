@@ -44824,5 +44824,164 @@
       "https://www.sports-reference.com/cbb/coaches/kevin-giltner-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Xavier",
+    "Conference": "BE",
+    "Coach Name": "Richard Pitino",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Duquesne",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Northeastern",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "College of Charleston",
+        "Role": "Administrative Assistant",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Florida",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Florida International",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2021"
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Providence",
+        "UndergraduateYear": 2005,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Florida International",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013",
+        "Record": "18-14",
+        "WinPct": 0.5625
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2021",
+        "Record": "141-123",
+        "WinPct": 0.5341
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2025",
+        "Record": "88-49",
+        "WinPct": 0.6423
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "15-18",
+        "WinPct": 0.4545
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2013-14",
+        "Tournament": "NIT",
+        "Result": "Champions",
+        "School": "Minnesota"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Minnesota"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Minnesota"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Tournament",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "MWC",
+        "Result": "Tournament Champion",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "MWC",
+        "Result": "Regular Season Champion",
+        "School": "New Mexico"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/richard-pitino-1.html",
+      "https://goxavier.com/sports/mens-basketball/roster/coaches/richard-pitino/4878",
+      "https://goxavier.com/news/2025/4/1/mens-basketball-richard-pitino-introduced-as-sedler-family-mens-basketball-head-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
