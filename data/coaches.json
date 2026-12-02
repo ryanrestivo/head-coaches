@@ -39701,5 +39701,88 @@
       "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Western Carolina",
+    "Conference": "SC",
+    "Coach Name": "Tim Craft",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2007"
+      },
+      {
+        "Organization": "Auburn",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2010"
+      },
+      {
+        "Organization": "East Carolina",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2024"
+      },
+      {
+        "Organization": "Western Carolina",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Florida",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Gardner-Webb",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2024",
+        "Record": "188-166",
+        "WinPct": 0.5311
+      },
+      {
+        "Organization": "Western Carolina",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "23-38",
+        "WinPct": 0.377
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2014-15",
+        "Tournament": "CBI",
+        "Result": "First Round",
+        "School": "Gardner-Webb"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Gardner-Webb"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/tim-craft-1.html",
+      "https://en.wikipedia.org/wiki/Tim_Craft",
+      "https://catamountsports.com/sports/2020/7/14/mensbasketball-coaching-record.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
