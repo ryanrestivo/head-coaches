@@ -41549,5 +41549,65 @@
       "https://www.sports-reference.com/cbb/coaches/ben-howlett-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Indiana",
+    "Conference": "B10",
+    "Coach Name": "Darian DeVries",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024"
+      },
+      {
+        "Organization": "West Virginia",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Indiana",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024",
+        "Record": "150-55",
+        "WinPct": 0.7317
+      },
+      {
+        "Organization": "West Virginia",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "19-13",
+        "WinPct": 0.5938
+      },
+      {
+        "Organization": "Indiana",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "24-14",
+        "WinPct": 0.6316
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Darian_DeVries",
+      "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/darian-devries/4360",
+      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
