@@ -38213,5 +38213,90 @@
       "https://news.rice.edu/news/2024/were-going-win-rice-welcomes-rob-lanier-new-head-coach-mens-basketball"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "SMU",
+    "Conference": "ACC",
+    "Coach Name": "Andy Enfield",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Florida Gulf Coast",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "USC",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2024"
+      },
+      {
+        "Organization": "SMU",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Florida Gulf Coast",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2013",
+        "Record": "41-26",
+        "WinPct": 0.6119
+      },
+      {
+        "Organization": "USC",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2024",
+        "Record": "220-147",
+        "WinPct": 0.5995
+      },
+      {
+        "Organization": "SMU",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "44-25",
+        "WinPct": 0.6377
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Florida Gulf Coast"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "USC"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "SMU"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "First Four",
+        "School": "SMU"
+      }
+    ],
+    "Sources": [
+      "https://smumustangs.com/sports/mens-basketball/roster/coaches/andy-enfield/7158",
+      "https://en.wikipedia.org/wiki/Andy_Enfield",
+      "https://nytimes.com/athletic/5375398/2024/03/28/andy-enfield-coach-smu"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
