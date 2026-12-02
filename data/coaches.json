@@ -40230,5 +40230,43 @@
       "https://www.sports-reference.com/cbb/coaches/donte-jackson-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Alcorn St.",
+    "Conference": "SWAC",
+    "Coach Name": "Jake Morton",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Florida State",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Alcorn St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Alcorn St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "9-23",
+        "WinPct": 0.2812
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jake_Morton",
+      "https://alcornsports.com/staff-directory/jake-morton/387",
+      "https://www.sports-reference.com/cbb/coaches/jake-morton-2.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
