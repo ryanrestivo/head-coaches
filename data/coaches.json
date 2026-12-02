@@ -11721,7 +11721,13 @@
         "Note": "college career (combined)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Armstrong Atlantic State",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.A. Liberal Studies"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2001-02",
@@ -11741,7 +11747,8 @@
       "http://byucougars.com/staff/m-basketball/heath-schroyer",
       "http://mcneesesports.com/news/2018/3/15/mens-basketball-heath-schroyer-name-new-cowboys-basketball-coach.aspx",
       "http://www.unlvrebels.com/sports/m-baskbl/mtt/schroyer_heath00.html",
-      "https://web.archive.org/web/20050215000513/http://goviks.com/sports/mbball/coach/bio.asp?COACH_ID=82"
+      "https://web.archive.org/web/20050215000513/http://goviks.com/sports/mbball/coach/bio.asp?COACH_ID=82",
+      "https://byucougars.com/staff/heath-schroyer"
     ],
     "ResearchDate": "2026-09-05"
   },
