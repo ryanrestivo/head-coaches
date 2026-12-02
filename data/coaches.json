@@ -36108,5 +36108,67 @@
       "https://en.wikipedia.org/wiki/Doug_Gottlieb"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Hampton",
+    "Conference": "CAA",
+    "Coach Name": "Ivan Thomas",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Providence",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2023"
+      },
+      {
+        "Organization": "Georgetown",
+        "Role": "Associate Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Hampton",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "VCU",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "B.S."
+      },
+      {
+        "Graduate College": "George Mason",
+        "GraduateYear": 2003,
+        "GraduateDegree": "M.S."
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Hampton",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "30-35",
+        "WinPct": 0.4615
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "CAA Tournament",
+        "Result": "Deepest run in program history",
+        "School": "Hampton"
+      }
+    ],
+    "Sources": [
+      "https://hamptonpirates.com/sports/mens-basketball/roster/coaches/ivan-thomas/1701",
+      "https://en.wikipedia.org/wiki/Ivan_Thomas_(basketball)",
+      "https://hamptonpirates.com/news/2024/3/15/mens-basketball-ivan-thomas-named-new-head-mens-basketball-coach-at-hampton-university.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
