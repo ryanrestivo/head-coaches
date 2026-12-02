@@ -40268,5 +40268,49 @@
       "https://www.sports-reference.com/cbb/coaches/jake-morton-2.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Arkansas St.",
+    "Conference": "SB",
+    "Coach Name": "Ryan Pannone",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Alabama",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Arkansas St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "University of South Florida",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Arkansas St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "20-12",
+        "WinPct": 0.625
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://astateredwolves.com/sports/mens-basketball/roster/coaches/ryan-pannone/1137",
+      "https://en.wikipedia.org/wiki/Ryan_Pannone",
+      "https://fanstake.com/schools/arkansas-state/college-mens-basketball/2025/coaches"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
