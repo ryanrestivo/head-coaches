@@ -47698,5 +47698,98 @@
       "https://mvsusports.com/news/2026/4/29/general-mississippi-valley-state-names-mike-davis-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "N.C. State",
+    "Conference": "ACC",
+    "Coach Name": "Justin Gainey",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Marquette",
+        "Role": "Director of Basketball Operations",
+        "Start": "2014",
+        "End": "2017"
+      },
+      {
+        "Organization": "Marquette",
+        "Role": "Associate Head Coach",
+        "Start": "2020",
+        "End": "2021"
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "N.C. State",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "N.C. State",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "N.C. State",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "6-1",
+        "WinPct": 0.8571
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Tennessee"
+      }
+    ],
+    "Sources": [
+      "https://gopack.com/news/2026/3/31/mens-basketball-justin-gainey-to-lead-wolfpack-mens-basketball-program",
+      "https://gopack.com/sports/mens-basketball/roster/coaches/justin-gainey/5272",
+      "https://en.wikipedia.org/wiki/List_of_NC_State_Wolfpack_men's_basketball_head_coaches"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
