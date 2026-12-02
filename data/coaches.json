@@ -35445,5 +35445,108 @@
       "https://detroittitans.com/sports/mens-basketball/roster/coaches/mark-montgomery/1575"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Drake",
+    "Conference": "MVC",
+    "Coach Name": "Ben McCollum",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Northwest Missouri State",
+        "Role": "Graduate Assistant",
+        "Start": "2003",
+        "End": "2005"
+      },
+      {
+        "Organization": "Emporia State",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2009"
+      },
+      {
+        "Organization": "Northwest Missouri State",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2024"
+      },
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Iowa",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Northwest Missouri State",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2024",
+        "Record": "394-91",
+        "WinPct": 0.8124
+      },
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "31-4",
+        "WinPct": 0.8857
+      },
+      {
+        "Organization": "Iowa",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "23-12",
+        "WinPct": 0.6571
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2017",
+        "Tournament": "NCAA D-II",
+        "Result": "National Championship",
+        "School": "Northwest Missouri State"
+      },
+      {
+        "Season": "2019",
+        "Tournament": "NCAA D-II",
+        "Result": "National Championship",
+        "School": "Northwest Missouri State"
+      },
+      {
+        "Season": "2021",
+        "Tournament": "NCAA D-II",
+        "Result": "National Championship",
+        "School": "Northwest Missouri State"
+      },
+      {
+        "Season": "2022",
+        "Tournament": "NCAA D-II",
+        "Result": "National Championship",
+        "School": "Northwest Missouri State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Drake"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ben_McCollum",
+      "https://espn.com/mens-college-basketball/story/_/id/39853932/drake-names-ben-mccollum-next-men-basketball-coach",
+      "https://nytimes.com/athletic/5384006/2024/04/01/drake-ben-mccollum-mens-basketball-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
