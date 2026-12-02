@@ -48809,5 +48809,106 @@
       "https://en.wikipedia.org/wiki/Mike_MacDonald_(basketball)"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Syracuse",
+    "Conference": "ACC",
+    "Coach Name": "Gerry McNamara",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Syracuse",
+        "Role": "Graduate Manager",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Syracuse",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2023"
+      },
+      {
+        "Organization": "Syracuse",
+        "Role": "Associate Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "Syracuse",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Syracuse",
+        "UndergraduateYear": 2006,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026",
+        "Record": "37-30",
+        "WinPct": 0.5522
+      },
+      {
+        "Organization": "Syracuse",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "5-2",
+        "WinPct": 0.7143
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2002-03",
+        "Tournament": "NCAA",
+        "Result": "National Championship",
+        "School": "Syracuse (player)"
+      },
+      {
+        "Season": "2003-04",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Syracuse (player)"
+      },
+      {
+        "Season": "2004-05",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Syracuse (player)"
+      },
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Syracuse (player)"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Siena"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/gerry-mcnamara-1.html",
+      "https://en.wikipedia.org/wiki/Gerry_McNamara",
+      "https://cuse.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/6243"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
