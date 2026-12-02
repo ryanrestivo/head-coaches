@@ -42060,5 +42060,63 @@
       "https://everycollegecoach.com/coaches/quannas-white/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Louisiana Monroe",
+    "Conference": "SB",
+    "Coach Name": "Phil Cunningham",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Troy",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2024"
+      },
+      {
+        "Organization": "Louisiana Monroe",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Louisiana Monroe",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026"
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Troy",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2024",
+        "Record": "80-111",
+        "WinPct": 0.4188
+      },
+      {
+        "Organization": "Louisiana Monroe",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026",
+        "Record": "4-28",
+        "WinPct": 0.125
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Phil_Cunningham_(basketball_coach)",
+      "https://sports-reference.com/cbb/coaches/phil-cunningham-1.html",
+      "https://hoopsipedia.com/coaches/phil-cunningham"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
