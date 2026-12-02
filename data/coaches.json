@@ -18095,7 +18095,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Oklahoma City",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Kinesiology"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2012-13",
