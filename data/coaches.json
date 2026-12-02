@@ -43968,5 +43968,102 @@
       "https://sports-reference.com/cbb/coaches/sean-miller-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Texas A&M",
+    "Conference": "SEC",
+    "Coach Name": "Bucky McMillan",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Mountain Brook HS",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2008"
+      },
+      {
+        "Organization": "Mountain Brook HS",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2020"
+      },
+      {
+        "Organization": "Samford",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2025"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Birmingham-Southern",
+        "UndergraduateYear": 2006,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Mountain Brook HS",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2020",
+        "Record": "332-74",
+        "WinPct": 0.8177
+      },
+      {
+        "Organization": "Samford",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2025",
+        "Record": "99-52",
+        "WinPct": 0.6556
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "22-12",
+        "WinPct": 0.6471
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Samford"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "SoCon",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "Samford"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Samford"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Texas A&M"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Bucky_McMillan",
+      "https://12thman.com/news/2025/04/05/alberts-tabs-mcmillan-as-mens-basketball-head-coach",
+      "https://www.sports-reference.com/cbb/coaches/bucky-mcmillan-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
