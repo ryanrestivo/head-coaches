@@ -36834,5 +36834,90 @@
       "https://www.sports-reference.com/cbb/coaches/pat-kelsey-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Loyola MD",
+    "Conference": "Pat",
+    "Coach Name": "Josh Loeffler",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Loyola",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2017"
+      },
+      {
+        "Organization": "Stevens",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2017"
+      },
+      {
+        "Organization": "Johns Hopkins",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023"
+      },
+      {
+        "Organization": "Cincinnati",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Loyola MD",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Swarthmore",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.A. Economics"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Stevens",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2017",
+        "Record": "46-13",
+        "WinPct": 0.7797
+      },
+      {
+        "Organization": "Johns Hopkins",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023",
+        "Record": "114-27",
+        "WinPct": 0.8085
+      },
+      {
+        "Organization": "Loyola MD",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "24-39",
+        "WinPct": 0.381
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA D-III",
+        "Result": "Tournament",
+        "School": "Johns Hopkins"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Josh_Loeffler",
+      "https://loyolagreyhounds.com/news/2024/3/30/mens-basketball-josh-loeffler-named-mens-basketball-coach-at-loyola.aspx",
+      "https://www.baltimoresun.com/2024/03/31/loyola-maryland-josh-loeffler-mens-basketball/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
