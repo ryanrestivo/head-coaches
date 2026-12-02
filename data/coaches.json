@@ -37322,5 +37322,142 @@
       "https://en.wikipedia.org/wiki/Dusty_May"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Missouri St.",
+    "Conference": "MVC",
+    "Coach Name": "Cuonzo Martin",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Purdue",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2008"
+      },
+      {
+        "Organization": "Missouri State",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2011"
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2014"
+      },
+      {
+        "Organization": "California",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2017"
+      },
+      {
+        "Organization": "Missouri",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022"
+      },
+      {
+        "Organization": "Missouri State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Purdue",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Missouri State",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2011",
+        "Record": "61-41",
+        "WinPct": 0.598
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2014",
+        "Record": "63-41",
+        "WinPct": 0.6058
+      },
+      {
+        "Organization": "California",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2017",
+        "Record": "62-39",
+        "WinPct": 0.6139
+      },
+      {
+        "Organization": "Missouri",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022",
+        "Record": "78-77",
+        "WinPct": 0.5032
+      },
+      {
+        "Organization": "Missouri State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "25-41",
+        "WinPct": 0.3788
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2009-10",
+        "Tournament": "CIT",
+        "Result": "Champions",
+        "School": "Missouri State"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Missouri State"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Tennessee"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "California"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Missouri"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Missouri"
+      }
+    ],
+    "Sources": [
+      "https://missouristatebears.com/sports/mens-basketball/roster/coaches/cuonzo-martin/1405",
+      "https://www.sports-reference.com/cbb/coaches/cuonzo-martin-1.html",
+      "https://missouristatebears.com/news/2024/3/27/mens-basketball-martin-returns-to-lead-basketball-bears"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
