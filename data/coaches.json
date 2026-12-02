@@ -46896,5 +46896,65 @@
       "https://en.wikipedia.org/wiki/Trey_Johnson"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Kansas St.",
+    "Conference": "B12",
+    "Coach Name": "Casey Alexander",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Lipscomb",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Belmont",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      },
+      {
+        "Organization": "Kansas St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Lipscomb",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026",
+        "Record": "113-84",
+        "WinPct": 0.5736
+      },
+      {
+        "Organization": "Belmont",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "166-60",
+        "WinPct": 0.7345
+      },
+      {
+        "Organization": "Kansas St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "3-4",
+        "WinPct": 0.4286
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Casey_Alexander",
+      "https://www.kstatesports.com/staff-directory/casey-alexander/1874",
+      "https://www.kansas.com/sports/college/big-12/kansas-state/article317819148.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
