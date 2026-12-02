@@ -35141,5 +35141,80 @@
       "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Cornell",
+    "Conference": "Ivy",
+    "Coach Name": "Jon Jaques",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Stevens Institute of Technology",
+        "Role": "Graduate Assistant Coach",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "Columbia",
+        "Role": "Graduate Assistant Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Cornell",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2022"
+      },
+      {
+        "Organization": "Cornell",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Cornell",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Cornell",
+        "UndergraduateYear": 2010,
+        "UndergraduateDegree": "B.S. Biology and Society"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Cornell",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "33-24",
+        "WinPct": 0.5789
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "First Round (as associate head coach)",
+        "School": "Cornell"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "Ivy League Tournament",
+        "Result": "Championship Game",
+        "School": "Cornell"
+      }
+    ],
+    "Sources": [
+      "https://cornellbigred.com/staff-directory/jon-jaques-10/609",
+      "https://cornellbigred.com/news/2024/4/5/jon-jaques-10-named-23rd-mens-basketball-coach-at-cornell-university.aspx",
+      "https://en.wikipedia.org/wiki/Jon_Jaques"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
