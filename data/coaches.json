@@ -43036,5 +43036,130 @@
       "https://everycollegecoach.com/coaches/kory-barnett/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Penn",
+    "Conference": "Ivy",
+    "Coach Name": "Fran McCaffery",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Lehigh",
+        "Role": "Head Coach",
+        "Start": "1985",
+        "End": "1988"
+      },
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2003"
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2008"
+      },
+      {
+        "Organization": "Iowa",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2025"
+      },
+      {
+        "Organization": "Penn",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Penn",
+        "UndergraduateYear": 1982,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Lehigh",
+        "Role": "Head Coach",
+        "Start": "1985",
+        "End": "1988",
+        "Record": "49-39",
+        "WinPct": 0.5568
+      },
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2003",
+        "Record": "90-87",
+        "WinPct": 0.5085
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2008",
+        "Record": "112-51",
+        "WinPct": 0.6871
+      },
+      {
+        "Organization": "Iowa",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2025",
+        "Record": "297-207",
+        "WinPct": 0.5893
+      },
+      {
+        "Organization": "Penn",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "18-12",
+        "WinPct": 0.6
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "Ivy League",
+        "Result": "Tournament Champion",
+        "School": "Penn"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Penn"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Iowa"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "Big Ten",
+        "Result": "Tournament Champion",
+        "School": "Iowa"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Iowa"
+      }
+    ],
+    "Sources": [
+      "https://pennathletics.com/sports/mens-basketball/roster/coaches/fran-mccaffery/4880",
+      "https://www.sports-reference.com/cbb/coaches/fran-mccaffery-1.html",
+      "https://pennathletics.com/news/2025/3/27/fran-mccaffery-named-john-r-rockwell-head-mens-basketball-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
