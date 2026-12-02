@@ -43205,5 +43205,73 @@
       "https://www.sports-reference.com/cbb/coaches/zach-chu-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Sacramento St.",
+    "Conference": "BSky",
+    "Coach Name": "Mike Bibby",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Shadow Mountain High School",
+        "Role": "Head Coach (high school)",
+        "Start": "2014",
+        "End": "2019"
+      },
+      {
+        "Organization": "Puerto Rican National Team",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Cleveland Cavaliers",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Memphis Grizzlies",
+        "Role": "Summer League Assistant",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "NBA G-League Ignite",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Sacramento St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Arizona",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Sacramento St.",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "10-21",
+        "WinPct": 0.3226
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://hornetsports.com/sports/mens-basketball/roster/coaches/mike-bibby/1459",
+      "https://www.sports-reference.com/cbb/coaches/mike-bibby-1.html",
+      "https://hornetsports.com/staff-directory/mike-bibby/649"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
