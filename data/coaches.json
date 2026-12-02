@@ -30256,25 +30256,110 @@
     "Coach Name": "Amir Abdur-Rahim",
     "Year": 2023,
     "Background": [
-      "Amir Abdur-Rahim (March 18, 1981 - October 24, 2024), a Marietta, Ga. native and a 2004 Southeastern Louisiana graduate (a three-time All-Southland Conference guard, 83 games, 15.4 ppg); a Murray State master's graduate (organizational communication); his older brother Shareef is a 13-year NBA veteran and the president of the NBA G League (USF official + AP + NBC News + Wikipedia)",
-      "Coaching career: MURRAY STATE GA (2006-07) + assistant (2008-11) - a 73-26 record, two OVC regular-season + a 2010 OVC Tournament title, a 2010 NCAA second round (an upset over No. 4 Vanderbilt, then a loss to eventual runner-up Butler); GEORGIA TECH director of player development (2007-08); COLLEGE OF CHARLESTON assistant (2012-14) - a 38-29 record + a 2013 CBI; TEXAS A&M assistant (2014-18) - three NCAA Tournaments + two SWEET 16s (2016 + 2018), the 2016 SEC REGULAR-SEASON CO-CHAMPIONSHIP (the first for the program in 30 years) + a school-record 28 wins; GEORGIA assistant (2018-19, under Tom Crean) - a lead recruiter who helped sign ANTHONY EDWARDS (the No. 1 overall pick in the 2020 NBA Draft) (USF official + Wikipedia + AP)",
-      "KENNESAW STATE HEAD COACH (2019-23, replacing Al Skinner): 45-74 in four seasons, DOUBLING HIS WIN TOTAL EVERY SEASON - 2019-20: 1-28 (0-16), 2020-21: 5-19 (2-13), 2021-22: 13-18 (7-9, T-4th East), 2022-23: 26-9 (15-3, T-1st) - the program's FIRST WINNING SEASON IN D-I HISTORY + the ASUN REGULAR-SEASON AND TOURNAMENT TITLES (a 67-66 win over Liberty in the final) + the program's FIRST-EVER NCAA DIVISION I TOURNAMENT (the fastest team ever to reach the NCAA Tournament after a one-win season, just three years) - a No. 14 seed that took No. 3 Xavier to the final seconds (a 72-67 loss); the 2023 ASUN COY + NABC District 3 COY + the 2023 HUGH DURHAM AWARD (D-I mid-major COY) + the Georgia Men's College COY (Atlanta Tipoff Club); Chris Youngblood (the first KSU player named Georgia Men's Player of the Year) (USF official + AP + Wikipedia + SR)",
-      "NAMED THE 11TH HEAD COACH IN SOUTH FLORIDA MEN'S BASKETBALL HISTORY on March 29, 2023 (replacing Brian Gregory, who was fired March 10 after a 79-107 record over six seasons; announced by athletic director Michael Kelly) (USF official + AP + Wikipedia)",
-      "South Florida (AAC): 2023-24: 25-8 (.758, 16-2, 1st) - a PROGRAM RECORD for wins (25, besting the 24 of 2018-19) + the program's FIRST AAC REGULAR-SEASON TITLE (a two-game cushion) + the program's FIRST-EVER TOP 25 RANKING (as high as No. 24) + the most conference wins in program history (16) + the longest win streak in the nation (15 straight in conference play, a program-record streak) + the 6th 20-win season in program history + an NIT second round; a UNANIMOUS 2024 AAC COY + the 2024 NABC District 24 COY + a Naismith COY SEMIFINALIST + Ben Jobe + Jim Phelan FINALIST; the only USF coach to win both his regular-season and conference debuts (USF official + AP + Wikipedia + SR)",
-      "DIED ON OCTOBER 24, 2024, at age 43 (during his 2024-25 season at USF) (Wikipedia + NBC News)"
+      {
+        "Organization": "Murray State",
+        "Role": "Graduate Assistant",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Georgia Tech",
+        "Role": "Director of Player Development",
+        "Start": "2007",
+        "End": "2008"
+      },
+      {
+        "Organization": "Murray State",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2011"
+      },
+      {
+        "Organization": "College of Charleston",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2014"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2018"
+      },
+      {
+        "Organization": "Georgia",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2019"
+      },
+      {
+        "Organization": "Kennesaw State",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2023"
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      }
     ],
     "Education": [
-      "Southeastern Louisiana (2004) (SR + USF official)"
+      {
+        "Undergraduate College": "Southeastern Louisiana",
+        "Undergraduate Year": 2004,
+        "Undergraduate Degree": "B.S."
+      },
+      {
+        "Graduate College": "Murray State",
+        "Graduate Year": null,
+        "Graduate Degree": "M.S. (Organizational Communication)"
+      }
     ],
     "HeadCoachingRecords": [
-      "Kennesaw State (ASUN) 2019-2023: 1-28 (0-16), 5-19 (2-13), 13-18 (7-9), 26-9 (T-1st; ASUN reg.-season + tournament titles; NCAA R64 (to No. 3 Xavier); 2023 ASUN COY + Hugh Durham); 45-74 (.378) - the fastest turnaround to the NCAA Tournament (USF official + AP + Wikipedia + SR)",
-      "South Florida (AAC) 2023-2024: 25-8 (1st; AAC regular-season title; NIT 2nd round; 2024 AAC COY + Naismith semifinalist); 25-8 (.758) (USF official + AP + Wikipedia + SR)"
+      {
+        "Organization": "Kennesaw State",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2023",
+        "Record": "45-74",
+        "WinPct": 0.3782
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024",
+        "Record": "25-8",
+        "WinPct": 0.7576
+      }
     ],
     "PostseasonExperience": [
-      "South Florida: the 2024 AAC REGULAR-SEASON CHAMPIONSHIP + the 2024 NIT second round (USF official + Wikipedia + SR)",
-      "Kennesaw State: the 2023 ASUN REGULAR-SEASON + TOURNAMENT TITLES + the 2023 NCAA Division I Tournament (first ever, to No. 3 Xavier) (USF official + AP + Wikipedia)",
-      "On staff (Texas A&M assistant): two SWEET 16s (2016 + 2018) + the 2016 SEC regular-season co-championship (USF official)",
-      "On staff (Murray State assistant): the 2010 OVC titles + a 2010 NCAA second round (over No. 4 Vanderbilt) (USF official)"
+      {
+        "Season": "2022-23",
+        "Tournament": "ASUN",
+        "Result": "Regular-Season + Tournament Champion",
+        "School": "Kennesaw State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "First Round (to No. 3 Xavier)",
+        "School": "Kennesaw State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "AAC",
+        "Result": "Regular-Season Champion",
+        "School": "South Florida"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "South Florida"
+      }
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Amir_Abdur-Rahim",
