@@ -32261,25 +32261,134 @@
     "Coach Name": "Steve Lutz",
     "Year": 2023,
     "Background": [
-      "Steve Lutz, born October 25, 1972 in San Antonio, Tex.; a Texas Lutheran graduate (1995, a senior-year captain) + an Incarnate Word graduate (1997); married to Shannon with three children (WKU official + Wikipedia + SR + AP)",
-      "Coaching career: INCARNATE WORD assistant (1995-99); GARDEN CITY CC assistant (1999-00); STEPHEN F. AUSTIN recruiting coordinator (2000-06, six seasons); SMU recruiting coordinator (2006-10, four seasons); CREIGHTON assistant (2010-17, seven seasons) - a 166-82 record + four NCAAs + two conference tournament + one regular-season titles; PURDUE assistant (2017-21, four seasons) - a 90-42 record (53-24 in the Big Ten) + an NCAA every year (a 2018 SWEET 16 + a 2019 ELITE EIGHT) + a key role in the recruitment of Zach Edey + the development of Consensus All-American Carsen Edwards (WKU official + Wikipedia + SR + AP)",
-      "TEXAS A&M-CORPUS CHRISTI head coach (2021-23, two seasons): 47-23 (.671), 21-11 (.656) - 2021-22: 23-12 (7-7, 4th) - the LARGEST TURNAROUND IN PROGRAM HISTORY (the year prior was 5-19), an NCAA First Four; 2022-23: 24-11 (14-4, 1st) - the SOUTHLAND REGULAR-SEASON + TOURNAMENT TITLES + the program's FIRST-EVER NCAA TOURNAMENT WIN (a First Four over Southeast Missouri State) + a Round of 64 (a loss to No. 1 Alabama); the 2023 SOUTHLAND COY + the 2023 NABC District 22 COY + a 2023 SKIP PROSSER MAN OF THE YEAR FINALIST (WKU official + Wikipedia + SR + AP)",
-      "NAMED THE 16TH HEAD MEN'S BASKETBALL COACH AT WESTERN KENTUCKY on March 18, 2023 (announced by athletic director Todd Stewart) (WKU official + Wikipedia + AP)",
-      "Western Kentucky (Conference USA): 2023-24: 22-12 (.647, 8-8, 3rd) - the CONFERENCE USA TOURNAMENT CHAMPIONSHIP (the school's FIRST EVER SINCE JOINING THE CONFERENCE IN 2014) + the program's FIRST NCAA TOURNAMENT APPEARANCE SINCE 2013 + an NCAA Round of 64 (WKU official + Wikipedia + SR + AP)",
-      "Left WKU on April 1, 2024 (named the Oklahoma State head coach; an NIT quarterfinal in his first season there) (Wikipedia + SR + AP)"
+      {
+        "Organization": "Incarnate Word",
+        "Role": "Assistant Coach",
+        "Start": "1995",
+        "End": "1999"
+      },
+      {
+        "Organization": "Garden City CC",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2000"
+      },
+      {
+        "Organization": "Stephen F. Austin",
+        "Role": "Recruiting Coordinator",
+        "Start": "2000",
+        "End": "2006"
+      },
+      {
+        "Organization": "SMU",
+        "Role": "Recruiting Coordinator",
+        "Start": "2006",
+        "End": "2010"
+      },
+      {
+        "Organization": "Creighton",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2017"
+      },
+      {
+        "Organization": "Purdue",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
     ],
     "Education": [
-      "Texas Lutheran (1995); Incarnate Word (1997) (WKU official + Wikipedia + SR)"
+      {
+        "Undergraduate College": "Texas Lutheran",
+        "Undergraduate Year": 1995,
+        "Undergraduate Degree": "B.S."
+      },
+      {
+        "Graduate College": "Incarnate Word",
+        "Graduate Year": 1997,
+        "Graduate Degree": "B.S."
+      }
     ],
     "HeadCoachingRecords": [
-      "Texas A&M–Corpus Christi (Southland) 2021-2023: 23-12 (4th; an NCAA First Four; the largest program turnaround), 24-11 (1st; the Southland regular-season + tournament titles + the program's first-ever NCAA win (a First Four over SEMO)); 47-23 (.671), 21-11 (.656) (WKU official + Wikipedia + SR + AP)",
-      "Western Kentucky (Conference USA) 2023-2024: 22-12 (3rd; the C-USA TOURNAMENT CHAMPIONSHIP (the first since joining the conference in 2014) + the program's first NCAA since 2013); 22-12 (.647), 8-8 (.500) (WKU official + Wikipedia + SR + AP)"
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "47-23",
+        "WinPct": 0.6714
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024",
+        "Record": "22-12",
+        "WinPct": 0.6471
+      }
     ],
     "PostseasonExperience": [
-      "Western Kentucky: the 2024 CONFERENCE USA TOURNAMENT CHAMPIONSHIP (the school's first since joining the conference in 2014) + a 2024 NCAA R64 (the program's first since 2013) (WKU official + Wikipedia + AP)",
-      "Texas A&M–Corpus Christi: the 2022 + 2023 SOUTHLAND TOURNAMENT TITLES + the 2023 Southland regular-season title + the 2022 + 2023 NCAAs (incl. the program's first-ever NCAA win, a First Four over SEMO) (WKU official + Wikipedia + SR)",
-      "On staff (Purdue): a 2018 SWEET 16 + a 2019 ELITE EIGHT + an NCAA every year (a 90-42 record) (WKU official)",
-      "On staff (Creighton): four NCAAs + two conference tournament + one regular-season titles (a 166-82 record) (WKU official)"
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "First Four",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "Southland",
+        "Result": "Regular-Season + Tournament Champion",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Round of 64 (first-ever program NCAA win)",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "Conference USA",
+        "Result": "Tournament Champion",
+        "School": "Western Kentucky"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Western Kentucky"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (on staff)",
+        "School": "Purdue"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight (on staff)",
+        "School": "Purdue"
+      }
     ],
     "Sources": [
       "https://wkusports.com/sports/mens-basketball/roster/coaches/steve-lutz/1071",
