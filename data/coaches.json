@@ -33510,5 +33510,83 @@
       "https://www.gocsucougars.com/sports/2013/11/25/GEN_1125135116.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Coastal Carolina",
+    "Conference": "SB",
+    "Coach Name": "Justin Gray",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Winthrop",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "Western Carolina",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Coastal Carolina",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Wake Forest",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Western Carolina",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "51-47",
+        "WinPct": 0.5204
+      },
+      {
+        "Organization": "Coastal Carolina",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "32-30",
+        "WinPct": 0.5161
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "SoCon",
+        "Result": "Tournament Semifinals",
+        "School": "Western Carolina"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "CBI",
+        "Result": "Tournament",
+        "School": "Western Carolina"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "Sun Belt",
+        "Result": "No. 3 Tournament Seed",
+        "School": "Coastal Carolina"
+      }
+    ],
+    "Sources": [
+      "https://goccusports.com/sports/mens-basketball/roster/coaches/justin-gray/2712",
+      "https://en.wikipedia.org/wiki/Justin_Gray_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/justin-gray-1.html",
+      "https://www.espn.com/mens-college-basketball/story/_/id/39706937/coastal-carolina-hires-justin-gray-men-basketball-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
