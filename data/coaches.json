@@ -34397,5 +34397,82 @@
       "https://nytimes.com/athletic/2487413/2021/03/30/at-penn-state-micah-shrewsberry-can-personally-relate-to-an-underdog-mens-basketball-team"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Portland",
+    "Conference": "WCC",
+    "Coach Name": "Shantay Legans",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2017"
+      },
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Portland",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Fresno State",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2021",
+        "Record": "75-49",
+        "WinPct": 0.6048
+      },
+      {
+        "Organization": "Portland",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "72-94",
+        "WinPct": 0.4337
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2019-20",
+        "Tournament": "Big Sky",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Eastern Washington"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "Big Sky",
+        "Result": "Tournament Champion",
+        "School": "Eastern Washington"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Eastern Washington"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/shantay-legans-1.html",
+      "https://portlandpilots.com/sports/mens-basketball/roster/coaches/shantay-legans/2204",
+      "https://sites.up.edu/upbeat/new-mens-basketball-coach-shantay-legans/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
