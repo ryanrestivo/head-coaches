@@ -44274,5 +44274,67 @@
       "https://stats.ncaa.org/people/36172"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Utah",
+    "Conference": "B12",
+    "Coach Name": "Alex Jensen",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Saint Louis University",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2011"
+      },
+      {
+        "Organization": "Canton Charge",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "Utah Jazz",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2023"
+      },
+      {
+        "Organization": "Dallas Mavericks",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Utah",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Utah",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Utah",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "10-22",
+        "WinPct": 0.3125
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Alex_Jensen",
+      "https://utahutes.com/documents/download/2026/10/5/EXH_-_at_UNLV.pdf",
+      "https://www.sports-reference.com/cbb/coaches/alex-jensen-2.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
