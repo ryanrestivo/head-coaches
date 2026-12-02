@@ -6282,7 +6282,13 @@
         "End": "2018"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Georgetown",
+        "UndergraduateYear": 1985,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Patrick_Ewing"
