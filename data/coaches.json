@@ -30376,24 +30376,117 @@
     "Coach Name": "Kevin Johnson",
     "Year": 2023,
     "Background": [
-      "Kevin Paul Johnson, born November 11, 1966; a Morgan City, La. native (a Morgan City HS all-district selection); a 1988 Texas-Pan American (UT Rio Grande Valley) graduate - a two-year player under Lon Kruger (16.2 ppg as a senior, 1988 American South Conference First-Team); his brother Dave III was an All-American at Syracuse + a first-round NBA pick (Portland, 1992) (SU official + Wikipedia + SR)",
-      "Coaching career: NORTHWESTERN STATE assistant (1989-90); the Oldham Celtics (Ireland, 1990-92); BRYAN HS (Tex.) assistant (1992-96); TEXAS-PAN AMERICAN assistant (1996-97); CENTENARY assistant (1997-99) then HEAD COACH (1999-2005, six seasons): 65-100 (.394) - 2003-04: 16-12 (10-6, 3rd) + a perfect 13-0 in the Gold Dome; Ronnie McCallum led the nation in scoring (29.1 ppg, 2000-01) + finished 2nd on the school's all-time scoring list (2,524); LOUISIANA TECH assistant (2005-07); NICHOLLS assistant (2007-10); LOUISIANA-LAFAYETTE assistant (2010-19, nine seasons, under Bob Marlin) - 174 wins (19.33 per year) incl. a school-record 27 in 2017-18, five postseasons (incl. a 2014 NCAA Tournament + the 2018 Sun Belt regular-season title + an NIT) (SU official + Wikipedia + SR)",
-      "TULANE ASSISTANT (2019-23, four seasons, under Ron Hunter) - helped guide the Green Wave in 2022-23 to 20-11 + an American Conference Tournament semifinal (SU official + Wikipedia)",
-      "NAMED THE 15TH HEAD MEN'S BASKETBALL COACH AT SOUTHERN UNIVERSITY on March 29, 2023 (SU official)",
-      "Southern (SWAC): 2023-24: 18-14 (.563, 12-6, T-3rd) - the most wins since the 2016 season + the 6th SU head coach to win 17+ in a first season; the ONLY SWAC COACH THAT SEASON TO DEFEAT A TOP-25 TEAM (No. 21 Mississippi State, Dec. 3, 2023) + a Quad 1 win (a win over UNLV); 2024-25: 20-12 (.625, 15-3) - the 2025 SWAC REGULAR-SEASON CHAMPIONSHIP + the 2025 SWAC COY, an 11-1 home mark + wins over Louisiana Tech + Tulsa; 2025-26: 17-17 (.500, 11-7, T-2nd); 55-43 (.561) at Southern (SU official + Wikipedia + SR)"
+      {
+        "Organization": "Northwestern State",
+        "Role": "Assistant Coach",
+        "Start": "1989",
+        "End": "1990"
+      },
+      {
+        "Organization": "Oldham Celtics (Ireland)",
+        "Role": "Coach",
+        "Start": "1990",
+        "End": "1992"
+      },
+      {
+        "Organization": "Bryan HS (Tex.)",
+        "Role": "Assistant Coach",
+        "Start": "1992",
+        "End": "1996"
+      },
+      {
+        "Organization": "Texas-Pan American",
+        "Role": "Assistant Coach",
+        "Start": "1996",
+        "End": "1997"
+      },
+      {
+        "Organization": "Centenary",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "1999"
+      },
+      {
+        "Organization": "Centenary",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2005"
+      },
+      {
+        "Organization": "Louisiana Tech",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2007"
+      },
+      {
+        "Organization": "Nicholls",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Louisiana-Lafayette",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2019"
+      },
+      {
+        "Organization": "Tulane",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2023"
+      },
+      {
+        "Organization": "Southern",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
     ],
     "Education": [
-      "Texas-Pan American / UT Rio Grande Valley (1988) (SU official + SR)"
+      {
+        "Undergraduate College": "Texas-Pan American (UT Rio Grande Valley)",
+        "Undergraduate Year": 1988,
+        "Undergraduate Degree": "B.S."
+      }
     ],
     "HeadCoachingRecords": [
-      "Centenary (Mid-Continent / Ind) 1999-2005: 65-100 (.394) - 2003-04: 16-12 (3rd; a perfect 13-0 in the Gold Dome) (SU official + Wikipedia + SR)",
-      "Southern (SWAC) 2023-present: 2023-24: 18-14 (T-3rd; first top-25 win for a SWAC coach (No. 21 Mississippi State)), 2024-25: 20-12 (1st; SWAC reg.-season title; 2025 SWAC COY), 2025-26: 17-17 (T-2nd); 55-43 (.561) (SU official + Wikipedia + SR)"
+      {
+        "Organization": "Centenary",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2005",
+        "Record": "65-100",
+        "WinPct": 0.3939
+      },
+      {
+        "Organization": "Southern",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "55-43",
+        "WinPct": 0.5612
+      }
     ],
     "PostseasonExperience": [
-      "Southern: the 2025 SWAC REGULAR-SEASON CHAMPIONSHIP (SU official + Wikipedia + SR)",
-      "On staff (Louisiana-Lafayette assistant under Marlin): the 2018 SUN BELT REGULAR-SEASON TITLE + NIT + a 2014 NCAA Tournament (SU official)",
-      "On staff (Tulane assistant under Hunter): the 2023 American Conference Tournament semifinal (SU official)",
-      "Centenary: no Mid-Continent titles / NCAA Tournament (SU official + SR)"
+      {
+        "Season": "2024-25",
+        "Tournament": "SWAC",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Southern"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "Sun Belt",
+        "Result": "Regular-Season Champion (on staff)",
+        "School": "Louisiana-Lafayette"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Tournament (on staff)",
+        "School": "Louisiana-Lafayette"
+      }
     ],
     "Sources": [
       "https://gojagsports.com/sports/mens-basketball/roster/coaches/kevin-johnson/534",
