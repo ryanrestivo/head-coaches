@@ -35548,5 +35548,62 @@
       "https://nytimes.com/athletic/5384006/2024/04/01/drake-ben-mccollum-mens-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Duquesne",
+    "Conference": "A10",
+    "Coach Name": "Dru Joyce III",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Cleveland State",
+        "Role": "Assistant Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "Duquesne",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Duquesne",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Akron",
+        "UndergraduateYear": 2016,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Duquesne",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "34-34",
+        "WinPct": 0.5
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "First Round (as associate head coach, beat BYU, first since 1977)",
+        "School": "Duquesne"
+      }
+    ],
+    "Sources": [
+      "https://goduquesne.com/staff-directory/dru-joyce-iii/497",
+      "https://goduquesne.com/news/2024/3/28/joyce-iii-named-duquesne-mens-basketball-head-coach",
+      "https://www.sports-reference.com/cbb/coaches/dru-joyce-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
