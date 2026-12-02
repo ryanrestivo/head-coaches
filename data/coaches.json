@@ -35722,5 +35722,63 @@
       "https://goeags.com/news/2024/4/12/mens-basketball-dan-monson-named-mens-basketballs-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Florida A&M",
+    "Conference": "SWAC",
+    "Coach Name": "Patrick Crarey II",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Washington Adventist",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2024"
+      },
+      {
+        "Organization": "Florida A&M",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Grambling",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "La Sierra",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Florida A&M",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "14-17",
+        "WinPct": 0.4516
+      },
+      {
+        "Organization": "Grambling",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "17-22",
+        "WinPct": 0.4359
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/patrick-crarey-1.html",
+      "https://famuathletics.com/sports/mens-basketball/roster/coaches/patrick-crarey-ii/636",
+      "https://gsutigers.com/staff-directory/patrick-crarey/413"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
