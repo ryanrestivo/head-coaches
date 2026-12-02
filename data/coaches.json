@@ -48332,5 +48332,80 @@
       "https://apnews.com/article/providence-preview-bryan-hodgson-55d9babaeaa2736c7f44313afb3202b8"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Saint Mary's",
+    "Conference": "WCC",
+    "Coach Name": "Mickey McConnell",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Saint Mary's",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "7-2",
+        "WinPct": 0.7778
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Saint Mary's"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/mickey-mcconnell-1.html",
+      "https://smcgaels.com/news/2026/3/23/mens-basketball-mbb-saint-marys-announces-mickey-mcconnell-as-head-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Mickey_McConnell"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
