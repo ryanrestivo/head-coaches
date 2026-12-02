@@ -12475,7 +12475,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Duke",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2003-04",
@@ -12495,7 +12501,8 @@
       "http://newsok.com/article/3452360",
       "http://newsok.com/records-connect-ex-ou-basketball-assistant-oronde-taliaferro-with-financial-adviser/article/3462472",
       "http://pittsburghpanthers.com/coaches.aspx?rc=1567&amp;path=mbball",
-      "http://www.cbssports.com/college-basketball/news/dukes-mike-krzyzewski-to-have-back-surgery-expected-to-miss-four-weeks/"
+      "http://www.cbssports.com/college-basketball/news/dukes-mike-krzyzewski-to-have-back-surgery-expected-to-miss-four-weeks/",
+      "https://pittsburghpanthers.com/staff-directory/jeff-capel/2489"
     ],
     "ResearchDate": "2026-09-05"
   },
