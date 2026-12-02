@@ -39134,5 +39134,55 @@
       "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "UTSA",
+    "Conference": "Amer",
+    "Coach Name": "Austin Claunch",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Alabama",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2024"
+      },
+      {
+        "Organization": "Nicholls State",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2023"
+      },
+      {
+        "Organization": "UTSA",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Nicholls State",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2023",
+        "Record": "90-61",
+        "WinPct": 0.596
+      },
+      {
+        "Organization": "UTSA",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://sports.yahoo.com/articles/university-parts-ways-head-basketball-185339870.html",
+      "https://www.dewittdailynews.com/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/",
+      "https://digg.com/sports/2vqyaqaw"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
