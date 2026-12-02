@@ -41147,5 +41147,49 @@
       "https://www.espn.com/mens-college-basketball/story/_/id/44446928/drake-hires-eric-henderson-new-men-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Florida A&M",
+    "Conference": "SWAC",
+    "Coach Name": "Charlie Ward",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Florida State University School",
+        "Role": "Head Coach (high school)",
+        "Start": "2018",
+        "End": "2025"
+      },
+      {
+        "Organization": "Florida A&M",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Florida State",
+        "UndergraduateYear": 1993,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Florida A&M",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "15-22",
+        "WinPct": 0.4054
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/charlie-ward-1.html",
+      "https://en.wikipedia.org/wiki/Charlie_Ward",
+      "https://everycollegecoach.com/coaches/charlie-ward/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
