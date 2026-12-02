@@ -39275,5 +39275,88 @@
       "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Vanderbilt",
+    "Conference": "SEC",
+    "Coach Name": "Mark Byington",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Virginia Tech",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Georgia Southern",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2020"
+      },
+      {
+        "Organization": "James Madison",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2024"
+      },
+      {
+        "Organization": "Vanderbilt",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Georgia Southern",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2020"
+      },
+      {
+        "Organization": "James Madison",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2024",
+        "Record": "82-36",
+        "WinPct": 0.6949
+      },
+      {
+        "Organization": "Vanderbilt",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "47-22",
+        "WinPct": 0.6812
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64 (won)",
+        "School": "James Madison"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Vanderbilt"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64 (won)",
+        "School": "Vanderbilt"
+      }
+    ],
+    "Sources": [
+      "https://news.vanderbilt.edu/2024/03/27/vanderbilt-names-mark-byington-as-head-coach-for-mens-basketball",
+      "https://en.wikipedia.org/wiki/Mark_Byington",
+      "https://vucommodores.com/staff/mbb-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
