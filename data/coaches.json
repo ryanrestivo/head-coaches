@@ -45616,5 +45616,97 @@
       "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bceagles.com/documents/2026/11/3/2026-27_MEDIA_GUIDE.pdf"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Butler",
+    "Conference": "BE",
+    "Coach Name": "Ronald Nored",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Brownsburg HS",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Maine Red Claws",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Boston Celtics",
+        "Role": "Assistant/Player Development",
+        "Start": "2014",
+        "End": "2015"
+      },
+      {
+        "Organization": "Northern Kentucky",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "Long Island Nets",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "Charlotte Hornets",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "Indiana Pacers",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Atlanta Hawks",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2026"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Butler",
+        "UndergraduateYear": 2012,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Long Island Nets",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "4-3",
+        "WinPct": 0.5714
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ronald_Nored",
+      "https://butlersports.com/sports/mens-basketball/roster/coaches/ronald-nored-12/3887",
+      "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
