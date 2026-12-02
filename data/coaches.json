@@ -37166,5 +37166,54 @@
       "https://mercerbears.com/news/2024/3/15/mens-basketball-mercer-announces-ryan-ridder-as-mens-basketball-head-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Mercyhurst",
+    "Conference": "NEC",
+    "Coach Name": "Gary Manchel",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Ohio",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "Mercyhurst",
+        "Role": "Head Coach",
+        "Start": "2003",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Vermont",
+        "UndergraduateYear": 1985,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Mercyhurst",
+        "Role": "Head Coach",
+        "Start": "2003",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite Eight",
+        "School": "Mercyhurst"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Gary_Manchel",
+      "https://hurstathletics.com/staff-directory/gary-manchel/15",
+      "https://goerie.com/story/sports/college/basketball/2024/02/13/mercyhurst-university-mens-basketball-coach-gary-manchel-career-500-wins-umass-lowell/72530980007"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
