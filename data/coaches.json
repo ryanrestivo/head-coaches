@@ -39944,5 +39944,80 @@
       "https://sports-reference.com/cbb/coaches/brian-earl-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Wright St.",
+    "Conference": "Horz",
+    "Coach Name": "Clint Sergent",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "South Dakota State",
+        "Role": "Director of Basketball Operations",
+        "Start": "2013",
+        "End": "2016"
+      },
+      {
+        "Organization": "Wright State",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2021"
+      },
+      {
+        "Organization": "Wright State",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Wright St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "South Dakota State",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Wright St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "38-30",
+        "WinPct": 0.5588
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Wright State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "Horizon",
+        "Result": "Regular Season Champion",
+        "School": "Wright State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "Horizon",
+        "Result": "Tournament Champion",
+        "School": "Wright State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Clint_Sargent",
+      "https://www.sports-reference.com/cbb/coaches/clint-sargent-1.html",
+      "https://en.wikipedia.org/wiki/Wright_State_Raiders_men%27s_basketball"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
