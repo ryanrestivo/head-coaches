@@ -32732,5 +32732,135 @@
       "https://kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article287473265.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "BYU",
+    "Conference": "B12",
+    "Coach Name": "Kevin Young",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Oxford College",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2005"
+      },
+      {
+        "Organization": "Utah Valley",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2006"
+      },
+      {
+        "Organization": "Shamrock Rovers Hoops",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Utah Flash",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Utah Flash",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Iowa Energy",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "Delaware 87ers",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Delaware 87ers",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2016"
+      },
+      {
+        "Organization": "Philadelphia 76ers",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2020"
+      },
+      {
+        "Organization": "Phoenix Suns",
+        "Role": "Assistant Coach",
+        "Start": "2020",
+        "End": "2021"
+      },
+      {
+        "Organization": "Phoenix Suns",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "BYU",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Clayton State",
+        "Undergraduate Year": 2004,
+        "Undergraduate Degree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "BYU",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "49-22",
+        "WinPct": 0.6901
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "BYU"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "BYU"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NBA",
+        "Result": "NBA Finals (on staff)",
+        "School": "Phoenix Suns"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NBA",
+        "Result": "Western Conference Semifinals; franchise-record 64 wins (on staff)",
+        "School": "Phoenix Suns"
+      }
+    ],
+    "Sources": [
+      "https://byucougars.com/staff/kevin-young",
+      "https://en.wikipedia.org/wiki/Kevin_Young_(basketball,_born_1981)",
+      "https://byucougars.com/news/2024-04-16/byu-hires-kevin-young-as-mens-basketball-coach",
+      "https://apnews.com/article/byu-basketball-kevin-young-suns-big12-0301cdd69615f6788fd12fb34e4c3fb1"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
