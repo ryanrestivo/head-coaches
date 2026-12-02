@@ -22391,7 +22391,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Georgia College",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "B.S. Psychology"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "College of Charleston",
@@ -22434,7 +22440,8 @@
       "https://en.wikipedia.org/wiki/Earl_Grant_(basketball)",
       "https://web.archive.org/web/20140906161205/http://www.postandcourier.com/article/20140904/PC20/140909700/1032/earl-grant-right-man-for-college-of-charleston-job-former-bosses-say",
       "https://apnews.com/article/boston-college-earl-grant-77d37b91f3d818a97d9fd31f7fa2c28d",
-      "http://www.clemsontigers.com/ViewArticle.dbml?ATCLID=205528957"
+      "http://www.clemsontigers.com/ViewArticle.dbml?ATCLID=205528957",
+      "https://bc.edu/content/bc-web/bcnews/athletics-recreation/sports/earl-grant-named-men-s-basketball-coach.html"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Two D1 head-coaching stops, both with source-printed per-stop totals from the Wikipedia record table: College of Charleston 127-89 (.588, 2014-21; seasons sum exactly) and Boston College 72-92 (.439, 2021-26; seasons sum exactly; the record-table header is 'Boston College (2021-2026)' and the AP article 'Boston College fires basketball coach Earl Grant' confirms the end). Assistant stints (The Citadel 2002-04, Winthrop 2004-07, Wichita State 2007-10, Clemson 2010-14) are per the Wikipedia infobox 'Coaching career (HC unless noted)' list; the Post & Courier Charleston-hire piece (archived copy) independently names The Citadel, Winthrop, and Clemson as his former stops, so the infobox years are corroborated for at least three of them. No record attaches to any assistant stint (role rule). Tennessee assistant 2026-present per the same infobox list. CSV row 'Previous = Charleston / Head Coach' matches. Education: Georgia College 1999-2000 is his PLAYING career (per the infobox playing line) -> excluded; no degree stated in verified sources -> Education empty. Postseason per the record tables: CofC NIT first round 2016-17, NCAA round of 64 2017-18, BC NIT second round 2023-24. Sources verified from this IP: Wikipedia (200) and the Wayback-archived Post & Courier hire piece (200); the AP firing article is a real URL but 403 from this IP (bot block); the clemsontigers.com bio is a Wikipedia reference that now 404s (listed for completeness, likely retrievable via archive)."
