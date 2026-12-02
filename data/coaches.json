@@ -49162,5 +49162,166 @@
       "https://en.wikipedia.org/wiki/Adam_Howard"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "UMKC",
+    "Conference": "Sum",
+    "Coach Name": "Mark Turgeon",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Jacksonville State",
+        "Role": "Head Coach",
+        "Start": "1998",
+        "End": "2000"
+      },
+      {
+        "Organization": "Wichita State",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2007"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2011"
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021"
+      },
+      {
+        "Organization": "UMKC",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Kansas",
+        "UndergraduateYear": 1987,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Jacksonville State",
+        "Role": "Head Coach",
+        "Start": "1998",
+        "End": "2000",
+        "Record": "25-29",
+        "WinPct": 0.463
+      },
+      {
+        "Organization": "Wichita State",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2007",
+        "Record": "128-90",
+        "WinPct": 0.5872
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2011",
+        "Record": "97-40",
+        "WinPct": 0.708
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021",
+        "Record": "226-116",
+        "WinPct": 0.6608
+      },
+      {
+        "Organization": "UMKC",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "4-5",
+        "WinPct": 0.4444
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2002-03",
+        "Tournament": "NIT",
+        "Result": "Opening Round",
+        "School": "Wichita State"
+      },
+      {
+        "Season": "2003-04",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Wichita State"
+      },
+      {
+        "Season": "2004-05",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Wichita State"
+      },
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Wichita State"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas A&M"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas A&M"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Maryland"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Maryland"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Maryland"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Maryland"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Maryland"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/mark-turgeon-1.html",
+      "https://kcroos.com/staff-directory/mark-turgeon/460",
+      "https://kcroos.com/sports/mens-basketball/roster/coaches/mark-turgeon/1378"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
