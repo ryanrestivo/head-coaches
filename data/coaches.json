@@ -37964,5 +37964,68 @@
       "https://apnews.com/article/old-dominion-mike-jones-basketball-coach-6b389f7ef858f817401ea2450985efbb"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Pacific",
+    "Conference": "WCC",
+    "Coach Name": "Dave Smart",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Carleton",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2019"
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Pacific",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Carleton",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2019"
+      },
+      {
+        "Organization": "Pacific",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "27-39",
+        "WinPct": 0.4091
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2002-07",
+        "Tournament": "National",
+        "Result": "5 Consecutive Champions",
+        "School": "Carleton"
+      },
+      {
+        "Season": "2010-15",
+        "Tournament": "National",
+        "Result": "5 Consecutive Champions",
+        "School": "Carleton"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Dave_Smart",
+      "https://pacifictigers.com/sports/mens-basketball/roster/coaches/dave-smart/1237",
+      "https://pacific.edu/pacific-newsroom/pacific-names-dave-smart-mens-basketball-head-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
