@@ -36063,5 +36063,50 @@
       "https://gwusports.com/sports/mens-basketball/roster/coaches/jeremy-luther/1302"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Green Bay",
+    "Conference": "Horz",
+    "Coach Name": "Doug Gottlieb",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Green Bay",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Oklahoma State",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "Marketing"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Green Bay",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "22-43",
+        "WinPct": 0.3385
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "Horizon League",
+        "Result": "First Round (beat Purdue Fort Wayne, first playoff win since 2019-20)",
+        "School": "Green Bay"
+      }
+    ],
+    "Sources": [
+      "https://greenbayphoenix.com/sports/mens-basketball/roster/coaches/doug-gottlieb/590",
+      "https://www.espn.com/mens-college-basketball/story/_/id/40146328/sources-green-bay-expected-hire-doug-gottlieb-basketball-coach",
+      "https://en.wikipedia.org/wiki/Doug_Gottlieb"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
