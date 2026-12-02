@@ -32489,5 +32489,100 @@
       "https://bucknellbison.com/staff-directory/john-griffin-iii/401"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Wichita State",
+    "Conference": "Amer",
+    "Coach Name": "Paul Mills",
+    "Year": 2023,
+    "Background": [
+      {
+        "Organization": "North Belt Christian Academy",
+        "Role": "Head Coach",
+        "Start": "1996",
+        "End": "1999"
+      },
+      {
+        "Organization": "Fort Bend Baptist Academy",
+        "Role": "Head Coach",
+        "Start": "1999",
+        "End": "2002"
+      },
+      {
+        "Organization": "Rice",
+        "Role": "Video Coordinator",
+        "Start": "2002",
+        "End": "2003"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2017"
+      },
+      {
+        "Organization": "Oral Roberts",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023"
+      },
+      {
+        "Organization": "Wichita State",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Texas A&M",
+        "Undergraduate Year": 1996,
+        "Undergraduate Degree": "B.S."
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Oral Roberts",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023",
+        "Record": "106-84",
+        "WinPct": 0.5579
+      },
+      {
+        "Organization": "Wichita State",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "65-47",
+        "WinPct": 0.5804
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2020-21",
+        "Tournament": "Summit League",
+        "Result": "Tournament Champion",
+        "School": "Oral Roberts"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "Summit League",
+        "Result": "Regular-Season + Tournament Champion + COY",
+        "School": "Oral Roberts"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "Summit League",
+        "Result": "30-5 season; swept Summit regular-season + tournament",
+        "School": "Oral Roberts"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Paul_Mills",
+      "https://www.sports-reference.com/cbb/coaches/paul-mills-1.html",
+      "https://goshockers.com/sports/mens-basketball/roster/coaches/paul-mills/1372"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
