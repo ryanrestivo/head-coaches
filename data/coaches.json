@@ -42118,5 +42118,172 @@
       "https://hoopsipedia.com/coaches/phil-cunningham"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Maryland",
+    "Conference": "B10",
+    "Coach Name": "Buzz Williams",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "UT-Arlington",
+        "Role": "Assistant Coach",
+        "Start": "1994",
+        "End": "1998"
+      },
+      {
+        "Organization": "Texas A&M-Kingsville",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "1999"
+      },
+      {
+        "Organization": "Northwestern State",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2000"
+      },
+      {
+        "Organization": "Colorado State",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2004"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2006"
+      },
+      {
+        "Organization": "New Orleans",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Marquette",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2008"
+      },
+      {
+        "Organization": "Marquette",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2014"
+      },
+      {
+        "Organization": "Virginia Tech",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2019"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2025"
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Oklahoma City",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "New Orleans",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2007",
+        "Record": "14-17",
+        "WinPct": 0.4516
+      },
+      {
+        "Organization": "Marquette",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2014",
+        "Record": "139-69",
+        "WinPct": 0.6683
+      },
+      {
+        "Organization": "Virginia Tech",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2019",
+        "Record": "100-69",
+        "WinPct": 0.5917
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2025",
+        "Record": "120-73",
+        "WinPct": 0.6218
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "13-23",
+        "WinPct": 0.3611
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Marquette"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Marquette"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Marquette"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Virginia Tech"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Texas A&M"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Texas A&M"
+      }
+    ],
+    "Sources": [
+      "https://umterps.com/sports/mens-basketball/roster/coaches/buzz-williams/2906",
+      "https://www.sports-reference.com/cbb/coaches/buzz-williams-1.html",
+      "https://umterps.com/news/2025/4/1/mens-basketball-coach-announcement"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
