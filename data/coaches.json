@@ -38497,5 +38497,56 @@
       "https://www.sports-reference.com/cbb/coaches/josh-schertz-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Siena",
+    "Conference": "MAAC",
+    "Coach Name": "Gerry McNamara",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Syracuse",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2024"
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026",
+        "Record": "37-30",
+        "WinPct": 0.5522
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "MAAC",
+        "Result": "Conference Tournament Champions",
+        "School": "Siena"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Siena"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Gerry_McNamara",
+      "https://sienasaints.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/4815",
+      "https://www.espn.com/mens-college-basketball/story/_/id/48278903/sources-syracuse-hire-gerry-mcnamara-basketball-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
