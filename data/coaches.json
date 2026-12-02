@@ -37887,5 +37887,82 @@
       "https://okstate.com/staff-directory/steve-lutz/3860"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Old Dominion",
+    "Conference": "SB",
+    "Coach Name": "Mike K. Jones",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "DeMatha Catholic",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2002"
+      },
+      {
+        "Organization": "DeMatha Catholic",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2021"
+      },
+      {
+        "Organization": "Virginia Tech",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Old Dominion",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Old Dominion",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "DeMatha Catholic",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2021",
+        "Record": "511-119",
+        "WinPct": 0.8111
+      },
+      {
+        "Organization": "Old Dominion",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "33-42",
+        "WinPct": 0.44
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2005-06",
+        "Tournament": "National",
+        "Result": "Champions",
+        "School": "DeMatha Catholic"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Mike_Jones_(basketball,_born_1973)",
+      "https://odusports.com/staff/mike-jones-1",
+      "https://apnews.com/article/old-dominion-mike-jones-basketball-coach-6b389f7ef858f817401ea2450985efbb"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
