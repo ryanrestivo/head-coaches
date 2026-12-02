@@ -33392,5 +33392,123 @@
       "https://cofcsports.com/news/2024/4/2/chris-mack-named-next-head-charleston-mens-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Chicago St.",
+    "Conference": "NEC",
+    "Coach Name": "Scott Spinelli",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Milford Academy",
+        "Role": "Head Coach",
+        "Start": "1990",
+        "End": "1993"
+      },
+      {
+        "Organization": "The Winchendon School",
+        "Role": "Head Coach",
+        "Start": "1993",
+        "End": "1996"
+      },
+      {
+        "Organization": "Wyoming",
+        "Role": "Assistant Coach",
+        "Start": "1996",
+        "End": "1997"
+      },
+      {
+        "Organization": "American",
+        "Role": "Assistant Coach",
+        "Start": "1997",
+        "End": "1999"
+      },
+      {
+        "Organization": "Loyola-Chicago",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "Nebraska",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2006"
+      },
+      {
+        "Organization": "Wichita State",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Texas A&M",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2011"
+      },
+      {
+        "Organization": "Maryland",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2014"
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2021"
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Interim Head Coach",
+        "Start": "2021",
+        "End": "2021"
+      },
+      {
+        "Organization": "Chicago St.",
+        "Role": "Assistant Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Chicago St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Boston University",
+        "UndergraduateYear": 1989,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Boston College",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2021",
+        "Record": "1-3",
+        "WinPct": 0.25
+      },
+      {
+        "Organization": "Chicago St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "4-28",
+        "WinPct": 0.125
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Scott_Spinelli",
+      "https://www.sports-reference.com/cbb/schools/chicago-state/men/coaches.html",
+      "https://www.gocsucougars.com/sports/2013/11/25/GEN_1125135116.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
