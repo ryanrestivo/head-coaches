@@ -45325,5 +45325,137 @@
       "https://www.sports-reference.com/cbb/coaches/randy-bennett-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Ball St.",
+    "Conference": "MAC",
+    "Coach Name": "Chris Capko",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Marshall",
+        "Role": "Graduate Assistant",
+        "Start": "2007",
+        "End": "2009"
+      },
+      {
+        "Organization": "Stetson",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Georgia Southern",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "USC",
+        "Role": "Director of Operations",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "USC",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2020"
+      },
+      {
+        "Organization": "USC",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Florida International",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "SMU",
+        "Role": "Associate Head Coach",
+        "Start": "2023",
+        "End": "2026"
+      },
+      {
+        "Organization": "Ball St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "South Florida",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": null
+      },
+      {
+        "Graduate College": "Marshall",
+        "GraduateYear": 2009,
+        "GraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Ball St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "USC"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "USC"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "USC"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "USC"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "USC"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "No. 1 Seed",
+        "School": "SMU"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "First Four",
+        "School": "SMU"
+      }
+    ],
+    "Sources": [
+      "https://ballstatesports.com/staff-directory/chris-capko/870",
+      "https://ballstatesports.com/news/2026/3/19/mbb-capko",
+      "https://www.sports-reference.com/cbb/schools/ball-state/men/coaches.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
