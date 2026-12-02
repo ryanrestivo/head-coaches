@@ -16422,7 +16422,13 @@
         "Note": "college HC career (Binghamton + Morgan State)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Bowie State",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "B.S. Business Administration"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2008-09",
@@ -16442,7 +16448,8 @@
       "http://www.espn.com/mens-college-basketball/news/story?id=4526851",
       "http://www.guhoyas.com/news/2011/6/22/Kevin_Broadus_Joins_Men_s_Basketball_Staff_at_Georgetown.aspx",
       "http://www.umterps.com/ViewArticle.dbml?DB_OEM_ID=29700&amp;ATCLID=211567415",
-      "https://gwsports.com/roster.aspx?path=mbball"
+      "https://gwsports.com/roster.aspx?path=mbball",
+      "https://en.wikipedia.org/wiki/Kevin_Broadus"
     ],
     "ResearchDate": "2026-09-05"
   },
