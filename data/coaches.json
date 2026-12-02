@@ -36713,5 +36713,126 @@
       "https://longbeachstate.com/documents/download/2025/10/15/25-26_Preseason_Prospectus.pdf"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Louisville",
+    "Conference": "ACC",
+    "Coach Name": "Pat Kelsey",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Wake Forest",
+        "Role": "Director of Basketball Operations",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Wake Forest",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Associate Head Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Winthrop",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2021"
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Xavier",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Winthrop",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2021",
+        "Record": "186-95",
+        "WinPct": 0.6619
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "75-27",
+        "WinPct": 0.7353
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "51-19",
+        "WinPct": 0.7286
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Winthrop"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Winthrop"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Charleston"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Charleston"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Louisville"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Louisville"
+      }
+    ],
+    "Sources": [
+      "https://gocards.com/sports/mens-basketball/roster/coaches/pat-kelsey/3218",
+      "https://en.wikipedia.org/wiki/Pat_Kelsey",
+      "https://www.sports-reference.com/cbb/coaches/pat-kelsey-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
