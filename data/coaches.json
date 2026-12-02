@@ -39573,5 +39573,73 @@
       "https://sports-reference.com/cbb/coaches/david-riley-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "West Georgia",
+    "Conference": "ASun",
+    "Coach Name": "Dave Moore",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "St. Bonaventure",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2018"
+      },
+      {
+        "Organization": "West Georgia",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Bethel (TN)",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.A. History"
+      },
+      {
+        "Graduate College": "Christian Brothers",
+        "GraduateYear": 2002,
+        "GraduateDegree": "M.A. Education"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "West Georgia",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": null,
+        "Record": "124-110",
+        "WinPct": 0.5299
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA D-II",
+        "Result": "Second Round",
+        "School": "West Georgia"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA D-II",
+        "Result": "Second Round",
+        "School": "West Georgia"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA D-II",
+        "Result": "Second Round",
+        "School": "West Georgia"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Dave_Moore_(basketball)",
+      "https://uwgathletics.com/news/2024/3/5/mens-basketball-dave-moore-named-gsc-coach-of-the-year.aspx",
+      "https://www.sports-reference.com/cbb/coaches/dave-moore-2.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
