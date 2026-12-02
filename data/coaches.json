@@ -40994,5 +40994,112 @@
       "https://columbiaspectator.com/sports/2026/01/20/how-kevin-hovde-is-making-mens-basketball-his-own"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Denver",
+    "Conference": "Sum",
+    "Coach Name": "Tim Bergstraser",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Wisconsin-River Falls",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2015"
+      },
+      {
+        "Organization": "MSU-Moorhead",
+        "Role": "Graduate Assistant",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "Quincy",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2018"
+      },
+      {
+        "Organization": "MSU-Moorhead",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2022"
+      },
+      {
+        "Organization": "Minnesota State Moorhead",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025"
+      },
+      {
+        "Organization": "Denver",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "St. Cloud State",
+        "UndergraduateYear": 2013,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Minnesota State Moorhead",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025",
+        "Record": "75-22",
+        "WinPct": 0.7732
+      },
+      {
+        "Organization": "Denver",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "15-17",
+        "WinPct": 0.4688
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA D-II",
+        "Result": "First Round",
+        "School": "Minnesota State-Moorhead"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA D-II",
+        "Result": "Second Round",
+        "School": "Minnesota State-Moorhead"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA D-II",
+        "Result": "Sweet 16",
+        "School": "Minnesota State-Moorhead"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NSIC",
+        "Result": "Tournament Title",
+        "School": "Minnesota State-Moorhead"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NSIC",
+        "Result": "Tournament Title",
+        "School": "Minnesota State-Moorhead"
+      }
+    ],
+    "Sources": [
+      "https://denverpioneers.com/sports/mens-basketball/roster/coaches/tim-bergstraser/1069",
+      "https://en.wikipedia.org/wiki/Tim_Bergstraser",
+      "https://denverpioneers.com/staff-directory/tim-bergstraser/595"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
