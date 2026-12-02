@@ -37757,5 +37757,135 @@
       "https://www.sports-reference.com/cbb/coaches/jake-diebler-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Oklahoma St.",
+    "Conference": "B12",
+    "Coach Name": "Steve Lutz",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Incarnate Word",
+        "Role": "Assistant Coach",
+        "Start": "1995",
+        "End": "1999"
+      },
+      {
+        "Organization": "Stephen F. Austin",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2006"
+      },
+      {
+        "Organization": "SMU",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2010"
+      },
+      {
+        "Organization": "Creighton",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2017"
+      },
+      {
+        "Organization": "Purdue",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2021"
+      },
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Texas Lutheran",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": null
+      },
+      {
+        "Graduate College": "Incarnate Word",
+        "GraduateYear": 1997,
+        "GraduateDegree": "M.A. Physical Education"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024",
+        "Record": "22-13",
+        "WinPct": 0.6286
+      },
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "37-30",
+        "WinPct": 0.5522
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Western Kentucky"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Oklahoma State"
+      }
+    ],
+    "Sources": [
+      "https://okstate.com/sports/mens-basketball/roster/coaches/steve-lutz/3745",
+      "https://okstate.com/news/2024/4/1/lutz-selected-to-lead-cowboy-basketball-program",
+      "https://okstate.com/staff-directory/steve-lutz/3860"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
