@@ -33111,5 +33111,138 @@
       "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/canisius.sidearmsports.com/documents/2025/11/16/atHighPoint_GM5.pdf"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Central Arkansas",
+    "Conference": "ASun",
+    "Coach Name": "John Shulman",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Wofford",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Tennessee Tech",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "East Tennessee State",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Chattanooga",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2013"
+      },
+      {
+        "Organization": "McCallie School",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2018"
+      },
+      {
+        "Organization": "Alabama-Huntsville",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2024"
+      },
+      {
+        "Organization": "Central Arkansas",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "East Tennessee State",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      },
+      {
+        "Graduate College": "East Tennessee State",
+        "GraduateYear": null,
+        "GraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Chattanooga",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2013",
+        "Record": "145-146",
+        "WinPct": 0.4983
+      },
+      {
+        "Organization": "Alabama-Huntsville",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2024",
+        "Record": "112-39",
+        "WinPct": 0.7417
+      },
+      {
+        "Organization": "Central Arkansas",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "31-36",
+        "WinPct": 0.4627
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2004-05",
+        "Tournament": "NCAA",
+        "Result": "Tournament (D-II)",
+        "School": "Chattanooga"
+      },
+      {
+        "Season": "2008-09",
+        "Tournament": "NCAA",
+        "Result": "Tournament (D-II)",
+        "School": "Chattanooga"
+      },
+      {
+        "Season": "2019-20",
+        "Tournament": "Gulf South",
+        "Result": "Tournament Champion",
+        "School": "Alabama-Huntsville"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "Gulf South",
+        "Result": "Tournament Champion",
+        "School": "Alabama-Huntsville"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Tournament (D-II)",
+        "School": "Alabama-Huntsville"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Regional Championship Game (D-II)",
+        "School": "Alabama-Huntsville"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/John_Shulman",
+      "https://uahchargers.com/news/2024/3/18/mens-basketball-head-coach-john-shulman-resigns-to-take-position-at-central-arkansas.aspx",
+      "https://ucasports.com/sports/mens-basketball/roster/coaches/john-shulman/1659",
+      "https://coachesdatabase.com/john-shulman"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
