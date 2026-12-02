@@ -45110,5 +45110,220 @@
       "https://ydr.com/story/sports/college/zips/2026/03/30/dustin-ford-hired-akron-zips-basketball-coach/89374506007"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Arizona St.",
+    "Conference": "B12",
+    "Coach Name": "Randy Bennett",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Head Coach",
+        "Start": "2001",
+        "End": "2026"
+      },
+      {
+        "Organization": "Arizona St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "UC San Diego",
+        "UndergraduateYear": 1986,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Head Coach",
+        "Start": "2001",
+        "End": "2026",
+        "Record": "589-228",
+        "WinPct": 0.7209
+      },
+      {
+        "Organization": "Arizona St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "5-2",
+        "WinPct": 0.7143
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2004-05",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2007-08",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2008-09",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "WCC",
+        "Result": "Tournament Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "WCC",
+        "Result": "Regular Season Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "WCC",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "WCC",
+        "Result": "Regular Season Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "WCC",
+        "Result": "Tournament Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "WCC",
+        "Result": "Regular Season Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "WCC",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "WCC",
+        "Result": "Regular Season Champion",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "WCC",
+        "Result": "Regular Season Champion",
+        "School": "Saint Mary's"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Randy_Bennett",
+      "https://thesundevils.com/staff/randy-bennett",
+      "https://www.sports-reference.com/cbb/coaches/randy-bennett-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
