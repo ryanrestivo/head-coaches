@@ -37583,5 +37583,134 @@
       "https://www.sports-reference.com/cbb/coaches/donny-lind-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "New Orleans",
+    "Conference": "Slnd",
+    "Coach Name": "Stacy Hollowell",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "St. Edward's",
+        "Role": "Head Coach",
+        "Start": "1998",
+        "End": "2000"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "St. Edward's",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2002"
+      },
+      {
+        "Organization": "Qatar",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2006"
+      },
+      {
+        "Organization": "Manama Club",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2007"
+      },
+      {
+        "Organization": "LCC International",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2008"
+      },
+      {
+        "Organization": "Loyola (LA)",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2014"
+      },
+      {
+        "Organization": "Loyola (LA)",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2022"
+      },
+      {
+        "Organization": "Ole Miss",
+        "Role": "Associate Athletic Director",
+        "Start": "2022",
+        "End": "2023"
+      },
+      {
+        "Organization": "Texas Southern",
+        "Role": "Associate Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "New Orleans",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "St. Edward's",
+        "Role": "Head Coach",
+        "Start": "1998",
+        "End": "2000"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Manama Club",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2007"
+      },
+      {
+        "Organization": "LCC International",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2008"
+      },
+      {
+        "Organization": "Loyola (LA)",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2022"
+      },
+      {
+        "Organization": "New Orleans",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "10-23",
+        "WinPct": 0.303
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NAIA",
+        "Result": "National Champions",
+        "School": "Loyola (LA)"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Stacy_Hollowell",
+      "https://unoprivateers.com/news/2024/4/25/mens-basketball-privateers-basketball-announces-stacy-hollowell-naia-national-champion-as-head-coach.aspx",
+      "https://nola.com/tncms/asset/editorial/07ed45fc-0659-11ef-9eaf-87237fb76e97"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
