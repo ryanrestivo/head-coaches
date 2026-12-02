@@ -32137,24 +32137,116 @@
     "Coach Name": "Chad Boudreau",
     "Year": 2023,
     "Background": [
-      "Michael Chad Boudreau, born October 23, 1972; a 1995 Hannibal-LaGrange graduate (a B.A. in education) + a 1999 Southwest Baptist graduate (an M.Ed); married to Stacy with five children (WIU official + Wikipedia + SR)",
-      "Coaching career: HANNIBAL-LAGRANGE women's GA (1995); INDIAN HILLS lead assistant (1999-2005) - recruited two eventual NBA draft picks + an NJCAA Final Four; MILWAUKEE assistant (2005-16, under Rob Jeter) - the 2006 NCAA Tournament (an upset over Oklahoma) + two Horizon League regular-season + two tournament titles (WIU official + Wikipedia)",
-      "WISCONSIN-WHITWATER assistant (2016-17); HIGHLAND COMMUNITY COLLEGE head coach (2017-20): 76-21 (.784), 25-1 (.962) in the Arrowhead - three straight ARROWHEAD REGULAR-SEASON TITLES (2018-20) + an Arrowhead COY all three seasons + an NJCAA Region IV COY (2018 + 2020) (WIU official + Wikipedia + SR)",
-      "WESTERN ILLINOIS ASSOCIATE HEAD COACH (2020-23, under Rob Jeter) - three years in which the Leathernecks saw increases in wins + win% (overall + in the Summit League); NAMED INTERIM HEAD COACH on April 7, 2023 (WIU official + Wikipedia)",
-      "PROMOTED TO HEAD COACH (the 25th in program history) on April 13, 2023 (announced by athletic director Paul A. Bubb, after Jeter departed for Southern Utah) (WIU official + Wikipedia)",
-      "Western Illinois (OVC): 2023-24: 21-12 (13-5, 4th) - the 21 wins were the most for the program since 2012-13 + the most for a FIRST-YEAR COACH IN PROGRAM HISTORY (breaking Stix Morley's 19-win record from 1947-48) + the 13 conference wins the most since 2012-13 + 10 true-road wins (top five in the country) + a JOE B. HALL NATIONAL COY FINALIST; 2024-25: 12-19 (6-14, 10th); 2025-26: 5-26 (1-19, 11th); 38-57 (.400), 20-38 (.345) in the OVC (WIU official + Wikipedia + SR)"
+      {
+        "Organization": "Hannibal-LaGrange",
+        "Role": "Graduate Assistant (Women's)",
+        "Start": "1995",
+        "End": "1995"
+      },
+      {
+        "Organization": "Indian Hills",
+        "Role": "Lead Assistant",
+        "Start": "1999",
+        "End": "2005"
+      },
+      {
+        "Organization": "Milwaukee",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2016"
+      },
+      {
+        "Organization": "Wisconsin-Whitewater",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2017"
+      },
+      {
+        "Organization": "Highland Community College",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2020"
+      },
+      {
+        "Organization": "Western Illinois",
+        "Role": "Associate Head Coach",
+        "Start": "2020",
+        "End": "2023"
+      },
+      {
+        "Organization": "Western Illinois",
+        "Role": "Interim Head Coach",
+        "Start": "2023",
+        "End": "2023"
+      },
+      {
+        "Organization": "Western Illinois",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
     ],
     "Education": [
-      "Hannibal-LaGrange (1995, B.A. education); Southwest Baptist (1999, M.Ed) (WIU official + Wikipedia + SR)"
+      {
+        "Undergraduate College": "Hannibal-LaGrange",
+        "Undergraduate Year": 1995,
+        "Undergraduate Degree": "B.A. (Education)"
+      },
+      {
+        "Graduate College": "Southwest Baptist",
+        "Graduate Year": 1999,
+        "Graduate Degree": "M.Ed."
+      }
     ],
     "HeadCoachingRecords": [
-      "Highland Community College (Arrowhead / NJCAA) 2017-2020: 76-21 (.784), 25-1 (.962) - three straight Arrowhead regular-season titles (2018-20) + an Arrowhead COY all three seasons + an NJCAA Region IV COY (2018 + 2020) (WIU official + Wikipedia + SR)",
-      "Western Illinois (OVC) 2023-present: 2023-24: 21-12 (4th; the most wins since 2012-13 + the most for a first-year coach in program history (a Stix Morley record broken) + a Joe B. Hall finalist), 2024-25: 12-19 (10th), 2025-26: 5-26 (11th); 38-57 (.400), 20-38 (.345) in the OVC (WIU official + Wikipedia + SR)"
+      {
+        "Organization": "Highland Community College",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2020",
+        "Record": "76-21",
+        "WinPct": 0.7835
+      },
+      {
+        "Organization": "Western Illinois",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "38-57",
+        "WinPct": 0.4
+      }
     ],
     "PostseasonExperience": [
-      "On staff (Milwaukee under Jeter): the 2006 NCAA Tournament (an upset over Oklahoma) + two Horizon regular-season + two tournament titles (WIU official + Wikipedia)",
-      "On staff (Indian Hills): an NJCAA Final Four (WIU official)",
-      "As head coach (Western Illinois): no NCAA Tournament (WIU official + Wikipedia + SR)"
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA",
+        "Result": "Tournament (on staff, upset over Oklahoma)",
+        "School": "Milwaukee"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "Arrowhead",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Highland Community College"
+      },
+      {
+        "Season": "2019-20",
+        "Tournament": "Arrowhead",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Highland Community College"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NJCAA Region IV",
+        "Result": "COY",
+        "School": "Highland Community College"
+      },
+      {
+        "Season": "2019-20",
+        "Tournament": "NJCAA Region IV",
+        "Result": "COY",
+        "School": "Highland Community College"
+      }
     ],
     "Sources": [
       "https://goleathernecks.com/staff-directory/chad-boudreau/559",
