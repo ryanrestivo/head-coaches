@@ -31206,28 +31206,162 @@
     "Coach Name": "Grant McCasland",
     "Year": 2023,
     "Background": [
-      "Grant McCasland, an Irving, Tex. native (an Irving HS graduate, 1994) + a 1999 Baylor graduate (B.S.) + a 2001 Texas Tech graduate (M.S.); married to Cece (a former Texas Tech soccer player) with four children (Texas Tech official + SR)",
-      "Coaching career: TEXAS TECH director of operations (1999-2001, under James Dickey); NORTHEASTERN JC assistant (2001-03); MIDLAND COLLEGE head coach (2004-09) - a 2007 NJCAA NATIONAL CHAMPIONSHIP + a 2005 NJCAA Elite Eight + a 2009 NJCAA Final (six players earned D-I scholarships); MIDWESTERN STATE head coach (2009-11): 56-12 (.823) - back-to-back NCAA Division II Elite Eights (2009-10: 31-3, 2010-11: 25-9); BAYLOR assistant (2011-16, under Scott Drew) - NCAAs in 2012, 2014, 2015 + 2016 (a 2012 Elite Eight + a 2013-14 Sweet 16) + the 2013 NIT CHAMPIONSHIP (the program's first postseason title); ARKANSAS STATE head coach (2016-17): 20-12 (11-7) - a 10-win improvement, the 2nd-best D-I turnaround that season (Texas Tech official + SR)",
-      "NORTH TEXAS head coach (2017-23): 135-65 (.675) - the 2020 C-USA COY + three straight C-USA championship titles + the 2021 C-USA TOURNAMENT TITLE + a two-time C-USA regular-season champion (2020 + 2022) + a 2021 NCAA win over Purdue (the program's FIRST-EVER NCAA TOURNAMENT WIN) + the 2023 NIT CHAMPIONSHIP + the nation's leading scoring defense in 2022 + 2023 (55.7 ppg both seasons) - 2019-20: 20-11 (14-4 C-USA), 2020-21: 18-10 (9-5; C-USA tournament title; the Purdue win), 2021-22: 25-7 (16-2; C-USA regular-season title; NIT second round), 2022-23: 31-7 (16-4; NIT champions) (Texas Tech official + SR)",
-      "NAMED THE 19TH HEAD COACH IN TEXAS TECH HISTORY on March 31, 2023 (announced by athletic director Kirby Hocutt along with a six-year contract; formally introduced at United Supermarkets Arena) (Texas Tech official + SR)",
-      "Texas Tech (Big 12): 2023-24: 23-11 (.676, 11-7, T-3rd) - 15-2 at home + six AP Top 25 wins (incl. a 79-50 win over No. 6 Kansas + a 78-68 win over No. 11 Baylor), a No. 6 seed (a first-round loss to NC State); the 3rd coach in program history to reach 20 wins in his first season + the 4th to make the NCAA Tournament in his first; 2024-25: 28-9 (.757, 15-5, 2nd) - a program-record 15 Big 12 wins + a program-record 8 conference road wins, a No. 3 seed (a program-record) + the program's THIRD ELITE 8 + a Naismith Werner Ladder COY SEMIFINALIST + five straight AP Top 10 weeks (a program record); 2025-26: 23-11 (.676, 12-6, 3rd) - the FIRST-SEASON IN PROGRAM HISTORY RANKED IN THE AP TOP 25 ALL SEASON + an NCAA second round; 74-31 (.705), 38-18 in the Big 12 - the first Texas Tech coach to reach the NCAA Tournament in each of his first three seasons (Texas Tech official + SR + Texas Tech record book)"
+      {
+        "Organization": "Texas Tech",
+        "Role": "Director of Operations",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Northeastern JC",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "Midland College",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Midwestern State",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2016"
+      },
+      {
+        "Organization": "Arkansas State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2017"
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023"
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
     ],
     "Education": [
-      "Baylor (1999, B.S.); Texas Tech (2001, M.S.) (Texas Tech official + SR)"
+      {
+        "Undergraduate College": "Baylor",
+        "Undergraduate Year": 1999,
+        "Undergraduate Degree": "B.S."
+      },
+      {
+        "Graduate College": "Texas Tech",
+        "Graduate Year": 2001,
+        "Graduate Degree": "M.S."
+      }
     ],
     "HeadCoachingRecords": [
-      "Midland College (NJCAA) 2004-2009: a 2007 NJCAA NATIONAL CHAMPIONSHIP + a 2005 Elite Eight + a 2009 Final (Texas Tech official)",
-      "Midwestern State (LSC) 2009-2011: 31-3 (10-2), 25-9 (9-5); 56-12 (.823) - back-to-back NCAA D-II Elite Eights (Texas Tech official + SR)",
-      "Arkansas State (SBC) 2016-2017: 20-12 (11-7) - a 10-win improvement, the 2nd-best D-I turnaround (Texas Tech official + SR)",
-      "North Texas (C-USA) 2017-2023: 20-18 (8-10), 21-12 (8-10), 20-11 (14-4), 18-10 (9-5; C-USA tournament title; the 2021 Purdue win), 25-7 (16-2; C-USA regular-season title), 31-7 (16-4; NIT champions); 135-65 (.675) - the 2020 C-USA COY + three straight C-USA titles + the nation's leading scoring defense (2022 + 2023) (Texas Tech official + SR)",
-      "Texas Tech (Big 12) 2023-present: 23-11 (T-3rd; 6 AP Top 25 wins), 28-9 (2nd; a program-record 15 Big 12 wins + an Elite 8 + a Naismith semifinalist), 23-11 (3rd; AP Top 25 all season, a first); 74-31 (.705), 38-18 in the Big 12 (Texas Tech official + SR + Texas Tech record book)"
+      {
+        "Organization": "Midland College",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Midwestern State",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2011",
+        "Record": "56-12",
+        "WinPct": 0.8235
+      },
+      {
+        "Organization": "Arkansas State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2017",
+        "Record": "20-12",
+        "WinPct": 0.625
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2023",
+        "Record": "135-65",
+        "WinPct": 0.675
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "74-31",
+        "WinPct": 0.7048
+      }
     ],
     "PostseasonExperience": [
-      "Texas Tech: the 2025 NCAA ELITE 8 (the program's 3rd) + the 2024 + 2026 NCAAs (a first for the program in 3 straight first seasons) (Texas Tech official + SR)",
-      "North Texas: the 2021 C-USA TOURNAMENT TITLE + the 2021 NCAA win over Purdue (the program's first) + the 2022 NIT second round + the 2023 NIT CHAMPIONSHIP (Texas Tech official + SR)",
-      "Baylor (assistant under Drew): the 2013 NIT CHAMPIONSHIP (the program's first postseason title) + a 2012 Elite Eight + a 2013-14 Sweet 16 (Texas Tech official)",
-      "Midwestern State: back-to-back NCAA D-II Elite Eights (2010 + 2011) (Texas Tech official)",
-      "Midland College: the 2007 NJCAA NATIONAL CHAMPIONSHIP (Texas Tech official)"
+      {
+        "Season": "2005-06",
+        "Tournament": "NJCAA",
+        "Result": "Elite Eight",
+        "School": "Midland College"
+      },
+      {
+        "Season": "2007-08",
+        "Tournament": "NJCAA",
+        "Result": "Champion",
+        "School": "Midland College"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite Eight",
+        "School": "Midwestern State"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite Eight",
+        "School": "Midwestern State"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NIT",
+        "Result": "Champion (on staff)",
+        "School": "Baylor"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "C-USA",
+        "Result": "Tournament Champion",
+        "School": "North Texas"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Champion",
+        "School": "North Texas"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Texas Tech"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Texas Tech"
+      }
     ],
     "Sources": [
       "https://texastech.com/sports/mens-basketball/roster/coaches/grant-mccasland/4219",
