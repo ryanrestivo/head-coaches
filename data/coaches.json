@@ -46956,5 +46956,166 @@
       "https://www.kansas.com/sports/college/big-12/kansas-state/article317819148.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "LSU",
+    "Conference": "SEC",
+    "Coach Name": "Will Wade",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Chattanooga",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022"
+      },
+      {
+        "Organization": "McNeese",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "NC State",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Chattanooga",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2015",
+        "Record": "40-25",
+        "WinPct": 0.6154
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2017",
+        "Record": "51-20",
+        "WinPct": 0.7183
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022",
+        "Record": "105-51",
+        "WinPct": 0.6731
+      },
+      {
+        "Organization": "McNeese",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025",
+        "Record": "50-9",
+        "WinPct": 0.8475
+      },
+      {
+        "Organization": "NC State",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": "2026",
+        "Record": "20-14",
+        "WinPct": 0.5882
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2013-14",
+        "Tournament": "CIT",
+        "Result": "First Round",
+        "School": "Chattanooga"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "VCU"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "VCU"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "LSU"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "LSU"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "LSU"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "LSU"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "McNeese"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "McNeese"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "First Four",
+        "School": "NC State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Will_Wade",
+      "https://lsusports.net/sports/mb/roster/season/2026-27/staff/will-wade",
+      "https://apnews.com/article/lsu-will-wade-coach-e2d346efb0d0f3b01b7151cc9b22ac8a"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
