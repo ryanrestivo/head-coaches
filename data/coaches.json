@@ -2947,7 +2947,14 @@
       "http://www.carnegiemellontoday.com/issues/july-2009-issue/feature-stories/point-person/",
       "http://www.muredhawks.com/fls/26100/sports/m_basketball/PDF/2013-14MBKMediaSupplement_Web.pdf?SPSID%3D617734%26SPID%3D87615%26DB_LANG%3DC%26DB_OEM_ID%3D26100"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Carnegie Mellon",
+        "UndergraduateYear": 1985,
+        "UndergraduateDegree": "B.A. Industrial Management"
+      }
+    ]
   },
   {
     "School": "South Dakota St.",
