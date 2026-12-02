@@ -48948,5 +48948,102 @@
       "https://tarletonsports.com/news/2026/3/12/mens-basketball-tarleton-state-names-eric-haut-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Tennessee Tech",
+    "Conference": "SC",
+    "Coach Name": "Tobin Anderson",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "St. Thomas Aquinas",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2022"
+      },
+      {
+        "Organization": "FDU",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2023"
+      },
+      {
+        "Organization": "Iona",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Special Assistant",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Tennessee Tech",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Wesleyan",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "St. Thomas Aquinas",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2022",
+        "Record": "209-62",
+        "WinPct": 0.7712
+      },
+      {
+        "Organization": "FDU",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2023"
+      },
+      {
+        "Organization": "Iona",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025",
+        "Record": "33-34",
+        "WinPct": 0.4925
+      },
+      {
+        "Organization": "Tennessee Tech",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "6-2",
+        "WinPct": 0.75
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite 8",
+        "School": "St. Thomas Aquinas"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Second Round (16-seed beat 1-seed Purdue)",
+        "School": "FDU"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Tobin_Anderson",
+      "https://ttusports.com/sports/mbkb/2025-26/releases/20260313j0kn5a",
+      "https://espn.com/mens-college-basketball/story/_/id/48189397/sources-tennessee-tech-finalizing-deal-hire-tobin-anderson-head-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
