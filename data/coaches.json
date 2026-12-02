@@ -20390,7 +20390,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Keene State",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "B.S. Public Safety Science"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "1998-99",
@@ -20422,7 +20428,8 @@
       "http://www.gopsusports.com/sports/m-baskbl/mtt/jim_ferry_1051203.html",
       "https://brooklyn.liuathletics.com/coaches.aspx?rc=168",
       "https://goduquesne.com/sports/mens-basketball/roster/coaches/jim-ferry/164",
-      "https://gopsusports.com/news/2021/3/15/mens-basketball-micah-shrewsberry-named-mens-basketball-coach.aspx"
+      "https://gopsusports.com/news/2021/3/15/mens-basketball-micah-shrewsberry-named-mens-basketball-coach.aspx",
+      "https://gopsusports.com/staff/jim-ferry"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "2020 listed in CSV = Penn State interim HC year; later became UMBC 2021+"
