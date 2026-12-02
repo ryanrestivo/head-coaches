@@ -35159,7 +35159,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Charter Oak State College",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": "B.S. General/Individualized Studies"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Baylor",
@@ -35201,7 +35207,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Jerome_Tang",
       "https://kstatesports.com/sports/mens-basketball/roster/coaches/jerome-tang/2820",
-      "https://www.sports-reference.com/cbb/coaches/jerome-tang-1.html"
+      "https://www.sports-reference.com/cbb/coaches/jerome-tang-1.html",
+      "https://baylorbears.com/sports/mens-basketball/roster/coaches/jerome-tang/3003"
     ],
     "ResearchDate": "2026-12-01"
   },
