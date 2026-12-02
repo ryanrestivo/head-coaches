@@ -46731,5 +46731,102 @@
       "https://www.sports-reference.com/cbb/coaches/jon-cremins-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Georgia Tech",
+    "Conference": "ACC",
+    "Coach Name": "Scott Cross",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "UT Arlington",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "2006"
+      },
+      {
+        "Organization": "UT Arlington",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2018"
+      },
+      {
+        "Organization": "TCU",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2019"
+      },
+      {
+        "Organization": "Troy",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2026"
+      },
+      {
+        "Organization": "Georgia Tech",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Texas-Arlington",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UT Arlington",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2018",
+        "Record": "225-161",
+        "WinPct": 0.5829
+      },
+      {
+        "Organization": "Troy",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2026",
+        "Record": "125-99",
+        "WinPct": 0.558
+      },
+      {
+        "Organization": "Georgia Tech",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "4-0",
+        "WinPct": 1.0
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2007-08",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "UT Arlington"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Troy"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Troy"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/scott-cross-1.html",
+      "https://ramblinwreck.com/sports/m-baskbl/roster/season/2026-27/staff/scott-cross",
+      "https://www.wtoc.com/2026/03/20/scott-cross-named-georgia-tech-mens-basketball-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
