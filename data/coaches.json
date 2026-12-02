@@ -39060,5 +39060,79 @@
       "https://www.coachesdatabase.com/marty-richter/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "UT Rio Grande Valley",
+    "Conference": "Slnd",
+    "Coach Name": "Kahil Fennell",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "UT Permian Basin",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "UT Permian Basin",
+        "Role": "Associate Head Coach",
+        "Start": "2016",
+        "End": "2017"
+      },
+      {
+        "Organization": "Portland State",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2018"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Director of Basketball Operations",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "BYU",
+        "Role": "Assistant Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "UT Rio Grande Valley",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Redlands",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UT Rio Grande Valley",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026",
+        "Record": "35-31",
+        "WinPct": 0.5303
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://goutrgv.com/news/2024/4/5/utrgv-names-kahil-fennell-as-mens-basketball-head-coach.aspx",
+      "https://byucougars.com/staff/kahil-fennell",
+      "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
