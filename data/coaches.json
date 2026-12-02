@@ -35867,5 +35867,92 @@
       "https://en.wikipedia.org/wiki/John_Jakus"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Fresno St.",
+    "Conference": "MWC",
+    "Coach Name": "Vance Walberg",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Pepperdine",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2008"
+      },
+      {
+        "Organization": "UMass",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2011"
+      },
+      {
+        "Organization": "Denver Nuggets",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Philadelphia 76ers",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "Sacramento Kings",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "Clovis West HS",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2024"
+      },
+      {
+        "Organization": "Fresno St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "CSU Bakersfield",
+        "UndergraduateYear": 1978,
+        "UndergraduateDegree": "B.S. Political Science"
+      },
+      {
+        "Graduate College": "Saint Mary's College",
+        "GraduateYear": 1986,
+        "GraduateDegree": "Master's in Health, P.E. & Recreation"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Pepperdine",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2008",
+        "Record": "14-35",
+        "WinPct": 0.2857
+      },
+      {
+        "Organization": "Fresno St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "19-45",
+        "WinPct": 0.2969
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/vance-walberg-1.html",
+      "https://gobulldogs.com/sports/mens-basketball/roster/coaches/vance-walberg/4851",
+      "https://gobulldogs.com/documents/download/2025/10/22/2025-26_MBB_Note.pdf"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
