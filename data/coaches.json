@@ -22222,7 +22222,13 @@
         "WinPct": 0.4472
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UNLV",
+        "UndergraduateYear": 1978,
+        "UndergraduateDegree": null
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "New Mexico State",
