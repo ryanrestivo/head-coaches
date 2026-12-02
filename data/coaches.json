@@ -42847,5 +42847,43 @@
       "https://golobos.com/staff/eric-olen"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "North Florida",
+    "Conference": "ASun",
+    "Coach Name": "Bobby Kennen",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "North Florida",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2025"
+      },
+      {
+        "Organization": "North Florida",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "North Florida",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "7-25",
+        "WinPct": 0.2188
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Kennen",
+      "https://www.sports-reference.com/cbb/coaches/bobby-kennen-1.html",
+      "https://unfospreys.com/sports/mens-basketball/roster/coaches/bobby--kennen/1729"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
