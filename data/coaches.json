@@ -41695,5 +41695,108 @@
       "https://en.wikipedia.org/wiki/Iona_Gaels_men%27s_basketball"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Iowa",
+    "Conference": "B10",
+    "Coach Name": "Ben McCollum",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Northwest Missouri State",
+        "Role": "Graduate Assistant",
+        "Start": "2003",
+        "End": "2005"
+      },
+      {
+        "Organization": "Emporia State",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2009"
+      },
+      {
+        "Organization": "Northwest Missouri State",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2024"
+      },
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "Iowa",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Northwest Missouri State",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Northwest Missouri State",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2024",
+        "Record": "395-91",
+        "WinPct": 0.8128
+      },
+      {
+        "Organization": "Drake",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "31-4",
+        "WinPct": 0.8857
+      },
+      {
+        "Organization": "Iowa",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "24-13",
+        "WinPct": 0.6486
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Drake"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "MVC",
+        "Result": "Regular Season Champion",
+        "School": "Drake"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "MVC",
+        "Result": "Tournament Champion",
+        "School": "Drake"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Iowa"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ben_McCollum",
+      "https://storage.googleapis.com/hawkeyesports-prod/2025/11/12/HbX2EHHnhWz2anmxkY9lIaZsN9vW2R4dDX9v3nIw.pdf",
+      "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
