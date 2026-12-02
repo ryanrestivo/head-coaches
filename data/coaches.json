@@ -49638,5 +49638,115 @@
       "https://www.sports-reference.com/cbb/schools/utah-state/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Weber St.",
+    "Conference": "BSky",
+    "Coach Name": "Kaleb Canales",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "UT Arlington",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2004"
+      },
+      {
+        "Organization": "Portland Trail Blazers",
+        "Role": "Video Intern",
+        "Start": "2005",
+        "End": "2006"
+      },
+      {
+        "Organization": "Portland Trail Blazers",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2012"
+      },
+      {
+        "Organization": "Portland Trail Blazers",
+        "Role": "Interim Head Coach (NBA)",
+        "Start": "2012",
+        "End": "2012"
+      },
+      {
+        "Organization": "Dallas Mavericks",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2018"
+      },
+      {
+        "Organization": "New York Knicks",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2020"
+      },
+      {
+        "Organization": "Indiana Pacers",
+        "Role": "Assistant Coach",
+        "Start": "2020",
+        "End": "2021"
+      },
+      {
+        "Organization": "Texas Legends",
+        "Role": "Associate Head Coach (G League)",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Mexico Men's National Team",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2026"
+      },
+      {
+        "Organization": "Troy",
+        "Role": "Associate Head Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Weber St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "UT Arlington",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": null
+      },
+      {
+        "Undergraduate College": "Virginia Commonwealth",
+        "UndergraduateYear": 2005,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Weber St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "2-6",
+        "WinPct": 0.25
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Troy"
+      }
+    ],
+    "Sources": [
+      "https://weberstatesports.com/sports/mens-basketball/roster/coaches/kaleb-canales/1238",
+      "https://weberstatesports.com/news/2026/4/3/mens-basketball-kaleb-canales-named-weber-state-mens-basketball-head-coach",
+      "https://www.basketball-reference.com/coaches/canalka99c.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
