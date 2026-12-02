@@ -32584,5 +32584,153 @@
       "https://goshockers.com/sports/mens-basketball/roster/coaches/paul-mills/1372"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Arkansas",
+    "Conference": "SEC",
+    "Coach Name": "John Calipari",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "UMass",
+        "Role": "Head Coach",
+        "Start": "1988",
+        "End": "1996"
+      },
+      {
+        "Organization": "New Jersey Nets",
+        "Role": "Head Coach",
+        "Start": "1998",
+        "End": "1999"
+      },
+      {
+        "Organization": "Philadelphia 76ers",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2000"
+      },
+      {
+        "Organization": "Memphis",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2009"
+      },
+      {
+        "Organization": "Kentucky",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2024"
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Rutgers (New Jersey)",
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UMass",
+        "Role": "Head Coach",
+        "Start": "1988",
+        "End": "1996",
+        "Record": "193-71",
+        "WinPct": 0.7311
+      },
+      {
+        "Organization": "Memphis",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2009",
+        "Record": "252-69",
+        "WinPct": 0.785
+      },
+      {
+        "Organization": "Kentucky",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2024",
+        "Record": "410-123",
+        "WinPct": 0.7692
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "54-26",
+        "WinPct": 0.675
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "1995-96",
+        "Tournament": "NCAA",
+        "Result": "Final Four",
+        "School": "UMass"
+      },
+      {
+        "Season": "2007-08",
+        "Tournament": "NCAA",
+        "Result": "National Championship Game (Runner-Up)",
+        "School": "Memphis"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA",
+        "Result": "Final Four",
+        "School": "Kentucky"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Champion",
+        "School": "Kentucky"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Runner-Up",
+        "School": "Kentucky"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Final Four",
+        "School": "Kentucky"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Arkansas"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Arkansas"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "SEC",
+        "Result": "Tournament Champion",
+        "School": "Arkansas"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/John_Calipari",
+      "https://arkansasrazorbacks.com/coache/john-calipari",
+      "https://sports-reference.com/cbb/coaches/john-calipari-1.html",
+      "https://kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article287473265.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
