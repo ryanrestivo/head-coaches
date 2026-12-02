@@ -2161,7 +2161,14 @@
       "http://www.sfasports.com/sports/mens-basketball/roster/coaches/brad-underwood/",
       "http://hsuathletics.com/sports/m-baskbl/Lettermen"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Kansas State",
+        "UndergraduateYear": 1986,
+        "UndergraduateDegree": "B.S. Radio and Television Communications"
+      }
+    ]
   },
   {
     "School": "Pacific",
