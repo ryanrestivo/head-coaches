@@ -38140,5 +38140,78 @@
       "https://www.sports-reference.com/cbb/coaches/ed-schilling-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Rice",
+    "Conference": "Amer",
+    "Coach Name": "Rob Lanier",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Georgia State",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "SMU",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Rice",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Georgia State",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "SMU",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Rice",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Siena"
+      }
+    ],
+    "Sources": [
+      "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299",
+      "https://en.wikipedia.org/wiki/Rob_Lanier",
+      "https://news.rice.edu/news/2024/were-going-win-rice-welcomes-rob-lanier-new-head-coach-mens-basketball"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
