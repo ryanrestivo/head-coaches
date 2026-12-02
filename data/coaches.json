@@ -35780,5 +35780,92 @@
       "https://gsutigers.com/staff-directory/patrick-crarey/413"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Florida Atlantic",
+    "Conference": "Amer",
+    "Coach Name": "John Jakus",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Baylor",
+        "Role": "Graduate Assistant",
+        "Start": "2012",
+        "End": "2014"
+      },
+      {
+        "Organization": "Gonzaga",
+        "Role": "Director of Basketball Operations",
+        "Start": "2014",
+        "End": "2017"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2022"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Florida Atlantic",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Florida Atlantic",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "36-31",
+        "WinPct": 0.5373
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "National Championship (as director of operations)",
+        "School": "Gonzaga"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "National Championship (as assistant)",
+        "School": "Baylor"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Second Round (as associate head coach)",
+        "School": "Baylor"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Second Round (as associate head coach)",
+        "School": "Baylor"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Florida Atlantic"
+      }
+    ],
+    "Sources": [
+      "https://fausports.com/staff-directory/john-jakus/1962",
+      "https://fau.edu/president/blog/welcome-coach-jakus",
+      "https://en.wikipedia.org/wiki/John_Jakus"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
