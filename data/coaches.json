@@ -35068,5 +35068,78 @@
       "https://www.sports-reference.com/cbb/coaches/jim-shaw-2.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Utah St.",
+    "Conference": "MWC",
+    "Coach Name": "Danny Sprinkle",
+    "Year": 2023,
+    "Background": [
+      {
+        "Organization": "Montana State",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2023"
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024"
+      },
+      {
+        "Organization": "Washington",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Montana State",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2023",
+        "Record": "81-43",
+        "WinPct": 0.6532
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2024",
+        "Record": "28-7",
+        "WinPct": 0.8
+      },
+      {
+        "Organization": "Washington",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "34-37",
+        "WinPct": 0.4789
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Montana State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Utah St."
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Danny_Sprinkle",
+      "https://utahstateaggies.com/sports/mens-basketball/roster/coaches/danny-sprinkle/785",
+      "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
