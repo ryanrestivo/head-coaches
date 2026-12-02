@@ -36220,5 +36220,93 @@
       "https://hoopdirt.com/official-doty-named-head-basketball-coach-at-houston-christian/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "IU Indy (IUPUI)",
+    "Conference": "Horz",
+    "Coach Name": "Paul Corsaro",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "UIndy",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2018"
+      },
+      {
+        "Organization": "Fort Wayne",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2020"
+      },
+      {
+        "Organization": "UIndy",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2024"
+      },
+      {
+        "Organization": "IU Indy (IUPUI)",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025"
+      },
+      {
+        "Organization": "IBSL Israel",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "UIndy",
+        "UndergraduateYear": 2012,
+        "UndergraduateDegree": "B.S. Communications"
+      },
+      {
+        "Graduate College": "UIndy",
+        "GraduateYear": 2014,
+        "GraduateDegree": "M.B.A."
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UIndy",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": "2024",
+        "Record": "79-37",
+        "WinPct": 0.681
+      },
+      {
+        "Organization": "IU Indy (IUPUI)",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2025",
+        "Record": "10-20",
+        "WinPct": 0.3333
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA D-II",
+        "Result": "#1 seed (Midwest Regional)",
+        "School": "UIndy"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA D-II",
+        "Result": "#1 seed (Midwest Regional)",
+        "School": "UIndy"
+      }
+    ],
+    "Sources": [
+      "https://iuindyjags.com/sports/mens-basketball/roster/coaches/paul-corsaro/1219",
+      "https://www.paulcorsarobasketball.com/",
+      "https://athletics.uindy.edu/news/2024/3/25/mens-basketball-corsaro-steps-down-to-lead-crosstown-iu-indianapolis.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
