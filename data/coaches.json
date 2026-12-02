@@ -48066,5 +48066,104 @@
       "https://unipanthers.com/documents/download/2026/10/23/2026-27_UNI_Men_s_Basketball_Media_Guide.pdf"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Oregon St.",
+    "Conference": "P12",
+    "Coach Name": "Justin Joyner",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2022"
+      },
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Director of Operations",
+        "Start": null,
+        "End": "2022"
+      },
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Associate Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Michigan",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "Oregon St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "UC Santa Barbara",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Oregon St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "7-0",
+        "WinPct": 1.0
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NIT",
+        "Result": "Tournament",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Saint Mary's"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Michigan"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "National Championship",
+        "School": "Michigan"
+      }
+    ],
+    "Sources": [
+      "http://osubeavers.com/sports/mens-basketball/roster/coaches/justin-joyner/3409",
+      "https://osubeavers.com/news/2026/3/11/mens-basketball-joyner-named-head-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Oregon_State_Beavers_men%27s_basketball"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
