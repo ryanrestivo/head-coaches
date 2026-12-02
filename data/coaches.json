@@ -47408,5 +47408,122 @@
       "https://crescentcitysports.com/ryan-cross-named-ulm-head-coach-of-mens-basketball/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Michigan",
+    "Conference": "B10",
+    "Coach Name": "Mike Boynton",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Furman",
+        "Role": "Graduate Assistant",
+        "Start": "2004",
+        "End": "2005"
+      },
+      {
+        "Organization": "Coastal Carolina",
+        "Role": "Assistant Coach",
+        "Start": "2005",
+        "End": "2007"
+      },
+      {
+        "Organization": "Wofford",
+        "Role": "Associate Head Coach",
+        "Start": "2007",
+        "End": "2008"
+      },
+      {
+        "Organization": "South Carolina",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2013"
+      },
+      {
+        "Organization": "Stephen F. Austin",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2016"
+      },
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2017"
+      },
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024"
+      },
+      {
+        "Organization": "Michigan",
+        "Role": "Assistant Coach / Defensive Coordinator",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "Michigan",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2024",
+        "Record": "119-109",
+        "WinPct": 0.5219
+      },
+      {
+        "Organization": "Michigan",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2017-18",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "Big Ten",
+        "Result": "Tournament Champion",
+        "School": "Michigan"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "National Championship",
+        "School": "Michigan"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Mike_Boynton",
+      "https://mgoblue.com/sports/mens-basketball/roster/coaches/mike-boynton-jr/6723",
+      "https://bigten.org/news/2026/7/11/boynton-jr-named-head-coach-of-men-s-basketball-program-071126-60163.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
