@@ -9572,7 +9572,13 @@
         "End": "2025"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "SUNY Oneonta",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "B.S. Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2022-23",
@@ -9586,7 +9592,8 @@
       "http://grfx.cstv.com/photos/schools/va/sports/m-baskbl/auto_pdf/2012-13/misc_non_event/2012-13mbbfactbook.pdf",
       "http://wsucougars.com/sports/2013/4/18/208185435.aspx",
       "http://www.charlotteobserver.com/sports/college/article205850739.html",
-      "http://www.oneontaathletics.com/hof.aspx?hof=79"
+      "http://www.oneontaathletics.com/hof.aspx?hof=79",
+      "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/ron-sanchez/973"
     ],
     "ResearchDate": "2026-09-05"
   },
