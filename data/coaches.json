@@ -25335,7 +25335,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Minnesota",
+        "UndergraduateYear": 2005,
+        "UndergraduateDegree": "B.S. Sociology"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Minnesota",
