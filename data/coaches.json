@@ -48686,5 +48686,128 @@
       "https://apnews.com/article/south-florida-coach-chris-mack-hired-e4caa10634cd18cc4a280384c14d7d5c"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "St. Bonaventure",
+    "Conference": "A10",
+    "Coach Name": "Mike MacDonald",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Canisius",
+        "Role": "Graduate Assistant",
+        "Start": "1988",
+        "End": "1990"
+      },
+      {
+        "Organization": "Canisius",
+        "Role": "Assistant Coach",
+        "Start": "1990",
+        "End": "1997"
+      },
+      {
+        "Organization": "Canisius",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2006"
+      },
+      {
+        "Organization": "Medaille",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2014"
+      },
+      {
+        "Organization": "Daemen",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2026"
+      },
+      {
+        "Organization": "St. Bonaventure",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "St. Bonaventure",
+        "UndergraduateYear": 1988,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Canisius",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2006",
+        "Record": "108-153",
+        "WinPct": 0.4138
+      },
+      {
+        "Organization": "Medaille",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2014",
+        "Record": "149-73",
+        "WinPct": 0.6712
+      },
+      {
+        "Organization": "Daemen",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2026",
+        "Record": "265-86",
+        "WinPct": 0.755
+      },
+      {
+        "Organization": "St. Bonaventure",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "7-1",
+        "WinPct": 0.875
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA D-II",
+        "Result": "Regionals First Round",
+        "School": "Daemen"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite 8",
+        "School": "Daemen"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA D-II",
+        "Result": "Regional Semifinals",
+        "School": "Daemen"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA D-II",
+        "Result": "Regional Semifinals",
+        "School": "Daemen"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite 8",
+        "School": "Daemen"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/mike-macdonald-1.html",
+      "https://gobonnies.com/news/2026/3/31/bonnies-welcome-mike-macdonald-as-head-mens-basketball-coach.aspx",
+      "https://en.wikipedia.org/wiki/Mike_MacDonald_(basketball)"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
