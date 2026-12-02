@@ -43440,5 +43440,58 @@
       "https://sjuhawks.com/sports/mens-basketball/roster/coaches/steve-donahue/1144"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Samford",
+    "Conference": "SC",
+    "Coach Name": "Lenny Acuff",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Lipscomb",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2025"
+      },
+      {
+        "Organization": "Samford",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Lipscomb",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2025",
+        "Record": "110-82",
+        "WinPct": 0.5729
+      },
+      {
+        "Organization": "Samford",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "18-14",
+        "WinPct": 0.5625
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Lipscomb"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Lennie_Acuff",
+      "https://samfordsports.com/sports/mens-basketball/roster/coaches/lennie-acuff/2065",
+      "https://www.sports-reference.com/cbb/coaches/lennie-acuff-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
