@@ -49507,5 +49507,136 @@
       "https://krgv.com/news/utrgv-introduces-men-s-basketball-head-coach-brandon-chambers"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Utah St.",
+    "Conference": "P12",
+    "Coach Name": "Ben Jacobson",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "North Dakota",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "North Dakota State",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2006"
+      },
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2026"
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "North Dakota",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Northern Iowa",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2026",
+        "Record": "397-259",
+        "WinPct": 0.6052
+      },
+      {
+        "Organization": "Utah St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "7-1",
+        "WinPct": 0.875
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2008-09",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "CIT",
+        "Result": "Quarterfinals",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "CIT",
+        "Result": "Semifinal",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2015-16",
+        "Tournament": "NCAA",
+        "Result": "Second Round",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "First Round",
+        "School": "Northern Iowa"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Northern Iowa"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/ben-jacobson-4.html",
+      "https://utahstateaggies.com/staff-directory/ben-jacobson/784",
+      "https://www.sports-reference.com/cbb/schools/utah-state/men/coaches.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
