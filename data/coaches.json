@@ -47355,5 +47355,58 @@
       "https://lrtrojans.com/staff-directory/travis-ford/2382"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Louisiana Monroe",
+    "Conference": "SB",
+    "Coach Name": "Ryan Cross",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": null,
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026",
+        "Record": "80-42"
+      },
+      {
+        "Organization": "Louisiana Monroe",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Louisiana Monroe",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": null,
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026",
+        "Record": "80-42",
+        "WinPct": 0.6557
+      },
+      {
+        "Organization": "Louisiana Monroe",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "2-6",
+        "WinPct": 0.25
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ryan_Cross_(basketball)",
+      "https://ulmwarhawks.com/sports/mens-basketball/roster/coaches/ryan-cross/4418",
+      "https://crescentcitysports.com/ryan-cross-named-ulm-head-coach-of-mens-basketball/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
