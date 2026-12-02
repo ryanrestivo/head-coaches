@@ -38863,5 +38863,102 @@
       "https://ovcsports.com/news/2024/3/27/shulman-named-ut-martin-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "USC",
+    "Conference": "B10",
+    "Coach Name": "Eric Musselman",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Nevada",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2019"
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2024"
+      },
+      {
+        "Organization": "USC",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Nevada",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2019",
+        "Record": "110-34",
+        "WinPct": 0.7639
+      },
+      {
+        "Organization": "Arkansas",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2024",
+        "Record": "111-59",
+        "WinPct": 0.6529
+      },
+      {
+        "Organization": "USC",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "40-32",
+        "WinPct": 0.5556
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "CBI",
+        "Result": "Champions",
+        "School": "Nevada"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Nevada"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Nevada"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Arkansas"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Arkansas"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Arkansas"
+      }
+    ],
+    "Sources": [
+      "https://wikipedia.org/wiki/Eric_Musselman",
+      "https://usctrojans.com/news/2024/4/4/musselman-named-usc-mens-basketball-head-coach",
+      "https://sports-reference.com/cbb/coaches/eric-musselman-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
