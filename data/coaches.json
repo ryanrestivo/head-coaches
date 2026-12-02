@@ -32932,5 +32932,184 @@
       "https://www.yahoo.com/news/bidding-farewell-coach-mike-degeorge-045323683.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Canisius",
+    "Conference": "MAAC",
+    "Coach Name": "Jim Christian",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Assistant Coach",
+        "Start": "1990",
+        "End": "1992"
+      },
+      {
+        "Organization": "St. Francis (Pa.)",
+        "Role": "Assistant Coach",
+        "Start": "1992",
+        "End": "1994"
+      },
+      {
+        "Organization": "Western Kentucky",
+        "Role": "Assistant Coach",
+        "Start": "1994",
+        "End": "1995"
+      },
+      {
+        "Organization": "Miami (Ohio)",
+        "Role": "Assistant Coach",
+        "Start": "1995",
+        "End": "1996"
+      },
+      {
+        "Organization": "Pittsburgh",
+        "Role": "Assistant Coach",
+        "Start": "1996",
+        "End": "1999"
+      },
+      {
+        "Organization": "Kent State",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2002"
+      },
+      {
+        "Organization": "Kent State",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2008"
+      },
+      {
+        "Organization": "TCU",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2012"
+      },
+      {
+        "Organization": "Ohio",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2014"
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2021"
+      },
+      {
+        "Organization": "Kent State",
+        "Role": "Assistant Athletic Director (Basketball)",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Canisius",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Rhode Island",
+        "Undergraduate Year": 1988,
+        "Undergraduate Degree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Kent State",
+        "Role": "Head Coach",
+        "Start": "2002",
+        "End": "2008",
+        "Record": "137-59",
+        "WinPct": 0.699
+      },
+      {
+        "Organization": "TCU",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2012",
+        "Record": "56-73",
+        "WinPct": 0.4341
+      },
+      {
+        "Organization": "Ohio",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2014",
+        "Record": "49-22",
+        "WinPct": 0.6901
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2021",
+        "Record": "78-132",
+        "WinPct": 0.3714
+      },
+      {
+        "Organization": "Canisius",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "15-52",
+        "WinPct": 0.2239
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2002-03",
+        "Tournament": "MAC",
+        "Result": "Regular-Season Champion (East)",
+        "School": "Kent State"
+      },
+      {
+        "Season": "2003-04",
+        "Tournament": "MAC",
+        "Result": "Regular-Season Champion (East)",
+        "School": "Kent State"
+      },
+      {
+        "Season": "2005-06",
+        "Tournament": "MAC",
+        "Result": "Regular-Season + Tournament Champion + COY",
+        "School": "Kent State"
+      },
+      {
+        "Season": "2005-06",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Kent State"
+      },
+      {
+        "Season": "2007-08",
+        "Tournament": "MAC",
+        "Result": "Regular-Season + Tournament Champion + COY",
+        "School": "Kent State"
+      },
+      {
+        "Season": "2007-08",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Kent State"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "MAC",
+        "Result": "Regular-Season Champion",
+        "School": "Ohio"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jim_Christian",
+      "https://www.sports-reference.com/cbb/coaches/jim-christian-1.html",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/canisius.sidearmsports.com/documents/2025/11/16/atHighPoint_GM5.pdf"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
