@@ -33244,5 +33244,153 @@
       "https://coachesdatabase.com/john-shulman"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Charleston",
+    "Conference": "CAA",
+    "Coach Name": "Chris Mack",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Wake Forest",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Assistant Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2018"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2022"
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Xavier",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2018",
+        "Record": "215-97",
+        "WinPct": 0.6891
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2022",
+        "Record": "63-36",
+        "WinPct": 0.6364
+      },
+      {
+        "Organization": "Charleston",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": "2026",
+        "Record": "45-20",
+        "WinPct": 0.6923
+      },
+      {
+        "Organization": "South Florida",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "3-3",
+        "WinPct": 0.5
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2009-10",
+        "Tournament": "A-10",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "A-10",
+        "Result": "Regular-Season Champion",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2011-12",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "Big East",
+        "Result": "Regular-Season Champion + COY",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Louisville"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Chris_Mack_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/chris-mack-1.html",
+      "https://cofcsports.com/sports/mens-basketball/roster/coaches/chris-mack/1215",
+      "https://cofcsports.com/news/2024/4/2/chris-mack-named-next-head-charleston-mens-basketball-coach"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
