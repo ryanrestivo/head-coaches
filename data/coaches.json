@@ -20869,11 +20869,23 @@
         "Organization": "UNC Wilmington",
         "Role": "Head Coach",
         "Start": "2020",
-        "End": null
+        "End": null,
+        "Record": "133-54",
+        "WinPct": 0.7112
       }
     ],
     "Education": [],
-    "HeadCoachingRecords": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UNC Wilmington",
+        "Role": "Head Coach",
+        "Start": "2020",
+        "End": null,
+        "Record": "133-54",
+        "WinPct": 0.7112,
+        "Note": "Through 2025-26"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2011-12",
@@ -20896,7 +20908,7 @@
       "https://www.wect.com/2020/03/16/uncw-agrees-five-year-contract-with-takayo-siddle/"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Record: none attached. The 72-28 figure in the UNW hire PR is the TEAM record during Siddle's 3-year ASSISTANT stint (2014-17), not his own head-coaching record — intentionally NOT attached per the no-fabrication rule. His HC stint (2020-25+) has no clean stated W-L total in the verified sources. Named UNW 13th head coach 2020-03-13 (5-year deal, $300k base). Prior stops all assistant. Education not stated in the verified sources -> empty."
+    "ReviewNote": "Head-coaching record now attached from verified sources. UNC Wilmington 2020-present: 133-54 (.7112) through 2025-26 — UNCW official staff page (year-by-year table: 7-10, 27-9, 24-10, 21-10, 27-8, 27-7) + sports-reference. 11th HC in UNCW history, hired Mar 13 2020 (first and only HC stop). 2x CAA reg-season champ; NCAA 2025, NIT 2026; contract extended through 2031 (UNCW PR 2026-03-12). UNCW is a CAA member (CSV 'CAA' correct)."
   },
   {
     "School": "Utah Tech",
