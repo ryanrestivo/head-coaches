@@ -42695,5 +42695,74 @@
       "https://sports-reference.com/cbb/coaches/jon-perry-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "New Haven",
+    "Conference": "NEC",
+    "Coach Name": "Ted Hotaling",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "New Haven",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2025"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Albany",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "New Haven",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2025",
+        "Record": "232-201",
+        "WinPct": 0.5358
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite Eight",
+        "School": "New Haven"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA D-II",
+        "Result": "Second Round",
+        "School": "New Haven"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA D-II",
+        "Result": "First Round",
+        "School": "New Haven"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA D-II",
+        "Result": "Second Round",
+        "School": "New Haven"
+      },
+      {
+        "Season": "2021-22",
+        "Tournament": "NCAA D-II",
+        "Result": "Second Round",
+        "School": "New Haven"
+      }
+    ],
+    "Sources": [
+      "https://newhavenchargers.com/staff-directory/ted-hotaling/72",
+      "https://en.wikipedia.org/wiki/Ted_Hotaling",
+      "https://www.sports-reference.com/cbb/coaches/ted-hotaling-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
