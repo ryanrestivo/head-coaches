@@ -11456,7 +11456,13 @@
         "Note": "college HC career (St. Peter's + Marist)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Ithaca",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "B.S. Psychology"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-24",
