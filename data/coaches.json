@@ -46129,5 +46129,120 @@
       "https://cofcsports.com/news/2026/3/30/mens-basketball-john-groce-named-head-coach-of-charleston-basketball"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Charlotte",
+    "Conference": "Amer",
+    "Coach Name": "Wes Miller",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Elon",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2009"
+      },
+      {
+        "Organization": "High Point",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "UNCG",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "UNCG",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021"
+      },
+      {
+        "Organization": "Cincinnati",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026"
+      },
+      {
+        "Organization": "Charlotte",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "North Carolina",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "UNCG",
+        "Role": "Head Coach",
+        "Start": "2011",
+        "End": "2021",
+        "Record": "185-135",
+        "WinPct": 0.5781
+      },
+      {
+        "Organization": "Cincinnati",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "100-74",
+        "WinPct": 0.5747
+      },
+      {
+        "Organization": "Charlotte",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "5-2",
+        "WinPct": 0.7143
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "UNCG"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "SoCon",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "UNCG"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "UNCG"
+      },
+      {
+        "Season": "2020-21",
+        "Tournament": "SoCon",
+        "Result": "Regular Season + Tournament Champion",
+        "School": "UNCG"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "College Basketball Crown",
+        "Result": "Second Round",
+        "School": "Cincinnati"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/wes-miller-1.html",
+      "https://charlotte49ers.com/staff-directory/wes-miller/1010",
+      "https://charlotte49ers.com/documents/download/2026/11/2/2026CLTMBBNotes_GM01ISU.pdf"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
