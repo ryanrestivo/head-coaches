@@ -37503,5 +37503,85 @@
       "https://www.kentucky.com/sports/article287420945.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Mount St. Mary's",
+    "Conference": "MAAC",
+    "Coach Name": "Donny Lind",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "VCU",
+        "Role": "Video Coordinator",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "Mount St. Mary's",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2016"
+      },
+      {
+        "Organization": "Radford",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2021"
+      },
+      {
+        "Organization": "UNC Greensboro",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Mount St. Mary's",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Loyola Maryland",
+        "UndergraduateYear": 2010,
+        "UndergraduateDegree": "B.A. Economics"
+      },
+      {
+        "Graduate College": "VCU",
+        "GraduateYear": null,
+        "GraduateDegree": "M.S. Sport Leadership"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Mount St. Mary's",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "40-34",
+        "WinPct": 0.5405
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "MAAC",
+        "Result": "Conference Tournament Champions",
+        "School": "Mount St. Mary's"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Mount St. Mary's"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Donny_Lind",
+      "https://mountathletics.com/news/2024/4/20/mens-basketball-mount-st-marys-names-donny-lind-as-mens-basketball-head-coach.aspx",
+      "https://www.sports-reference.com/cbb/coaches/donny-lind-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
