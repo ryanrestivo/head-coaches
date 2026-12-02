@@ -7650,7 +7650,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Taylor",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Psychology"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2012-13",
