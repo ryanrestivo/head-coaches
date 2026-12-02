@@ -46828,5 +46828,73 @@
       "https://www.wtoc.com/2026/03/20/scott-cross-named-georgia-tech-mens-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Jackson St.",
+    "Conference": "SWAC",
+    "Coach Name": "Trey Johnson",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Jackson State",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2019"
+      },
+      {
+        "Organization": "Alabama State",
+        "Role": "Assistant Coach",
+        "Start": "2020",
+        "End": "2021"
+      },
+      {
+        "Organization": "Alabama State",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "Jackson State",
+        "Role": "Assistant Coach",
+        "Start": "2022",
+        "End": "2025"
+      },
+      {
+        "Organization": "Jackson State",
+        "Role": "Associate Head Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Jackson St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Jackson State",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Jackson St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "2-5",
+        "WinPct": 0.2857
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/trey-johnson-1.html",
+      "https://gojsutigers.com/staff-directory/trey-johnson/161",
+      "https://en.wikipedia.org/wiki/Trey_Johnson"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
