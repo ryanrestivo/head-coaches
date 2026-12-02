@@ -38800,5 +38800,68 @@
       "https://www.sports-reference.com/cbb/coaches/kyle-smith-2.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Tennessee Martin",
+    "Conference": "OVC",
+    "Coach Name": "Jeremy Shulman",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "East Mississippi Community College",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Eastern Florida State",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2024"
+      },
+      {
+        "Organization": "Tennessee Martin",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Eastern Florida State",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2024",
+        "Record": "346-107",
+        "WinPct": 0.7638
+      },
+      {
+        "Organization": "Tennessee Martin",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2016-17",
+        "Tournament": "NJCAA",
+        "Result": "Final Four (National Runner-up)",
+        "School": "Eastern Florida State"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NJCAA",
+        "Result": "Third Place (Elite Eight)",
+        "School": "Eastern Florida State"
+      }
+    ],
+    "Sources": [
+      "https://utmsports.com/news/2024/3/27/mens-basketball-jeremy-shulman-tabbed-as-ut-martin-mens-basketball-head-coach",
+      "https://utmsports.com/staff-directory/jeremy-shulman/2335",
+      "https://ovcsports.com/news/2024/3/27/shulman-named-ut-martin-head-mens-basketball-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
