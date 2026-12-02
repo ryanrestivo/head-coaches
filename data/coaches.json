@@ -34292,5 +34292,110 @@
       "https://govandals.com/news/2001/3/20/perry_hired_as_vandals_head_basketball_coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Penn St.",
+    "Conference": "B10",
+    "Coach Name": "Micah Shrewsberry",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "DePauw",
+        "Role": "Graduate Assistant",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Indiana South Bend",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2007"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2011"
+      },
+      {
+        "Organization": "Purdue",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2013"
+      },
+      {
+        "Organization": "Boston Celtics",
+        "Role": "Assistant Coach (NBA)",
+        "Start": "2013",
+        "End": "2019"
+      },
+      {
+        "Organization": "Purdue",
+        "Role": "Associate Head Coach",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "Penn St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Notre Dame",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Hanover College",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Indiana South Bend",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2007"
+      },
+      {
+        "Organization": "Penn St.",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2023",
+        "Record": "37-31",
+        "WinPct": 0.5441
+      },
+      {
+        "Organization": "Notre Dame",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "Big Ten",
+        "Result": "Tournament Runner-up",
+        "School": "Penn St."
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Round of 32",
+        "School": "Penn St."
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Micah_Shrewsberry",
+      "https://psu.edu/news/athletics/story/micah-shrewsberry-named-penn-state-mens-basketball-head-coach",
+      "https://nytimes.com/athletic/2487413/2021/03/30/at-penn-state-micah-shrewsberry-can-personally-relate-to-an-underdog-mens-basketball-team"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
