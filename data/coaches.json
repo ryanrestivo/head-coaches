@@ -44663,5 +44663,122 @@
       "https://sports-reference.com/cbb/coaches/ryan-odom-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "West Virginia",
+    "Conference": "B12",
+    "Coach Name": "Ross Hodge",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Paris JC",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2009"
+      },
+      {
+        "Organization": "Midland",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Associate Head Coach",
+        "Start": "2017",
+        "End": "2023"
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "West Virginia",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Texas A&M-Commerce",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Paris JC",
+        "Role": "Head Coach",
+        "Start": "2006",
+        "End": "2009",
+        "Record": "83-17",
+        "WinPct": 0.83
+      },
+      {
+        "Organization": "Midland",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2011",
+        "Record": "63-7",
+        "WinPct": 0.9
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025",
+        "Record": "46-24",
+        "WinPct": 0.6571
+      },
+      {
+        "Organization": "West Virginia",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "21-14",
+        "WinPct": 0.6
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2007-08",
+        "Tournament": "NJCAA",
+        "Result": "Elite Eight",
+        "School": "Paris JC"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NJCAA",
+        "Result": "Runner-up",
+        "School": "Midland"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "North Texas"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "Semifinals",
+        "School": "North Texas"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "College Basketball Crown",
+        "Result": "Champions",
+        "School": "West Virginia"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ross_Hodge",
+      "https://wvusports.com/staff-directory/ross-hodge/3386",
+      "https://www.sports-reference.com/cbb/coaches/ross-hodge-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
