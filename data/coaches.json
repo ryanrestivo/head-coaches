@@ -39502,5 +39502,76 @@
       "https://en.wikipedia.org/wiki/Danny_Sprinkle"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Washington St.",
+    "Conference": "WCC",
+    "Coach Name": "David Riley",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Washington St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Whitworth",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Eastern Washington",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "62-38",
+        "WinPct": 0.62
+      },
+      {
+        "Organization": "Washington St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "31-35",
+        "WinPct": 0.4697
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2021-22",
+        "Tournament": "TBC",
+        "Result": "First Round",
+        "School": "Eastern Washington"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Eastern Washington"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "CBC",
+        "Result": "First Round",
+        "School": "Washington State"
+      }
+    ],
+    "Sources": [
+      "https://wsucougars.com/news/2024/4/2/mens-basketball-david-riley-named-cougar-basketball-head-coach.aspx",
+      "https://en.wikipedia.org/wiki/David_Riley_(basketball)",
+      "https://sports-reference.com/cbb/coaches/david-riley-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
