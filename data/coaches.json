@@ -20084,7 +20084,13 @@
         "Note": "college career (Georgia Southern + JMU + Vanderbilt)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UNC Wilmington",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.S. Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-21",
@@ -20110,7 +20116,8 @@
       "http://gseagles.com/sports/mens/basketball/headlines/13035-georgia-southern-names-mark-byington-men-s-basketball-coach",
       "http://jmusports.com/news/2020/3/20/mark-byington-named-mens-basketball-head-coach.aspx",
       "http://jmusports.com/staff-directory/mark-byington/2737",
-      "https://gseagles.com/sports/mens-basketball/roster/coaches/mark-byington/826"
+      "https://gseagles.com/sports/mens-basketball/roster/coaches/mark-byington/826",
+      "https://jmusports.com/sports/mens-basketball/roster/coaches/mark-byington/3392"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "JMU 2020-24 and Vanderbilt 2024-present confirmed. Article lists 'CAA regular season (2021)' and 'Sun Belt tournament (2024)' among career honors - the Sun Belt 2024 attribution to a specific stint could not be cleanly verified - flagged."
