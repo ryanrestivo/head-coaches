@@ -8959,7 +8959,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Lebanon Valley",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.S. History"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2001-05",
@@ -8979,7 +8985,8 @@
       "http://americansportsnet.com/conference-usa/rice-owls/tragedy-transformed-rice-mens-basketball-coach-mike-rhoades",
       "http://vcuathletics.com/sports/mbkb/2016-17/releases/20170321xvl2bl",
       "http://www.vcuathletics.com/information/directory/bios/rhoades-mike-hc-bio?view=bio",
-      "https://247sports.com/college/penn-state/Article/Penn-State-hires-Mike-Rhoades-as-new-basketball-coach-207522417/"
+      "https://247sports.com/college/penn-state/Article/Penn-State-hires-Mike-Rhoades-as-new-basketball-coach-207522417/",
+      "https://vcuathletics.com/sports/mens-basketball/roster/coaches/mike-rhoades/457"
     ],
     "ResearchDate": "2026-09-05"
   },
