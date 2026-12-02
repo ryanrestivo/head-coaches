@@ -33950,5 +33950,104 @@
       "https://goheels.com/sports/mens-basketball/roster/coaches/hubert-davis/4538"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Northern Illinois",
+    "Conference": "MAC",
+    "Coach Name": "Rashon Burno",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Marmion Academy",
+        "Role": "Head Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Towson",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2011"
+      },
+      {
+        "Organization": "Manhattan",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "Florida",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2015"
+      },
+      {
+        "Organization": "Arizona State",
+        "Role": "Assistant Coach",
+        "Start": "2015",
+        "End": "2016"
+      },
+      {
+        "Organization": "Arizona State",
+        "Role": "Associate Head Coach",
+        "Start": "2016",
+        "End": "2021"
+      },
+      {
+        "Organization": "Northern Illinois",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026"
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "DePaul",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Northern Illinois",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2026",
+        "Record": "39-85",
+        "WinPct": 0.3145
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight (as assistant)",
+        "School": "Florida"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Final Four (as assistant)",
+        "School": "Florida"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "First Four (as assistant)",
+        "School": "Arizona State"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament (as assistant)",
+        "School": "Arizona State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Rashon_Burno",
+      "https://niuhuskies.com/news/2021/3/6/rashon-burno-named-niu-mens-basketball-head-coach.aspx",
+      "https://thesundevils.com/sports/mens-basketball/roster/coaches/rashon-burno/3219"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
