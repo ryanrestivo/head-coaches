@@ -38723,5 +38723,82 @@
       "https://www.sports-reference.com/cbb/coaches/scott-nagy-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Stanford",
+    "Conference": "ACC",
+    "Coach Name": "Kyle Smith",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Columbia",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "San Francisco",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Washington State",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Stanford",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Columbia",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "San Francisco",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Washington State",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": null,
+        "Record": "63-40",
+        "WinPct": 0.6117
+      },
+      {
+        "Organization": "Stanford",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "44-28",
+        "WinPct": 0.6111
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "NIT",
+        "Result": "Second Round",
+        "School": "Stanford"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
+      "https://gostanford.com/staff/kyle-smith",
+      "https://www.sports-reference.com/cbb/coaches/kyle-smith-2.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
