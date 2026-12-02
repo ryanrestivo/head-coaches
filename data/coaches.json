@@ -18876,7 +18876,13 @@
         "Note": "college career (Wofford + Virginia Tech)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Emory & Henry",
+        "UndergraduateYear": 1986,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2009-19",
@@ -18892,7 +18898,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Mike_Young_(basketball)"
+      "https://en.wikipedia.org/wiki/Mike_Young_(basketball)",
+      "https://en.wikipedia.org/wiki/Mike_Young"
     ],
     "ResearchDate": "2026-09-05"
   },
