@@ -46347,5 +46347,62 @@
       "https://foxsports.com/stories/college-basketball/cincinnati-hires-alum-jerrod-calhoun-as-mens-basketball-coach-ncaa"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Creighton",
+    "Conference": "BE",
+    "Coach Name": "Alan Huss",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "High Point",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Creighton",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Creighton",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "High Point",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2026",
+        "Record": "56-15",
+        "WinPct": 0.7887
+      },
+      {
+        "Organization": "Creighton",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "High Point"
+      }
+    ],
+    "Sources": [
+      "https://www.sfchronicle.com/sports/article/creighton-coach-greg-mcdermott-announces-22091791.php",
+      "https://www.zagsblog.com/2026/03/23/greg-mcdermott-retires-alan-huss-elevated-at-creighton/",
+      "https://www.creightonian.com/2026/04/huss-takes-reins-as-head-coach/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
