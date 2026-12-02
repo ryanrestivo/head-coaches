@@ -48511,5 +48511,47 @@
       "https://www.sports-reference.com/cbb/schools/san-diego/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Siena",
+    "Conference": "MAAC",
+    "Coach Name": "Nevada Smith",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Keystone",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2013"
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Keystone",
+        "Role": "Head Coach",
+        "Start": null,
+        "End": "2013"
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://sienasaints.com/sports/mens-basketball/roster/coaches/nevada-smith/5064",
+      "https://en.wikipedia.org/wiki/Nevada_Smith_(basketball)",
+      "https://bustingbrackets.com/from-division-iii-to-the-nba-nevada-smith-s-remarkable-journey-to-siena-basketball"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
