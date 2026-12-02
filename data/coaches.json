@@ -48910,5 +48910,43 @@
       "https://cuse.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/6243"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Tarleton St.",
+    "Conference": "WAC",
+    "Coach Name": "Eric Haut",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Utah State",
+        "Role": "Associate Head Coach",
+        "Start": "2024",
+        "End": "2026"
+      },
+      {
+        "Organization": "Tarleton St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Tarleton St.",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "5-3",
+        "WinPct": 0.625
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://tarletonsports.com/staff-directory/eric-haut/438",
+      "https://en.wikipedia.org/wiki/Eric_Haut",
+      "https://tarletonsports.com/news/2026/3/12/mens-basketball-tarleton-state-names-eric-haut-mens-basketball-head-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
