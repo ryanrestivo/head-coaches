@@ -38027,5 +38027,118 @@
       "https://pacific.edu/pacific-newsroom/pacific-names-dave-smart-mens-basketball-head-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Pepperdine",
+    "Conference": "WCC",
+    "Coach Name": "Ed Schilling",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "UMass",
+        "Role": "Assistant Coach",
+        "Start": "1995",
+        "End": "1996"
+      },
+      {
+        "Organization": "New Jersey Nets",
+        "Role": "Assistant Coach",
+        "Start": "1996",
+        "End": "1997"
+      },
+      {
+        "Organization": "Wright State",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2003"
+      },
+      {
+        "Organization": "Memphis",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2005"
+      },
+      {
+        "Organization": "UCLA",
+        "Role": "Assistant Coach",
+        "Start": "2013",
+        "End": "2017"
+      },
+      {
+        "Organization": "Indiana",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2019"
+      },
+      {
+        "Organization": "Grand Canyon",
+        "Role": "Assistant Coach",
+        "Start": "2020",
+        "End": "2024"
+      },
+      {
+        "Organization": "Pepperdine",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Miami (OH)",
+        "UndergraduateYear": 1988,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Wright State",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2003",
+        "Record": "75-93",
+        "WinPct": 0.4464
+      },
+      {
+        "Organization": "Pepperdine",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "22-45",
+        "WinPct": 0.3284
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA",
+        "Result": "Final Four (as UMass assistant)",
+        "School": "UMass"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (as UCLA assistant)",
+        "School": "UCLA"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (as UCLA assistant)",
+        "School": "UCLA"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (as UCLA assistant)",
+        "School": "UCLA"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Ed_Schilling",
+      "https://pepperdinewaves.com/sports/mens-basketball/roster/coaches/ed-schilling/910",
+      "https://www.sports-reference.com/cbb/coaches/ed-schilling-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
