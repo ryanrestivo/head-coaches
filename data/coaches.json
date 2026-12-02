@@ -40425,5 +40425,122 @@
       "https://sports-reference.com/cbb/coaches/doug-davenport-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Bryant",
+    "Conference": "AE",
+    "Coach Name": "Jamion Christian",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "William & Mary",
+        "Role": "Assistant Coach",
+        "Start": "2008",
+        "End": "2011"
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "Mount St. Mary's",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2018"
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2019"
+      },
+      {
+        "Organization": "George Washington",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2022"
+      },
+      {
+        "Organization": "Pallacanestro Trieste",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": "2025"
+      },
+      {
+        "Organization": "Bryant",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Mt. St. Mary's",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Mount St. Mary's",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2018",
+        "Record": "101-95",
+        "WinPct": 0.5153
+      },
+      {
+        "Organization": "Siena",
+        "Role": "Head Coach",
+        "Start": "2018",
+        "End": "2019",
+        "Record": "17-16",
+        "WinPct": 0.5152
+      },
+      {
+        "Organization": "George Washington",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2022",
+        "Record": "29-50",
+        "WinPct": 0.3671
+      },
+      {
+        "Organization": "Bryant",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "12-26",
+        "WinPct": 0.3158
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Mount St. Mary's"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Mount St. Mary's"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NEC",
+        "Result": "Tournament Championship",
+        "School": "Mount St. Mary's"
+      }
+    ],
+    "Sources": [
+      "http://bryantbulldogs.com/sports/mens-basketball/roster/coaches/jamion-christian/790",
+      "https://en.wikipedia.org/wiki/Jamion_Christian",
+      "https://www.sports-reference.com/cbb/coaches/jamion-christian-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
