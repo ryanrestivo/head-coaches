@@ -11198,7 +11198,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Xavier",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "B.A. Communication Arts"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2009-11",
@@ -11224,7 +11230,8 @@
       "http://grfx.cstv.com/photos/schools/wake/sports/m-baskbl/auto_pdf/03-04-media-guide-pgs81-96.pdf",
       "http://www.daytondailynews.com/dayton-sports/university-of-dayton-flyers/christi-mack-knows-both-sides-of-ud-xavier-rivalry-92101.html",
       "http://www.goxavier.com/sports/m-baskbl/mtt/mack_chris00.html",
-      "http://www.goxavier.com/sports/m-baskbl/spec-rel/041409aaa.html"
+      "http://www.goxavier.com/sports/m-baskbl/spec-rel/041409aaa.html",
+      "https://goxavier.com/sports/mens-basketball/roster/coaches/chris-mack/2365"
     ],
     "ResearchDate": "2026-09-05"
   },
