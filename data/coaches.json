@@ -7200,7 +7200,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Marshall",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": null
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2014-17",
