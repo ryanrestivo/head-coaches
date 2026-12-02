@@ -37459,5 +37459,49 @@
       "https://missouristatebears.com/news/2024/3/27/mens-basketball-martin-returns-to-lead-basketball-bears"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Morehead St.",
+    "Conference": "OVC",
+    "Coach Name": "Jonathan Mattox",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Morehead State",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2022"
+      },
+      {
+        "Organization": "Murray State",
+        "Role": "Assistant Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Morehead State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Morehead State",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "35-30",
+        "WinPct": 0.5385
+      }
+    ],
+    "PostseasonExperience": [],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jonathan_Mattox",
+      "https://msueagles.com/sports/mens-basketball/roster/coaches/jonathan-mattox/1315",
+      "https://www.kentucky.com/sports/article287420945.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
