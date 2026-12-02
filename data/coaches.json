@@ -15666,7 +15666,13 @@
         "Note": "NCAA DII career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Eastern Oregon",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.S. Liberal Studies"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2013-14",
