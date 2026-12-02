@@ -38960,5 +38960,105 @@
       "https://sports-reference.com/cbb/coaches/eric-musselman-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "USC Upstate",
+    "Conference": "BSth",
+    "Coach Name": "Marty Richter",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Simpson",
+        "Role": "Assistant Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "South Dakota",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "Bowling Green",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2007"
+      },
+      {
+        "Organization": "Chipola",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2010"
+      },
+      {
+        "Organization": "Florida Gulf Coast",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2015"
+      },
+      {
+        "Organization": "Florida Southwestern State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "Drake",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2024"
+      },
+      {
+        "Organization": "USC Upstate",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Simpson College",
+        "UndergraduateYear": 1999,
+        "UndergraduateDegree": null
+      },
+      {
+        "Graduate College": "South Dakota",
+        "GraduateYear": 2001,
+        "GraduateDegree": "M.A. Education"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Florida Southwestern State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2018",
+        "Record": "56-10",
+        "WinPct": 0.8485
+      },
+      {
+        "Organization": "USC Upstate",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "20-49",
+        "WinPct": 0.2899
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16 (as FGCU assistant)",
+        "School": "Florida Gulf Coast"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Marty_Richter",
+      "https://upstatespartans.com/news/2024/4/5/usc-upstate-tabs-marty-richter-to-lead-mens-basketball-program-becoming-the-spartans-11th-head-coach",
+      "https://www.coachesdatabase.com/marty-richter/"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
