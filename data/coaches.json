@@ -34474,5 +34474,56 @@
       "https://sites.up.edu/upbeat/new-mens-basketball-coach-shantay-legans/"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Portland St.",
+    "Conference": "BSky",
+    "Coach Name": "Jase Coburn",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Portland State",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2021"
+      },
+      {
+        "Organization": "Portland State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Arizona State",
+        "UndergraduateYear": null,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Portland State",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": null,
+        "Record": "82-75",
+        "WinPct": 0.5223
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2025-26",
+        "Tournament": "Big Sky",
+        "Result": "Coach of the Year",
+        "School": "Portland State"
+      }
+    ],
+    "Sources": [
+      "https://goviks.com/sports/mens-basketball/roster/coaches/jase-coburn/1276",
+      "https://en.wikipedia.org/wiki/Jase_Coburn",
+      "https://bigskyconf.com/news/2021/4/16/jase-coburn-named-portland-state-head-mens-basketball-coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
