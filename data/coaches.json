@@ -36373,5 +36373,105 @@
       "https://en.wikipedia.org/wiki/Ehsan,_Robert"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Indiana St.",
+    "Conference": "MVC",
+    "Coach Name": "Matthew Graves",
+    "Year": 2024,
+    "Background": [
+      {
+        "Organization": "Butler",
+        "Role": "Assistant Coach",
+        "Start": "2000",
+        "End": "2010"
+      },
+      {
+        "Organization": "Butler",
+        "Role": "Associate Head Coach",
+        "Start": "2010",
+        "End": "2013"
+      },
+      {
+        "Organization": "South Alabama",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2018"
+      },
+      {
+        "Organization": "Evansville",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2019"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Special Assistant",
+        "Start": "2019",
+        "End": "2021"
+      },
+      {
+        "Organization": "Indiana State",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Indiana St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Butler",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.S. Education/Chemistry"
+      },
+      {
+        "Graduate College": "Butler",
+        "GraduateYear": 2003,
+        "GraduateDegree": "M.S. Education Administration"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "South Alabama",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2018",
+        "Record": "65-96",
+        "WinPct": 0.4037
+      },
+      {
+        "Organization": "Indiana St.",
+        "Role": "Head Coach",
+        "Start": "2024",
+        "End": null,
+        "Record": "25-40",
+        "WinPct": 0.3846
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "CBI",
+        "Result": "First Round (as associate head coach)",
+        "School": "Indiana St."
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NIT",
+        "Result": "Championship Game (as associate head coach, first in school history)",
+        "School": "Indiana St."
+      }
+    ],
+    "Sources": [
+      "https://gosycamores.com/staff-directory/matthew-graves/374",
+      "https://en.wikipedia.org/wiki/Matthew_Graves",
+      "https://www.sports-reference.com/cbb/coaches/matthew-graves-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
