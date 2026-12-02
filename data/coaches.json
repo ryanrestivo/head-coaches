@@ -43317,5 +43317,128 @@
       "https://sports-reference.com/cbb/coaches/luke-mcconnell-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Saint Joseph's",
+    "Conference": "A10",
+    "Coach Name": "Steve Donahue",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Penn",
+        "Role": "Assistant Coach",
+        "Start": "1990",
+        "End": "2000"
+      },
+      {
+        "Organization": "Cornell",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2010"
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2014"
+      },
+      {
+        "Organization": "Penn",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2025"
+      },
+      {
+        "Organization": "Saint Joseph's",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Ursinus",
+        "UndergraduateYear": 1984,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Cornell",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2010",
+        "Record": "146-138",
+        "WinPct": 0.5141
+      },
+      {
+        "Organization": "Boston College",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2014",
+        "Record": "54-76",
+        "WinPct": 0.4154
+      },
+      {
+        "Organization": "Penn",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2025",
+        "Record": "131-130",
+        "WinPct": 0.5019
+      },
+      {
+        "Organization": "Saint Joseph's",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "24-12",
+        "WinPct": 0.6667
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Cornell"
+      },
+      {
+        "Season": "2007-08",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Cornell"
+      },
+      {
+        "Season": "2008-09",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Cornell"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA",
+        "Result": "First Round",
+        "School": "Penn"
+      },
+      {
+        "Season": "2017-18",
+        "Tournament": "Ivy League",
+        "Result": "Tournament Champion",
+        "School": "Penn"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NIT",
+        "Result": "Quarterfinals",
+        "School": "Saint Joseph's"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Steve_Donahue",
+      "https://www.sports-reference.com/cbb/coaches/steve-donahue-1.html",
+      "https://sjuhawks.com/sports/mens-basketball/roster/coaches/steve-donahue/1144"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
