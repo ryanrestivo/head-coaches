@@ -46513,5 +46513,84 @@
       "https://www.thedartmouth.com/article/2026/04/a-new-era-for-mens-basketball-new-head-coach-brett-macconnell"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Eastern Michigan",
+    "Conference": "MAC",
+    "Coach Name": "Billy Donlon",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Wright State",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2016"
+      },
+      {
+        "Organization": "Kansas City",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2022"
+      },
+      {
+        "Organization": "Clemson",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": "2026"
+      },
+      {
+        "Organization": "Eastern Michigan",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "UNCW",
+        "UndergraduateYear": 1999,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Wright State",
+        "Role": "Head Coach",
+        "Start": "2010",
+        "End": "2016",
+        "Record": "109-94",
+        "WinPct": 0.5369
+      },
+      {
+        "Organization": "Kansas City",
+        "Role": "Head Coach",
+        "Start": "2019",
+        "End": "2022",
+        "Record": "46-39",
+        "WinPct": 0.5412
+      },
+      {
+        "Organization": "Eastern Michigan",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "1-1",
+        "WinPct": 0.5
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Clemson"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/billy-donlon-1.html",
+      "https://emueagles.com/news/2026/3/23/mens-basketball-emu-to-introduce-head-coach-billy-donlon-thursday-march-26-at-10-am",
+      "https://apnews.com/article/eastern-michigan-coach-donlon-afcf2c5eb30a25ba829dc709b7ef1da9"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
