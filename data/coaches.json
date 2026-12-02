@@ -31088,21 +31088,108 @@
     "Coach Name": "Jim Shaw",
     "Year": 2023,
     "Background": [
-      "Jim Shaw, born September 25, 1980 in San Antonio, Tex.; a Grinnell College guard (1999-2003) who led the high-scoring offense in made three-pointers + a 2001 NCAA Division III Tournament appearance (Wikipedia + SR)",
-      "Coaching/administrative career: UTEP graduate assistant (2003-05, where he earned his master's) + administrator (2005-06); NEBRASKA video coordinator (2006-12, under Doc Sadler); TEXAS TECH director of basketball operations (2012-13); TEXAS STATE director of basketball operations (2013-14) + assistant (2014-20, under Danny Kaspar); TARLETON STATE assistant (2020-21, under Billy Gillispie); TEXAS A&M-CORPUS CHRISTI assistant/ASSOCIATE HEAD COACH (2021-23, under Steve Lutz) (Wikipedia + SR + RealGM + everycollegecoach)",
-      "PROMOTED TO HEAD COACH on March 29, 2023 (after Lutz departed for the head-coaching job at Western Kentucky; the 5th head coach in program history, giving the program continuity rather than a rebuild) (Wikipedia + everycollegecoach + RealGM)",
-      "Texas A&M–Corpus Christi (Southland): 2023-24: 21-12 (.636, 14-4, 2nd) - a Southland Tournament semifinal (a loss to Nicholls) + a CIT first round (a loss to Abilene Christian); 2024-25: 20-14 (.588, 12-8, T-4th); 2025-26: 18-15 (.545, 13-9, 4th); 59-41 (.590), 39-21 (.650) in the Southland (Wikipedia + SR + everycollegecoach)"
+      {
+        "Organization": "UTEP",
+        "Role": "Graduate Assistant",
+        "Start": "2003",
+        "End": "2005"
+      },
+      {
+        "Organization": "Nebraska",
+        "Role": "Video Coordinator",
+        "Start": "2006",
+        "End": "2012"
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Director of Basketball Operations",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Texas State",
+        "Role": "Director of Basketball Operations",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Texas State",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2020"
+      },
+      {
+        "Organization": "Tarleton State",
+        "Role": "Assistant Coach",
+        "Start": "2020",
+        "End": "2021"
+      },
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Associate Head Coach",
+        "Start": "2023",
+        "End": "2023"
+      },
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
     ],
     "Education": [
-      "Grinnell (2003, guard); a master's from UTEP (2005) (Wikipedia + SR)"
+      {
+        "Undergraduate College": "Grinnell",
+        "Undergraduate Year": 2003,
+        "Undergraduate Degree": "B.S."
+      },
+      {
+        "Graduate College": "UTEP",
+        "Graduate Year": 2005,
+        "Graduate Degree": "M.S."
+      }
     ],
     "HeadCoachingRecords": [
-      "Texas A&M–Corpus Christi (Southland) 2023-present: 2023-24: 21-12 (2nd; a Southland Tournament semifinal + a CIT first round), 2024-25: 20-14 (T-4th), 2025-26: 18-15 (4th); 59-41 (.590), 39-21 (.650) in the Southland (Wikipedia + SR + everycollegecoach)"
+      {
+        "Organization": "Texas A&M-Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "59-41",
+        "WinPct": 0.59
+      }
     ],
     "PostseasonExperience": [
-      "Texas A&M–Corpus Christi: the 2024 Southland Tournament SEMIFINAL + the 2024 CIT first round (Wikipedia + SR)",
-      "On staff (Texas A&M–Corpus Christi assistant under Lutz): the 2023 Southland REGULAR-SEASON + TOURNAMENT TITLES + a No. 16 NCAA seed (a First Four win over Southeast Missouri State + a loss to No. 1 Alabama) (Wikipedia + SR)",
-      "On staff (Texas State under Kaspar) + (Tarleton under Gillispie) + (Nebraska under Sadler) + (UTEP) (Wikipedia + SR)"
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "First Four (on staff / first as HC context)",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "Southland",
+        "Result": "Semifinal",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "CIT",
+        "Result": "First Round",
+        "School": "Texas A&M-Corpus Christi"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "Southland",
+        "Result": "Regular-Season + Tournament Champion (on staff)",
+        "School": "Texas A&M-Corpus Christi"
+      }
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jim_Shaw_(basketball)",
