@@ -34166,5 +34166,131 @@
       "https://soonersports.com/sports/mens-basketball/roster/coaches/porter-moser/1241"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Pacific",
+    "Conference": "WCC",
+    "Coach Name": "Leonard Perry",
+    "Year": 2021,
+    "Background": [
+      {
+        "Organization": "Idaho",
+        "Role": "Student Assistant",
+        "Start": "1993",
+        "End": "1995"
+      },
+      {
+        "Organization": "Utah State",
+        "Role": "Assistant Coach",
+        "Start": "1995",
+        "End": "1998"
+      },
+      {
+        "Organization": "Iowa State",
+        "Role": "Assistant Coach",
+        "Start": "1998",
+        "End": "1999"
+      },
+      {
+        "Organization": "Iowa State",
+        "Role": "Associate Head Coach",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Idaho",
+        "Role": "Head Coach",
+        "Start": "2001",
+        "End": "2006"
+      },
+      {
+        "Organization": "Indiana Pacers",
+        "Role": "Assistant Coach (NBA)",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Indiana Pacers",
+        "Role": "Scout (NBA)",
+        "Start": "2007",
+        "End": "2011"
+      },
+      {
+        "Organization": "Southern Miss",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "Colorado State",
+        "Role": "Associate Head Coach",
+        "Start": "2012",
+        "End": "2016"
+      },
+      {
+        "Organization": "Pacific",
+        "Role": "Associate Head Coach",
+        "Start": "2016",
+        "End": "2021"
+      },
+      {
+        "Organization": "Pacific",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024"
+      },
+      {
+        "Organization": "Weber State",
+        "Role": "Assistant Coach",
+        "Start": "2024",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Idaho",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.S. General Studies"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Idaho",
+        "Role": "Head Coach",
+        "Start": "2001",
+        "End": "2006",
+        "Record": "48-97",
+        "WinPct": 0.331
+      },
+      {
+        "Organization": "Pacific",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "29-65",
+        "WinPct": 0.3085
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "1999-2000",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight (as Iowa State assistant)",
+        "School": "Iowa State"
+      },
+      {
+        "Season": "2000-01",
+        "Tournament": "Big 12",
+        "Result": "Regular-Season + Tournament Champion (as Iowa State assistant)",
+        "School": "Iowa State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Leonard_Perry",
+      "https://weberstatesports.com/sports/mens-basketball/roster/coaches/leonard-perry/999",
+      "https://southernmiss.com/news/2012/1/23/Leonard_Perry_Joins_Southern_Miss_as_Assistant_Men_s_Basketball_Coach",
+      "https://govandals.com/news/2001/3/20/perry_hired_as_vandals_head_basketball_coach.aspx"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
