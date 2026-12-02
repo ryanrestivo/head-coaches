@@ -34964,5 +34964,109 @@
       "https://usfdons.com/sports/mens-basketball/roster/coaches/chris-gerlufsen/1200"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Texas A&M Corpus Christi",
+    "Conference": "Slnd",
+    "Coach Name": "Jim Shaw",
+    "Year": 2023,
+    "Background": [
+      {
+        "Organization": "UTEP",
+        "Role": "Graduate Assistant",
+        "Start": "2003",
+        "End": "2005"
+      },
+      {
+        "Organization": "UTEP",
+        "Role": "Director of Basketball Operations",
+        "Start": "2005",
+        "End": "2006"
+      },
+      {
+        "Organization": "Nebraska",
+        "Role": "Video Coordinator",
+        "Start": "2006",
+        "End": "2012"
+      },
+      {
+        "Organization": "Texas Tech",
+        "Role": "Director of Basketball Operations",
+        "Start": "2012",
+        "End": "2013"
+      },
+      {
+        "Organization": "Texas State",
+        "Role": "Director of Basketball Operations",
+        "Start": "2013",
+        "End": "2014"
+      },
+      {
+        "Organization": "Texas State",
+        "Role": "Assistant Coach",
+        "Start": "2014",
+        "End": "2020"
+      },
+      {
+        "Organization": "Tarleton",
+        "Role": "Assistant Coach",
+        "Start": "2020",
+        "End": "2021"
+      },
+      {
+        "Organization": "Texas A&M Corpus Christi",
+        "Role": "Assistant Coach",
+        "Start": "2021",
+        "End": "2023"
+      },
+      {
+        "Organization": "Texas A&M Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Grinnell",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Economics"
+      },
+      {
+        "Graduate College": "UTEP",
+        "GraduateYear": 2005,
+        "GraduateDegree": "M.B.A."
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Texas A&M Corpus Christi",
+        "Role": "Head Coach",
+        "Start": "2023",
+        "End": null,
+        "Record": "59-41",
+        "WinPct": 0.59
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "First Four Win (as assistant, first in school history)",
+        "School": "Texas A&M Corpus Christi"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "CIT",
+        "Result": "First Round",
+        "School": "Texas A&M Corpus Christi"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Jim_Shaw_(basketball)",
+      "https://goislanders.com/news/2023/3/29/mens-basketball-shaw-announced-as-head-mens-basketball-coach-at-am-corpus-christi.aspx",
+      "https://www.sports-reference.com/cbb/coaches/jim-shaw-2.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
