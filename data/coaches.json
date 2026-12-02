@@ -43803,5 +43803,170 @@
       "https://www.sports-reference.com/cbb/coaches/nolan-smith-1.html"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Texas",
+    "Conference": "SEC",
+    "Coach Name": "Sean Miller",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Wisconsin",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Miami (Ohio)",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Pittsburgh",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "NC State",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Associate Head Coach",
+        "Start": "2001",
+        "End": "2004"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Arizona",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2021"
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025"
+      },
+      {
+        "Organization": "Texas",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2009",
+        "Record": "120-47",
+        "WinPct": 0.7186
+      },
+      {
+        "Organization": "Arizona",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2021",
+        "Record": "302-109",
+        "WinPct": 0.7348
+      },
+      {
+        "Organization": "Xavier",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025",
+        "Record": "65-40",
+        "WinPct": 0.619
+      },
+      {
+        "Organization": "Texas",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "21-15",
+        "WinPct": 0.5833
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2007-08",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2008-09",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2010-11",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Elite Eight",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Arizona"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2024-25",
+        "Tournament": "NCAA",
+        "Result": "Round of 64",
+        "School": "Xavier"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Texas"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Sean_Miller",
+      "https://texaslonghorns.com/staff-directory/sean-miller/2049",
+      "https://sports-reference.com/cbb/coaches/sean-miller-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
