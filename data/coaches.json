@@ -40643,5 +40643,81 @@
       "https://floridagators.com/sports/mens-basketball/roster/coaches/john-andrzejek/1903"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Central Michigan",
+    "Conference": "MAC",
+    "Coach Name": "Andy Bronkema",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Ferris State",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2013"
+      },
+      {
+        "Organization": "Ferris State",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2025"
+      },
+      {
+        "Organization": "Central Michigan",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Cornerstone",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": "B.S. Education"
+      },
+      {
+        "Graduate College": "Ferris State",
+        "GraduateYear": 2016,
+        "GraduateDegree": "M.S. Education"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Ferris State",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2025",
+        "Record": "278-105",
+        "WinPct": 0.7258
+      },
+      {
+        "Organization": "Central Michigan",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "13-21",
+        "WinPct": 0.3824
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2017-18",
+        "Tournament": "NCAA D-II",
+        "Result": "National Championship",
+        "School": "Ferris State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA D-II",
+        "Result": "Elite Eight",
+        "School": "Ferris State"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Andy_Bronkema",
+      "https://ballstatesports.com/documents/download/2026/1/19/260120_mbb19_ball-state_notes.pdf",
+      "https://www.ferrisstatebulldogs.com/sports/mbkb/2024-25/releases/20250414lomuyu"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
