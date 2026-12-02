@@ -47200,5 +47200,160 @@
       "https://www.lamaruniversitypress.com/2026/03/fee-named-mens-hoops-coach.php"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Little Rock",
+    "Conference": "UAC",
+    "Coach Name": "Travis Ford",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Campbellsville",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2000"
+      },
+      {
+        "Organization": "Eastern Kentucky",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2005"
+      },
+      {
+        "Organization": "Massachusetts",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2008"
+      },
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2016"
+      },
+      {
+        "Organization": "Saint Louis",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2024"
+      },
+      {
+        "Organization": "Little Rock",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Kentucky",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Campbellsville",
+        "Role": "Head Coach",
+        "Start": "1997",
+        "End": "2000"
+      },
+      {
+        "Organization": "Eastern Kentucky",
+        "Role": "Head Coach",
+        "Start": "2000",
+        "End": "2005",
+        "Record": "61-80",
+        "WinPct": 0.4326
+      },
+      {
+        "Organization": "Massachusetts",
+        "Role": "Head Coach",
+        "Start": "2005",
+        "End": "2008",
+        "Record": "62-35",
+        "WinPct": 0.6392
+      },
+      {
+        "Organization": "Oklahoma State",
+        "Role": "Head Coach",
+        "Start": "2008",
+        "End": "2016",
+        "Record": "155-111",
+        "WinPct": 0.5827
+      },
+      {
+        "Organization": "Saint Louis",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2024",
+        "Record": "146-109",
+        "WinPct": 0.5725
+      },
+      {
+        "Organization": "Little Rock",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "4-4",
+        "WinPct": 0.5
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2004-05",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Eastern Kentucky"
+      },
+      {
+        "Season": "2008-09",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2009-10",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2012-13",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2013-14",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2014-15",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Oklahoma State"
+      },
+      {
+        "Season": "2018-19",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Saint Louis"
+      },
+      {
+        "Season": "2007-08",
+        "Tournament": "NIT",
+        "Result": "Championship Game",
+        "School": "Massachusetts"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/travis-ford-1.html",
+      "https://lrtrojans.com/news/2026/3/26/mens-basketball-trojans-name-veteran-travis-ford-to-lead-mens-basketball-program.aspx",
+      "https://lrtrojans.com/staff-directory/travis-ford/2382"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
