@@ -20719,7 +20719,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UAB",
+        "UndergraduateYear": 1991,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Cincinnati",
@@ -20755,7 +20761,8 @@
       "https://uabsports.com/sports/mens-basketball/roster/andy-kennedy/7207",
       "http://www.espn.com/mens-college-basketball/story/_/id/22409723/andy-kennedy-ole-miss-rebels-part-ways-season",
       "http://www.olemisssports.com/sports/m-baskbl/spec-rel/021818aaa.html",
-      "https://www.basketball-reference.com/international/players/andy-kennedy-1.html"
+      "https://www.basketball-reference.com/international/players/andy-kennedy-1.html",
+      "https://uabsports.com/sports/mens-basketball/roster/coaches/andy-kennedy/2339"
     ],
     "ResearchDate": "2026-10-11",
     "ReviewNote": "Coaching-experience only (playing career omitted per rubric — his player stats/play are in the Wikipedia source). Record attached: Cincinnati interim 2005-06 = 21-13 (0.6176), a clean stated total. UAB and Ole Miss: the sources give season-by-season W-L (UAB: 22-7, 27-8, 29-10, 23-12, 24-13, 20-12) and tenure stats but NO single stated career W-L total — per the no-fabrication rule I did not sum seasons into a total, so no Record is attached to those stints. If Ryan wants a per-stop figure for either, say which (and whether 'per-season' entries are acceptable). Education not stated in the verified sources -> left empty."
