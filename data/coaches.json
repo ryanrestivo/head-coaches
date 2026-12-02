@@ -49045,5 +49045,122 @@
       "https://espn.com/mens-college-basketball/story/_/id/48189397/sources-tennessee-tech-finalizing-deal-hire-tobin-anderson-head-coach"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "Troy",
+    "Conference": "SB",
+    "Coach Name": "Adam Howard",
+    "Year": 2026,
+    "Background": [
+      {
+        "Organization": "Morehead State",
+        "Role": "Graduate Assistant",
+        "Start": "2009",
+        "End": "2010"
+      },
+      {
+        "Organization": "Morehead State",
+        "Role": "Assistant Coach",
+        "Start": "2010",
+        "End": "2012"
+      },
+      {
+        "Organization": "Southern Miss",
+        "Role": "Assistant Coach",
+        "Start": "2012",
+        "End": "2014"
+      },
+      {
+        "Organization": "Tennessee",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": "2014"
+      },
+      {
+        "Organization": "Troy",
+        "Role": "Assistant Coach",
+        "Start": "2016",
+        "End": "2018"
+      },
+      {
+        "Organization": "South Alabama",
+        "Role": "Assistant Coach",
+        "Start": "2018",
+        "End": "2021"
+      },
+      {
+        "Organization": "South Alabama",
+        "Role": "Associate Head Coach",
+        "Start": "2021",
+        "End": "2022"
+      },
+      {
+        "Organization": "Nebraska",
+        "Role": "Assistant Coach",
+        "Start": "2022",
+        "End": "2025"
+      },
+      {
+        "Organization": "NC State",
+        "Role": "Assistant Coach",
+        "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "Troy",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Western Kentucky",
+        "UndergraduateYear": 2008,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Troy",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "3-4",
+        "WinPct": 0.4286
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2007-08",
+        "Tournament": "NCAA",
+        "Result": "Sweet 16",
+        "School": "Western Kentucky (player)"
+      },
+      {
+        "Season": "2016-17",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Troy"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "Nebraska"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "NCAA",
+        "Result": "Tournament",
+        "School": "NC State"
+      }
+    ],
+    "Sources": [
+      "https://www.sports-reference.com/cbb/coaches/adam-howard-1.html",
+      "https://troytrojans.com/sports/mens-basketball/roster/coaches/adam-howard/2055",
+      "https://en.wikipedia.org/wiki/Adam_Howard"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
