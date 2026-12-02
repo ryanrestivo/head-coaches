@@ -11912,7 +11912,13 @@
         "Note": "college career (combined)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Mississippi State",
+        "UndergraduateYear": 1982,
+        "UndergraduateDegree": "B.S. Business Administration"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "1988-90",
@@ -11938,7 +11944,8 @@
       "http://collegebasketball.ap.org/article/middle-tennessee-st-upsets-no-2-seed-michigan-state-90-81",
       "http://www.espn.com/mens-college-basketball/story/_/id/22774472/ole-miss-rebels-officially-name-kermit-davis-coach",
       "http://www.goblueraiders.com/coaches.aspx?rc=130&amp;path=mbball",
-      "https://news.google.com/newspapers?id=2ZhfAAAAIBAJ&amp;sjid=bTEMAAAAIBAJ&amp;pg=2833%2C113447"
+      "https://news.google.com/newspapers?id=2ZhfAAAAIBAJ&amp;sjid=bTEMAAAAIBAJ&amp;pg=2833%2C113447",
+      "https://olemisssports.com/sports/mens-basketball/roster/coaches/kermit-davis/973"
     ],
     "ResearchDate": "2026-09-05"
   },
