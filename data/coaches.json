@@ -2608,9 +2608,17 @@
       "https://en.wikipedia.org/wiki/Tim_Jankovich",
       "https://smutigers.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
       "https://illinoisstate.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
-      "https://www.northtexasknights.com/sports/mens-basketball/roster/coaches/tim-jankovich/"
+      "https://www.northtexasknights.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
+      "https://smumustangs.com/sports/mens-basketball/roster/coaches/tim-jankovich/4203"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Kansas State",
+        "UndergraduateYear": 1982,
+        "UndergraduateDegree": "B.S. Business Finance"
+      }
+    ]
   },
   {
     "School": "Saint Louis",
