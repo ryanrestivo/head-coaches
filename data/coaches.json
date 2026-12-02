@@ -42885,5 +42885,82 @@
       "https://unfospreys.com/sports/mens-basketball/roster/coaches/bobby--kennen/1729"
     ],
     "ResearchDate": "2026-12-01"
+  },
+  {
+    "School": "North Texas",
+    "Conference": "Amer",
+    "Coach Name": "Daniyal Robinson",
+    "Year": 2025,
+    "Background": [
+      {
+        "Organization": "Cleveland State",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025"
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null
+      }
+    ],
+    "Education": [
+      {
+        "Undergraduate College": "Arkansas-Little Rock",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": null
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Cleveland State",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2025",
+        "Record": "65-42",
+        "WinPct": 0.6075
+      },
+      {
+        "Organization": "North Texas",
+        "Role": "Head Coach",
+        "Start": "2025",
+        "End": null,
+        "Record": "19-14",
+        "WinPct": 0.5758
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2024-25",
+        "Tournament": "CBI",
+        "Result": "Runner-Up",
+        "School": "Cleveland State"
+      },
+      {
+        "Season": "2023-24",
+        "Tournament": "CBI",
+        "Result": "Quarterfinals",
+        "School": "Cleveland State"
+      },
+      {
+        "Season": "2022-23",
+        "Tournament": "CBI",
+        "Result": "First Round",
+        "School": "Cleveland State"
+      },
+      {
+        "Season": "2025-26",
+        "Tournament": "American Conference",
+        "Result": "Quarterfinals",
+        "School": "North Texas"
+      }
+    ],
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Daniyal_Robinson",
+      "https://meangreensports.com/staff-directory/daniyal-robinson/657",
+      "https://sports-reference.com/cbb/coaches/daniyal-robinson-1.html"
+    ],
+    "ResearchDate": "2026-12-01"
   }
 ]
