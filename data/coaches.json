@@ -29976,7 +29976,10 @@
       "A Big Brothers Big Sisters mentor and the founder/president of Coaching Love, Inc. (for at-risk and foster-care youth) (A-State official + CoachHodgson.com)"
     ],
     "Education": [
-      "Jamestown CC (2007); SUNY Fredonia (2011); University of the Southwest (M.Ed., 2015) (Wikipedia)"
+      {
+        "Undergraduate College": "Fredonia State",
+        "UndergraduateYear": 2011
+      }
     ],
     "HeadCoachingRecords": [
       "Arkansas State (Sun Belt) 2023-25: 2023-24: 20-17 (4th; Joe B. Hall finalist; Sun Belt finals; CBI semis; first postseason since 1999), 2024-25: 25-11 (T-1st; Sun Belt regular-season title; best record in program history; first NIT in 30+ years); 45-28 (.616) (A-State official + Wikipedia + SR)",
@@ -29992,7 +29995,8 @@
       "https://astateredwolves.com/sports/mens-basketball/roster/coaches/bryan-hodgson/993",
       "https://en.wikipedia.org/wiki/Bryan_Hodgson",
       "https://www.sports-reference.com/cbb/coaches/bryan-hodgson-1.html",
-      "https://www.coachhodgson.com/biography"
+      "https://www.coachhodgson.com/biography",
+      "https://sports-reference.com/cbb/coaches/bryan-hodgson-1.html"
     ],
     "ResearchDate": "2026-12-01"
   },
