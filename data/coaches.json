@@ -36315,7 +36315,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Montana State",
+        "UndergraduateYear": 2000
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Montana State",
@@ -36359,7 +36364,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Danny_Sprinkle",
       "https://utahstateaggies.com/sports/mens-basketball/roster/coaches/danny-sprinkle/785",
-      "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html"
+      "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html",
+      "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -40694,7 +40700,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Montana State",
+        "UndergraduateYear": 2000
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Montana State",
@@ -40732,7 +40743,8 @@
     "Sources": [
       "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html",
       "https://gohuskies.com/sports/mens-basketball/roster/coaches/danny-sprinkle/6793",
-      "https://en.wikipedia.org/wiki/Danny_Sprinkle"
+      "https://en.wikipedia.org/wiki/Danny_Sprinkle",
+      "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
     ],
     "ResearchDate": "2026-12-01"
   },
