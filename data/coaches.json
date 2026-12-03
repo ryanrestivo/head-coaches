@@ -39059,7 +39059,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Anderson (SC); Emmanuel (GA)",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": "B.S. Business Administration"
+      },
+      {
+        "Graduate College": "Concordia-Irvine",
+        "Graduate Degree": "Master's (Coaching & Athletic Administration)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Morehead State",
@@ -39074,7 +39084,9 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Jonathan_Mattox",
       "https://msueagles.com/sports/mens-basketball/roster/coaches/jonathan-mattox/1315",
-      "https://www.kentucky.com/sports/article287420945.html"
+      "https://www.kentucky.com/sports/article287420945.html",
+      "https://msueagles.com/staff-directory/jonathan-mattox/181",
+      "https://goeulions.com/news/2025/5/6/mens-basketball-a-labor-of-love-alumni-spotlight-on-jonathan-mattox.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
