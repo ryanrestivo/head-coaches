@@ -10391,10 +10391,15 @@
         "End": "2023"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Alabama"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Mike_Davis_(basketball)"
+      "https://en.wikipedia.org/wiki/Mike_Davis_(basketball)",
+      "https://horizonleague.org/news/2018/6/13/ncaa-tournament-tested-mike-davis-named-detroit-mercy-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia article (and disambiguation) doesn't distinguish which Mike Davis was Detroit Mercy's 2018-23 head coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
