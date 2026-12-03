@@ -14420,9 +14420,7 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Marist",
-        "Undergraduate Year": 2002,
-        "Undergraduate Degree": null
+        "Undergraduate College": "Marist"
       }
     ],
     "PostseasonExperience": [
@@ -27575,7 +27573,9 @@
       "Winthrop since: 2022-23: 15-17, 2023-24: 17-15, 2024-25: 23-11, 2025-26: 23-11 (13-3, 2nd; 2025-26 Big South co-Coach of the Year); still head coach as of 2026-27 (Wikipedia + sports-reference)"
     ],
     "Education": [
-      "Marist (1998-99, player; student assistant through 2002) (Wikipedia + sports-reference)"
+      {
+        "Undergraduate College": "Marist"
+      }
     ],
     "HeadCoachingRecords": [
       "Brevard (D2, SAC) 2011-12: 5-23 (.179) (Wikipedia)",
