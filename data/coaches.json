@@ -21194,10 +21194,19 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Lane College",
+        "UndergraduateYear": 1993,
+        "UndergraduateDegree": "B.S. Health & Physical Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Lamar_Chapman"
+      "https://en.wikipedia.org/wiki/Lamar_Chapman",
+      "https://niuhuskies.com/sports/mens-basketball/roster/coaches/lamar-chapman/837",
+      "https://niuhuskies.com/news/2017/4/28/lamar-chapman-joins-niu-mens-basketball-staff.aspx",
+      "https://ccsubluedevils.com/athletics/directory/bios/Lamar_Chapman"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Lamar Chapman' page (7.4KB) has no coaching-career table; no clean article for the NIU basketball coach. Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
