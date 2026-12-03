@@ -502,9 +502,17 @@
       "http://articles.philly.com/1994-03-28/news/25847456_1_jersey-team-basketball-team-career-points",
       "http://articles.philly.com/1995-03-29/news/25700441_1_brian-earl-princeton-team-danny-earl",
       "http://articles.philly.com/1996-01-11/sports/25654032_1_coach-carril-brian-earl-princeton",
-      "http://cornellsun.com/2016/04/18/princeton-associate-head-coach-brian-earl-named-cornell-mens-basketball-head-coach/"
+      "http://cornellsun.com/2016/04/18/princeton-associate-head-coach-brian-earl-named-cornell-mens-basketball-head-coach/",
+      "https://news.cornell.edu/stories/2016/04/princetons-brian-earl-named-big-red-mens-basketball-coach"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Princeton",
+        "UndergraduateYear": 1999,
+        "UndergraduateDegree": "Economics"
+      }
+    ]
   },
   {
     "School": "Dartmouth",
