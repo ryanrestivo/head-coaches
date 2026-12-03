@@ -23612,7 +23612,7 @@
     "Education": [
       {
         "Undergraduate College": "Xavier University",
-        "Undergraduate Year": "1998",
+        "UndergraduateYear": 1998,
         "Undergraduate Degree": "Bachelor's (Business Administration & Marketing)"
       }
     ],
@@ -38168,9 +38168,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Xavier",
+        "Undergraduate College": "Xavier University",
         "UndergraduateYear": 1998,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "Bachelor's (Business Administration & Marketing)"
       }
     ],
     "HeadCoachingRecords": [
