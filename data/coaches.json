@@ -14679,7 +14679,13 @@
         "Note": "college HC career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Clemson",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "Secondary Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-21",
