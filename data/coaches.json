@@ -40369,7 +40369,12 @@
         "End": "2026"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Emory",
+        "UndergraduateYear": 2012
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Nicholls State",
@@ -40390,7 +40395,8 @@
     "Sources": [
       "https://sports.yahoo.com/articles/university-parts-ways-head-basketball-185339870.html",
       "https://www.dewittdailynews.com/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/",
-      "https://digg.com/sports/2vqyaqaw"
+      "https://digg.com/sports/2vqyaqaw",
+      "https://geauxcolonels.com/staff.aspx?staff=207"
     ],
     "ResearchDate": "2026-12-01"
   },
