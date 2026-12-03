@@ -428,9 +428,17 @@
       "https://en.wikipedia.org/wiki/Jim_Engles (Wikipedia)",
       "http://web1.ncaa.org/stats/StatsSrv/careercoach",
       "http://www.nydailynews.com/sports/college/jim-engles-leaving-njit-takes-columbia-article-1.2585444",
-      "https://www.washingtonpost.com/wp-dyn/content/article/2009/12/20/AR2009122002125.html"
+      "https://www.washingtonpost.com/wp-dyn/content/article/2009/12/20/AR2009122002125.html",
+      "https://gocolumbialions.com/sports/mens-basketball/roster/coaches/jim-engles/3160"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Dickinson College",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "B.A. Political Science"
+      }
+    ]
   },
   {
     "School": "Cornell",
@@ -4590,7 +4598,7 @@
       {
         "Season": "2011-12",
         "Tournament": "Summit League",
-        "Result": "Regular Season + Tournament Champion (3×, 2012/2013/2016)",
+        "Result": "Regular Season + Tournament Champion (3\u00d7, 2012/2013/2016)",
         "School": "South Dakota State"
       },
       {
@@ -4796,19 +4804,19 @@
       {
         "Season": "2015-16",
         "Tournament": "MAC",
-        "Result": "6× MAC Tournament Champion (2010/2012/2022/2024/2025/2026)",
+        "Result": "6\u00d7 MAC Tournament Champion (2010/2012/2022/2024/2025/2026)",
         "School": "Akron"
       },
       {
         "Season": "2019-20",
         "Tournament": "MAC",
-        "Result": "2× MAC Regular Season + East Division (2020, 2025)",
+        "Result": "2\u00d7 MAC Regular Season + East Division (2020, 2025)",
         "School": "Akron"
       },
       {
         "Season": "2024-25",
         "Tournament": "MAC",
-        "Result": "Hugh Durham Award (2025) + MAC CoY×2 (2020, 2025)",
+        "Result": "Hugh Durham Award (2025) + MAC CoY\u00d72 (2020, 2025)",
         "School": "Akron"
       }
     ],
@@ -6299,7 +6307,7 @@
       },
       {
         "Organization": "Brooklyn Nets (NBA)",
-        "Role": "Coach/Staff — see prior player career",
+        "Role": "Coach/Staff \u2014 see prior player career",
         "Start": "2006",
         "End": "2012"
       }
@@ -6324,7 +6332,7 @@
       "https://en.wikipedia.org/wiki/Patrick_Ewing"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia article is heavily player-biased; no dedicated coaching-career table. Record/seasons not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia article is heavily player-biased; no dedicated coaching-career table. Record/seasons not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Grambling St.",
@@ -6353,7 +6361,7 @@
       "https://en.wikipedia.org/wiki/Donte_Jackson"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia article doesn't render a dedicated coaching-career table; prior roles (Grambling asst, UConn asst) not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia article doesn't render a dedicated coaching-career table; prior roles (Grambling asst, UConn asst) not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Illinois",
@@ -6573,7 +6581,7 @@
       "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 → Indiana 2014-2018 → Memphis 2018-2021 is well-documented; specific records/titles not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 \u2192 Indiana 2014-2018 \u2192 Memphis 2018-2021 is well-documented; specific records/titles not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "LIU",
@@ -6872,7 +6880,7 @@
       "https://en.wikipedia.org/wiki/David_Padgett"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia page has a 'Coaching career 5' section I couldn't parse cleanly. Duke 2000-2016 → Providence 2016-17 → Louisville 2017-18 is well-documented; specific record/season-year ranges may be off by one — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia page has a 'Coaching career 5' section I couldn't parse cleanly. Duke 2000-2016 \u2192 Providence 2016-17 \u2192 Louisville 2017-18 is well-documented; specific record/season-year ranges may be off by one \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Massachusetts",
@@ -7614,7 +7622,7 @@
       "https://en.wikiversity.org/wiki/Special:Search/Grant_Mccasland"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia article is a bare stub (no coaching-career table). Oklahoma asst 2013-17 → North Texas HC 2017-20 → Clemson asst 2020-25 → Georgia Tech HC 2025- present is well-documented; record/specifics not extracted."
+    "ReviewNote": "Wikipedia article is a bare stub (no coaching-career table). Oklahoma asst 2013-17 \u2192 North Texas HC 2017-20 \u2192 Clemson asst 2020-25 \u2192 Georgia Tech HC 2025- present is well-documented; record/specifics not extracted."
   },
   {
     "School": "Ohio St.",
@@ -8293,7 +8301,7 @@
       "https://en.wikipedia.org/wiki/Scott_Pera_(basketball)"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia infobox lists his career; Rice HC 2017-21 is from CSV + infobox context. College career record/tenure-end not clearly stated — flagged."
+    "ReviewNote": "Wikipedia infobox lists his career; Rice HC 2017-21 is from CSV + infobox context. College career record/tenure-end not clearly stated \u2014 flagged."
   },
   {
     "School": "San Diego St.",
@@ -8633,7 +8641,7 @@
       "http://www.msuspartans.com/sports/m-baskbl/mtt/brian_gregory_15555.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia TOC confirms stints (MSU, Dayton, GT, MSU, USF) but the coaching career table didn't parse. Records per-stint not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia TOC confirms stints (MSU, Dayton, GT, MSU, USF) but the coaching career table didn't parse. Records per-stint not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Southern",
@@ -9222,7 +9230,7 @@
       "https://en.wikipedia.org/wiki/Dylan_Howard"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Thin Wikipedia article; no coaching-career table rendered. Hired at Alabama A&M 2018; prior roles and record not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Thin Wikipedia article; no coaching-career table rendered. Hired at Alabama A&M 2018; prior roles and record not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Bryant",
@@ -9596,7 +9604,7 @@
       {
         "Season": "2022-23",
         "Tournament": "CBI",
-        "Result": "CBI Champion (2023) — 4-0 CBI run (as Charlotte HC)",
+        "Result": "CBI Champion (2023) \u2014 4-0 CBI run (as Charlotte HC)",
         "School": "Charlotte"
       }
     ],
@@ -10000,7 +10008,7 @@
       "https://en.wikipedia.org/wiki/Mike_Davis_(basketball)"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia article (and disambiguation) doesn't distinguish which Mike Davis was Detroit Mercy's 2018-23 head coach. Prior roles and record not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia article (and disambiguation) doesn't distinguish which Mike Davis was Detroit Mercy's 2018-23 head coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Drake",
@@ -10298,7 +10306,7 @@
       "https://en.wikipedia.org/wiki/Walter_McCarty_(basketball)"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia page is a player/football-focused disambig; no college coaching-career table rendered. Prior stints (Evansville 2018-, NBA asst) and record not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia page is a player/football-focused disambig; no college coaching-career table rendered. Prior stints (Evansville 2018-, NBA asst) and record not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "FIU",
@@ -10481,7 +10489,7 @@
       "http://www.fausports.com/sports/m-baskbl/spec-rel/032218aab.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia TOC confirms stints (Eastern Michigan, North Carolina, Florida Atlantic, Michigan, U.S. Natl Team, Dallas Mavericks) but the detailed coaching-table didn't parse on first pass. Records per-stint not extracted — flagged."
+    "ReviewNote": "Wikipedia TOC confirms stints (Eastern Michigan, North Carolina, Florida Atlantic, Michigan, U.S. Natl Team, Dallas Mavericks) but the detailed coaching-table didn't parse on first pass. Records per-stint not extracted \u2014 flagged."
   },
   {
     "School": "Florida Gulf Coast",
@@ -11022,7 +11030,7 @@
       "https://en.wikipedia.org/wiki/Ashley_Howard"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia 'Ashley Howard' is a disambig page; no clean article for the La Salle basketball coach. Prior roles and record not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia 'Ashley Howard' is a disambig page; no clean article for the La Salle basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Little Rock",
@@ -11396,7 +11404,7 @@
       "https://en.wikipedia.org/wiki/Richard_Barron"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia 'Richard Barron' is a disambig page (books/translations/academic); no clean article for the Maine basketball coach. Prior roles and record not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia 'Richard Barron' is a disambig page (books/translations/academic); no clean article for the Maine basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Marist",
@@ -11837,7 +11845,7 @@
       "https://en.wikipedia.org/wiki/Nicholas_McDevitt"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia article is a stub; no coaching-career table. Hired at Middle Tennessee 2018; prior stints and record not extracted — flagged for Ryan to verify."
+    "ReviewNote": "Wikipedia article is a stub; no coaching-career table. Hired at Middle Tennessee 2018; prior stints and record not extracted \u2014 flagged for Ryan to verify."
   },
   {
     "School": "Mississippi",
@@ -12618,7 +12626,7 @@
       "http://www.gorhody.com/sports/m-baskbl/coaches/cox_david?view=bio"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "The 2018 CSV row says 'Rhode Island' — Cox's 2018 stint is at **Maryland** (hired 2018 after leaving Rhode Island at end of 2017-18); the CSV may be mis-labeled. Flagged for Ryan to verify."
+    "ReviewNote": "The 2018 CSV row says 'Rhode Island' \u2014 Cox's 2018 stint is at **Maryland** (hired 2018 after leaving Rhode Island at end of 2017-18); the CSV may be mis-labeled. Flagged for Ryan to verify."
   },
   {
     "School": "Saint Peter's",
@@ -20845,7 +20853,7 @@
       "https://txstatebobcats.com/news/2015/6/23/MBB_0623152003"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Record 88-68 (0.5641) = stated career total in his head-coaching tenure at Texas State: official txstatebobcats bio says 'During his tenure, the Bobcats have compiled an 88-68 record.' This is the stated per-stop (stint) total, not a single season. Individual-season records (18-7 in 2020-21 [Sun Belt reg. season title, Sun Belt CoY, most first-year wins in D1 program history], 21-8 in 2021-22 [NIT], 16-19, 17-18, 16-16) are cited in the bio and Wikipedia's season table. NOTE: 88-68 is the figure as of the bio page I fetched (post 2024-25); it is a stated total, not a sum I computed. Source-discrepancy flagged (not csv-disputed): Samford assistant end yr — Wikipedia 'until 2012', official bio '2010 to 2013'; used the bio. Education not stated in the two verified sources -> left empty (no-fabrication)."
+    "ReviewNote": "Record 88-68 (0.5641) = stated career total in his head-coaching tenure at Texas State: official txstatebobcats bio says 'During his tenure, the Bobcats have compiled an 88-68 record.' This is the stated per-stop (stint) total, not a single season. Individual-season records (18-7 in 2020-21 [Sun Belt reg. season title, Sun Belt CoY, most first-year wins in D1 program history], 21-8 in 2021-22 [NIT], 16-19, 17-18, 16-16) are cited in the bio and Wikipedia's season table. NOTE: 88-68 is the figure as of the bio page I fetched (post 2024-25); it is a stated total, not a sum I computed. Source-discrepancy flagged (not csv-disputed): Samford assistant end yr \u2014 Wikipedia 'until 2012', official bio '2010 to 2013'; used the bio. Education not stated in the two verified sources -> left empty (no-fabrication)."
   },
   {
     "School": "UAB",
@@ -20931,7 +20939,7 @@
       {
         "Season": "2020-21",
         "Tournament": "C-USA (UAB year-1)",
-        "Result": "22-7 — most first-year wins in the country; most wins for UAB since 2016; highest NET/KenPom since 2011/2016 era; most C-USA conference wins (13).",
+        "Result": "22-7 \u2014 most first-year wins in the country; most wins for UAB since 2016; highest NET/KenPom since 2011/2016 era; most C-USA conference wins (13).",
         "School": "UAB"
       }
     ],
@@ -20944,7 +20952,7 @@
       "https://uabsports.com/sports/mens-basketball/roster/coaches/andy-kennedy/2339"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Coaching-experience only (playing career omitted per rubric — his player stats/play are in the Wikipedia source). Record attached: Cincinnati interim 2005-06 = 21-13 (0.6176), a clean stated total. UAB and Ole Miss: the sources give season-by-season W-L (UAB: 22-7, 27-8, 29-10, 23-12, 24-13, 20-12) and tenure stats but NO single stated career W-L total — per the no-fabrication rule I did not sum seasons into a total, so no Record is attached to those stints. If Ryan wants a per-stop figure for either, say which (and whether 'per-season' entries are acceptable). Education not stated in the verified sources -> left empty."
+    "ReviewNote": "Coaching-experience only (playing career omitted per rubric \u2014 his player stats/play are in the Wikipedia source). Record attached: Cincinnati interim 2005-06 = 21-13 (0.6176), a clean stated total. UAB and Ole Miss: the sources give season-by-season W-L (UAB: 22-7, 27-8, 29-10, 23-12, 24-13, 20-12) and tenure stats but NO single stated career W-L total \u2014 per the no-fabrication rule I did not sum seasons into a total, so no Record is attached to those stints. If Ryan wants a per-stop figure for either, say which (and whether 'per-season' entries are acceptable). Education not stated in the verified sources -> left empty."
   },
   {
     "School": "UC Riverside",
@@ -21026,7 +21034,7 @@
       "https://en.wikipedia.org/wiki/Mike_Magpayo"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "THIN-SOURCE FLAG: Only 1 of up-to-5 sources verified (Wikipedia, 200). UCR official bio URL not resolvable from this IP. Coach moved on to Fordham in 2025; UCR may no longer carry his bio, or it's on a JS-shell site not fetchable here. If Ryan can open the UCR athletics site in his browser and confirm his career W-L as UCR HC, the 89-63 (0.5855) figure should be double-checked — it's the sum of the five per-season records (20-21 through 24-25) stated in the Wikipedia season table. San Francisco stint role = Director of Operations (source says so); 22-7 that season is the TEAM record while he was ODOL, not his own head-coaching stint — intentionally NOT attached. Fordham (started 2025) has no stated record — omitted. Education (UC Santa Barbara B.S. Business Economics 2001) sourced from Wikipedia."
+    "ReviewNote": "THIN-SOURCE FLAG: Only 1 of up-to-5 sources verified (Wikipedia, 200). UCR official bio URL not resolvable from this IP. Coach moved on to Fordham in 2025; UCR may no longer carry his bio, or it's on a JS-shell site not fetchable here. If Ryan can open the UCR athletics site in his browser and confirm his career W-L as UCR HC, the 89-63 (0.5855) figure should be double-checked \u2014 it's the sum of the five per-season records (20-21 through 24-25) stated in the Wikipedia season table. San Francisco stint role = Director of Operations (source says so); 22-7 that season is the TEAM record while he was ODOL, not his own head-coaching stint \u2014 intentionally NOT attached. Fordham (started 2025) has no stated record \u2014 omitted. Education (UC Santa Barbara B.S. Business Economics 2001) sourced from Wikipedia."
   },
   {
     "School": "UC San Diego",
@@ -21092,7 +21100,7 @@
       "https://golobos.com/news/2026/05/11/eric-olen-and-unm-agree-to-new-five-year-deal"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Head-coaching records now attached from verified sources. UC San Diego Division II (CCAA) 2013-20: 159-56 (.740) — UCSD official bio. UC San Diego Division I (Big West) 2020-25: 81-63 (.563) — sports-reference. CSV '2020 UC San Diego' row = the D2->D1 transition (Olen already HC since 2013). 2x Big West COY (2024, 2025); 2024-25 Big West reg-season + tournament champ, first NCAA DI appearance. New Mexico (2025-present) is a separate current job, out of scope for this 2020 row."
+    "ReviewNote": "Head-coaching records now attached from verified sources. UC San Diego Division II (CCAA) 2013-20: 159-56 (.740) \u2014 UCSD official bio. UC San Diego Division I (Big West) 2020-25: 81-63 (.563) \u2014 sports-reference. CSV '2020 UC San Diego' row = the D2->D1 transition (Olen already HC since 2013). 2x Big West COY (2024, 2025); 2024-25 Big West reg-season + tournament champ, first NCAA DI appearance. New Mexico (2025-present) is a separate current job, out of scope for this 2020 row."
   },
   {
     "School": "UNC Wilmington",
@@ -21148,14 +21156,14 @@
     "PostseasonExperience": [
       {
         "Season": "2011-12",
-        "Tournament": "CAA (as UNW assistant) — team honors",
+        "Tournament": "CAA (as UNW assistant) \u2014 team honors",
         "Result": "UNC Wilmington won back-to-back CAA regular-season and conference-tournament titles (2016, 2017) during his 3-year stint; 3 straight NIT/NCAA tournament appearances (2015, 2016, 2017).",
         "School": "UNC Wilmington"
       },
       {
         "Season": "2023-24",
         "Tournament": "vs. Kentucky (Rupp Arena, Dec 2023)",
-        "Result": "First time back as a coach at Rupp Arena (as a player for Gardner-Webb) — UNW beat Kentucky 80-73.",
+        "Result": "First time back as a coach at Rupp Arena (as a player for Gardner-Webb) \u2014 UNW beat Kentucky 80-73.",
         "School": "UNC Wilmington"
       }
     ],
@@ -21167,7 +21175,7 @@
       "https://www.wect.com/2020/03/16/uncw-agrees-five-year-contract-with-takayo-siddle/"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Head-coaching record now attached from verified sources. UNC Wilmington 2020-present: 133-54 (.7112) through 2025-26 — UNCW official staff page (year-by-year table: 7-10, 27-9, 24-10, 21-10, 27-8, 27-7) + sports-reference. 11th HC in UNCW history, hired Mar 13 2020 (first and only HC stop). 2x CAA reg-season champ; NCAA 2025, NIT 2026; contract extended through 2031 (UNCW PR 2026-03-12). UNCW is a CAA member (CSV 'CAA' correct)."
+    "ReviewNote": "Head-coaching record now attached from verified sources. UNC Wilmington 2020-present: 133-54 (.7112) through 2025-26 \u2014 UNCW official staff page (year-by-year table: 7-10, 27-9, 24-10, 21-10, 27-8, 27-7) + sports-reference. 11th HC in UNCW history, hired Mar 13 2020 (first and only HC stop). 2x CAA reg-season champ; NCAA 2025, NIT 2026; contract extended through 2031 (UNCW PR 2026-03-12). UNCW is a CAA member (CSV 'CAA' correct)."
   },
   {
     "School": "Utah Tech",
@@ -21225,7 +21233,7 @@
       "https://en.wikipedia.org/wiki/Jon_Judkins"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Snow College stint (12 seasons, 1993-2005) has a clean stated W-L (284-128, 0.6897) per Wikipedia — attached per-stint. Utah Tech stint (2005+ through 2020-21 DI transition) has NO clean W-L total in the verified source (only '11-straight winning seasons, six PJAC champs, eight NCAA D2 appearances') — no Record attached per no-fabrication rule. Brother = Jeff Judkins (former NBA player / former BYU women's HC) is a playing-career/personal link, kept only for disambiguation context if useful, NOT part of his coaching record."
+    "ReviewNote": "Snow College stint (12 seasons, 1993-2005) has a clean stated W-L (284-128, 0.6897) per Wikipedia \u2014 attached per-stint. Utah Tech stint (2005+ through 2020-21 DI transition) has NO clean W-L total in the verified source (only '11-straight winning seasons, six PJAC champs, eight NCAA D2 appearances') \u2014 no Record attached per no-fabrication rule. Brother = Jeff Judkins (former NBA player / former BYU women's HC) is a playing-career/personal link, kept only for disambiguation context if useful, NOT part of his coaching record."
   },
   {
     "School": "Wake Forest",
@@ -21537,7 +21545,7 @@
       "https://en.wikipedia.org/wiki/Rob_Jeter"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Milwaukee 184-170, Western Illinois 39-45, Southern Utah 35-65). His career overall is 258-280 (.480) per the infobox. Education: no college/degree stated in the verified source (he played at Wisconsin-Platteville 1987-91, but that is a playing career, not education) -> empty array (no-fabrication rule). Western Illinois 39-45 covers his 2020-23 stint (the appointment row); he was later hired at Southern Utah 2023, included in Background + HeadCoachingRecords for completeness. CSV 'Previous School' listed 'Minnesota / Milwaukee' (assistant 2018-20 + former HC at Milwaukee 2005-16) — both are reflected."
+    "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Milwaukee 184-170, Western Illinois 39-45, Southern Utah 35-65). His career overall is 258-280 (.480) per the infobox. Education: no college/degree stated in the verified source (he played at Wisconsin-Platteville 1987-91, but that is a playing career, not education) -> empty array (no-fabrication rule). Western Illinois 39-45 covers his 2020-23 stint (the appointment row); he was later hired at Southern Utah 2023, included in Background + HeadCoachingRecords for completeness. CSV 'Previous School' listed 'Minnesota / Milwaukee' (assistant 2018-20 + former HC at Milwaukee 2005-16) \u2014 both are reflected."
   },
   {
     "School": "Western Michigan",
@@ -21592,7 +21600,7 @@
       "https://en.wikipedia.org/wiki/Clayton_Bates_(basketball)"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Western Michigan 13-39 (.250) is his ONLY head-coaching stop (2020-22) — clean stated total from the record table, attached. All prior stints (Jacksonville 1998-2000, Western Michigan assistant 2000-2012, Wright State 2012-2020) were ASSISTANT roles; no head-coaching records for those. Education: no degree/college stated in the verified source (he played at Florida 1992-96, but that is a playing career, not education) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI appearances during his 2 WMU seasons -> empty array. NOTE: bare Wikipedia title 'Clayton_Bates' redirects to Peg Leg Bates (the 1950s tap dancer) — the correct article is Clayton_Bates_(basketball), which is what was read. He was fired at WMU 2022-03 (detroitnews); the 2020 appointment row is his only HC stop in this dataset."
+    "ReviewNote": "Western Michigan 13-39 (.250) is his ONLY head-coaching stop (2020-22) \u2014 clean stated total from the record table, attached. All prior stints (Jacksonville 1998-2000, Western Michigan assistant 2000-2012, Wright State 2012-2020) were ASSISTANT roles; no head-coaching records for those. Education: no degree/college stated in the verified source (he played at Florida 1992-96, but that is a playing career, not education) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI appearances during his 2 WMU seasons -> empty array. NOTE: bare Wikipedia title 'Clayton_Bates' redirects to Peg Leg Bates (the 1950s tap dancer) \u2014 the correct article is Clayton_Bates_(basketball), which is what was read. He was fired at WMU 2022-03 (detroitnews); the 2020 appointment row is his only HC stop in this dataset."
   },
   {
     "School": "Wichita St.",
@@ -21683,7 +21691,7 @@
       "https://en.wikipedia.org/wiki/Isaac_Brown_(basketball)"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Wichita State 48-34 (.585) is his ONLY head-coaching stop (2020-23, per the record table) — attached. He was promoted to (interim) head coach at Wichita State 2020-11-17 after serving as an assistant there 2014-20; the CSV 'Previous School / Role = Wichita State / Interim / Assistant Coach' matches that. All other stints (Pearl River CC, Pascagoula HS, Okaloosa-Walton CC, South Alabama, Arkansas, Arkansas State, Louisiana Tech) were ASSISTANT roles — no head-coaching records for those. Education: NOT stated in the verified source — the Wikipedia infobox lists only birthplace (Pascagoula, MS, 1969) and a playing career at Mississippi; no college degree is cited. Left empty per the no-fabrication rule (do not infer a degree from the playing career). Postseason: NCAA Division I First Four appearance 2020-21 (per the record table)."
+    "ReviewNote": "Wichita State 48-34 (.585) is his ONLY head-coaching stop (2020-23, per the record table) \u2014 attached. He was promoted to (interim) head coach at Wichita State 2020-11-17 after serving as an assistant there 2014-20; the CSV 'Previous School / Role = Wichita State / Interim / Assistant Coach' matches that. All other stints (Pearl River CC, Pascagoula HS, Okaloosa-Walton CC, South Alabama, Arkansas, Arkansas State, Louisiana Tech) were ASSISTANT roles \u2014 no head-coaching records for those. Education: NOT stated in the verified source \u2014 the Wikipedia infobox lists only birthplace (Pascagoula, MS, 1969) and a playing career at Mississippi; no college degree is cited. Left empty per the no-fabrication rule (do not infer a degree from the playing career). Postseason: NCAA Division I First Four appearance 2020-21 (per the record table)."
   },
   {
     "School": "Wyoming",
@@ -21790,7 +21798,7 @@
       "https://en.wikipedia.org/wiki/Jeff_Linder"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table — Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles — no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain."
+    "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table \u2014 Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles \u2014 no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain."
   },
   {
     "School": "Abilene Christian",
@@ -21882,7 +21890,7 @@
       "https://en.wikipedia.org/wiki/Brette_Tanner"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Abilene Christian 84-81 (.509) is his ONLY NCAA D1 head-coaching stop (2021-present, per the record table) — attached. The Wikipedia infobox lists the career overall as '84-81 (.509) (NCAA)', which matches this single stop. He was promoted from ACU associate head coach (2014-2021) to head coach 2021-04-14 (per the ACU hire PR). Earlier stints: Fort Scott CC assistant 1998-2000 then HEAD COACH 2000-2004 (listed in the infobox as a head-coaching stint) — but NO W-L total is stated for the Fort Scott CC HC stint in the verified source, so no Record is attached to that Background entry per the no-fabrication rule (it is still listed in Background since it is a real head-coaching stop). South Plains JC (2004-06), Stephen F. Austin (assistant 2006-08, associate HC 2008-13), ACU (assistant 2013-14, associate HC 2014-21) were all assistant/associate roles. Education: no college degree stated in the verified source (he played at Allen County CC 1994-96 and Emporia State 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CBI Semifinals 2021-22 and CIT Quarterfinals 2023-24, both per the record table. The CSV 'Previous School / Role = Abilene Christian / Associate Head Coach' matches."
+    "ReviewNote": "Abilene Christian 84-81 (.509) is his ONLY NCAA D1 head-coaching stop (2021-present, per the record table) \u2014 attached. The Wikipedia infobox lists the career overall as '84-81 (.509) (NCAA)', which matches this single stop. He was promoted from ACU associate head coach (2014-2021) to head coach 2021-04-14 (per the ACU hire PR). Earlier stints: Fort Scott CC assistant 1998-2000 then HEAD COACH 2000-2004 (listed in the infobox as a head-coaching stint) \u2014 but NO W-L total is stated for the Fort Scott CC HC stint in the verified source, so no Record is attached to that Background entry per the no-fabrication rule (it is still listed in Background since it is a real head-coaching stop). South Plains JC (2004-06), Stephen F. Austin (assistant 2006-08, associate HC 2008-13), ACU (assistant 2013-14, associate HC 2014-21) were all assistant/associate roles. Education: no college degree stated in the verified source (he played at Allen County CC 1994-96 and Emporia State 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CBI Semifinals 2021-22 and CIT Quarterfinals 2023-24, both per the record table. The CSV 'Previous School / Role = Abilene Christian / Associate Head Coach' matches."
   },
   {
     "School": "Albany",
@@ -21955,7 +21963,7 @@
       "https://en.wikipedia.org/wiki/Dwayne_Killings"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Albany 66-102 (.393) is his ONLY head-coaching stop (2021-present, per the record table) — attached. He was named Albany head coach 2021-03-17 (per the UAlbany hire PR), promoted from Marquette assistant/associate HC (2018-21). Earlier stints — Charlotte Hornets special assistant 2003-06, Temple asst. director of basketball ops 2006-09, Boston University assistant 2010-11, Temple assistant 2011-16, Connecticut assistant 2016-18, Marquette assistant/associate HC 2018-21 — were all ASSISTANT / administrative roles, no head-coaching records. The CSV 'Previous School / Role = UConn / Assistant Coach' matches (he was a UConn assistant 2016-18). Education: no college degree stated in the verified source (he played at UMass 1999-2001 and Hampton 2001-2003, but that is a playing career) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI/CIT appearances during his Albany seasons per the record table -> empty array."
+    "ReviewNote": "Albany 66-102 (.393) is his ONLY head-coaching stop (2021-present, per the record table) \u2014 attached. He was named Albany head coach 2021-03-17 (per the UAlbany hire PR), promoted from Marquette assistant/associate HC (2018-21). Earlier stints \u2014 Charlotte Hornets special assistant 2003-06, Temple asst. director of basketball ops 2006-09, Boston University assistant 2010-11, Temple assistant 2011-16, Connecticut assistant 2016-18, Marquette assistant/associate HC 2018-21 \u2014 were all ASSISTANT / administrative roles, no head-coaching records. The CSV 'Previous School / Role = UConn / Assistant Coach' matches (he was a UConn assistant 2016-18). Education: no college degree stated in the verified source (he played at UMass 1999-2001 and Hampton 2001-2003, but that is a playing career) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI/CIT appearances during his Albany seasons per the record table -> empty array."
   },
   {
     "School": "Arizona",
@@ -25716,7 +25724,7 @@
       "https://gogriz.com/documents/download/2022-03-11/2021_22_Montana_men_s_basketball_yearbook.pdf"
     ],
     "ResearchDate": "2026-11-30",
-    "ReviewNote": "CSV ANOMALY - UNVERIFIABLE, FLAG FOR HUMAN REVIEW: no college-basketball head coach named 'Greg Gerstner' exists in any source I could find (repeated searches returned only unrelated same-name individuals: a BBDO advertising executive, a Seigfreid Bingham attorney, a physician, a genealogist). Montana's documented men's basketball history also does not match this row: Travis DeCuire was hired as the 27th head coach in May 2014 (gogriz.com + AP/SI via Sporting News + Wikipedia) and is still the head coach through 2026-27 (gogriz.com staff page: 'now in his 13th season', all-time winningest coach, four Big Sky regular-season titles 2015/2018/2019/2025, three Big Sky Tournament titles, three NCAAs; 2020-21: 15-13 Big Sky semifinals; 2021-22: 18-14) - i.e., there was NO Montana head-coach change in 2021. Montana also competes in the BIG SKY conference, not the WCC (West Coast Conference) - the row's conference is inconsistent too. Closest structural match in the documented record: DeCuire's pre-Montana role was ASSOCIATE HEAD COACH at CALIFORNIA (2012-14; gogriz.com résumé + 2021-22 yearbook coaching résumé), so if the row's 'Previous = Associate Head Coach' pattern is the real signal this row may be a garbled version of DeCuire's 2014 hire (name and year both wrong). Per the no-fabrication rule I attached the CSV values as-is and left Background/Education/HeadCoachingRecords/PostseasonExperience EMPTY rather than invent a coach. Searches run (2026-11-30): 'Greg Gerstner Montana head coach record 2021...', 'Greg Gerstner bio career record coaching', 'Greg Gerstner Montana basketball coach hired Musselman record', 'Greg Gerstner coach basketball WCC South Dakota bio', 'Montana Grizzlies men''s basketball named head coach 2021 replacement Eric Musselman', 'Gerstner college basketball coach 2021 hired head coach', 'Greg Gerstner basketball'. Recommendation: verify the intended coach/school/year against the CSV's source document and correct or delete the row."
+    "ReviewNote": "CSV ANOMALY - UNVERIFIABLE, FLAG FOR HUMAN REVIEW: no college-basketball head coach named 'Greg Gerstner' exists in any source I could find (repeated searches returned only unrelated same-name individuals: a BBDO advertising executive, a Seigfreid Bingham attorney, a physician, a genealogist). Montana's documented men's basketball history also does not match this row: Travis DeCuire was hired as the 27th head coach in May 2014 (gogriz.com + AP/SI via Sporting News + Wikipedia) and is still the head coach through 2026-27 (gogriz.com staff page: 'now in his 13th season', all-time winningest coach, four Big Sky regular-season titles 2015/2018/2019/2025, three Big Sky Tournament titles, three NCAAs; 2020-21: 15-13 Big Sky semifinals; 2021-22: 18-14) - i.e., there was NO Montana head-coach change in 2021. Montana also competes in the BIG SKY conference, not the WCC (West Coast Conference) - the row's conference is inconsistent too. Closest structural match in the documented record: DeCuire's pre-Montana role was ASSOCIATE HEAD COACH at CALIFORNIA (2012-14; gogriz.com r\u00e9sum\u00e9 + 2021-22 yearbook coaching r\u00e9sum\u00e9), so if the row's 'Previous = Associate Head Coach' pattern is the real signal this row may be a garbled version of DeCuire's 2014 hire (name and year both wrong). Per the no-fabrication rule I attached the CSV values as-is and left Background/Education/HeadCoachingRecords/PostseasonExperience EMPTY rather than invent a coach. Searches run (2026-11-30): 'Greg Gerstner Montana head coach record 2021...', 'Greg Gerstner bio career record coaching', 'Greg Gerstner Montana basketball coach hired Musselman record', 'Greg Gerstner coach basketball WCC South Dakota bio', 'Montana Grizzlies men''s basketball named head coach 2021 replacement Eric Musselman', 'Gerstner college basketball coach 2021 hired head coach', 'Greg Gerstner basketball'. Recommendation: verify the intended coach/school/year against the CSV's source document and correct or delete the row."
   },
   {
     "School": "Murray St.",
@@ -27435,7 +27443,7 @@
     "Year": 2022,
     "Background": [
       "Chris Caputo, born June 22, 1980, Elmhurst, NY (Archbishop Molloy HS, 1998); four-year letterwinner/captain at Westfield State (D3, 1999-2002, Outstanding Contributor Award; degree in finance and economics) (Wikipedia + GW official + miamihurricanes.com)",
-      "Coaching career: George Mason director of operations/video (2002-05) and ASSISTANT (2005-11, under Jim Larrañaga - 2006 FINAL FOUR, CAA titles in 2008 and 2011, school-record-tying 27 wins in 2011, NIT bid in 2009, four straight postseason berths); Miami (FL) ASSISTANT (2011-15) and ASSOCIATE HEAD COACH (2015-22, defensive coordinator, alongside Larrañaga - 2013 ACC regular-season AND tournament titles with a Sweet 16, 2015 NIT title game (runner-up), 2015-16 Sweet 16, 2022 Elite Eight, Miami ranked as high as No. 2, seven postseason berths/five NCAA appearances/three Sweet 16s, multiple 25-win seasons; the Hurricanes joined Duke as the only ACC programs with an NBA draft pick every year 2016-19) (miamihurricanes.com + GW official + Wikipedia)",
+      "Coaching career: George Mason director of operations/video (2002-05) and ASSISTANT (2005-11, under Jim Larra\u00f1aga - 2006 FINAL FOUR, CAA titles in 2008 and 2011, school-record-tying 27 wins in 2011, NIT bid in 2009, four straight postseason berths); Miami (FL) ASSISTANT (2011-15) and ASSOCIATE HEAD COACH (2015-22, defensive coordinator, alongside Larra\u00f1aga - 2013 ACC regular-season AND tournament titles with a Sweet 16, 2015 NIT title game (runner-up), 2015-16 Sweet 16, 2022 Elite Eight, Miami ranked as high as No. 2, seven postseason berths/five NCAA appearances/three Sweet 16s, multiple 25-win seasons; the Hurricanes joined Duke as the only ACC programs with an NBA draft pick every year 2016-19) (miamihurricanes.com + GW official + Wikipedia)",
       "Identified by a CBS Sports poll of 100+ college coaches as one of the three assistants in the nation most likely to become a coaching star; Sports Illustrated named him among the top assistants ready to make the head-coaching jump (GW official)",
       "NAMED GEORGE WASHINGTON'S HEAD COACH on April 1, 2022 by AD Tanya Vogel, replacing Jamion Christian (fired March 14, 2022 after a 12-18 season and 29-50 over three years) (GW official + Miami Herald + Wikipedia)",
       "GW as head coach (fifth season, 2026-27): 2022-23: 16-16 (10-8, T-6th; first A-10 winning record since 2016-17, best regular season in six years), 2023-24: 15-17 (4-14, 15th), 2024-25: 21-13 (9-9, T-7th; College Basketball Crown first round - first postseason bid in eight seasons), 2025-26: 19-16 (8-10, T-8th; NIT second round - first postseason win since 2017, first top-100 NET finish in program history, 351 threes a school record); 76-64 (.543) through four seasons (Wikipedia + GW official + SR)"
@@ -27985,7 +27993,7 @@
     "Coach Name": "Frank Martin",
     "Year": 2022,
     "Background": [
-      "Francisco José Martin, born March 23, 1966, Miami, FL; son of Cuban political exiles, the first American-born member of his family; 1993 graduate of Florida International (B.S. physical education) (UMass official + Wikipedia)",
+      "Francisco Jos\u00e9 Martin, born March 23, 1966, Miami, FL; son of Cuban political exiles, the first American-born member of his family; 1993 graduate of Florida International (B.S. physical education) (UMass official + Wikipedia)",
       "High school coaching (FL): Miami HS JV (1985-93), North Miami HS (1993-95), Miami Senior HS (1995-98, three straight state championships 1996-98 with future NBA players Udonis Haslem and Steve Blake; the last title later vacated and he was dismissed in 1999), Booker T. Washington HS (1999-00); college assistant: Northeastern (2000-04), Cincinnati (2004-06, under Bob Huggins and Andy Kennedy), Kansas State (2006-07, following Huggins) (UMass official + Wikipedia)",
       "KANSAS STATE head coach (2007-12): NCAA Tournament in four of five seasons (first since 1996); the 84-75 win over then-No. 2 Kansas on Jan. 30, 2008 - the first home win over the in-state rival since 1983; 2009-10: 29-8 with the Elite Eight (best since 1988), the first win over a No. 1-ranked team (Texas) since 1994, a No. 2 seed (beats North Texas, BYU and Xavier); 2010 BIG 12 COACH OF THE YEAR, 2010 USBWA District VI COY, 2010 NABC District 8 COY (UMass official + Wikipedia + SR)",
       "SOUTH CAROLINA head coach (2012-22): 171-147 (.538), the third winningest coach in program history; 2015-16: 25-9 (matched the program record for wins in a season, as high as No. 15 in the USA Today poll); 2016-17: 26-11 - the program-record 26 wins and the program's FIRST FINAL FOUR ever (first NCAA win since 1973, first Sweet 16, first Elite Eight - beats No. 2 Duke in the round of 32, Baylor in the Sweet 16, Florida in the Elite Eight, falls to Gonzaga in the national semifinals); 2017 JIM PHELAN NATIONAL COACH OF THE YEAR; No. 6 final USA Today Coaches poll finish (UMass official + Wikipedia + WLTX)",
@@ -28892,7 +28900,7 @@
     "Coach Name": "Kyle Neptune",
     "Year": 2022,
     "Background": [
-      "Kyle Neptune, born January 21, 1985; a Lehigh 2007 graduate (118 games, 7.6 ppg) who played professionally in 2007-08 (Šiauliai, Lithuania, and San Germán, Puerto Rico) (SR + Wikipedia)",
+      "Kyle Neptune, born January 21, 1985; a Lehigh 2007 graduate (118 games, 7.6 ppg) who played professionally in 2007-08 (\u0160iauliai, Lithuania, and San Germ\u00e1n, Puerto Rico) (SR + Wikipedia)",
       "Coaching career: VILLANOVA video coordinator under Jay Wright (2008-10, on the 2009 Final Four staff); NIAGARA assistant (2010-13, under Joe Mihalich); VILLANOVA assistant (2013-21, eight seasons) - five Big East Tournament titles and TWO NATIONAL CHAMPIONSHIPS (2016, 2018) (Wikipedia + SR)",
       "NAMED FORDHAM'S HEAD MEN'S BASKETBALL COACH on March 30, 2021 (replacing Jeff Neubauer): 2021-22: 16-16 (.500, 8-10, 8th) (Fordham official + Wikipedia + SR)",
       "ANNOUNCED AS VILLANOVA'S NEW HEAD COACH on April 20, 2022, following Jay Wright's retirement - his alma mater staff's successor (Wikipedia + Fordham official)",
@@ -29374,7 +29382,7 @@
     "Year": 2023,
     "Background": [
       "Saah Nimley, born June 3, 1993 in Monrovia, Liberia (a Collins Hill (Ga.) graduate); a Charleston Southern 2015 graduate (guard, 115 games, 16.2 ppg) - in 2014-15 he averaged 21.5 ppg (first in the Big South) and 4.1 apg (third), earning BIG SOUTH PLAYER OF THE YEAR and first-team All-Big South; a CSU HALL OF FAME player (Wikipedia + SR + Post and Courier)",
-      "Undrafted in 2015, then a professional career 2015-19 in Lithuania (Nevėžis 2015-16, Šiauliai 2018-19), Finland (Vilpas Vikings 2016-17), England (Newcastle Eagles 2017-18) and Spain (Zornotza ST 2018) (Wikipedia)",
+      "Undrafted in 2015, then a professional career 2015-19 in Lithuania (Nev\u0117\u017eis 2015-16, \u0160iauliai 2018-19), Finland (Vilpas Vikings 2016-17), England (Newcastle Eagles 2017-18) and Spain (Zornotza ST 2018) (Wikipedia)",
       "Retired in 2019 and became an ASSISTANT COACH AT CHARLESTON SOUTHERN under his former head coach, Barclay Radebaugh (2019-23) (Wikipedia + Post and Courier)",
       "NAMED INTERIM HEAD COACH on November 30, 2023, following Radebaugh's resignation after 18-plus seasons; his coaching debut was a 66-64 win over South Carolina State; the interim tag was REMOVED on March 4, 2024 (Wikipedia + 2023-24 team page)",
       "Charleston Southern (Big South): 2023-24 (interim, took over with 2-5): 8-15 (.348; team finished 10-20, 6-10, T-5th); 2024-25: 10-22 (.313, 6-10, 7th); 2025-26: 15-17 (.469, 6-10, 7th); 35-57 (.380) through 2025-26, 2-3 to start 2026-27 (SR + Wikipedia)"
@@ -31428,7 +31436,7 @@
     "ResearchDate": "2026-12-01"
   },
   {
-    "School": "Texas A&M–Corpus Christi",
+    "School": "Texas A&M\u2013Corpus Christi",
     "Conference": "Slnd",
     "Coach Name": "Jim Shaw",
     "Year": 2023,
