@@ -3552,8 +3552,7 @@
     "Education": [
       {
         "Undergraduate College": "Ohio University",
-        "UndergraduateYear": 1995,
-        "UndergraduateDegree": "B.S. Biological Sciences"
+        "UndergraduateYear": 1995
       }
     ],
     "Sources": [
@@ -17750,9 +17749,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Ohio",
-        "UndergraduateYear": 1995,
-        "UndergraduateDegree": "B.S. Biological Sciences"
+        "Undergraduate College": "Ohio University",
+        "UndergraduateYear": 1995
       }
     ],
     "PostseasonExperience": [
