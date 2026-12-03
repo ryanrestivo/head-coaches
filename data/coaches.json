@@ -3277,13 +3277,20 @@
         "School": "Southern Utah"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Central Michigan",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Sport Studies and Management Information Systems"
+      }
+    ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Todd_Simon_(basketball)",
       "http://www.coachtoddsimon.com/p/about-me.html",
       "http://www.sltrib.com/sports/3694507-155/southern-utah-mens-basketball-t-birds-hire",
       "http://www.unlvrebels.com/sports/m-baskbl/mtt/todd_simon_856483.html",
-      "http://www.unlvrebels.com/sports/m-baskbl/spec-rel/070213aaa.html"
+      "http://www.unlvrebels.com/sports/m-baskbl/spec-rel/070213aaa.html",
+      "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html"
     ],
     "ResearchDate": "2026-09-05"
   },
