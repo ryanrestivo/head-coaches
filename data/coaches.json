@@ -28114,7 +28114,12 @@
       "Drake's actual 2021-22 head coach was DARIAN DEVRIES (25-11) (sports-reference Drake index)",
       "Conference mismatch as well: the CSV says 'BE' (Big East), but Drake is a Missouri Valley Conference (MVC) member, not Big East (sports-reference Drake index)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Duke",
+        "UndergraduateYear": 1998
+      }
+    ],
     "HeadCoachingRecords": [],
     "PostseasonExperience": [],
     "Sources": [
@@ -28123,7 +28128,8 @@
       "https://exa.ai/library/person/knnkn8f97st",
       "https://www.nytimes.com/athletic/3531387/2022-09-20/steve-wojciechowski-marquette-duke-coaching/",
       "https://apnews.com/article/basketball-coronavirus-pandemic-coaching-steve-wojciechowski-march-madness-c543db90f29242f097444a3ecf48ca11",
-      "https://sports-reference.com/cbb/schools/drake"
+      "https://sports-reference.com/cbb/schools/drake",
+      "https://en.wikipedia.org/wiki/Steve_Wojciechowski"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (COACH + PREVIOUS DO NOT MATCH): Steve Wojciechowski was never a Wisconsin head coach and was never hired at Drake. The known Steve Wojciechowski (Duke/Marquette HC 2014-21, fired Mar 2021) was out of college coaching in 2022 and later went to the G League/NBA. Drake's 2021-22 head coach was Darian DeVries (25-11), and Drake plays in the MVC, not the Big East. Likely a name/school mix-up in the source data; the actual 2022 Drake hire should be confirmed before this record is used."
