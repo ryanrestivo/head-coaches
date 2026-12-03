@@ -15208,10 +15208,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Marshall",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "Business Management"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/John_Brannen_(basketball)"
+      "https://en.wikipedia.org/wiki/John_Brannen_(basketball)",
+      "https://gobearcats.com/staff/john-brannen"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'John Brannen (basketball)' is a stub; coaching-career table did not render. Prior roles (Cincinnati 2019-) and record not extracted - flagged for Ryan to verify."
