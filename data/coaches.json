@@ -39882,7 +39882,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Johns Hopkins",
+        "UndergraduateYear": 1991,
+        "UndergraduateDegree": "B.S. Economics"
+      },
+      {
+        "Graduate College": "University of Maryland",
+        "GraduateDegree": "MBA"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Florida Gulf Coast",
@@ -39938,7 +39948,9 @@
     "Sources": [
       "https://smumustangs.com/sports/mens-basketball/roster/coaches/andy-enfield/7158",
       "https://en.wikipedia.org/wiki/Andy_Enfield",
-      "https://nytimes.com/athletic/5375398/2024/03/28/andy-enfield-coach-smu"
+      "https://nytimes.com/athletic/5375398/2024/03/28/andy-enfield-coach-smu",
+      "https://www.coachesdatabase.com/andy-enfield/",
+      "https://hopkinssports.com/news/2023/6/5/mens-basketball-enfield-inducted-into-mac-hall-of-fame.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
