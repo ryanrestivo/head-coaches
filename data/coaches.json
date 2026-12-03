@@ -4227,9 +4227,14 @@
     ],
     "Education": [
       {
+        "Undergraduate College": "UCLA",
+        "UndergraduateYear": 1987,
+        "Undergraduate Degree": "B.A. Economics"
+      },
+      {
         "Graduate College": "Sacramento State",
         "Graduate Year": 2003,
-        "Graduate Degree": "M.A."
+        "Graduate Degree": "M.A. Education"
       }
     ],
     "PostseasonExperience": [],
@@ -29830,7 +29835,16 @@
       "Career: 290-243 (.544) (Wikipedia + SR)"
     ],
     "Education": [
-      "UCLA (1987, economics); Sacramento State (2003, education) (Wikipedia)"
+      {
+        "Undergraduate College": "UCLA",
+        "UndergraduateYear": 1987,
+        "Undergraduate Degree": "B.A. Economics"
+      },
+      {
+        "Graduate College": "Sacramento State",
+        "Graduate Year": 2003,
+        "Graduate Degree": "M.A. Education"
+      }
     ],
     "HeadCoachingRecords": [
       "Santa Monica (WAC/JUCO) 1994-95: 24-8 (.750) - 1995 Western States Conference regular-season champions + COY (Wikipedia)",
