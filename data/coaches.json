@@ -7176,10 +7176,16 @@
         "End": "2018"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Eastern Illinois",
+        "UndergraduateYear": 1999
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Jack_Owens"
+      "https://en.wikipedia.org/wiki/Jack_Owens",
+      "https://miamiredhawks.com/sports/mens-basketball/roster/coaches/jack-owens/315"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Thin Wikipedia article; minimal coaching-table detail. Flagged for Ryan to verify."
