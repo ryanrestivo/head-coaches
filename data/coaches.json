@@ -18779,10 +18779,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Temple",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.A. Social Work"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Aaron_McKie_(basketball)"
+      "https://en.wikipedia.org/wiki/Aaron_McKie_(basketball)",
+      "https://now.temple.edu/news/2018-04-11/fran-dunphy-coach-2018-19-season-aaron-mckie-named-successor"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Aaron McKie (basketball)' stub; no coaching-career table. Hired at Temple 2019; prior roles and record not extracted - flagged for Ryan to verify."
