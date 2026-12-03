@@ -18258,10 +18258,17 @@
         "Note": "2019 hire at SDSU per CSV; infobox shows Drake 2019-25 (likely SDSU 2019 was an interim/skip)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Wayne State (Neb.)",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "Elementary Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Eric_Henderson_(basketball)"
+      "https://en.wikipedia.org/wiki/Eric_Henderson_(basketball)",
+      "https://gobison.com/sports/mens-basketball/roster/coaches/eric-henderson/795"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "CSV says 2019 South Dakota St. but Wikipedia infobox shows Drake 2019-25. Possible CSV error or Henderson was at SDSU for one year not listed in infobox. Flagged for Ryan to verify."
