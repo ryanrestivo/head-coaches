@@ -18520,10 +18520,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Tulsa",
+        "UndergraduateYear": 1982,
+        "UndergraduateDegree": "B.A."
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball)"
+      "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Mike Anderson (basketball)' stub/disambig; no clean article for the St. John's basketball coach. Hired 2019; prior roles and record not extracted - flagged for Ryan to verify."
