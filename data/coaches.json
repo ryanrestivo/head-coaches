@@ -31399,7 +31399,12 @@
       "NAMED THE 15TH HEAD COACH IN PENN STATE MEN'S BASKETBALL HISTORY on March 29, 2023 (replacing Micah Shrewsberry, who left for Notre Dame); a 7-year, $25.9M contract + $1.075M in annual incentives; the VCU buyout required Penn State to begin a future HOME-AND-HOME SERIES with the Rams (Wikipedia + 247Sports + ABC News + Reddit/CFB)",
       "Penn State (Big Ten): 2023-24: 16-17 (.485, 9-11, T-9th); 2024-25: 16-15 (.516, 6-14, 17th) - the HIGHEST-SCORING OFFENSE IN PENN STATE HISTORY (a program-record 79.1 ppg), a Big Ten-opening WIN OVER No. 8 PURDUE (the first top-10 win since 2019) + a road win at No. 12 Wisconsin; 2025-26: 12-20 (.375, 3-17, 18th); 44-52 (.458) at Penn State; 400th career head-coaching win (Dec. 29, 2024) (Penn State official + PSU official + SR + Wikipedia)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Lebanon Valley",
+        "UndergraduateYear": 1995
+      }
+    ],
     "HeadCoachingRecords": [
       "Randolph-Macon (ODAC, D-III) 1999-2009: 197-76 (.722) - four conference titles, four NCAA D-III appearances, two D-III Sweet 16s (247Sports + PSU official)",
       "Rice (American) 2014-2017: 47-52 (.475) - a 23-win season + a postseason (Penn State official + PSU official)",
@@ -31416,7 +31421,8 @@
       "https://en.wikipedia.org/wiki/Mike_Rhoades",
       "https://gopsusports.com/staff/mike-rhoades",
       "https://247sports.com/college/penn-state/article/penn-state-hires-mike-rhoades-as-new-basketball-coach-207522417",
-      "https://psu.edu/news/schuylkill/story/mike-rhoades-speak-saturday-commencement-penn-state-schuylkill"
+      "https://psu.edu/news/schuylkill/story/mike-rhoades-speak-saturday-commencement-penn-state-schuylkill",
+      "https://vcuathletics.com/sports/mens-basketball/roster/coaches/mike-rhoades/457"
     ],
     "ResearchDate": "2026-12-01"
   },
