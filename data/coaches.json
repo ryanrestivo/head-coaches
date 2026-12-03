@@ -15136,10 +15136,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Dominican",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Psychology"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/John_Smith_(basketball,_born_1968)"
+      "https://en.wikipedia.org/wiki/John_Smith_(basketball,_born_1968)",
+      "https://gopoly.com/sports/mens-basketball/roster/coaches/john-smith/915"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'John Smith (basketball, born 1968)' is a stub; no clean coaching-career table. Hired at Cal Poly 2019; prior stints and record not extracted - flagged for Ryan to verify."
