@@ -16597,14 +16597,21 @@
         "Note": "college career (Nyack + UMES)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Nyack",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Communications"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jason_Crafton_(basketball)",
       "http://navysports.com/news/2005/5/19/Matt_Sladky_and_Jason_Crafton_Join_Navy_Men_s_Basketball_Staff.aspx",
       "https://athletics.nyack.edu/sports/mbkb/2018-19/releases/20180906yclfl0",
       "https://bluecoats.gleague.nba.com/news/blue-coats-announce-basketball-operations-staff/",
-      "https://easternshorehawks.com/news/2019/4/24/mens-basketball-hawks-hire-jason-crafton-as-new-steward-of-basketball-program.aspx?path=mbball"
+      "https://easternshorehawks.com/news/2019/4/24/mens-basketball-hawks-hire-jason-crafton-as-new-steward-of-basketball-program.aspx?path=mbball",
+      "https://umeshawksports.com/news/2019/4/24/mens-basketball-hawks-hire-jason-crafton-as-new-steward-of-basketball-program.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
