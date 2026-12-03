@@ -24640,13 +24640,8 @@
     "Education": [
       {
         "Undergraduate College": "Whitworth University",
-        "Undergraduate Year": 2011,
+        "UndergraduateYear": 2011,
         "Undergraduate Degree": "Mathematical Economics (degree type not stated)"
-      },
-      {
-        "Undergraduate College": "Eastern Washington",
-        "Undergraduate Year": 2013,
-        "Undergraduate Degree": "Master's (Physical Education, Sport Administration)"
       }
     ],
     "HeadCoachingRecords": [
@@ -40970,9 +40965,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Whitworth",
+        "Undergraduate College": "Whitworth University",
         "UndergraduateYear": 2011,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "Mathematical Economics (degree type not stated)"
       }
     ],
     "HeadCoachingRecords": [
