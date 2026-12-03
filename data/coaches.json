@@ -44114,7 +44114,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UAB",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "B.S. Justice Sciences"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "McNeese St.",
@@ -44136,7 +44142,9 @@
     "Sources": [
       "https://mcneesesports.com/sports/mens-basketball/roster/coaches/bill-armstrong/2207",
       "https://en.wikipedia.org/wiki/Bill_Armstrong_(basketball)",
-      "https://www.sports-reference.com/cbb/coaches/bill-armstrong-1.html"
+      "https://www.sports-reference.com/cbb/coaches/bill-armstrong-1.html",
+      "https://mcneesesports.com/staff-directory/bill-armstrong/698",
+      "https://mcneesesports.com/news/2025/3/25/mens-basketball-mcneese-names-bill-armstrong-as-new-cowboys-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
