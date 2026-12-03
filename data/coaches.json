@@ -13925,7 +13925,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Milligan",
+        "UndergraduateYear": 2005,
+        "UndergraduateDegree": "History"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2022-23",
@@ -13939,7 +13945,8 @@
       "http://texassports.com/coaches.aspx?rc=1306&amp;path=mbball",
       "http://www.clemsontigers.com/ViewArticle.dbml?DB_OEM_ID=28500&amp;ATCLID=205506858",
       "http://www.vcuathletics.com/information/directory/bios/Morrell_Mike?view=bio",
-      "https://web.archive.org/web/20171126061420/https://www.milligan.edu/publications/athletics/records/basketball-men/"
+      "https://web.archive.org/web/20171126061420/https://www.milligan.edu/publications/athletics/records/basketball-men/",
+      "https://www.sports-reference.com/cbb/coaches/mike-morrell-1.html"
     ],
     "ResearchDate": "2026-09-05"
   },
