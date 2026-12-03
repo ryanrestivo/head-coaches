@@ -10352,14 +10352,21 @@
         "WinPct": 0.183
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Coppin State",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "Management Science"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Eric_Skeeters",
       "http://umbcretrievers.com/sports/mbkb/coaches/Eric_Skeeters?view=bio",
       "http://www.dsuhornets.com/ViewArticle.dbml?DB_LANG=C&amp;ATCLID=211736075&amp;DB_OEM_ID=12900&amp;_ga=2.243618757.1790194753.1532556094-496910749.1522958014",
       "https://andscape.com/features/umbc-assistant-eric-skeeters-is-thread-to-two-of-the-biggest-upsets-in-ncaa-history/",
-      "https://apnews.com/ee4f122271374fa7b5e42bf893e80dc4"
+      "https://apnews.com/ee4f122271374fa7b5e42bf893e80dc4",
+      "https://meacsports.com/news/2018/7/25/delaware-state-names-skeeters-as-next-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
