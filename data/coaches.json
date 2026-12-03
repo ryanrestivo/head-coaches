@@ -49345,7 +49345,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Buffalo",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.S. Sociology"
+      },
+      {
+        "Graduate College": "Fort Hays State",
+        "GraduateYear": 2000,
+        "GraduateDegree": "Master's (Higher Education Administration)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": null,
@@ -49368,7 +49379,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Ryan_Cross_(basketball)",
       "https://ulmwarhawks.com/sports/mens-basketball/roster/coaches/ryan-cross/4418",
-      "https://crescentcitysports.com/ryan-cross-named-ulm-head-coach-of-mens-basketball/"
+      "https://crescentcitysports.com/ryan-cross-named-ulm-head-coach-of-mens-basketball/",
+      "https://uabsports.com/sports/mens-basketball/roster/coaches/ryan-cross/2178"
     ],
     "ResearchDate": "2026-12-01"
   },
