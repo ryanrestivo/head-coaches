@@ -20138,8 +20138,7 @@
     "Education": [
       {
         "Undergraduate College": "Xavier (Louisiana)",
-        "Undergraduate Year": 2010,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 2010
       }
     ],
     "PostseasonExperience": [
@@ -42193,9 +42192,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Xavier (LA)",
-        "UndergraduateYear": 2010,
-        "UndergraduateDegree": null
+        "Undergraduate College": "Xavier (Louisiana)",
+        "UndergraduateYear": 2010
       }
     ],
     "HeadCoachingRecords": [
