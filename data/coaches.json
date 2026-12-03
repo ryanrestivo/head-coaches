@@ -10458,7 +10458,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northern Iowa",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.A. Elementary Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2018-24",
@@ -10472,7 +10478,8 @@
       "http://godrakebulldogs.com/coaches.aspx?rc=784&amp;path=mbball",
       "http://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx",
       "http://mvc-sports.com/news/2019/3/6/mens-basketball-drakes-devries-is-mvc-coach-of-the-year.aspx",
-      "https://gocreighton.com/mobile/staff.aspx?staff=53"
+      "https://gocreighton.com/mobile/staff.aspx?staff=53",
+      "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
