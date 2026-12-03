@@ -21837,7 +21837,7 @@
     "Education": [
       {
         "Undergraduate College": "UC Santa Barbara",
-        "Undergraduate Year": 2001,
+        "UndergraduateYear": 2001,
         "Undergraduate Degree": "B.S. (Business Economics)"
       }
     ],
@@ -42747,7 +42747,7 @@
       {
         "Undergraduate College": "UC Santa Barbara",
         "UndergraduateYear": 2001,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "B.S. (Business Economics)"
       }
     ],
     "HeadCoachingRecords": [
