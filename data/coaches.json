@@ -28943,7 +28943,10 @@
       "Mississippi State (SEC): 2022-23: 21-13 (.618, NCAA Tournament), 2023-24: 21-14 (.600, NCAA Tournament), 2024-25: 21-13 (.618, NCAA Tournament), 2025-26: 13-19 (.406); 76-59 (.563) through the 2025-26 season (Miss. State official + SR + fanstake)"
     ],
     "Education": [
-      "Loras (1991, marketing and finance) (Miss. State official + SR)"
+      {
+        "Undergraduate College": "Loras",
+        "UndergraduateYear": 1991
+      }
     ],
     "HeadCoachingRecords": [
       "Kirkwood CC (NJCAA) 1997-98: 56-16; Independence CC (NJCAA) 1999: 22-10; Howard College (NJCAA) 2002-03: 49-14; Chipola College (NJCAA) 2004: 32-5; NJCAA total 159-45 (.779) (Miss. State official)",
@@ -28961,7 +28964,8 @@
       "https://hailstate.com/news/2022/3/20/mens-basketball-chris-jans-named-mississippi-state-mens-basketball-head-coach",
       "https://hailstate.com/staff-directory/chris-jans/1789",
       "https://www.sports-reference.com/cbb/coaches/chris-jans-1.html",
-      "https://fanstake.com/coaches/254ed1a8405e/chris-jans"
+      "https://fanstake.com/coaches/254ed1a8405e/chris-jans",
+      "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763"
     ],
     "ResearchDate": "2026-12-01"
   },
