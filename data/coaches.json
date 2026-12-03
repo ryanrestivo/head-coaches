@@ -20589,10 +20589,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Saint Joseph's",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "Finance"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Mike_Farrelly"
+      "https://en.wikipedia.org/wiki/Mike_Farrelly",
+      "https://fightingirish.com/staff/mike-farrelly"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Mike Farrelly' stub (may disambig to the film producer). No clean article for the Hofstra basketball coach. Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
