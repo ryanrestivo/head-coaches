@@ -18330,9 +18330,19 @@
     ],
     "Education": [
       {
+        "Undergraduate College": "Kansas State",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": "B.S. Social Sciences"
+      },
+      {
         "Undergraduate College": null,
         "Undergraduate Year": null,
         "Undergraduate Degree": null
+      },
+      {
+        "Graduate College": "Salem International",
+        "GraduateYear": 2013,
+        "GraduateDegree": "Master's"
       }
     ],
     "PostseasonExperience": [
@@ -18346,7 +18356,11 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/David_Kiefer_(basketball)",
       "https://lionsports.net/coaches.aspx?rc=1903&amp;path=mbball",
-      "https://lionsports.net/news/2019/7/2/southeastern-names-david-kiefer-head-mens-basketball-coach.aspx?path=mbball"
+      "https://lionsports.net/news/2019/7/2/southeastern-names-david-kiefer-head-mens-basketball-coach.aspx?path=mbball",
+      "https://en.wikipedia.org/wiki/David_Kiefer",
+      "https://southland.org/news/2019/7/2/southeastern-names-david-kiefer-head-mens-basketball-coach.aspx",
+      "https://lionsports.net/staff.aspx?staff=1394",
+      "https://coachesdatabase.com/david-kiefer"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Undergraduate college not clearly listed (student manager at Cincinnati/Kansas State 2005-08)."
