@@ -19999,10 +19999,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Princeton",
+        "UndergraduateYear": 1987,
+        "UndergraduateDegree": "History"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Joe_Scott_(basketball)"
+      "https://en.wikipedia.org/wiki/Joe_Scott_(basketball)",
+      "https://goairforcefalcons.com/sports/mens-basketball/roster/coaches/joe-scott/2394"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "No clean Wikipedia article for the Air Force basketball coach (Joe Scott). Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
