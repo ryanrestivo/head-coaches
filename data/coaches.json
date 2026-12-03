@@ -9664,7 +9664,13 @@
         "Note": "college HC career (Bryant tenure)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Quinnipiac",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "Mass Communications"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2021-22",
@@ -9678,7 +9684,8 @@
       "http://fordhamsports.com/news/2006/9/5/090506aaa_806.aspx?path=tickets",
       "http://www.bryantbulldogs.com/sports/mbkb/2017-18/releases/20180402dtqron",
       "http://www.fordhamsports.com/coaches.aspx?rc=311",
-      "http://www.news12.com/story/34819538/fordham-fires-basketball-coach-in-7th-season"
+      "http://www.news12.com/story/34819538/fordham-fires-basketball-coach-in-7th-season",
+      "https://northeastconference.org/news/2018/4/3/bryant-announces-jared-grasso-as-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
