@@ -29303,7 +29303,10 @@
       "Sacramento State (Big Sky): 2022-23 - 14 wins, the most by a first-year head coach in the program's D1 era (1991-present) and the third-best mark in program history; a top-six Big Sky Tournament seed (the first first-round bye since joining the league in 1996); 18th in the nation in rebounding margin (+6.0), third in the league in scoring defense; 2023-24 - the BIG SKY TOURNAMENT SEMIFINAL (the first two wins at the postseason event since 1996; 74-71 loss to eventual champion Montana State), top-25 rebounding margin again (22nd, +6.4), third in the league in scoring defense; 24-42 (.364) through 2023-24 (Sac State official + Wikipedia + SR)"
     ],
     "Education": [
-      "Syracuse (freshman, 1995-96) and Louisiana (2000, general studies) (Sac State official)"
+      {
+        "Undergraduate College": "UL Lafayette",
+        "UndergraduateYear": 2000
+      }
     ],
     "HeadCoachingRecords": [
       "UC Riverside (Big West) 2018-20: 27-38 per SR - 17 wins in 2019-20 (most in the program's D1 era), Hugh Durham COY finalist (Sac State official + SR)",
