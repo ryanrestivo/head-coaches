@@ -1895,9 +1895,17 @@
       "http://www.nmstatesports.com/coaches.aspx?rc=313",
       "http://golobos.com/coaches.aspx?rc=533",
       "https://www.abqjournal.com/985951",
-      "https://www.enmu.edu/about/news-and-events/enmu-news/general-news/3150-dr-paul-weir-appointed-eastern-new-mexico-university-director-of-athletics"
+      "https://www.enmu.edu/about/news-and-events/enmu-news/general-news/3150-dr-paul-weir-appointed-eastern-new-mexico-university-director-of-athletics",
+      "https://nmstatesports.com/news/2016/4/26/mens-basketball-paul-weir-named-25th-nm-state-basketball-coach.aspx"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "York University",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.S."
+      }
+    ]
   },
   {
     "School": "Nicholls St.",
