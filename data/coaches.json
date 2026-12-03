@@ -29029,7 +29029,10 @@
       "2022-23 USA TODAY SEC COACH OF THE YEAR; the nation's No. 5 recruiting class in November 2023; now in his fifth season at the helm (2026-27) (Mizzou official)"
     ],
     "Education": [
-      "California (2001) (Mizzou official + SR)"
+      {
+        "Undergraduate College": "California",
+        "UndergraduateYear": 2001
+      }
     ],
     "HeadCoachingRecords": [
       "Cleveland State (Horizon) 2019-22: 50-40 (.556) - 2019-20: 11-21, 2020-21: 19-8 (16-4, T-1st, NCAA), 2021-22: 20-11 (15-6, T-1st, NIT); 2020-21 Horizon regular-season + tournament titles; 2021-22 Horizon regular-season title; 2x Horizon COY (Mizzou official + CSU official + Wikipedia + SR)",
@@ -29045,7 +29048,8 @@
       "https://mutigers.com/news/2022/03/22/dennis-gates-named-mizzou-mens-basketball-head-coach",
       "https://csuvikings.com/news/2022/3/22/3_22_2022_1912",
       "https://en.wikipedia.org/wiki/Dennis_Gates",
-      "https://www.sports-reference.com/cbb/coaches/dennis-gates-1.html"
+      "https://www.sports-reference.com/cbb/coaches/dennis-gates-1.html",
+      "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
