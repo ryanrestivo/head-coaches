@@ -23271,7 +23271,12 @@
         "WinPct": 0.4224
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Seton Hall",
+        "UndergraduateYear": 1998
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Binghamton",
@@ -23288,7 +23293,9 @@
       "https://bubearcats.com/news/2021/3/1/bu-makes-mens-basketball-coaching-change.aspx",
       "https://en.wikipedia.org/wiki/Levell_Sanders",
       "https://bubearcats.com/staff-directory/levell-sanders/200",
-      "https://www.sports-reference.com/cbb/players/levell-sanders-1.html"
+      "https://www.sports-reference.com/cbb/players/levell-sanders-1.html",
+      "https://www.sports-reference.com/cbb/coaches/levell-sanders-1.html",
+      "https://binghamtonbearcats.com/sports/2021/3/8/get-to-know-levell-sanders.aspx"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Binghamton 68-93 (.422) is his ONLY D1 head-coaching stop (2021-present), from the per-stop line of the Wikipedia record table ('Binghamton: 68-93 (.422) 34-48 (.415)'); the total includes the in-progress 2026-27 season (5-3) exactly as the source prints it. Timeline per the official BU press releases: joined Binghamton as an assistant June 2019 ('two seasons as an assistant coach'), named INTERIM head coach March 2021 (the 2021 CSV row), named PERMANENT coach 2022-02-17 on a five-year deal - so Background lists the 2019-2021 assistant stint then Head Coach Start 2021. The CSV row 'Previous = Binghamton / Assistant / Interim Head Coach' matches exactly. Pre-Binghamton, per the official March 2021 BU PR: 'From 2014-19, Sanders coached BK JIP Pardubice' (head coach, per the same PR's 'served as head coach for five years in the Czech Republic') - Czech League Coach of the Year; the PR states his teams 'won at an 84 percent clip' but gives NO win-loss total, so no Record is attached to that club stint (no-fabrication). His 15-year overseas PLAYER career and Seton Hall playing career (1,399 points, All-BIG EAST 1998) are playing, not coaching - excluded; no degree is stated in the verified sources -> Education empty. Postseason: no postseason appearances in the record table -> empty array. Sources verified from this IP: both BU press releases (200) and Wikipedia (200); the staff-directory and sports-reference links are real URLs from the Wikipedia references, not separately verified."
