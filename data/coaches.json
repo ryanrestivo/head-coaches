@@ -50653,7 +50653,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of Kansas",
+        "UndergraduateYear": 1997
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "UAB",
@@ -50682,7 +50687,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Jerod_Haase",
       "https://www.sports-reference.com/cbb/coaches/jerod-haase-1.html",
-      "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1118"
+      "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1118",
+      "https://gostanford.com/news/2016/03/25/haase-named-head-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
