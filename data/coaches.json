@@ -17018,7 +17018,7 @@
       {
         "Undergraduate College": "Montana State",
         "UndergraduateYear": 2000,
-        "UndergraduateDegree": "Health and Human Development"
+        "Undergraduate Degree": "B.S. (Health and Human Development)"
       }
     ],
     "PostseasonExperience": [
@@ -32935,7 +32935,7 @@
     "Education": [
       {
         "Undergraduate College": "Montana State",
-        "Undergraduate Year": 2000,
+        "UndergraduateYear": 2000,
         "Undergraduate Degree": "B.S. (Health and Human Development)"
       }
     ],
@@ -36481,7 +36481,8 @@
     "Education": [
       {
         "Undergraduate College": "Montana State",
-        "UndergraduateYear": 2000
+        "UndergraduateYear": 2000,
+        "Undergraduate Degree": "B.S. (Health and Human Development)"
       }
     ],
     "HeadCoachingRecords": [
@@ -40903,7 +40904,8 @@
     "Education": [
       {
         "Undergraduate College": "Montana State",
-        "UndergraduateYear": 2000
+        "UndergraduateYear": 2000,
+        "Undergraduate Degree": "B.S. (Health and Human Development)"
       }
     ],
     "HeadCoachingRecords": [
