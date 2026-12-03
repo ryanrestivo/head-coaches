@@ -8843,7 +8843,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Azusa Pacific",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "Social Science"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2002-11",
@@ -8863,7 +8869,8 @@
       "http://goeags.com/sports/m-baskbl/2010-11/releases/11mbMarch29Hayford.doc",
       "http://missoulian.com/ravalli/sports/college/grizzlies/big-sky-men-s-basketball-eastern-washington-rallies-past-griz/article_ae250afe-c983-5f04-9e4a-235d84d26467.html",
       "http://wacsports.com/news/2018/3/15/mens-basketball-seattle-u-drops-overtime-contest-to-central-arkansas-in-cbi.aspx",
-      "http://www.goseattleu.com/ViewArticle.dbml?DB_OEM_ID=18200&amp;ATCLID=211537574"
+      "http://www.goseattleu.com/ViewArticle.dbml?DB_OEM_ID=18200&amp;ATCLID=211537574",
+      "https://goseattleu.com/staff/jim-hayford"
     ],
     "ResearchDate": "2026-09-05"
   },
