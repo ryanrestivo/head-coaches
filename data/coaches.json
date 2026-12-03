@@ -21681,7 +21681,12 @@
         "WinPct": 0.5641
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Southern University",
+        "UndergraduateDegree": "B.S. Microbiology (attended to play for Ben Jobe; Jobe retired before his freshman year, never played)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Texas State",
@@ -21705,7 +21710,8 @@
       "https://txstatebobcats.com/sports/mens-basketball/roster/coaches/terrence-tj-johnson/1241",
       "https://www.statesman.com/story/sports/college/basketball/2021/03/11/texas-states-terrence-johnson-named-schools-head-coach/4654888001/",
       "https://www.sanmarcosrecord.com/sports/kaspar-resigns-johnson-named-new-head-coach",
-      "https://txstatebobcats.com/news/2015/6/23/MBB_0623152003"
+      "https://txstatebobcats.com/news/2015/6/23/MBB_0623152003",
+      "https://txst.com/sports/mens-basketball/roster/coaches/terrence-johnson/1625"
     ],
     "ResearchDate": "2026-10-11",
     "ReviewNote": "Record 88-68 (0.5641) = stated career total in his head-coaching tenure at Texas State: official txstatebobcats bio says 'During his tenure, the Bobcats have compiled an 88-68 record.' This is the stated per-stop (stint) total, not a single season. Individual-season records (18-7 in 2020-21 [Sun Belt reg. season title, Sun Belt CoY, most first-year wins in D1 program history], 21-8 in 2021-22 [NIT], 16-19, 17-18, 16-16) are cited in the bio and Wikipedia's season table. NOTE: 88-68 is the figure as of the bio page I fetched (post 2024-25); it is a stated total, not a sum I computed. Source-discrepancy flagged (not csv-disputed): Samford assistant end yr — Wikipedia 'until 2012', official bio '2010 to 2013'; used the bio. Education not stated in the two verified sources -> left empty (no-fabrication)."
