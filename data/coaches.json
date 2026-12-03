@@ -13685,7 +13685,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Belmont",
+        "UndergraduateYear": 2006,
+        "UndergraduateDegree": "Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2012-13",
@@ -13699,7 +13705,8 @@
       "http://goredbirds.com/news/2017/8/6/collins-named-assistant-mens-basketball-coach.aspx?path=mbball",
       "http://njcaa.org/sports/mbkb/2012-13/div1/teams/columbiastatecommunitycollege?sort=ptspg&amp;tmpl=teaminfo-network-monospace-template",
       "http://njcaa.org/sports/mbkb/2013-14/div1/teams/columbiastatecommunitycollege?sort=ptspg&amp;tmpl=teaminfo-network-monospace-template",
-      "http://njcaa.org/sports/mbkb/2014-15/div1/teams/columbiastatecommunitycollege?sort=ptspg&amp;tmpl=teaminfo-network-monospace-template"
+      "http://njcaa.org/sports/mbkb/2014-15/div1/teams/columbiastatecommunitycollege?sort=ptspg&amp;tmpl=teaminfo-network-monospace-template",
+      "https://tsutigers.com/sports/mens-basketball/roster/coaches/brian-penny-collins/639"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia confirms Tennessee State head coach 2018- (7-year program turnaround) but combined NCAA DI record and prior NJCAA years not cleanly extracted."
