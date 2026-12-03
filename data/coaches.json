@@ -47228,7 +47228,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "South Dakota",
+        "UndergraduateYear": 1986
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Kentucky Wesleyan",
@@ -47262,7 +47267,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Todd_Lee",
       "https://gorunners.com/staff-directory/todd-lee/1543",
-      "https://espn.com/mens-college-basketball/story/_/id/48258968/amid-scandal-csub-looks-hire-usc-todd-lee-sources-say"
+      "https://espn.com/mens-college-basketball/story/_/id/48258968/amid-scandal-csub-looks-hire-usc-todd-lee-sources-say",
+      "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997"
     ],
     "ResearchDate": "2026-12-01"
   },
