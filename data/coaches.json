@@ -13768,10 +13768,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UL Lafayette",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "General Studies"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/David_Patrick"
+      "https://en.wikipedia.org/wiki/David_Patrick",
+      "https://hornetsports.com/sports/mens-basketball/roster/coaches/david-patrick/912"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "No clean Wikipedia article for the UC Riverside basketball coach. Hired 2018; prior roles and record not extracted - flagged for Ryan to verify."
