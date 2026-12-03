@@ -2866,8 +2866,7 @@
     "Education": [
       {
         "Undergraduate College": "University of Kentucky",
-        "UndergraduateYear": 1994,
-        "UndergraduateDegree": "B.S. Communications"
+        "UndergraduateYear": 1994
       }
     ]
   },
@@ -48752,9 +48751,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Kentucky",
-        "UndergraduateYear": 1994,
-        "UndergraduateDegree": null
+        "Undergraduate College": "University of Kentucky",
+        "UndergraduateYear": 1994
       }
     ],
     "HeadCoachingRecords": [
