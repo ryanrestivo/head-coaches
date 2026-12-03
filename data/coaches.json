@@ -43166,7 +43166,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Colorado State; Troy",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": "B.S."
+      },
+      {
+        "Graduate College": "Southern Utah",
+        "GraduateYear": 2021,
+        "GraduateDegree": "M.I.S."
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Southern Utah",
@@ -43214,7 +43225,9 @@
     "Sources": [
       "https://highpointpanthers.com/sports/mens-basketball/roster/coaches/flynn-clayman/1539",
       "https://en.wikipedia.org/wiki/Flynn_Clayman",
-      "https://sports-reference.com/cbb/coaches/flynn-clayman-2.html"
+      "https://sports-reference.com/cbb/coaches/flynn-clayman-2.html",
+      "https://coachesdatabase.com/flynn-clayman",
+      "https://usatoday.com/story/sports/ncaab/bigsouth/2026/03/19/flynn-clayman-high-point-basketball-coach-record-wisconsin-march-madness/89237359007"
     ],
     "ResearchDate": "2026-12-01"
   },
