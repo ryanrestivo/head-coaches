@@ -10069,14 +10069,21 @@
         "WinPct": 0.1
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Idaho",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "Criminal Justice"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Lance_Irvin",
       "http://cyclones.com/news/2001/8/30/850023.aspx?path=mbball",
       "http://news.medill.northwestern.edu/chicago/meet-the-irvins-the-south-sides-basketball-dynasty/",
       "http://www.chicagotribune.com/sports/college/ct-spt-chicago-state-hires-basketball-coaches-20180807-story.html",
-      "http://www.cstv.com/sports/m-baskbl/stories/071006aai.html"
+      "http://www.cstv.com/sports/m-baskbl/stories/071006aai.html",
+      "https://siusalukis.com/sports/mens-basketball/roster/coaches/lance-irvin/1256"
     ],
     "ResearchDate": "2026-09-05"
   },
