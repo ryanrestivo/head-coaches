@@ -19391,8 +19391,7 @@
     "Education": [
       {
         "Undergraduate College": "UNC Wilmington",
-        "Undergraduate Year": 1999,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 1999
       }
     ],
     "PostseasonExperience": [
@@ -48016,9 +48015,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "UNCW",
-        "UndergraduateYear": 1999,
-        "UndergraduateDegree": null
+        "Undergraduate College": "UNC Wilmington",
+        "UndergraduateYear": 1999
       }
     ],
     "HeadCoachingRecords": [
