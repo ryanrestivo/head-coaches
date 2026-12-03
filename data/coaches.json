@@ -3375,13 +3375,20 @@
         "School": "UAB"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of Kansas",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "B.S. Business Administration"
+      }
+    ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jerod_Haase",
       "http://tarheelblue.cstv.com/sports/m-baskbl/mtt/haase_jerod00.html",
       "http://www.al.com/sports/index.ssf/2012/03/uab_hires_north_carolina_assis.html",
       "http://www.uabsports.com/sports/m-baskbl/mtt/jerod_haase_798006.html",
-      "https://archive.org/details/floorburnsinside0000haas"
+      "https://archive.org/details/floorburnsinside0000haas",
+      "https://gostanford.com/news/2016/03/25/haase-named-head-coach"
     ],
     "ResearchDate": "2026-09-05"
   },
