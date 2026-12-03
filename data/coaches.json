@@ -44702,7 +44702,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Palm Beach Atlantic",
+        "UndergraduateYear": 1993,
+        "UndergraduateDegree": "B.S. Biology & Physical Education"
+      },
+      {
+        "Graduate College": "University of Florida",
+        "GraduateYear": 1998,
+        "GraduateDegree": "Master's (Educational Leadership)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "North Florida",
@@ -44717,7 +44728,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Bobby_Kennen",
       "https://www.sports-reference.com/cbb/coaches/bobby-kennen-1.html",
-      "https://unfospreys.com/sports/mens-basketball/roster/coaches/bobby--kennen/1729"
+      "https://unfospreys.com/sports/mens-basketball/roster/coaches/bobby--kennen/1729",
+      "https://unfospreys.com/sports/mens-basketball/roster/coaches/bobby-kennen/1540"
     ],
     "ResearchDate": "2026-12-01"
   },
