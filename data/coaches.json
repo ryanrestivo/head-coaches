@@ -20847,7 +20847,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Massachusetts",
+        "UndergraduateYear": 1974
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "1995-96",
@@ -20873,7 +20878,8 @@
       "http://breederscup.com/bio.aspx?id=2017",
       "http://cf.newsday.com/911/victimsearch.cfm?id=1251",
       "http://gocards.com/coaches.aspx?rc=338&amp;path=mbball",
-      "http://grfx.cstv.com/photos/schools/umas/sports/m-baskbl/auto_pdf/records.pdf"
+      "http://grfx.cstv.com/photos/schools/umas/sports/m-baskbl/auto_pdf/records.pdf",
+      "https://ionagaels.com/staff-directory/rick-pitino/374"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Final Four list (1987, 1993, 1996, 1997, 2005, 2012, 2013) spans BU/Kentucky/Louisville; NCAA records by stint not cleanly extracted in article table."
@@ -32075,8 +32081,7 @@
     "Education": [
       {
         "Undergraduate College": "Massachusetts",
-        "Undergraduate Year": 1974,
-        "Undergraduate Degree": "B.A."
+        "UndergraduateYear": 1974
       }
     ],
     "HeadCoachingRecords": [
@@ -32227,7 +32232,8 @@
       "https://redstormsports.com/sports/mens-basketball/roster/coaches/rick-pitino/910",
       "https://redstormsports.com/news/2023/3/20/mens-basketball-st-johns-names-hall-of-famer-rick-pitino-head-mens-basketball-coach",
       "https://www.sports-reference.com/cbb/coaches/rick-pitino-1.html",
-      "https://redstormsports.com/documents/download/2023/10/17/2023-24_St._John_s_Men_s_Basketball_Prospectus.pdf"
+      "https://redstormsports.com/documents/download/2023/10/17/2023-24_St._John_s_Men_s_Basketball_Prospectus.pdf",
+      "https://ionagaels.com/staff-directory/rick-pitino/374"
     ],
     "ResearchDate": "2026-12-01"
   },
