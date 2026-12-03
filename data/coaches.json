@@ -15097,14 +15097,21 @@
         "Note": "D1 college career (Elmhurst/Lewis/Loyola-Chi/Buffalo)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Luther",
+        "UndergraduateYear": 1982,
+        "UndergraduateDegree": "B.A."
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jim_Whitesell_(basketball)",
       "http://wcfcourier.com/iowa-falls-family-finds-ties-to-show-business/article_06a06047-7fa4-5d26-a520-e0adfdb7b0c5.html",
       "http://www.cbssports.com/collegebasketball/eye-on-college-basketball/23027641/st-johns-hires-st-louis-associate-head-coach-jim-whitesell",
       "http://www.ubbulls.com/sports/mbkb/2014-15/releases/201504165a9prb",
-      "https://buffalonews.com/2019/04/06/ub-announces-jim-whitesell-as-new-basketball-coach/"
+      "https://buffalonews.com/2019/04/06/ub-announces-jim-whitesell-as-new-basketball-coach/",
+      "https://coachesdatabase.com/jim-whitesell"
     ],
     "ResearchDate": "2026-09-05"
   },
