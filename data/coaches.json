@@ -42566,7 +42566,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Penn State; West Virginia",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": "B.S. Sports Management"
+      },
+      {
+        "Graduate College": "West Virginia",
+        "GraduateYear": 2012,
+        "GraduateDegree": "Master's (Athletic Coaching Education)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Cleveland St.",
@@ -42579,7 +42590,11 @@
     "Sources": [
       "https://horizoneroundtable.com/2025/04/12/new-head-coach-rob-summers-ready-to-b-u-i-l-d-on-vikings-recent-success/",
       "https://fieldlevelmedia.com/ncaab/head-coaches-reunite-as-cleveland-state-visits-missouri/",
-      "https://hoopdirt.com/cleveland-state-finalists/"
+      "https://hoopdirt.com/cleveland-state-finalists/",
+      "http://csuvikings.com/sports/mens-basketball/roster/coaches/rob-summers/507",
+      "https://www.csuohio.edu/news/rob-summers-named-cleveland-state-head-mens-basketball-coach",
+      "https://en.wikipedia.org/wiki/Rob_Summers_(basketball)",
+      "https://mutigers.com/sports/mens-basketball/roster/coaches/rob-summers/2692"
     ],
     "ResearchDate": "2026-12-01"
   },
