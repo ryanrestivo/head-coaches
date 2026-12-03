@@ -11809,14 +11809,21 @@
         "WinPct": 0.375
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northwestern",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "B.A. Political Science"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Tavaras_Hardy",
       "http://nusports.com/news/2011/5/19/Tavaras_Hardy_Promoted_to_Associate_Head_Coach.aspx",
       "http://www.guhoyas.com/sports/m-baskbl/mtt/tavaras_hardy_848329.html",
       "http://www.loyolagreyhounds.com/sports/m-baskbl/spec-rel/032818aab.html",
-      "http://www.ramblinwreck.com/sports/m-baskbl/mtt/tavaras_hardy_1014411.html"
+      "http://www.ramblinwreck.com/sports/m-baskbl/mtt/tavaras_hardy_1014411.html",
+      "https://loyolagreyhounds.com/news/2018/3/28/Tavaras_Hardy_Named_Head_Men_s_Basketball_Coach_At_Loyola_University_Maryland"
     ],
     "ResearchDate": "2026-09-05"
   },
