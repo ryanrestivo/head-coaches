@@ -9064,14 +9064,21 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Florida A&M",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "B.S. Physical Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Morris_Scott_(basketball)",
       "https://cvpirates.com/sports/mbkb/coaches/Morris_Scott",
       "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/334",
       "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/336",
-      "https://nsudemons.com/sports/mens-basketball/roster/coaches/morris-scott/1812"
+      "https://nsudemons.com/sports/mens-basketball/roster/coaches/morris-scott/1812",
+      "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/333"
     ],
     "ResearchDate": "2026-09-05"
   },
