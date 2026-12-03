@@ -10964,14 +10964,21 @@
         "WinPct": 0.483
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Kentucky",
+        "UndergraduateYear": 2006,
+        "UndergraduateDegree": "Secondary Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Michael_Fly",
       "http://fgcuathletics.com/coaches.aspx?rc=481&amp;path=mbball",
       "http://fgcuathletics.com/news/2018/4/5/mens-basketball-timetofly-michael-fly-named-fgcu-mbb-head-coach.aspx",
       "https://abc-7.com/news/sports/2022/03/05/fgcu-mens-basketball-coach-michael-fly-released-school-announced/",
-      "https://www.naplesnews.com/story/sports/college/fgcu/2018/04/05/fgcu-name-longtime-assistant-michael-fly-new-mens-basketball-head-coach/488617002/"
+      "https://www.naplesnews.com/story/sports/college/fgcu/2018/04/05/fgcu-name-longtime-assistant-michael-fly-new-mens-basketball-head-coach/488617002/",
+      "https://fgcuathletics.com/sports/mens-basketball/roster/coaches/michael-fly/3909"
     ],
     "ResearchDate": "2026-09-05"
   },
