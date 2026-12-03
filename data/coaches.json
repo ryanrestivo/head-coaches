@@ -21593,7 +21593,13 @@
         "WinPct": 0.3333
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Kemper Military CC; North Georgia",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "B.S. Criminal Justice"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Alcorn State",
@@ -21630,7 +21636,8 @@
       "https://en.wikipedia.org/wiki/Montez_Robinson",
       "https://utmsports.com/news/2020/9/11/montez-robinson-joins-ut-martin-mens-basketball-program-as-an-assistant-coach.aspx",
       "https://www.wpsdlocal6.com/sports/robinson-named-ut-martin-interim-basketball-coach/article_cb41f298-2929-11eb-8563-73134428eaef.html",
-      "https://www.coachesdatabase.com/montez-robinson-fired-alcorn-state/"
+      "https://www.coachesdatabase.com/montez-robinson-fired-alcorn-state/",
+      "https://utmsports.com/sports/mens-basketball/roster/coaches/montez-robinson/385"
     ],
     "ResearchDate": "2026-10-11",
     "ReviewNote": "Head-coaching records now attached from verified sources. Alcorn State 69-86 (.445) 2015-20 (Wikipedia + sports-reference + utmsports.com/ungathletics); Tennessee Martin 8-16 (.333) 2020-21 (Wikipedia + sports-reference). Montez Robinson was interim HC at UT Martin (Dec 2020), not a permanent hire; the CSV '2020 Tennessee Martin' row reflects that interim appointment. SWAC COY 2016-17."
