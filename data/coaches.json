@@ -15510,7 +15510,13 @@
         "Note": "college career (Butler/Iowa/Evansville)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Butler",
+        "UndergraduateYear": 1979,
+        "UndergraduateDegree": "B.S. Secondary Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2001-07",
@@ -15524,7 +15530,8 @@
       "http://archive.indystar.com/article/20070404/SPORTS0605/704040485",
       "http://msn.foxsports.com/collegebasketball/story/Marian-to-hire-former-Butler-coach-Todd-Lickliter-060512",
       "http://www.crossroadsleague.com/sport/12/4.php",
-      "http://www.dakstats.com/WebSync/Pages/Team/TeamPage.aspx?association=10&amp;sg=MBB&amp;sea=NAIMBB_2013&amp;division=NAIMBB2&amp;team=552"
+      "http://www.dakstats.com/WebSync/Pages/Team/TeamPage.aspx?association=10&amp;sg=MBB&amp;sea=NAIMBB_2013&amp;division=NAIMBB2&amp;team=552",
+      "https://hawkeyesports.com/staff/todd-lickliter"
     ],
     "ResearchDate": "2026-09-05"
   },
