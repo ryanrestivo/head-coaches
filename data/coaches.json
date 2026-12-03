@@ -13169,8 +13169,7 @@
     "Education": [
       {
         "Undergraduate College": "Seton Hall",
-        "Undergraduate Year": 2000,
-        "Undergraduate Degree": "B.S."
+        "UndergraduateYear": 2000
       }
     ],
     "PostseasonExperience": [
@@ -29513,7 +29512,10 @@
       "Holds a 70-65 career mark as of the 2025-26 season and signed a SIX-YEAR CONTRACT EXTENSION (July 2026); named a 2026 Big East COY finalist per Wikipedia honors (thetonian.com + Wikipedia)"
     ],
     "Education": [
-      "Seton Hall (2000) (Seton Hall official + Wikipedia)"
+      {
+        "Undergraduate College": "Seton Hall",
+        "UndergraduateYear": 2000
+      }
     ],
     "HeadCoachingRecords": [
       "Saint Peter's (MAAC) 2018-22: 64-57 (.529) per Wikipedia (64-54 per SR) - 2022 MAAC tournament champions, 2022 ELITE EIGHT as the 15th seed (first 15-seed ever), 2020 MAAC COY (Seton Hall official + Wikipedia + SR)",
