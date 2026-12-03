@@ -3773,9 +3773,9 @@
     ],
     "Education": [
       {
-        "Graduate College": "Abilene Christian",
-        "Graduate Year": 1998,
-        "Graduate Degree": "MEd"
+        "Undergraduate College": "Texas",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Kinesiology"
       }
     ],
     "PostseasonExperience": [],
@@ -3784,7 +3784,8 @@
       "http://texastech.com/news/2018/3/23/mens-basketball-red-raider-recap-texas-tech-v-purdue.aspx",
       "http://web1.ncaa.org/stats/StatsSrv/careercoach",
       "http://www.espn.com/mens-college-basketball/game?gameId=400989273",
-      "http://www.heartlandsports.org/custompages/mbball/2013/confsked.htm"
+      "http://www.heartlandsports.org/custompages/mbball/2013/confsked.htm",
+      "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -26770,7 +26771,11 @@
       "Head coach at Ole Miss (SEC) 2023-present: named the 23rd head coach in program history on March 13, 2023; 2023-24: 20-12 with a 13-0 non-conference start (tied program record for longest win streak); 2024-25: 24-9, 2025 NCAA Sweet 16, 2025 Jim Phelan National Coach of the Year; 2025-26: first team seeded 15 or higher to reach the 2026 SEC Tournament semifinals (beat 10-seed Texas, 7-seed Georgia, No. 2 Alabama; lost in OT to 3-seed Arkansas) (Ole Miss bios x3 + sports-reference)"
     ],
     "Education": [
-      "Alma mater: University of Texas (1995) (sports-reference + Ole Miss bio)"
+      {
+        "Undergraduate College": "Texas",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Kinesiology"
+      }
     ],
     "HeadCoachingRecords": [
       "Fort Scott Community College (JC) 1999-2000: 19-12 (Texas Tech bio)",
@@ -26794,7 +26799,8 @@
       "https://www.sports-reference.com/cbb/coaches/chris-beard-1.html",
       "https://olemissports.com/sports/mens-basketball/roster/coaches/chris-beard/1142",
       "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/chris-beard/3057",
-      "https://texastech.com/sports/mens-basketball/roster/coaches/chris-beard/2375"
+      "https://texastech.com/sports/mens-basketball/roster/coaches/chris-beard/2375",
+      "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + CONFERENCE DO NOT MATCH THE 2021 BEARD MOVE): the coach + year + previous cells (Chris Beard, 2021, previous = Texas / Head Coach) point at exactly one documented event - Beard's APRIL 2021 HIRE AT THE UNIVERSITY OF TEXAS as the 25th head coach in program history (Wikipedia + Texas bio). In that event his actual previous school was TEXAS TECH (2016-21, 112-55), not Texas - so the row's 'previous' cell is off by one word (Texas vs Texas Tech) and its school cell should read 'Texas', not 'Oakland'. 'Oakland' (Golden Grizzlies / Horizon League) and 'Slnd' (not a D1 conference) match no documented 2021 move in Beard's career and no Beard-Oakland connection appears in any source retrieved. Record attached with the CSV values as-is plus his full documented career (correct regardless of which school cell is right). If the row intends the 2021 hire out of a Texas head-coaching job, the intended school is almost certainly 'University of Texas' with previous 'Texas Tech'; the 'Oakland' + 'Slnd' cells look corrupted. Searches run (2026-11-30): 'Chris Beard Baylor head coach record 2021-2026', 'Chris Beard Texas record fired 2021 Baylor bio career', 'Chris Beard 2021 head coach hired Texas previous', 'Chris Beard coach bio career record'. (The earlier working hypothesis of a 2021 Baylor hire is not supported by any source retrieved - per all of them, the only 2021 Beard move is Texas Tech -> University of Texas.)"
@@ -27101,7 +27107,11 @@
       "Before D1 head coaching: JC/ABA stops (Fort Scott CC 1999-2000: 19-12; Seminole State 2000-01: 25-6; South Carolina Warriors (ABA) 2011-12: 31-2; McMurry 2012-13: 19-10; Angelo State 2013-15: 47-15) and Little Rock 2015-16: 30-5 (Sun Belt regular-season + tournament champions, upset No. 5 Purdue in the NCAA Tournament) (Texas Tech bio + Wikipedia + Ole Miss bio)"
     ],
     "Education": [
-      "Alma mater: University of Texas (1995) (sports-reference + Ole Miss bio)"
+      {
+        "Undergraduate College": "Texas",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Kinesiology"
+      }
     ],
     "HeadCoachingRecords": [
       "Little Rock (Sun Belt) 2015-16: 30-5 (regular-season + tournament champions)",
@@ -27121,7 +27131,8 @@
       "https://www.sports-reference.com/cbb/coaches/chris-beard-1.html",
       "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/chris-beard/3057",
       "https://olemissports.com/sports/mens-basketball/roster/coaches/chris-beard/1142",
-      "https://texastech.com/sports/mens-basketball/roster/coaches/chris-beard/2375"
+      "https://texastech.com/sports/mens-basketball/roster/coaches/chris-beard/2375",
+      "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
     ],
     "ResearchDate": "2026-11-30"
   },
@@ -31112,7 +31123,11 @@
       "Mississippi (SEC): 2023-24: 20-12 (.625, 7-11, 10th); 2024-25: 24-12 (.667, 10-8, T-6th) - the 2025 NCAA SWEET 16 and the 2024-25 JIM PHELAN AWARD (2025 national COY); 2025-26: 15-20 (.429, 4-14, T-14th); 2026-27: 6-1 so far; 65-45 (.591), 21-33 in the SEC (Wikipedia + SR + Ole Miss official)"
     ],
     "Education": [
-      "Texas (1995) (Wikipedia + SR)"
+      {
+        "Undergraduate College": "Texas",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Kinesiology"
+      }
     ],
     "HeadCoachingRecords": [
       "S.C. Warriors (ABA) 2011-12: 29-2 (Ole Miss official)",
@@ -31133,7 +31148,8 @@
       "https://olemisssports.com/documents/download/2026/2/23/28_-_LSU.pdf",
       "https://en.wikipedia.org/wiki/Chris_Beard",
       "https://www.sports-reference.com/cbb/coaches/chris-beard-1.html",
-      "https://apnews.com/article/chris-beard-texas-ole-miss-b6b2fa526e721d9c40de49b967625271"
+      "https://apnews.com/article/chris-beard-texas-ole-miss-b6b2fa526e721d9c40de49b967625271",
+      "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
     ],
     "ResearchDate": "2026-12-01"
   },
