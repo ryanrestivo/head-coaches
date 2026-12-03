@@ -31472,7 +31472,17 @@
       "NAMED THE 28TH MEN'S BASKETBALL COACH IN NEW MEXICO STATE HISTORY in 2023 (following Sam Houston, where he spent 13 seasons and 261 wins); introduced in a pep-rally setting at the Aggies' arena, flanked by athletic director Mario Moccia and chancellor Dan Arvizu, with Mary Henson (wife of the late Lou Henson, who took the Aggies to their lone 1970 Final Four) in attendance (ESPN)",
       "New Mexico State (Conference USA): 2023-24: 29-35; 2024-25: 17-15; 46-50 (.479) overall, 25-29 in the C-USA (his first game as NMSU head coach was a loss to Kentucky, Nov. 6, 2023) (Wikipedia + SR + hoopsipedia + NMSU official)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "McLennan CC; Tarleton State",
+        "UndergraduateYear": 1993,
+        "UndergraduateDegree": "B.S. Exercise & Sport Studies"
+      },
+      {
+        "Graduate College": "Tarleton State",
+        "Graduate Degree": "Master's (1995)"
+      }
+    ],
     "HeadCoachingRecords": [
       "Sam Houston State (Southland) 2010-2023: 13 seasons, 261-169 (.607) - six 20+ win seasons; 2010-11: 18-13 (3rd; Southland reg.-season title), 2022-23: 26-8 (2nd; NIT second round); NIT 1-2, CIT 4-4 (Wikipedia + SR + ESPN)",
       "New Mexico State (C-USA) 2023-present: 2023-24: 29-35, 2024-25: 17-15; 46-50 (.479), 25-29 in the C-USA (Wikipedia + SR + hoopsipedia + NMSU official)"
@@ -31486,7 +31496,9 @@
       "https://sports-reference.com/cbb/coaches/jason-hooten-1.html",
       "https://www.hoopsipedia.com/coaches/jason-hooten",
       "https://espn.com.au/mens-college-basketball/story/_/id/35960605/new-mexico-state-jason-hooten-new-culture-needs-built",
-      "https://nmstatesports.com/news/2023/11/6/mens-basketball-hooten-era-begins-as-16-kentucky-pulls-away-in-second-half.aspx"
+      "https://nmstatesports.com/news/2023/11/6/mens-basketball-hooten-era-begins-as-16-kentucky-pulls-away-in-second-half.aspx",
+      "https://nmstatesports.com/news/2023/3/24/nm-state-names-jason-hooten-as-next-head-coach-of-the-mens-basketball-program.aspx",
+      "https://nmstatesports.com/sports/mens-basketball/roster/coaches/jason-hooten/3737"
     ],
     "ResearchDate": "2026-12-01"
   },
