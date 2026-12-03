@@ -5992,9 +5992,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Macalester",
-        "Undergraduate Year": 1997,
-        "Undergraduate Degree": "B.S."
+        "Undergraduate College": "Minnesota",
+        "UndergraduateYear": 1997,
+        "Undergraduate Degree": "Kinesiology"
       }
     ],
     "PostseasonExperience": [
@@ -10149,7 +10149,7 @@
       {
         "Undergraduate College": "Minnesota",
         "UndergraduateYear": 1997,
-        "UndergraduateDegree": "Kinesiology"
+        "Undergraduate Degree": "Kinesiology"
       }
     ],
     "PostseasonExperience": [
@@ -43885,7 +43885,7 @@
       {
         "Undergraduate College": "Minnesota",
         "UndergraduateYear": 1997,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "Kinesiology"
       }
     ],
     "HeadCoachingRecords": [
