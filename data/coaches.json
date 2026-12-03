@@ -3551,13 +3551,20 @@
         "School": "Ohio"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Ohio University",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.S. Biological Sciences"
+      }
+    ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jeff_Boals",
       "http://uconnhuskies.com/news/2017/11/13/Men_s_Hoops_Welcomes_Stony_Brook_on_Tuesday.aspx?path=mbball",
       "http://www.ohiostatebuckeyes.com/ViewArticle.dbml?DB_OEM_ID=17300&amp;ATCLID=3735150",
       "https://getsomemaction.com/news/2024/10/21/mac-announces-2024-25-mens-basketball-preseason-poll-teams.aspx",
-      "https://issuu.com/thepost23/docs/fullpaper_032119"
+      "https://issuu.com/thepost23/docs/fullpaper_032119",
+      "https://stonybrookathletics.com/sports/mens-basketball/roster/coaches/jeff-boals/874"
     ],
     "ResearchDate": "2026-09-05"
   },
