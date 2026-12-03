@@ -42716,7 +42716,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Richmond",
+        "UndergraduateYear": 2010,
+        "UndergraduateDegree": "B.S. Political Science"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Columbia",
@@ -42738,7 +42744,11 @@
     "Sources": [
       "https://gocolumbialions.com/staff-directory/kevin-hovde/221",
       "https://en.wikipedia.org/wiki/Kevin_Hovde",
-      "https://columbiaspectator.com/sports/2026/01/20/how-kevin-hovde-is-making-mens-basketball-his-own"
+      "https://columbiaspectator.com/sports/2026/01/20/how-kevin-hovde-is-making-mens-basketball-his-own",
+      "https://urnow.richmond.edu/features/article/-/26455/former-spider-athletes-named-head-coaches.html",
+      "https://gocolumbialions.com/news/2025/3/24/kevin-hovde-named-head-mens-basketball-coach",
+      "https://richmondspiders.com/news/2021/5/17/mens-basketball-mooney-adds-maurice-joseph-kevin-hovde-to-mens-basketball-staff",
+      "https://www.sports-reference.com/cbb/coaches/kevin-hovde-1.html"
     ],
     "ResearchDate": "2026-12-01"
   },
