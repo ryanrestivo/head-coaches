@@ -1038,9 +1038,17 @@
       "http://www.gwsports.com/sports/m-baskbl/mtt/joseph_maurice00.html",
       "http://fduknights.com/news/2019/8/7/mens-basketball-herenda-adds-maurice-joseph-to-coaching-staff.aspx",
       "https://gomason.com/sports/mens-basketball/roster/coaches/maurice-joseph/871",
-      "https://richmondspiders.com/news/2021/5/17/mens-basketball-mooney-adds-maurice-joseph-kevin-hovde-to-mens-basketball-staff.aspx"
+      "https://richmondspiders.com/news/2021/5/17/mens-basketball-mooney-adds-maurice-joseph-kevin-hovde-to-mens-basketball-staff.aspx",
+      "https://gwsports.com/sports/mens-basketball/roster/coaches/maurice-joseph/27"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "University of Vermont",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": "B.S. Psychology"
+      }
+    ]
   },
   {
     "School": "Georgia Tech",
