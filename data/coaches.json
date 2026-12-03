@@ -6395,7 +6395,13 @@
         "WinPct": 0.684
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "North Greenville",
+        "UndergraduateYear": 2006,
+        "UndergraduateDegree": "Business Management"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2022-23",
@@ -6409,7 +6415,8 @@
       "https://furmanpaladins.com/staff-directory/bob-richey/16",
       "https://sportsspectrum.com/podcast/2021/06/16/podcast-furman-bob-richey-leadership-identity-jesus/",
       "https://www.espn.com/mens-college-basketball/recap?gameId=401083352",
-      "https://www.espn.com/mens-college-basketball/story/_/id/35874027/no-13-furman-deals-no-4-virginia-another-early-ncaa-tourney-exit"
+      "https://www.espn.com/mens-college-basketball/story/_/id/35874027/no-13-furman-deals-no-4-virginia-another-early-ncaa-tourney-exit",
+      "https://furmanpaladins.com/sports/mens-basketball/roster/coaches/bob-richey/1118"
     ],
     "ResearchDate": "2026-09-05"
   },
