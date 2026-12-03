@@ -28945,7 +28945,10 @@
       "Now in his fifth season (2026-27) at the helm (Miami official)"
     ],
     "Education": [
-      "Butler (2004, B.B.A. marketing, cum laude) (Miami official)"
+      {
+        "Undergraduate College": "Butler",
+        "UndergraduateYear": 2004
+      }
     ],
     "HeadCoachingRecords": [
       "Xavier (Big East) 2018-22: 70-50 (.583) - 2018-19: 19-16, 2019-20: 19-13, 2020-21: 13-8, 2021-22: 19-13; 2021-22 NIT champions (Miami official + SR)",
@@ -28959,7 +28962,8 @@
       "https://miamiredhawks.com/sports/mens-basketball/roster/coaches/travis-steele/1173",
       "https://www.sports-reference.com/cbb/coaches/travis-steele-1.html",
       "https://en.wikipedia.org/wiki/Travis_Steele",
-      "https://getsomemaction.com/news/2022/3/31/mens-basketball-travis-steele-named-miami-basketball-head-coach.aspx"
+      "https://getsomemaction.com/news/2022/3/31/mens-basketball-travis-steele-named-miami-basketball-head-coach.aspx",
+      "https://goxavier.com/news/2018/3/31/travis-steele-is-xaviers-new-head-mens-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
