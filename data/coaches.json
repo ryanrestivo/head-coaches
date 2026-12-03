@@ -4960,7 +4960,13 @@
         "WinPct": 0.677
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Taylor",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Mathematics"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2015-16",
@@ -4986,7 +4992,8 @@
       "http://dailyillini.com/uncategorized/2017/03/11/groce-head-coach-illinois-basketball/",
       "http://gozips.com/coaches.aspx?rc=396&amp;path=mbball",
       "http://grfx.cstv.com/photos/schools/ill/sports/m-baskbl/auto_pdf/2014-15/release/release_20141128aaa.pdf",
-      "http://ohiobobcats.cstv.com/sports/m-baskbl/spec-rel/062708aab.html"
+      "http://ohiobobcats.cstv.com/sports/m-baskbl/spec-rel/062708aab.html",
+      "https://gozips.com/news/2017/4/6/4_6_2017_3031"
     ],
     "ResearchDate": "2026-09-05"
   },
