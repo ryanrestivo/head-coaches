@@ -24843,8 +24843,7 @@
     "Education": [
       {
         "Undergraduate College": "Missouri",
-        "Undergraduate Year": 2012,
-        "Undergraduate Degree": "General Studies (degree type not stated)"
+        "UndergraduateYear": 2012
       }
     ],
     "HeadCoachingRecords": [
@@ -31487,7 +31486,10 @@
       "Providence (Big East): 2023-24: 21-14 (.600, 10-10, T-6th) - the FIRST FRIAR HEAD COACH TO WIN 20 GAMES IN HIS FIRST SEASON + six Quad 1 wins + an NIT first round; 2024-25: 12-20 (.375, 6-14, T-8th) - two Big East All-Freshman Team selections (Ryan Mela + Oswin Erhunmwunse, just the 2nd time in program history); 2025-26: 15-18 (.455, 7-13, T-7th); 48-52 (.480) at Providence; a six-year contract extension (April 2024); FIRED MARCH 13, 2026 after a second consecutive losing season (Providence official + SR + Wikipedia)"
     ],
     "Education": [
-      "Missouri (2012) (SR + Providence official)"
+      {
+        "Undergraduate College": "Missouri",
+        "UndergraduateYear": 2012
+      }
     ],
     "HeadCoachingRecords": [
       "George Mason (A-10) 2021-2023: 2021-22: 14-16 (9th; first-ever road win over a ranked team (No. 20 Maryland)), 2022-23: 20-13 (5th; A-10 league-wins record (11) + A-10 seed (5); six straight A-10 wins); 34-29 (.540) (GMU official + Providence official + AP + Wikipedia + SR)",
