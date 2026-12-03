@@ -28472,8 +28472,10 @@
       "Illinois State (MVC) - fifth season (2026-27): 2022-23: 11-21 (6-14, 9th; new program free-throw percentage record .793), 2023-24: 15-17 (9-11, T-7th), 2024-25: 22-14 (10-10, T-5th; 22 wins - most since 2016-17; 2025 PURPLE CBI CHAMPION), 2025-26: 23-13 (12-8, T-3rd; 2026 NIT SEMIFINALS - longest postseason run in program history, first back-to-back 20-win seasons since 2008-09/2009-10); 71-65 (.522) (ISU official + SR + Wikipedia)"
     ],
     "Education": [
-      "College of Wooster (2000, communications) (Wikipedia + ISU news)",
-      "Miami (Ohio) (2002, master's, sport organization) (Wikipedia + ISU news)"
+      {
+        "Undergraduate College": "Wooster",
+        "UndergraduateYear": 2000
+      }
     ],
     "HeadCoachingRecords": [
       "Illinois State (MVC) 2022-present: 2022-23: 11-21 (.344), 2023-24: 15-17 (.469), 2024-25: 22-14 (.611), 2025-26: 23-13 (.639); 71-65 (.522) (ISU official + SR + Wikipedia)"
@@ -28488,7 +28490,8 @@
       "https://news.illinoisstate.edu/2022/03/ryan-pedon-named-head-coach-of-illinois-state-mens-basketball",
       "https://www.sports-reference.com/cbb/coaches/ryan-pedon-1.html",
       "https://en.wikipedia.org/wiki/Ryan_Pedon",
-      "https://en.wikipedia.org/wiki/List_of_Illinois_State_Redbirds_men%27s_basketball_head_coaches"
+      "https://en.wikipedia.org/wiki/List_of_Illinois_State_Redbirds_men%27s_basketball_head_coaches",
+      "https://goredbirds.com/staff-directory/ryan-pedon/3616"
     ],
     "ResearchDate": "2026-11-30"
   },
