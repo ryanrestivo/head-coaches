@@ -40611,7 +40611,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UNC Wilmington",
+        "UndergraduateYear": 1998
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Georgia Southern",
@@ -40659,7 +40664,8 @@
     "Sources": [
       "https://news.vanderbilt.edu/2024/03/27/vanderbilt-names-mark-byington-as-head-coach-for-mens-basketball",
       "https://en.wikipedia.org/wiki/Mark_Byington",
-      "https://vucommodores.com/staff/mbb-coach"
+      "https://vucommodores.com/staff/mbb-coach",
+      "https://jmusports.com/sports/mens-basketball/roster/coaches/mark-byington/3392"
     ],
     "ResearchDate": "2026-12-01"
   },
