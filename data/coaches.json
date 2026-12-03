@@ -39269,7 +39269,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "St. Edward's (TX)",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "B.S. Economics"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "St. Edward's",
@@ -39321,7 +39327,10 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Stacy_Hollowell",
       "https://unoprivateers.com/news/2024/4/25/mens-basketball-privateers-basketball-announces-stacy-hollowell-naia-national-champion-as-head-coach.aspx",
-      "https://nola.com/tncms/asset/editorial/07ed45fc-0659-11ef-9eaf-87237fb76e97"
+      "https://nola.com/tncms/asset/editorial/07ed45fc-0659-11ef-9eaf-87237fb76e97",
+      "https://loyolawolfpack.com/sports/mens-basketball/roster/coaches/stacy-hollowell/101",
+      "https://olemisssports.com/sports/mens-basketball/roster/staff/stacy-hollowell/457",
+      "https://www.sports-reference.com/cbb/coaches/stacy-hollowell-1.html"
     ],
     "ResearchDate": "2026-12-01"
   },
