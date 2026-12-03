@@ -880,9 +880,17 @@
       "https://en.wikipedia.org/wiki/Jeff_Rutter",
       "http://www.desmoinesregister.com/story/sports/college/drake/drake-bulldogs/2016/12/06/giacolettis-resignation-rutter-gets-his-first-shot-di-head-coaching-gig/95052942/",
       "http://www.godrakebulldogs.com/coaches.aspx?rc=2",
-      "https://www.wmubroncos.com/sports/mens-basketball/roster/coaches/jeff-rutter/4506"
+      "https://www.wmubroncos.com/sports/mens-basketball/roster/coaches/jeff-rutter/4506",
+      "https://godrakebulldogs.com/sports/mens-basketball/roster/coaches/jeff-rutter/576"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Winona State",
+        "UndergraduateYear": 1988,
+        "UndergraduateDegree": "B.S. Physical Education"
+      }
+    ]
   },
   {
     "School": "Drexel",
