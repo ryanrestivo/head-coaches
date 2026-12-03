@@ -20553,10 +20553,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of Wisconsin\u2013Milwaukee",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "B.A. Educational Studies and Youth Leadership"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Will_Ryan"
+      "https://en.wikipedia.org/wiki/Will_Ryan",
+      "https://wucardinals.com/sports/mens-basketball/roster/coaches/will-ryan/603"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Will Ryan' page exists but no coaching-career table for the Green Bay basketball coach. Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
