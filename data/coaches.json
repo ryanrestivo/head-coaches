@@ -22765,7 +22765,15 @@
         "WinPct": 0.5091
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Allen County (Kan.) CC; Emporia State"
+      },
+      {
+        "Graduate College": "Pittsburg State",
+        "Graduate Degree": "Master's (Kinesiology)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Abilene Christian",
@@ -22795,7 +22803,8 @@
       "https://www.reporternews.com/story/sports/2021/04/14/acu-fills-mens-basketball-vacancy-associate-coach-brette-tanner/7228252002/",
       "https://esuhornets.com/news/2020/4/23/alumni-student-athlete-profile-brette-tanner-emporia-state-mens-basketball.aspx",
       "https://acusports.com/staff-directory/brette-tanner/153",
-      "https://en.wikipedia.org/wiki/Brette_Tanner"
+      "https://en.wikipedia.org/wiki/Brette_Tanner",
+      "https://acusports.com/sports/mens-basketball/roster/coaches/brette-tanner/1847"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Abilene Christian 84-81 (.509) is his ONLY NCAA D1 head-coaching stop (2021-present, per the record table) — attached. The Wikipedia infobox lists the career overall as '84-81 (.509) (NCAA)', which matches this single stop. He was promoted from ACU associate head coach (2014-2021) to head coach 2021-04-14 (per the ACU hire PR). Earlier stints: Fort Scott CC assistant 1998-2000 then HEAD COACH 2000-2004 (listed in the infobox as a head-coaching stint) — but NO W-L total is stated for the Fort Scott CC HC stint in the verified source, so no Record is attached to that Background entry per the no-fabrication rule (it is still listed in Background since it is a real head-coaching stop). South Plains JC (2004-06), Stephen F. Austin (assistant 2006-08, associate HC 2008-13), ACU (assistant 2013-14, associate HC 2014-21) were all assistant/associate roles. Education: no college degree stated in the verified source (he played at Allen County CC 1994-96 and Emporia State 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CBI Semifinals 2021-22 and CIT Quarterfinals 2023-24, both per the record table. The CSV 'Previous School / Role = Abilene Christian / Associate Head Coach' matches."
