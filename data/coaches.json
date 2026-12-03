@@ -41958,7 +41958,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of Miami (FL)",
+        "UndergraduateYear": 1993,
+        "UndergraduateDegree": "B.S. General Studies"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Alcorn St.",
@@ -41973,7 +41979,10 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Jake_Morton",
       "https://alcornsports.com/staff-directory/jake-morton/387",
-      "https://www.sports-reference.com/cbb/coaches/jake-morton-2.html"
+      "https://www.sports-reference.com/cbb/coaches/jake-morton-2.html",
+      "https://seminoles.com/sports/mens-basketball/roster/coaches/jake-morton/822",
+      "https://jmusports.com/sports/mens-basketball/roster/coaches/jake-morton/210",
+      "https://www.si.com/college/hbcu/basketball/alcorn-state-officially-introduces-jake-morton-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
