@@ -1902,8 +1902,11 @@
     "Education": [
       {
         "Undergraduate College": "York University",
-        "UndergraduateYear": 2004,
-        "UndergraduateDegree": "B.S."
+        "UndergraduateYear": 2004
+      },
+      {
+        "Graduate College": "Iowa",
+        "Graduate Degree": "Master's (Health & Human Performance)"
       }
     ]
   },
@@ -7641,24 +7644,12 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Iowa",
-        "Undergraduate Year": 2005,
-        "Undergraduate Degree": "Master's (health & human performance)"
+        "Undergraduate College": "York University",
+        "UndergraduateYear": 2004
       },
       {
-        "Undergraduate College": "Iowa",
-        "Undergraduate Year": 2010,
-        "Undergraduate Degree": "Master's (sports psychology)"
-      },
-      {
-        "Undergraduate College": "New Mexico State",
-        "Undergraduate Year": 2012,
-        "Undergraduate Degree": "Master's (business administration)"
-      },
-      {
-        "Undergraduate College": "New Mexico State",
-        "Undergraduate Year": 2019,
-        "Undergraduate Degree": "PhD (educational leadership)"
+        "Graduate College": "Iowa",
+        "Graduate Degree": "Master's (Health & Human Performance)"
       }
     ],
     "PostseasonExperience": [
@@ -7674,7 +7665,8 @@
       "http://golobos.com/coaches.aspx?rc=533&amp;path=mbball",
       "http://www.nmstatesports.com/coaches.aspx?rc=313&amp;path=mbball",
       "https://golobos.com/staff/dr-paul-weir",
-      "https://s3.amazonaws.com/sidearm.sites/hawkeyesports.com/documents/2016/6/29/mediaguide0607.pdf"
+      "https://s3.amazonaws.com/sidearm.sites/hawkeyesports.com/documents/2016/6/29/mediaguide0607.pdf",
+      "https://nmstatesports.com/news/2016/4/26/mens-basketball-paul-weir-named-25th-nm-state-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
