@@ -50537,7 +50537,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Bethany (WV)",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "B.S. Sports Management"
+      },
+      {
+        "Graduate College": "St. Lawrence",
+        "GraduateYear": 2004,
+        "GraduateDegree": "Master's (General Education)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Keystone",
@@ -50556,7 +50567,8 @@
     "Sources": [
       "https://sienasaints.com/sports/mens-basketball/roster/coaches/nevada-smith/5064",
       "https://en.wikipedia.org/wiki/Nevada_Smith_(basketball)",
-      "https://bustingbrackets.com/from-division-iii-to-the-nba-nevada-smith-s-remarkable-journey-to-siena-basketball"
+      "https://bustingbrackets.com/from-division-iii-to-the-nba-nevada-smith-s-remarkable-journey-to-siena-basketball",
+      "https://sienasaints.com/news/2026/4/1/mens-basketball-nevada-smith-named-siena-university-mens-basketball-head-coach.aspx?print=true"
     ],
     "ResearchDate": "2026-12-01"
   },
