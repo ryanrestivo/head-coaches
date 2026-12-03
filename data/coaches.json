@@ -29643,7 +29643,10 @@
       "Career: 225-193 (.538) (Wikipedia + SR); joined ESPN as a college basketball analyst and the New Orleans Pelicans as a scout on October 31, 2025 (Wikipedia)"
     ],
     "Education": [
-      "St. Edward's (1990, business administration) (Texas official)"
+      {
+        "Undergraduate College": "St. Edward's",
+        "UndergraduateYear": 1990
+      }
     ],
     "HeadCoachingRecords": [
       "Fresno State (MWC) 2011-18: 126-108 (.538) - 2016 NCAA R64, 2017 NIT R32, 2014 CBI runner-up (Texas official + Wikipedia + SR)",
@@ -29659,7 +29662,8 @@
       "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/rodney-terry/3554",
       "https://texaslonghorns.com/news/2023/3/28/rodney-terry-named-mens-basketball-head-coach",
       "https://en.wikipedia.org/wiki/Rodney_Terry",
-      "https://www.sports-reference.com/cbb/coaches/rodney-terry-1.html"
+      "https://www.sports-reference.com/cbb/coaches/rodney-terry-1.html",
+      "https://utepminers.com/sports/mens-basketball/roster/coaches/rodney-terry/1427"
     ],
     "ResearchDate": "2026-12-01"
   },
