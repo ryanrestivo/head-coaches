@@ -15996,7 +15996,13 @@
         "WinPct": 0.475
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Duke",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2022-26",
@@ -16010,7 +16016,8 @@
       "http://www.dukeupdate.com/Alumni/kenny_blakeney.htm",
       "http://www1.udel.edu/PR/UDaily/01-02/blakeney070202.html",
       "https://gocolumbialions.com/news/2018/9/7/mens-basketball-columbia-adds-kenny-blakeney-to-coaching-staff.aspx",
-      "https://gocolumbialions.com/staff.aspx?staff=387"
+      "https://gocolumbialions.com/staff.aspx?staff=387",
+      "https://gocolumbialions.com/sports/mens-basketball/roster/coaches/kenny-blakeney/1184"
     ],
     "ResearchDate": "2026-09-05"
   },
