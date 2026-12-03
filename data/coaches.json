@@ -42389,7 +42389,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Wayne State (Neb.)",
+        "UndergraduateYear": 2000
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "South Dakota State",
@@ -42412,7 +42417,8 @@
     "Sources": [
       "https://godrakebulldogs.com/sports/mens-basketball/roster/coaches/eric-henderson/1676",
       "https://en.wikipedia.org/wiki/Eric_Henderson_(basketball)",
-      "https://www.espn.com/mens-college-basketball/story/_/id/44446928/drake-hires-eric-henderson-new-men-basketball-coach"
+      "https://www.espn.com/mens-college-basketball/story/_/id/44446928/drake-hires-eric-henderson-new-men-basketball-coach",
+      "https://gobison.com/sports/mens-basketball/roster/coaches/eric-henderson/795"
     ],
     "ResearchDate": "2026-12-01"
   },
