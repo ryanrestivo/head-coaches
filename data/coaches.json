@@ -2965,8 +2965,7 @@
     "Education": [
       {
         "Undergraduate College": "Hamilton College",
-        "UndergraduateYear": 1992,
-        "UndergraduateDegree": "B.S. English Literature"
+        "UndergraduateYear": 1992
       }
     ]
   },
@@ -19802,9 +19801,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Hamilton",
-        "UndergraduateYear": 1992,
-        "UndergraduateDegree": "English Literature"
+        "Undergraduate College": "Hamilton College",
+        "UndergraduateYear": 1992
       }
     ],
     "PostseasonExperience": [
