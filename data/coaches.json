@@ -15911,10 +15911,17 @@
         "WinPct": 0.243
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Florida",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "Sociology"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Brett_Nelson_(basketball)"
+      "https://en.wikipedia.org/wiki/Brett_Nelson_(basketball)",
+      "https://goholycross.com/news/2019/7/3/211806494.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
