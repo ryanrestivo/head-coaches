@@ -24095,7 +24095,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Laramie County CC; Nebraska-Omaha",
+        "UndergraduateYear": 1995
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "New Mexico State",
@@ -24120,7 +24125,10 @@
       "https://depaulbluedemons.com/news/2021/4/6/mens-basketball-tony-stubblefield-named-depaul-mens-basketball-head-coach.aspx",
       "https://chicago.suntimes.com/2024/1/22/24047142/depaul-tony-stubblefield-fired-dewayne-peevy-blue-demons-basketball",
       "https://nbc16.com/news/local/oregon-mens-basketball-announces-return-of-assistant-coach-tony-stubblefield",
-      "https://goducks.com/sports/mens-basketball/roster/coaches/tony-stubblefield/5570"
+      "https://goducks.com/sports/mens-basketball/roster/coaches/tony-stubblefield/5570",
+      "https://www.sports-reference.com/cbb/coaches/tony-stubblefield-1.html",
+      "https://www.alumni.depaul.edu/?sid=1906&gid=2&pgid=2855&cid=6813",
+      "https://b100quadcities.com/clinton-native-hired-as-mens-head-basketball-coach-at-depaul/"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Two completed head-coaching stints, both with source-printed totals from the Wikipedia record table: New Mexico State interim 2005, 2-12 (.143, the single 2004-05 season line), and DePaul 28-54 (.341, 15-16/10-23/3-15 sum exactly - the 2023-24 season is cut short because he was fired Jan 22, 2024 per the Sun-Times, confirmed by the official DePaul firing coverage cycle); the table's 'Total: 33-68' line corroborates both (2+28+3). Named DePaul head coach April 6, 2021 per the official DePaul PR (verified 200); CSV row 'Previous = Oregon / Associate Head Coach' - the Wikipedia infobox lists Oregon 2010-21 as plain assistant (the Chicago Tribune hire story says 'an Oregon assistant'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. Current status: returned to Oregon as assistant 2024-26 (NBC16, 200), then interim head coach 2026-present (Wikipedia infobox + his live Oregon staff bio, 200) - the in-progress interim Oregon stint (3-2) is Background-only with no record, consistent with how in-progress stints are handled elsewhere in the dataset. Stints per the Wikipedia infobox (all 11 in order, incl. the brief interim HC sandwich inside his long NMSU assistant run). Education empty: the infobox lists only his playing career (Laramie County CC 1989-91, Nebraska-Omaha 1991-93) and no degree is stated in the article. Postseason: no postseason tournament entries in the record table for any stint -> empty array. Sources verified from this IP: Wikipedia (200), official DePaul hire PR (200), Sun-Times firing (200), NBC16 Oregon return (200), live Oregon staff bio (200, note: the URL from Wikipedia 301-redirects to the new bio id /5570, which is what I listed)."
