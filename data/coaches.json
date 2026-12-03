@@ -12061,7 +12061,13 @@
         "Note": "college career (BC + UMES)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Bethune-Cookman",
+        "UndergraduateYear": 1991,
+        "UndergraduateDegree": "B.A. Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2010-11",
@@ -12075,7 +12081,8 @@
       "http://b-cuathletics.com/sports/m-baskbl/mtt/reed_headcoachcliff00.html",
       "http://www.easternshorehawks.com/sports/m-baskbl/mtt/clifford_reed_918866.html",
       "http://www.news-journalonline.com/article/LK/20110922/News/605072754/DN/",
-      "http://www.news-journalonline.com/news/20110629/daytona-chief-fired-b-cu-coach-refused-to-aid-in-rape-case-involving-son"
+      "http://www.news-journalonline.com/news/20110629/daytona-chief-fired-b-cu-coach-refused-to-aid-in-rape-case-involving-son",
+      "https://umeshawksports.com/sports/mens-basketball/roster/coaches/clifford-reed/1276"
     ],
     "ResearchDate": "2026-09-05"
   },
