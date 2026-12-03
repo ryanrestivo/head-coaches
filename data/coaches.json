@@ -42337,7 +42337,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Columbia",
+        "UndergraduateYear": 2013,
+        "UndergraduateDegree": "B.S. Philosophy"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Campbell",
@@ -42365,7 +42371,9 @@
     "Sources": [
       "https://gocamels.com/sports/mens-basketball/roster/coaches/john-andrzejek/1441",
       "https://en.wikipedia.org/wiki/John_Andrzejek",
-      "https://floridagators.com/sports/mens-basketball/roster/coaches/john-andrzejek/1903"
+      "https://floridagators.com/sports/mens-basketball/roster/coaches/john-andrzejek/1903",
+      "https://gocamels.com/news/2025/4/9/mens-basketball-andrzejek-formally-welcomed-as-head-mens-basketball-coach.aspx",
+      "https://si.com/college/louisville/basketball/john-andrzejek-official"
     ],
     "ResearchDate": "2026-12-01"
   },
