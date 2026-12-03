@@ -34500,7 +34500,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Monmouth (IL)",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "B.S. Psychology"
+      },
+      {
+        "Graduate College": "Viterbo University",
+        "Graduate Degree": "Master's (1999)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Rhodes",
@@ -34529,7 +34539,10 @@
     "Sources": [
       "https://rhodeslynx.com/news/2018/5/8/mens-basketball-mike-degeorge-resigns-to-take-over-dii-colorado-mesa.aspx",
       "https://hoopdirt.com/daily-dirt-3-25-24/",
-      "https://www.yahoo.com/news/bidding-farewell-coach-mike-degeorge-045323683.html"
+      "https://www.yahoo.com/news/bidding-farewell-coach-mike-degeorge-045323683.html",
+      "https://en.wikipedia.org/wiki/Mike_DeGeorge",
+      "https://gopoly.com/sports/mens-basketball/roster/coaches/mike-degeorge/1294",
+      "https://ucirvinesports.com/documents/download/2025/3/14/UC_Irvine_3.14.pdf"
     ],
     "ResearchDate": "2026-12-01"
   },
