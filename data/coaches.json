@@ -43756,7 +43756,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Bridgewater College (VA)",
+        "UndergraduateYear": 2014,
+        "UndergraduateDegree": "B.S. Liberal Studies (Emphasis in Elementary Education)"
+      },
+      {
+        "Graduate College": "Ulster University (Jordanstown, UK)",
+        "GraduateYear": 2015,
+        "GraduateDegree": "Master's (Sports Management)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Longwood",
@@ -43771,7 +43782,9 @@
     "Sources": [
       "https://longwoodlancers.com/sports/mens-basketball/roster/coaches/ronnie-thomas/1366",
       "https://en.wikipedia.org/wiki/Ronnie_Thomas_(basketball)",
-      "https://bigsouthsports.com/news/2025/3/24/longwood-announces-ronnie-thomas-as-new-mens-basketball-head-coach.aspx"
+      "https://bigsouthsports.com/news/2025/3/24/longwood-announces-ronnie-thomas-as-new-mens-basketball-head-coach.aspx",
+      "https://longwoodlancers.com/sports/mens-basketball/roster/coaches/ronnie-thomas/1338",
+      "https://bridgewatereagles.com/news/2025/4/3/ronnie-thomas-14-named-longwood-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
