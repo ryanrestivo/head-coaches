@@ -30158,7 +30158,10 @@
       "Bowling Green (MAC): 2023-24: 20-14 (.588, 10-8, 5th) - one of the quickest turnarounds in program history (one of just 10 teams nationally to go from 20 losses in 2022-23 to 20 wins), just the 10th 20-win season in the MAC era and tied for the most regular-season wins by a first-year coach in program history; MAC Semifinals + a CIT appearance; Marcus Hill, All-MAC First Team; 2024-25: 14-18 (.438, 8-10) - MAC Quarterfinals (No. 8 seed); Javontae Campbell, All-MAC Third Team + All-Defensive (a program-record 90 steals, fourth nationally) and Jamai Felt, All-Freshman (led the MAC with 46 blocks); 2025-26: 18-14 (.563, 9-9) - MAC Quarterfinals for the third straight year, a 27-steal game (BGSU + MAC single-game records), 10 wins before the holiday break (first since 1947-48), the program's first Power-conference win since 2005 (over Kansas State) and first double-digit conference win since 1996, and Marcus Johnson's 89.9% free-throw season (program record); the most wins in the program's first three MAC-era seasons (52) (BGSU official + SR)"
     ],
     "Education": [
-      "Central Michigan (2003); UNLV (2010) (BGSU official)"
+      {
+        "Undergraduate College": "Central Michigan",
+        "UndergraduateYear": 2003
+      }
     ],
     "HeadCoachingRecords": [
       "UNLV (MWC) 2015-16 (interim, 17 games): 9-8 (.529) (BGSU official + SR)",
@@ -30173,7 +30176,8 @@
       "https://bgsufalcons.com/news/2023/3/15/mens-basketball-todd-simon-named-bowling-green-mens-basketball-head-coach",
       "https://bgsufalcons.com/sports/mens-basketball/roster/coaches/todd-simon/2470",
       "https://www.sports-reference.com/cbb/coaches/todd-simon-1.html",
-      "https://bgsufalcons.com/documents/download/2025/3/27/MBB_Record_Book.pdf"
+      "https://bgsufalcons.com/documents/download/2025/3/27/MBB_Record_Book.pdf",
+      "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html"
     ],
     "ResearchDate": "2026-12-01"
   },
