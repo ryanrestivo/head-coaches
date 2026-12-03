@@ -22008,7 +22008,13 @@
         "WinPct": 0.7112
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Hargrave Military Academy; Gardner-Webb",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": "B.S. Sociology"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "UNC Wilmington",
@@ -22039,7 +22045,8 @@
       "https://uncwsports.com/news/2020/3/13/mens-basketball-seahawks-name-siddle-new-head-coach.aspx",
       "https://uncwsports.com/staff-directory/takayo-siddle/248",
       "https://gwusports.com/sports/mens-basketball/roster/takayo-siddle/1731",
-      "https://www.wect.com/2020/03/16/uncw-agrees-five-year-contract-with-takayo-siddle/"
+      "https://www.wect.com/2020/03/16/uncw-agrees-five-year-contract-with-takayo-siddle/",
+      "https://uncwsports.com/sports/mens-basketball/roster/coaches/takayo-siddle/43"
     ],
     "ResearchDate": "2026-10-11",
     "ReviewNote": "Head-coaching record now attached from verified sources. UNC Wilmington 2020-present: 133-54 (.7112) through 2025-26 — UNCW official staff page (year-by-year table: 7-10, 27-9, 24-10, 21-10, 27-8, 27-7) + sports-reference. 11th HC in UNCW history, hired Mar 13 2020 (first and only HC stop). 2x CAA reg-season champ; NCAA 2025, NIT 2026; contract extended through 2031 (UNCW PR 2026-03-12). UNCW is a CAA member (CSV 'CAA' correct)."
