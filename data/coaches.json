@@ -27910,7 +27910,12 @@
       "Mike Anderson (born December 12, 1959, Birmingham, AL) head-coached at UAB (2002-06, 89-41, 2004 C-USA Coach of the Year, 2004 NCAA Sweet 16 upset over Kentucky), Missouri (2006-11, 111-57, 2008-09 NABC Coach of the Year, 2009 Elite Eight), Arkansas (2011-19, 169-102, 2014-15: 27-9), and St. John's (2019-23, 68-56, 2020-21 Big East Coach of the Year; fired March 10, 2023); he was at ST. JOHN'S during the 2021-22 season, not at FAU (Wikipedia + sports-reference + St. John's PR + AP)",
       "The 'Previous: UAB, Head Coach' part of the row DOES match Anderson's real career (UAB 2002-06), which suggests the row garbles a real Anderson fact with the wrong school/year (sports-reference)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Tulsa",
+        "UndergraduateYear": 1982
+      }
+    ],
     "HeadCoachingRecords": [],
     "PostseasonExperience": [],
     "Sources": [
