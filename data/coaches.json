@@ -40041,7 +40041,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Hamilton College",
+        "UndergraduateYear": 1992
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Columbia",
@@ -40083,7 +40088,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
       "https://gostanford.com/staff/kyle-smith",
-      "https://www.sports-reference.com/cbb/coaches/kyle-smith-2.html"
+      "https://www.sports-reference.com/cbb/coaches/kyle-smith-2.html",
+      "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420"
     ],
     "ResearchDate": "2026-12-01"
   },
