@@ -51098,7 +51098,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Redlands",
+        "UndergraduateYear": 2004
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "UT Rio Grande Valley",
@@ -51119,7 +51124,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Kahil_Fennell",
       "https://wmubroncos.com/news/2026/3/21/mens-basketball-western-michigan-names-ben-jobe-national-coach-of-the-year-finalist-kahil-fennell-head-mens-basketball-coach.aspx",
-      "https://wmubroncos.com/news/2026/10/31/new-era-of-mens-basketball-begins-monday-night-at-old-dominion.aspx"
+      "https://wmubroncos.com/news/2026/10/31/new-era-of-mens-basketball-begins-monday-night-at-old-dominion.aspx",
+      "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304"
     ],
     "ResearchDate": "2026-12-01"
   }
