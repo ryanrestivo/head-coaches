@@ -15172,10 +15172,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Eastern New Mexico",
+        "UndergraduateYear": 1991,
+        "UndergraduateDegree": "Physical Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Mark_Fox"
+      "https://en.wikipedia.org/wiki/Mark_Fox",
+      "https://calbears.com/sports/mens-basketball/roster/coaches/mark-fox/4165"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Mark Fox' is a disambig/stub; no clean article for the California basketball coach. Prior roles and record not extracted - flagged for Ryan to verify."
