@@ -11460,10 +11460,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Drexel",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "Communications"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Ashley_Howard"
+      "https://en.wikipedia.org/wiki/Ashley_Howard",
+      "https://goexplorers.com/news/2018/4/8/mens-basketball-head-coach.aspx?path=mbball"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Ashley Howard' is a disambig page; no clean article for the La Salle basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
