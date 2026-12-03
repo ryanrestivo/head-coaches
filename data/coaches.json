@@ -27156,7 +27156,13 @@
       "2022-23: 24-11 (14-4, 1st) - the school's first Southland regular-season title since 2007, defended the Southland tournament crown, and the program's FIRST-EVER NCAA Tournament win (First Four, over Southeast Missouri State); 2023 Southland Conference and NABC District 22 Coach of the Year (Wikipedia + sports-reference + wkusports + okstate)",
       "Since TACCC: head coach at Western Kentucky (2023-24: 22-12, Conference USA champions, 2024 NCAA Tournament) and head coach at Oklahoma State (2024-present; 2024-25: 20-15 with wins over No. 16 BYU, No. 25 UCF and Texas A&M, NIT second round) (CBS Sports + okstate + wkusports)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Texas Lutheran",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Kinesiology"
+      }
+    ],
     "HeadCoachingRecords": [
       "Texas A&M-Corpus Christi (Southland) 2021-23: 47-23 (.671) - 2021-22: 23-12 (NCAA First Four), 2022-23: 24-11 (NCAA Round of 64) (Wikipedia + sports-reference + okstate)",
       "Western Kentucky (C-USA) 2023-24: 22-12 (2024 NCAA Tournament) (CBS Sports + okstate)",
@@ -33690,13 +33696,8 @@
     "Education": [
       {
         "Undergraduate College": "Texas Lutheran",
-        "Undergraduate Year": 1995,
-        "Undergraduate Degree": "B.S."
-      },
-      {
-        "Graduate College": "Incarnate Word",
-        "Graduate Year": 1997,
-        "Graduate Degree": "B.S."
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Kinesiology"
       }
     ],
     "HeadCoachingRecords": [
@@ -33766,7 +33767,8 @@
       "https://wkusports.com/news/2023/3/18/steve-lutz-named-western-kentucky-head-mens-basketball-coach",
       "https://en.wikipedia.org/wiki/Steve_Lutz",
       "https://www.sports-reference.com/cbb/coaches/steve-lutz-1.html",
-      "https://apnews.com/article/oklahoma-state-basketball-coach-steve-lutz-hired-09d23433f3d7313460ac22ffc1c5fa57"
+      "https://apnews.com/article/oklahoma-state-basketball-coach-steve-lutz-hired-09d23433f3d7313460ac22ffc1c5fa57",
+      "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -39223,12 +39225,7 @@
       {
         "Undergraduate College": "Texas Lutheran",
         "UndergraduateYear": 1995,
-        "UndergraduateDegree": null
-      },
-      {
-        "Graduate College": "Incarnate Word",
-        "GraduateYear": 1997,
-        "GraduateDegree": "M.A. Physical Education"
+        "Undergraduate Degree": "Kinesiology"
       }
     ],
     "HeadCoachingRecords": [
@@ -39290,7 +39287,8 @@
     "Sources": [
       "https://okstate.com/sports/mens-basketball/roster/coaches/steve-lutz/3745",
       "https://okstate.com/news/2024/4/1/lutz-selected-to-lead-cowboy-basketball-program",
-      "https://okstate.com/staff-directory/steve-lutz/3860"
+      "https://okstate.com/staff-directory/steve-lutz/3860",
+      "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387"
     ],
     "ResearchDate": "2026-12-01"
   },
