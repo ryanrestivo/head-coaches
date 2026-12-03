@@ -15366,14 +15366,21 @@
         "WinPct": 0.388
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Indiana",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "Kinesiology"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Mike_Schrage",
       "http://www.goduke.com/ViewArticle.dbml?ATCLID=158239&amp;DB_OEM_ID=4200",
       "https://butlersports.com/staff.aspx?staff=289",
       "https://elonphoenix.com/coaches.aspx?rc=912&amp;path=mbball",
-      "https://elonphoenix.com/news/2019/4/5/elon-names-mike-schrage-its-18th-head-mens-basketball-coach.aspx"
+      "https://elonphoenix.com/news/2019/4/5/elon-names-mike-schrage-its-18th-head-mens-basketball-coach.aspx",
+      "https://elonphoenix.com/sports/mens-basketball/roster/coaches/mike-schrage/912"
     ],
     "ResearchDate": "2026-09-05"
   },
