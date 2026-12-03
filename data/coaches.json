@@ -7140,10 +7140,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Florida",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "Exercise and Sports Science"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Matt_McCall"
+      "https://en.wikipedia.org/wiki/Matt_McCall",
+      "https://umassathletics.com/sports/mens-basketball/roster/coaches/matt-mccall/1755"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Thin Wikipedia article; no detailed coaching career table. Flagged for Ryan to verify tenure span + record."
