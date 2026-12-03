@@ -45154,7 +45154,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Saint Francis (PA)",
+        "UndergraduateYear": 2012,
+        "UndergraduateDegree": "B.S. Management"
+      },
+      {
+        "Graduate College": "Saint Francis (PA)",
+        "GraduateYear": 2014,
+        "GraduateDegree": "MBA"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Saint Francis",
@@ -45169,7 +45180,10 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Luke_McConnell_(basketball)",
       "https://sfuathletics.com/sports/mens-basketball/roster/coaches/luke-mcconnell/1765",
-      "https://sports-reference.com/cbb/coaches/luke-mcconnell-1.html"
+      "https://sports-reference.com/cbb/coaches/luke-mcconnell-1.html",
+      "https://sfuathletics.com/sports/mens-basketball/roster/coaches/luke-mcconnell/1419",
+      "https://en.wikipedia.org/wiki/Luke_McConnell_%28basketball%29",
+      "https://sfuathletics.com/news/2025/3/27/luke-mcconnell-elevated-to-saint-francis-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
