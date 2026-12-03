@@ -36692,7 +36692,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northwest Missouri State",
+        "UndergraduateYear": 2003
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Northwest Missouri State",
@@ -36754,7 +36759,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Ben_McCollum",
       "https://espn.com/mens-college-basketball/story/_/id/39853932/drake-names-ben-mccollum-next-men-basketball-coach",
-      "https://nytimes.com/athletic/5384006/2024/04/01/drake-ben-mccollum-mens-basketball-coach"
+      "https://nytimes.com/athletic/5384006/2024/04/01/drake-ben-mccollum-mens-basketball-coach",
+      "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html"
     ],
     "ResearchDate": "2026-12-01"
   },
