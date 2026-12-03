@@ -12811,7 +12811,13 @@
         "WinPct": 0.451
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Sterling College",
+        "UndergraduateYear": 1989,
+        "UndergraduateDegree": "Business Administration"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2024-25",
@@ -12825,7 +12831,8 @@
       "http://gowyo.com/coaches.aspx?rc=195&amp;path=mbball",
       "http://rolltide.com/coaches.aspx?rc=90&amp;path=mbball",
       "http://trib.com/sports/college/wyoming/mbb/north-alabama-hires-wyoming-men-s-basketball-assistant-tony-pujol/article_b91b56db-27c2-5d18-86a2-175f8866d428.html",
-      "http://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx"
+      "http://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx",
+      "https://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
