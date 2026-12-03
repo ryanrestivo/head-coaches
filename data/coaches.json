@@ -656,9 +656,17 @@
       "http://collegebasketball.nbcsports.com/2016/05/24/delaware-hires-martin-inglesby-as-head-coach/",
       "http://www.bluehens.com/ViewArticle.dbml?DB_OEM_ID=29100&amp;ATCLID=210976489",
       "https://www.inquirer.com/philly/entertainment/movies/20150825_Screenwriter_Brad_Ingelsby__Out_of_Philadelphia_to__Out_of_the_Furnace_.html",
-      "https://www.philly.com/philly/sports/colleges/20160325_Jensen__Homeboy_Martin_Ingelsby_back_in_Philly_with_his_Notre_Dame_team.html"
+      "https://www.philly.com/philly/sports/colleges/20160325_Jensen__Homeboy_Martin_Ingelsby_back_in_Philly_with_his_Notre_Dame_team.html",
+      "https://fightingirish.com/news/2016/05/23/ingelsby-accepts-delaware-head-coach-position"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Notre Dame",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "B.S. Marketing"
+      }
+    ]
   },
   {
     "School": "Denver",
