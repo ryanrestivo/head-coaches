@@ -22328,7 +22328,12 @@
         "WinPct": 0.35
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Wisconsin-Platteville",
+        "UndergraduateYear": 1991
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Milwaukee",
@@ -22392,7 +22397,8 @@
       "https://www.jsonline.com/sports/rob-jeter-fired-as-uwm-mens-basketball-coach-b99689696z1-372401751.html",
       "https://gophersports.com/sports/mens-basketball/roster/coaches/rob-jeter/1993",
       "https://mkepanthers.com/sports/mens-basketball/roster/coaches/rob-jeter/19",
-      "https://en.wikipedia.org/wiki/Rob_Jeter"
+      "https://en.wikipedia.org/wiki/Rob_Jeter",
+      "https://goleathernecks.com/sports/mens-basketball/roster/coaches/rob-jeter/2628"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Milwaukee 184-170, Western Illinois 39-45, Southern Utah 35-65). His career overall is 258-280 (.480) per the infobox. Education: no college/degree stated in the verified source (he played at Wisconsin-Platteville 1987-91, but that is a playing career, not education) -> empty array (no-fabrication rule). Western Illinois 39-45 covers his 2020-23 stint (the appointment row); he was later hired at Southern Utah 2023, included in Background + HeadCoachingRecords for completeness. CSV 'Previous School' listed 'Minnesota / Milwaukee' (assistant 2018-20 + former HC at Milwaukee 2005-16) \u2014 both are reflected."
@@ -31914,13 +31920,7 @@
     "Education": [
       {
         "Undergraduate College": "Wisconsin-Platteville",
-        "Undergraduate Year": 1991,
-        "Undergraduate Degree": "B.S. (Business Administration)"
-      },
-      {
-        "Graduate College": "Wisconsin-Platteville",
-        "Graduate Year": 2001,
-        "Graduate Degree": "M.S."
+        "UndergraduateYear": 1991
       }
     ],
     "HeadCoachingRecords": [
@@ -31984,7 +31984,8 @@
     "Sources": [
       "https://suutbirds.com/sports/mens-basketball/roster/coaches/rob-jeter/3857",
       "https://en.wikipedia.org/wiki/Rob_Jeter",
-      "https://www.sports-reference.com/cbb/coaches/rob-jeter-1.html"
+      "https://www.sports-reference.com/cbb/coaches/rob-jeter-1.html",
+      "https://goleathernecks.com/sports/mens-basketball/roster/coaches/rob-jeter/2628"
     ],
     "ResearchDate": "2026-12-01"
   },
