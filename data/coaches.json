@@ -12727,7 +12727,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Emory",
+        "UndergraduateYear": 2012,
+        "UndergraduateDegree": "B.A. Political Science"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2015-17",
@@ -12741,7 +12747,8 @@
       "http://www.clemsontigers.com/ViewArticle.dbml?DB_OEM_ID=28500&amp;ATCLID=209225927",
       "http://www.emoryathletics.com/sports/mbkb/2011-12/Bios/Claunch?view=bio",
       "https://goutsa.com/news/2024/03/17/utsa-names-austin-claunch-head-mens-basketball-coach",
-      "https://web.archive.org/web/20170713195823/http://www.clemsontigers.com/ViewArticle.dbml?DB_OEM_ID=28500&amp;ATCLID=209225927"
+      "https://web.archive.org/web/20170713195823/http://www.clemsontigers.com/ViewArticle.dbml?DB_OEM_ID=28500&amp;ATCLID=209225927",
+      "https://geauxcolonels.com/staff.aspx?staff=207"
     ],
     "ResearchDate": "2026-09-05"
   },
