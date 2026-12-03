@@ -1785,9 +1785,17 @@
       "https://en.wikipedia.org/wiki/Brian_Kennedy_(basketball)",
       "http://www.njithighlanders.com/staff.aspx?staff=141",
       "http://www.app.com/story/sports/college/2016/04/15/njit-hoops-brian-kennedy-atlantic-sun/83069144/",
-      "https://www.sports-reference.com/cbb/coaches/brian-kennedy-2.html"
+      "https://www.sports-reference.com/cbb/coaches/brian-kennedy-2.html",
+      "https://lehighsports.com/staff-directory/brian-kennedy/1238"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Monmouth",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "B.S. Business Administration"
+      }
+    ]
   },
   {
     "School": "New Mexico St.",
