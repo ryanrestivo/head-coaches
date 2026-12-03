@@ -27091,7 +27091,17 @@
       "Formally named the 18th head coach in Seattle University program history after the historic 2021-22 season (Cascadia Sports + goseattleu)",
       "Also a Division II head coach: seven seasons at Seattle Pacific (seattlemensbasketballcamps)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Concordia-Irvine",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.A. Business Marketing"
+      },
+      {
+        "Graduate College": "Concordia-Irvine",
+        "Graduate Degree": "Master's (Coaching & Athletic Administration)"
+      }
+    ],
     "HeadCoachingRecords": [
       "Seattle Pacific (D-II): 7 seasons as head coach (seattlemensbasketballcamps)",
       "Seattle University (WAC) 2021-present: 2021-22 (interim): 22-8 (13-4 WAC); through 2024-25: 101-67 (.601) (goseattleu + Wikipedia); through 2025-26: 106-69 (.606) per sports-reference"
@@ -27105,7 +27115,9 @@
       "https://en.wikipedia.org/wiki/Chris_Victor",
       "https://www.sports-reference.com/cbb/coaches/chris-victor-1.html",
       "https://cascadiasports.net/2022-03-04/chris-victor-parlays-historic-season-into-full-time-position/",
-      "https://www.seattlemensbasketballcamps.com/coaching-staff.cfm"
+      "https://www.seattlemensbasketballcamps.com/coaching-staff.cfm",
+      "https://goseattleu.com/news/2022/03/01/chris-victor-named-mens-basketball-head-coach-interim-tag-removed",
+      "https://cuigoldeneagles.com/news/2022/3/8/mens-basketball-cui-alum-former-assistant-chris-victor-named-seattle-university-head-coach.aspx"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "Year note: Victor became interim HC mid-November 2021 (start of the 2021-22 season) and was named permanent HC (18th in program history) in March 2022 after the 22-8 season - so the row's Year 2021 matches the interim appointment date."
