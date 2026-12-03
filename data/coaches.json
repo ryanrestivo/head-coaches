@@ -21903,7 +21903,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Spring Hill",
+        "UndergraduateYear": 2004
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "UC San Diego",
@@ -21937,7 +21942,8 @@
       "https://ucsdtritons.com/sports/mens-basketball/roster/coaches/eric-olen/",
       "https://golobos.com/sports/mbball/roster/season/2025-26/coach/eric-olen/",
       "https://golobos.com/news/2025/03/30/mens-basketball-eric-olen-named-new-mexico-mens-basketball-head-coach.aspx",
-      "https://golobos.com/news/2026/05/11/eric-olen-and-unm-agree-to-new-five-year-deal"
+      "https://golobos.com/news/2026/05/11/eric-olen-and-unm-agree-to-new-five-year-deal",
+      "https://golobos.com/staff/eric-olen"
     ],
     "ResearchDate": "2026-10-11",
     "ReviewNote": "Head-coaching records now attached from verified sources. UC San Diego Division II (CCAA) 2013-20: 159-56 (.740) \u2014 UCSD official bio. UC San Diego Division I (Big West) 2020-25: 81-63 (.563) \u2014 sports-reference. CSV '2020 UC San Diego' row = the D2->D1 transition (Olen already HC since 2013). 2x Big West COY (2024, 2025); 2024-25 Big West reg-season + tournament champ, first NCAA DI appearance. New Mexico (2025-present) is a separate current job, out of scope for this 2020 row."
