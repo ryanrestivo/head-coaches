@@ -3483,13 +3483,20 @@
         "School": "Stephen F. Austin"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Oklahoma State",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "B.A. Business Management"
+      }
+    ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Kyle_Keller_(basketball)",
       "http://www.espn.com/espn/eticket/story?page=110126/OklahomaState&amp;redirected=true",
       "https://12thman.com/news/2025/4/6/mens-basketball-mcmillan-adds-keller-to-texas-am-coaching-staff",
       "https://collegebasketball.ap.org/article/stephen-f-austin-gets-postseason-bans-agrees-sanctions",
-      "https://collegebasketball.ap.org/article/stephen-f-austin-stuns-no-1-duke-85-83-ot"
+      "https://collegebasketball.ap.org/article/stephen-f-austin-stuns-no-1-duke-85-83-ot",
+      "https://hoopdirt.com/official-kyle-keller-selected-as-head-mens-basketball-coach-at-stephen-f-austin"
     ],
     "ResearchDate": "2026-09-05"
   },
