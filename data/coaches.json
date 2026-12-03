@@ -12303,10 +12303,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UNC Asheville",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "History"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Nicholas_McDevitt"
+      "https://en.wikipedia.org/wiki/Nicholas_McDevitt",
+      "https://uncabulldogs.com/sports/mens-basketball/roster/coaches/nick-mcdevitt/218"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia article is a stub; no coaching-career table. Hired at Middle Tennessee 2018; prior stints and record not extracted \u2014 flagged for Ryan to verify."
