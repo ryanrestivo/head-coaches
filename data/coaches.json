@@ -39353,7 +39353,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Valparaiso",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": "B.S. Marketing"
+      },
+      {
+        "Graduate College": "Valparaiso",
+        "GraduateYear": 2011,
+        "GraduateDegree": "MBA"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Ohio State",
@@ -39375,7 +39386,8 @@
     "Sources": [
       "https://ohiostatebuckeyes.com/sports/mens-basketball/roster/coaches/jake-diebler/2426",
       "https://en.wikipedia.org/wiki/Jake_Diebler",
-      "https://www.sports-reference.com/cbb/coaches/jake-diebler-1.html"
+      "https://www.sports-reference.com/cbb/coaches/jake-diebler-1.html",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ohiostatebuckeyes.com/documents/2024/11/10/MBK_2024-25_Record_Book-sm.pdf"
     ],
     "ResearchDate": "2026-12-01"
   },
