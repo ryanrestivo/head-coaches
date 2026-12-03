@@ -14525,7 +14525,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Butler",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.S. Marketing"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2025-26",
@@ -14535,7 +14541,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Travis_Steele_(basketball)"
+      "https://en.wikipedia.org/wiki/Travis_Steele_(basketball)",
+      "https://goxavier.com/news/2018/3/31/travis-steele-is-xaviers-new-head-mens-basketball-coach"
     ],
     "ResearchDate": "2026-09-05"
   },
