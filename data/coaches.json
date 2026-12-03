@@ -23495,7 +23495,13 @@
         "WinPct": 0.5185
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Central Connecticut State",
+        "UndergraduateYear": 1991,
+        "UndergraduateDegree": "B.S. Accounting"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Central Connecticut",
@@ -23509,7 +23515,10 @@
     "PostseasonExperience": [],
     "Sources": [
       "https://ccsubluedevils.com/sports/mbkb/2020-21/releases/20210510l6igco",
-      "https://en.wikipedia.org/wiki/Patrick_Sellers"
+      "https://en.wikipedia.org/wiki/Patrick_Sellers",
+      "https://ccsubluedevils.com/athletics/directory/bios/Patrick_Sellers",
+      "https://northeastconference.org/news/2021/5/10/MBB_Sellers_HeadCoach_Announcement_CCSU_21.aspx",
+      "https://fduknights.com/sports/mens-basketball/roster/coaches/patrick-sellers/1743"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Central Connecticut 84-78 (.519) is his ONLY D1 head-coaching stop (2021-present), from the per-stop line of the Wikipedia record table ('Central Connecticut: 84-78 (.519) 51-33 (.607)'); the listed seasons (8-24, 10-22, 20-11, 25-7, 18-12, plus in-progress 3-2) sum exactly to the stated 84-78. (The table's 'Total: 82-78' row disagrees with its own per-stop line - I used the per-stop line, which the seasons corroborate.) Named head coach May 14, 2021 per the official CCSU PR; the CSV row 'Previous = Fairfield / Assistant Coach' matches both sources. Stints per the Wikipedia infobox, cross-checked against the official CCSU PR for UConn 2004-10 (DBO then assistant), UMass 2003-04, Hofstra 2011-13, Creighton 2013-15, DePaul 2015-17, FDU 2017-19, Fairfield 2019-21 - all consistent. NOTE: the CCSU PR says he was 'interim head coach in 2013' at Hofstra; the infobox lists Hofstra as assistant 2011-13. I kept the single Hofstra stint as Assistant Coach (the longer, primary role) with no record attached - no W-L is stated anywhere for the interim stint, so nothing is attachable either way; flag if you want it split. The St. Thomas Aquinas HS entries (asst 1994-97, HC 1997-99) are high-school stints from the infobox, included for completeness, no records (none stated). Shanxi Zhongyu (China) assistant 2010-11 per the infobox only. Education: the CCSU PR says he 'graduated with a degree in accounting' but states no school, year, or degree type -> Education left empty per the no-fabrication rule (flag for Ryan). His CCSU playing career (team captain) is excluded. Postseason: no postseason tournament appearances for the record-table seasons -> empty array (the 2023-24/2024-25 NEC regular-season crowns and NEC Coach of the Year awards are standings/honors, not tournament runs). Sources verified from this IP: official CCSU hire PR (200) and Wikipedia (200); no additional URLs were found in the article, so 2 sources - thin row."
