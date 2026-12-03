@@ -11060,7 +11060,13 @@
         "Note": "college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "CSU Bakersfield",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.A. Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2021-22",
@@ -11074,7 +11080,8 @@
       "http://grfx.cstv.com/photos/schools/unlv/sports/m-baskbl/auto_pdf/2012-13/misc_non_event/JustinHutson1213.pdf",
       "http://www.gobulldogs.com/coaches.aspx?rc=883&amp;path=mbball",
       "http://www.gobulldogs.com/news/2018/4/5/justin-hutson-named-fresno-state-head-mens-basketball-coach.aspx",
-      "http://www.sandiegouniontribune.com/sports/aztecs/sd-sp-sdsu-basketball-justin-hutson-fresno-state-20180405-story.html"
+      "http://www.sandiegouniontribune.com/sports/aztecs/sd-sp-sdsu-basketball-justin-hutson-fresno-state-20180405-story.html",
+      "https://gobulldogs.com/sports/mens-basketball/roster/coaches/justin-hutson/4472"
     ],
     "ResearchDate": "2026-09-05"
   },
