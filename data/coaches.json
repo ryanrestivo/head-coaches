@@ -45329,7 +45329,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Shorter College (AL)",
+        "UndergraduateYear": 1988
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Lipscomb",
@@ -45359,7 +45364,10 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Lennie_Acuff",
       "https://samfordsports.com/sports/mens-basketball/roster/coaches/lennie-acuff/2065",
-      "https://www.sports-reference.com/cbb/coaches/lennie-acuff-1.html"
+      "https://www.sports-reference.com/cbb/coaches/lennie-acuff-1.html",
+      "https://samfordsports.com/staff-directory/lennie-acuff/751",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2025/10/27/mbb_fact_book_updated.pdf",
+      "https://al.com/sports/2025/04/samford-hires-ncaa-tournament-coach-with-in-state-ties-to-replace-bucky-mcmillan.html"
     ],
     "ResearchDate": "2026-12-01"
   },
