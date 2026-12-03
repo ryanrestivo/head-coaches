@@ -28521,7 +28521,10 @@
       "Among his 71 wins at K-State: 16 over Top-25 teams (tied fourth-most in school history), including seven Top-10 opponents (fourth all-time); 47-16 (.746) at Bramlage Coliseum, where 13 Top-25 wins are the second-most in school history (K-State official)"
     ],
     "Education": [
-      "Charter Oak State College (2007) (SR)"
+      {
+        "Undergraduate College": "Charter Oak State College",
+        "UndergraduateYear": 2007
+      }
     ],
     "HeadCoachingRecords": [
       "Baylor (interim) 2012-13: 2-0 (87-79 OT over Texas, 82-48 at Texas Tech - the 2 wins that count toward his record) (K-State official + SR)",
@@ -28536,7 +28539,8 @@
       "https://www.sports-reference.com/cbb/coaches/jerome-tang-1.html",
       "https://en.wikipedia.org/wiki/Jerome_Tang",
       "https://www.cjonline.com/story/sports/college/cat-zone/2026/02/16/jerome-tang-kansas-state-basketball-career-fired-record-review/88398311007/",
-      "https://www.cjonline.com/story/sports/college/cat-zone/2026/02/16/jerome-tang-kansas-state-basketball-career-fired-record-review/88398311007/"
+      "https://www.cjonline.com/story/sports/college/cat-zone/2026/02/16/jerome-tang-kansas-state-basketball-career-fired-record-review/88398311007/",
+      "https://baylorbears.com/sports/mens-basketball/roster/coaches/jerome-tang/3003"
     ],
     "ResearchDate": "2026-11-30"
   },
