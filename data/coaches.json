@@ -5229,12 +5229,19 @@
         "WinPct": 0.451
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "St. Thomas",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.S. Psychology"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Mike_Balado",
       "http://www.courier-journal.com/story/sports/college/louisville/2017/03/19/arkansas-state-announces-louisville-basketball-assistant-mike-balado-hiring/99381410/",
-      "https://web.archive.org/web/20170714142332/http://www.astateredwolves.com/ViewArticle.dbml?DB_OEM_ID=7200&amp;ATCLID=211528904"
+      "https://web.archive.org/web/20170714142332/http://www.astateredwolves.com/ViewArticle.dbml?DB_OEM_ID=7200&amp;ATCLID=211528904",
+      "https://astateredwolves.com/sports/mens-basketball/roster/coaches/mike-balado/802"
     ],
     "ResearchDate": "2026-09-05"
   },
