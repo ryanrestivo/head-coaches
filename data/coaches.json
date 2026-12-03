@@ -4470,8 +4470,8 @@
     "Education": [
       {
         "Undergraduate College": "Stanford",
-        "Undergraduate Year": 2004,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 2004,
+        "Undergraduate Degree": "Science, Technology, and Society"
       }
     ],
     "PostseasonExperience": [
@@ -4487,7 +4487,8 @@
       "http://www.cbssports.com/collegebasketball/eye-on-college-basketball/25545894/valparaiso-to-name-assistant-matt-lottich-as-cursaders-new-coach",
       "http://www.fiba.com/pages/eng/fc/gamecent/p/pid/6026425/playerview.html",
       "http://www.valpoathletics.com/athletics/staff/6755/matt-lottich/#.Vwa4CvkrKUk",
-      "https://brownbears.com/sports/mens-basketball/roster/coaches/matt-lottich/7650"
+      "https://brownbears.com/sports/mens-basketball/roster/coaches/matt-lottich/7650",
+      "https://mutigers.com/staff/matt-lottich"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -27989,7 +27990,13 @@
       "Matt Lottich (born July 29, 1982, Stanford, 2004) was an assistant at Valparaiso (2013-16) and then the VALPARAISO head coach for seven seasons, 2016-23 (108-117, .480; 2016-17: 24-9 Horizon League regular-season champion and NIT berth; MVC runner-up in 2019-20; 2021-22: 14-18; 2022-23: 11-21), FIRED March 23, 2023; he then became Missouri's special assistant (2023-24), Brown's associate head coach (2024-25), and Grand Canyon's assistant/associate head coach (2025-26, currently in his second GCU season) - he was at VALPO in 2022, not at IUPUI or Xavier (Valpo official press release + Wikipedia + GCU official + Missouri official + sports-reference)",
       "Conference mismatch as well: the CSV says 'MVC', but IUPUI (IU Indianapolis) is a Horizon League member, not MVC (sports-reference IUPUI coaches page)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Stanford",
+        "UndergraduateYear": 2004,
+        "Undergraduate Degree": "Science, Technology, and Society"
+      }
+    ],
     "HeadCoachingRecords": [],
     "PostseasonExperience": [],
     "Sources": [
