@@ -27908,7 +27908,12 @@
       "Grand Canyon's ACTUAL head coach in 2021-22 (and 2020-26) was BRYCE DREW (hired March 2020 to replace Dan Majerle, former Vanderbilt head coach): 2022-23: 24-12 with the WAC tournament title and an NCAA first-round loss to Gonzaga; Drew remained the head coach through 2023-24 and beyond (GCU official coaching record page + Wikipedia GCU head-coach list + 2022-23 GCU team page)",
       "Darian DeVries (born April 7, 1975, Aplington, Iowa; Northern Iowa, 1998; Creighton graduate manager 1998-2001 and assistant 2001-18) was the head coach at Drake (2018-24, 150-55, .732; three MVC titles; three NCAA Tournaments; MVC Coach of the Year in 2019 and 2021), then the head coach at West Virginia (2024-25, 19-13, hired March 24, 2024 on a five-year deal), then the head coach at Indiana (2025-26, 18-14, named Indiana's 31st head coach March 19, 2025); in 2022 he was at DRAKE (2021-22: 25-11, CBI quarterfinals; 2022-23: 27-8, MVC tournament title) (Indiana official + West Virginia official + sports-reference)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northern Iowa",
+        "UndergraduateYear": 1998
+      }
+    ],
     "HeadCoachingRecords": [],
     "PostseasonExperience": [],
     "Sources": [
@@ -27917,7 +27922,8 @@
       "https://en.wikipedia.org/wiki/2022%E2%80%9323_Grand_Canyon_Antelopes_men%27s_basketball_team",
       "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/darian-devries/4360",
       "https://wvusports.com/sports/mens-basketball/roster/coaches/darian-devries/4519",
-      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html"
+      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html",
+      "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL DOES NOT MATCH): Darian DeVries never coached at Grand Canyon. GCU's 2020-26 head coach was Bryce Drew (hired March 2020 from Vanderbilt; 2022-23: 24-12, WAC tournament title). DeVries' real career: Drake 2018-24 (150-55), West Virginia 2024-25 (19-13), Indiana from 2025-26. The 'from Drake HC' detail fits DeVries, but the Grand Canyon/2022 combination appears garbled; confirm the intended coach and school before this record is used."
@@ -40912,7 +40918,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northern Iowa",
+        "UndergraduateYear": 1998
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Drake",
@@ -40943,7 +40954,8 @@
     "Sources": [
       "https://wvusports.com/news/2024/3/24/mens-basketball-devries-named-west-virginia-head-mens-basketball-coach",
       "https://en.wikipedia.org/wiki/Darian_DeVries",
-      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html"
+      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html",
+      "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -42820,7 +42832,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Northern Iowa",
+        "UndergraduateYear": 1998
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Drake",
@@ -42851,7 +42868,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Darian_DeVries",
       "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/darian-devries/4360",
-      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html"
+      "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html",
+      "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
