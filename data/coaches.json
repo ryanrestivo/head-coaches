@@ -22523,7 +22523,13 @@
         "WinPct": 0.5854
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Mississippi Gulf Coast CC; Texas A&M; Northeast Louisiana (now Louisiana-Monroe)",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.S. Health & Physical Education"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Wichita State",
@@ -22546,7 +22552,8 @@
       "https://goshockers.com/news/2020/11/17/mens-basketball-isaac-brown-named-interim-head-coach.aspx",
       "https://www.kansas.com/sports/college/wichita-state/article247255849.html",
       "https://www.kansas.com/sports/college/wichita-state/article247240549.html",
-      "https://en.wikipedia.org/wiki/Isaac_Brown_(basketball)"
+      "https://en.wikipedia.org/wiki/Isaac_Brown_(basketball)",
+      "https://goshockers.com/sports/mens-basketball/roster/coaches/isaac-brown/957"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Wichita State 48-34 (.585) is his ONLY head-coaching stop (2020-23, per the record table) — attached. He was promoted to (interim) head coach at Wichita State 2020-11-17 after serving as an assistant there 2014-20; the CSV 'Previous School / Role = Wichita State / Interim / Assistant Coach' matches that. All other stints (Pearl River CC, Pascagoula HS, Okaloosa-Walton CC, South Alabama, Arkansas, Arkansas State, Louisiana Tech) were ASSISTANT roles — no head-coaching records for those. Education: NOT stated in the verified source — the Wikipedia infobox lists only birthplace (Pascagoula, MS, 1969) and a playing career at Mississippi; no college degree is cited. Left empty per the no-fabrication rule (do not infer a degree from the playing career). Postseason: NCAA Division I First Four appearance 2020-21 (per the record table)."
