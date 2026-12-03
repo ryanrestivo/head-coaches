@@ -15675,7 +15675,13 @@
         "Note": "college HC career (MSMU/Siena/GW)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Mount St. Mary's",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.A. Rhetoric and Communications"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2013-17",
@@ -15685,7 +15691,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Jamion_Christian_(basketball)"
+      "https://en.wikipedia.org/wiki/Jamion_Christian_(basketball)",
+      "https://gwsports.com/news/2019/3/21/jamion-christian-hired-as-gw-mens-basketball-head-coach"
     ],
     "ResearchDate": "2026-09-05"
   },
