@@ -26943,7 +26943,11 @@
       "Head coach at Tulsa 2014-22: 139-108 over eight seasons; 2021-22: 11-20 (4-14 AAC); RESIGNED March 12, 2022 (Wikipedia Frank Haith + 2021-22 Tulsa season page + NBC Sports)",
       "Since Tulsa: assistant coach at Memphis (under Penny Hardaway) 2022-23; assistant coach at Texas 2023-25 (second UT stint; previously assistant under Rick Barnes 2001-04, part of the 2003 Final Four staff); assistant coach at Texas A&M since 2025 (Wikipedia + 12thman + Texas bio)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Clemson; Marquette"
+      }
+    ],
     "HeadCoachingRecords": [
       "Miami (Fla.) 2004-11: 129-101 (.561) (Texas bio)",
       "Missouri 2011-14: 3 seasons (2012: 30-5, final No. 3 in AP, AP + USBWA National Coach of the Year) (12thman + KXAN)",
@@ -26959,7 +26963,9 @@
       "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/frank-haith/3556",
       "https://en.wikipedia.org/wiki/2021%E2%80%9322_Tulsa_Golden_Hurricane_men%27s_basketball_team",
       "https://soonersports.com/news/2021/4/2/porter-moser-to-lead-mens-basketball-program",
-      "https://en.wikipedia.org/wiki/Oklahoma_Sooners_men%27s_basketball"
+      "https://en.wikipedia.org/wiki/Oklahoma_Sooners_men%27s_basketball",
+      "https://collegebasketball.nbcsports.com/2022/03/13/tulsa-basketball-coach-frank-haith-resigns-after-8-years",
+      "https://espn.com/mens-college-basketball/story/_/id/14967272/ranking-ncaa-tournament-coaches-players-1-68"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (SCHOOL + PREVIOUS DO NOT MATCH ANY 2022 HAITH MOVE): the ONLY 2022 event in Frank Haith's documented career is his RESIGNATION FROM TULSA on March 12, 2022 (8 seasons, 139-108; replaced by Louisiana Tech HC Eric Konkol, named March 22, 2022) (Wikipedia + 2021-22 Tulsa season page + NBC Sports). If the row's 'Oklahoma' is a loose state reference to TULSA, the row is most plausibly trying to capture that 2022 Tulsa HC change - but the hire that followed was Konkol (not Haith), and his previous school would be Tulsa/AAC, not Houston/Big12. ALTERNATIVELY, if the row means the University of Oklahoma: OU's HC change of this era was PORTER MOSER (hired April 3, 2021, 15th head coach in program history; STILL there in 2026-27, now in his 6th season) (soonersports + Wikipedia OU Sooners) - there was NO 2022 OU change and no Haith involvement. 'Houston' does not appear anywhere in Haith's documented career (the only Houston connection in the sources is Tulsa beating No. 5 Houston as an OPPONENT in 2020-21). So no documented event matches the combination school=Oklahoma, conference=Big12, previous=Houston/Head Coach. Per the no-fabrication rule I attached the CSV values as-is plus his full documented career. Searches run (2026-11-30): 'Frank Haith Houston head coach 2022 record departure bio career', 'Oklahoma Sooners basketball names head coach 2022 hire'. Recommendation: verify the intended school (Tulsa vs Oklahoma) and event against the CSV's source document."
