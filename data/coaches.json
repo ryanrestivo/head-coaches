@@ -36937,7 +36937,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Michigan State",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "B.S. Food Industry Management"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Northern Illinois",
@@ -36967,7 +36973,9 @@
     "Sources": [
       "https://www.sports-reference.com/cbb/coaches/mark-montgomery-1.html",
       "https://en.wikipedia.org/wiki/Mark_Montgomery_(basketball)",
-      "https://detroittitans.com/sports/mens-basketball/roster/coaches/mark-montgomery/1575"
+      "https://detroittitans.com/sports/mens-basketball/roster/coaches/mark-montgomery/1575",
+      "https://detroittitans.com/staff-directory/mark-montgomery/430",
+      "https://msuspartans.com/sports/mens-basketball/roster/coaches/mark-montgomery/1443"
     ],
     "ResearchDate": "2026-12-01"
   },
