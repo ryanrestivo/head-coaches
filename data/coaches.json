@@ -2107,9 +2107,17 @@
       "http://www.broncosports.com/sports/m-baskbl/mtt/jeff_linder_843538.html",
       "https://bigskyconf.com/news/2019/3/12/mens-basketball-jeff-linder-named-bigskymbb-coach-of-the-year.aspx",
       "https://gowyo.com/news/2020/3/17/mens-basketball-jeff-linder-named-head-coach-of-cowboy-basketball-program.aspx",
-      "http://www.kauffmansports.com/jeff-linder.php"
+      "http://www.kauffmansports.com/jeff-linder.php",
+      "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Western State",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "B.S."
+      }
+    ]
   },
   {
     "School": "Oklahoma St.",
