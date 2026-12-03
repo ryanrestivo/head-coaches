@@ -31394,7 +31394,11 @@
       "Notre Dame (ACC): 2023-24: 13-20 (.394, 7-13) - doubled the ACC win total from the year prior + an ACC Tournament first-round win (over Georgia Tech) + several ACC COY votes; 2024-25: 15-18 (.455); 2025-26: 13-18 (.419); 2026-27: 7-1 so far; 48-57 (.457) at Notre Dame (SR + Notre Dame official)"
     ],
     "Education": [
-      "Hanover College (1999) (SR + Notre Dame official)"
+      {
+        "Undergraduate College": "Hanover",
+        "UndergraduateYear": 1999,
+        "Undergraduate Degree": "Physical Education"
+      }
     ],
     "HeadCoachingRecords": [
       "IU-South Bend (2005-2007): the program's first men's basketball head coach (Notre Dame official)",
@@ -31411,7 +31415,8 @@
       "https://fightingirish.com/news/2023/03/23/micah-shrewsberry-named-glenn-stacey-murphy-head-mens-basketball-coach",
       "https://fightingirish.com/staff/micah-shrewsberry",
       "https://www.sports-reference.com/cbb/coaches/micah-shrewsberry-1.html",
-      "https://www.on3.com/news/notre-dame-hire-penn-state-basketball-coach-micah-shrewsberry-seven-year-deal-contract-head-coach-mike-brey/"
+      "https://www.on3.com/news/notre-dame-hire-penn-state-basketball-coach-micah-shrewsberry-seven-year-deal-contract-head-coach-mike-brey/",
+      "https://gopsusports.com/staff/micah-shrewsberry"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -35692,9 +35697,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Hanover College",
-        "UndergraduateYear": null,
-        "UndergraduateDegree": null
+        "Undergraduate College": "Hanover",
+        "UndergraduateYear": 1999,
+        "Undergraduate Degree": "Physical Education"
       }
     ],
     "HeadCoachingRecords": [
@@ -35736,7 +35741,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Micah_Shrewsberry",
       "https://psu.edu/news/athletics/story/micah-shrewsberry-named-penn-state-mens-basketball-head-coach",
-      "https://nytimes.com/athletic/2487413/2021/03/30/at-penn-state-micah-shrewsberry-can-personally-relate-to-an-underdog-mens-basketball-team"
+      "https://nytimes.com/athletic/2487413/2021/03/30/at-penn-state-micah-shrewsberry-can-personally-relate-to-an-underdog-mens-basketball-team",
+      "https://gopsusports.com/staff/micah-shrewsberry"
     ],
     "ResearchDate": "2026-12-01"
   },
