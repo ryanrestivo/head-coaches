@@ -17383,10 +17383,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "South Carolina State",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Sports Communications"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Will_Jones_(basketball)"
+      "https://en.wikipedia.org/wiki/Will_Jones_(basketball)",
+      "https://ncataggies.com/sports/mens-basketball/roster/coaches/will-jones/245"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Will Jones (basketball)' disambig/stub; no clean article for the NC A&T basketball coach. Prior roles and record not extracted - flagged for Ryan to verify."
