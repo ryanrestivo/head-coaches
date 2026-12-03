@@ -45736,7 +45736,9 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      "Saint Joseph's (2003, marketing) (Wikipedia + VCU official)"
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Bryant",
@@ -45766,7 +45768,9 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Phil_Martelli_Jr.",
       "https://vcuathletics.com/staff-directory/phil-martelli-jr-/783",
-      "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html"
+      "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html",
+      "https://bryantbulldogs.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/14",
+      "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315"
     ],
     "ResearchDate": "2026-12-01"
   },
