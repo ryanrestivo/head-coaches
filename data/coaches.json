@@ -6578,10 +6578,17 @@
         "End": "2018"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Central State",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Donte_Jackson"
+      "https://en.wikipedia.org/wiki/Donte_Jackson",
+      "https://aamusports.com/sports/mens-basketball/roster/coaches/donte-jackson/949"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia article doesn't render a dedicated coaching-career table; prior roles (Grambling asst, UConn asst) not extracted \u2014 flagged for Ryan to verify."
