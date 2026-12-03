@@ -38498,7 +38498,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Tennessee; Marshall",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "B.A. Sociology"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Marshall",
@@ -38513,7 +38519,10 @@
     "Sources": [
       "https://herdzone.com/sports/mens-basketball/roster/coaches/cornelius-corny-jackson/2242",
       "https://en.wikipedia.org/wiki/Cornelius_Jackson",
-      "https://www.sports-reference.com/cbb/coaches/cornelius-jackson-1.html"
+      "https://www.sports-reference.com/cbb/coaches/cornelius-jackson-1.html",
+      "https://coachesdatabase.com/cornelius-jackson",
+      "https://herdzone.com/staff-directory/corny-jackson/247",
+      "https://sunbeltsports.org/news/2024/6/20/sun-belt-welcomes-four-new-mens-basketball-coaches-for-2024-25-campaign.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
