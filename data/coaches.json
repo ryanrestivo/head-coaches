@@ -7341,7 +7341,7 @@
       {
         "Undergraduate College": "Purdue",
         "UndergraduateYear": 2000,
-        "UndergraduateDegree": "Restaurant, Hotel, Institutional and Tourism Management"
+        "Undergraduate Degree": "B.S., Restaurant, Hotel, Institutional and Tourism Management"
       }
     ],
     "PostseasonExperience": [],
@@ -26448,7 +26448,7 @@
     "Education": [
       {
         "Undergraduate College": "Purdue",
-        "Undergraduate Year": 2000,
+        "UndergraduateYear": 2000,
         "Undergraduate Degree": "B.S., Restaurant, Hotel, Institutional and Tourism Management"
       }
     ],
@@ -38779,7 +38779,7 @@
       {
         "Undergraduate College": "Purdue",
         "UndergraduateYear": 2000,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "B.S., Restaurant, Hotel, Institutional and Tourism Management"
       }
     ],
     "HeadCoachingRecords": [
