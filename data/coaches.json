@@ -39773,7 +39773,12 @@
         "End": "2026"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Syracuse",
+        "UndergraduateYear": 2006
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Siena",
@@ -39801,7 +39806,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Gerry_McNamara",
       "https://sienasaints.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/4815",
-      "https://www.espn.com/mens-college-basketball/story/_/id/48278903/sources-syracuse-hire-gerry-mcnamara-basketball-coach"
+      "https://www.espn.com/mens-college-basketball/story/_/id/48278903/sources-syracuse-hire-gerry-mcnamara-basketball-coach",
+      "https://cuse.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/6243"
     ],
     "ResearchDate": "2026-12-01"
   },
