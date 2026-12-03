@@ -27800,7 +27800,10 @@
       "North Texas 2025-26: 19-14 (9-9 AAC, T-5th); in his second season (2026-27), 22-15 so far (UNT bio + Wikipedia + fanstake)"
     ],
     "Education": [
-      "Indian Hills Community College; Arkansas-Little Rock (1999) (Wikipedia + UNT quick facts)"
+      {
+        "Undergraduate College": "Arkansas-Little Rock",
+        "UndergraduateYear": 1998
+      }
     ],
     "HeadCoachingRecords": [
       "Cleveland State (Horizon) 2022-25: 65-42 (.607), 39-21 Horizon (UNT bio + UNT PR + Wikipedia + csuvikings)",
@@ -27818,7 +27821,8 @@
       "https://csuvikings.com/sports/mens-basketball/roster/coaches/daniyal-robinson/1",
       "https://meangreensports.com/news/2025-03-30/mens-basketball-daniyal-robinson-named-unt-basketball-head-coach",
       "https://meangreensports.com/sports/mens-basketball/roster/coaches/daniyal-robinson/1036",
-      "https://meangreensports.com/news/2025-09-23/mens-basketball-d-rob-quick-facts"
+      "https://meangreensports.com/news/2025-09-23/mens-basketball-d-rob-quick-facts",
+      "https://sports-reference.com/cbb/coaches/daniyal-robinson-1.html"
     ],
     "ResearchDate": "2026-11-30"
   },
