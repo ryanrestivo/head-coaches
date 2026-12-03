@@ -45034,7 +45034,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Richmond",
+        "UndergraduateYear": 2015,
+        "UndergraduateDegree": "B.S. Finance"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Radford",
@@ -45049,7 +45055,9 @@
     "Sources": [
       "https://radfordathletics.com/sports/mens-basketball/roster/coaches/zach-chu/1343",
       "https://en.wikipedia.org/wiki/Zach_Chu",
-      "https://www.sports-reference.com/cbb/coaches/zach-chu-1.html"
+      "https://www.sports-reference.com/cbb/coaches/zach-chu-1.html",
+      "https://radfordathletics.com/news/2025/3/16/mens-basketball-radford-selects-zach-chu-as-its-next-leader-of-the-highlander-mens-basketball-program",
+      "https://smumustangs.com/sports/mens-basketball/roster/coaches/zach-chu/6772"
     ],
     "ResearchDate": "2026-12-01"
   },
