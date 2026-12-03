@@ -19801,7 +19801,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Hamilton",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "English Literature"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2019-22",
@@ -19811,7 +19817,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)"
+      "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
+      "https://wsucougars.com/news/2019/03/27/kyle-smith-named-cougar-basketball-head-coach"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "2019 hire at Washington State (well-documented). Prior USF + later Stanford tenures not cleanly extracted (year ranges missing) - flagged."
