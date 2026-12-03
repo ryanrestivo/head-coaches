@@ -38569,7 +38569,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "North Carolina Central",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Physical Education"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Cheyney",
@@ -38621,7 +38627,9 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Cleo_Hill_Jr.",
       "https://umeshawksports.com/news/2024/6/1/mens-basketball-cleo-hill-jr-named-head-mens-basketball-coach-at-the-university-of-maryland-eastern-shore.aspx?print=true",
-      "https://goupstate.com/story/sports/college/2024/07/16/umes-basketball-teams-new-coaches-malikah-willis-cleo-hill-jr/74310512007"
+      "https://goupstate.com/story/sports/college/2024/07/16/umes-basketball-teams-new-coaches-malikah-willis-cleo-hill-jr/74310512007",
+      "https://umeshawksports.com/sports/mens-basketball/roster/coaches/cleo-hill-jr-/2552",
+      "https://www.cleohilljr.com/biography"
     ],
     "ResearchDate": "2026-12-01"
   },
