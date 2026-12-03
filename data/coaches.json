@@ -9240,10 +9240,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Georgia Tech",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "B.S. Business Administration"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Kyle_Perry_(basketball)"
+      "https://en.wikipedia.org/wiki/Kyle_Perry_(basketball)",
+      "https://upstatespartans.com/staff-directory/kyle-perry/27"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "No clean Wikipedia article for the college basketball coach Kyle Perry at USC Upstate. Flagged for Ryan to verify (tenure, record, prior roles)."
