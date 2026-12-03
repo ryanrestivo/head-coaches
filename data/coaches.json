@@ -17347,10 +17347,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Duke",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": "Political Science"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Greg_Paulus_(basketball)"
+      "https://en.wikipedia.org/wiki/Greg_Paulus_(basketball)",
+      "https://purpleeagles.com/sports/mens-basketball/roster/coaches/greg-paulus/1163"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Greg Paulus (basketball)' is a stub; no coaching-career table. Hired at Niagara 2019; prior stints and record not extracted - flagged for Ryan to verify."
