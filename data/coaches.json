@@ -2584,9 +2584,17 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Steve_Pikiell",
       "https://scarletknights.com/sports/mens-basketball/roster/coaches/steve-pikiell/",
-      "https://seahawkssb.com/sports/mens-basketball/roster/coaches/steve-pikiell/"
+      "https://seahawkssb.com/sports/mens-basketball/roster/coaches/steve-pikiell/",
+      "https://scarletknights.com/news/2016/3/22/steve_pikiell_named_head_men_s_basketball_coach_at_rutgers"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "University of Connecticut",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "B.S. Finance"
+      }
+    ]
   },
   {
     "School": "SMU",
