@@ -13250,7 +13250,13 @@
         "WinPct": 0.431
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "USD",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "Sociology"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2021-22",
@@ -13264,7 +13270,8 @@
       "http://www.sandiegouniontribune.com/sports/sd-sp-usd-basketball-coach-lamont-smith-resigns-20180307-story.html",
       "http://www.sandiegouniontribune.com/sports/sd-sp-usd-toreros-basketball-coach-sam-scholl-20180402-story.html",
       "http://www.santaclarabroncos.com/sports/m-baskbl/coaches/scholl_sam00.html?view=bio",
-      "http://www.usdtoreros.com/sports/m-baskbl/mtt/sam_scholl_964591.html"
+      "http://www.usdtoreros.com/sports/m-baskbl/mtt/sam_scholl_964591.html",
+      "http://usdtoreros.com/sports/mens-basketball/roster/coaches/sam-scholl/1344"
     ],
     "ResearchDate": "2026-09-05"
   },
