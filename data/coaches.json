@@ -32517,7 +32517,7 @@
     "Education": [
       {
         "Undergraduate College": "Grinnell",
-        "Undergraduate Year": 2003,
+        "UndergraduateYear": 2003,
         "Undergraduate Degree": "B.S."
       },
       {
@@ -36408,7 +36408,7 @@
       {
         "Undergraduate College": "Grinnell",
         "UndergraduateYear": 2003,
-        "UndergraduateDegree": "B.S. Economics"
+        "Undergraduate Degree": "B.S."
       },
       {
         "Graduate College": "UTEP",
