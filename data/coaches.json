@@ -596,9 +596,17 @@
       "http://www.dartmouthsports.com/ViewArticle.dbml?DB_OEM_ID=11600&amp;ATCLID=210910840",
       "http://www.dartmouthsports.com/ViewArticle.dbml?DB_OEM_ID=11600&amp;ATCLID=210931619",
       "https://colbyathletics.com/news/2026/4/30/mens-basketball-mclaughlin-to-lead-colby-mens-basketball-program.aspx",
-      "https://vnews.com/2026/03/17/dartmouth-college-mens-basketball-coach/"
+      "https://vnews.com/2026/03/17/dartmouth-college-mens-basketball-coach/",
+      "https://dartmouthsports.com/sports/mens-basketball/roster/coaches/david-mclaughlin/10098"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Colby College",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "History"
+      }
+    ]
   },
   {
     "School": "Delaware",
