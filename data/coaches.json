@@ -21413,8 +21413,7 @@
     "Education": [
       {
         "Undergraduate College": "Birmingham-Southern",
-        "Undergraduate Year": 2006,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 2006
       }
     ],
     "PostseasonExperience": [
@@ -45473,8 +45472,7 @@
     "Education": [
       {
         "Undergraduate College": "Birmingham-Southern",
-        "UndergraduateYear": 2006,
-        "UndergraduateDegree": null
+        "UndergraduateYear": 2006
       }
     ],
     "HeadCoachingRecords": [
