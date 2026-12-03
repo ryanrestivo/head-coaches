@@ -48632,7 +48632,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Valdosta State",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": "B.S. History"
+      },
+      {
+        "Graduate College": "Valdosta State",
+        "GraduateYear": 2009,
+        "GraduateDegree": "Master's (Public Administration)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Spartanburg Methodist",
@@ -48655,7 +48666,9 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Jon_Cremins",
       "https://georgiastatesports.com/staff-directory/jon-cremins/787",
-      "https://www.sports-reference.com/cbb/coaches/jon-cremins-1.html"
+      "https://www.sports-reference.com/cbb/coaches/jon-cremins-1.html",
+      "https://georgiastatesports.com/sports/mens-basketball/roster/coaches/jon-cremins/1914",
+      "https://georgiastatesports.com/news/2026/4/3/georgia-state-announces-as-mens-basketball-head-coach.aspx?print=true"
     ],
     "ResearchDate": "2026-12-01"
   },
