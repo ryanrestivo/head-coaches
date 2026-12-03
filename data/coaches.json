@@ -7806,7 +7806,13 @@
         "Note": "college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Loras",
+        "UndergraduateYear": 1991,
+        "UndergraduateDegree": "Marketing and Finance"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2017-22",
@@ -7820,7 +7826,8 @@
       "http://toledoblade.typepad.com/falconfodder/mens-basketball/",
       "http://www.bgsufalcons.com/news/2015/4/2/MBB_0402150226.aspx",
       "http://www.toledoblade.com/local/2015/04/03/BGSU-fires-Chris-Jans.html",
-      "https://web.archive.org/web/20140416191726/http://toledoblade.typepad.com/falconfodder/mens-basketball/"
+      "https://web.archive.org/web/20140416191726/http://toledoblade.typepad.com/falconfodder/mens-basketball/",
+      "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763"
     ],
     "ResearchDate": "2026-09-05"
   },
