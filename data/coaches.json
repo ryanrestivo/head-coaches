@@ -5883,7 +5883,13 @@
         "WinPct": 0.655
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of Dayton",
+        "UndergraduateYear": 1987,
+        "UndergraduateDegree": "B.A."
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2006-09",
@@ -5903,7 +5909,8 @@
       "http://sports.espn.go.com/ncb/recap?gameId=274000008",
       "http://www.cbssports.com/collegebasketball/eye-on-college-basketball/25108922/alabama-fires-anthony-grant",
       "http://www.cstv.com/sports/m-baskbl/stories/041806aao.html",
-      "http://www.nba.com/thunder/news/coaching_staff_150629"
+      "http://www.nba.com/thunder/news/coaching_staff_150629",
+      "https://daytonflyers.com/sports/mens-basketball/roster/coaches/anthony-grant/5807"
     ],
     "ResearchDate": "2026-09-05"
   },
