@@ -11320,7 +11320,13 @@
         "Note": "college career (combined)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "High Point",
+        "UndergraduateYear": 1973,
+        "UndergraduateDegree": "B.S. Health and Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "1997-98",
@@ -11346,7 +11352,8 @@
       "http://bracket.blogs.nytimes.com/2007/03/17/bluegrass-controversy",
       "http://loyolagreyhounds.cstv.com/sports/m-baskbl/mtt/smith_gg00.html",
       "http://olemisssports.com/ViewArticle.dbml?DB_OEM_ID=2600&amp;ATCLID=542614",
-      "http://sportsday.dallasnews.com/college-sports/collegesports/2016/03/13/10-things-know-texas-tech-coach-tubby-smith-including-got-name-humiliating-wipeout"
+      "http://sportsday.dallasnews.com/college-sports/collegesports/2016/03/13/10-things-know-texas-tech-coach-tubby-smith-including-got-name-humiliating-wipeout",
+      "https://highpointpanthers.com/sports/mens-basketball/roster/coaches/tubby-smith/1361"
     ],
     "ResearchDate": "2026-09-05"
   },
