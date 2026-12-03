@@ -1720,9 +1720,17 @@
       "http://collegebasketball.ap.org/article/milwaukee-hires-michigan-assistant-lavall-jordan-coach",
       "http://www.horizonleague.org/blog/milwaukee-hires-lavall-jordan-as-mens-basketball-head-coach",
       "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html",
-      "https://milwaukeecourieronline.com/index.php/2016/10/28/family-provides-focus-for-new-uwm-basketball-coach/"
+      "https://milwaukeecourieronline.com/index.php/2016/10/28/family-provides-focus-for-new-uwm-basketball-coach/",
+      "http://mkepanthers.com/sports/mens-basketball/roster/coaches/lavall-jordan/180"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Butler",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "B.A. Journalism"
+      }
+    ]
   },
   {
     "School": "NJIT",
