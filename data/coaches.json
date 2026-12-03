@@ -13515,10 +13515,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "South Dakota",
+        "UndergraduateYear": 1986,
+        "UndergraduateDegree": "Business Administration"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Todd_Lee_(basketball)"
+      "https://en.wikipedia.org/wiki/Todd_Lee_(basketball)",
+      "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Todd Lee (basketball)' page is a stub; coaching-career table did not render. Hired at South Dakota 2018; prior stints and record not extracted - flagged for Ryan to verify."
