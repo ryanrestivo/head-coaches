@@ -14956,8 +14956,8 @@
     "Education": [
       {
         "Undergraduate College": "Belmont",
-        "Undergraduate Year": null,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Physical Education"
       }
     ],
     "PostseasonExperience": [
@@ -14985,7 +14985,8 @@
       "http://www.lipscombsports.com/mbasketball/news/2012-13/8234/a-sun-veteran-alexander-tabbed-to-lead-mens-hoops-program/",
       "http://www.skipprosser.com/award_history.php",
       "https://scholar.google.com/scholar?q=%22Casey+Alexander%22",
-      "https://web.archive.org/web/20150906083428/http://www.lipscombsports.com/mbasketball/news/2012-13/8234/a-sun-veteran-alexander-tabbed-to-lead-mens-hoops-program/"
+      "https://web.archive.org/web/20150906083428/http://www.lipscombsports.com/mbasketball/news/2012-13/8234/a-sun-veteran-alexander-tabbed-to-lead-mens-hoops-program/",
+      "https://www.kstatesports.com/news/2026/3/13/mens-basketball-k-state-announces-casey-alexander-as-mens-basketball-coach"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -48323,7 +48324,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Belmont",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "Physical Education"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Lipscomb",
@@ -48354,7 +48361,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Casey_Alexander",
       "https://www.kstatesports.com/staff-directory/casey-alexander/1874",
-      "https://www.kansas.com/sports/college/big-12/kansas-state/article317819148.html"
+      "https://www.kansas.com/sports/college/big-12/kansas-state/article317819148.html",
+      "https://www.kstatesports.com/news/2026/3/13/mens-basketball-k-state-announces-casey-alexander-as-mens-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
