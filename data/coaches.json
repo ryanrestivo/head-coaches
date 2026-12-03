@@ -17552,14 +17552,20 @@
         "Note": "college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Ottawa",
+        "UndergraduateYear": 2004
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Shane_Burcar",
       "https://azdailysun.com/sports/local/nau-removes-interim-tag-names-shane-burcar-head-men-s/article_9c8d66ee-1d9f-5d71-8ec7-ebb9e0948c8c.html",
       "https://nauathletics.com/news/2020/3/27/burcar-formally-introduced-as-nau-mens-basketball-head-coach.aspx",
       "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/388",
-      "https://www.azcentral.com/story/sports/high-school/2018/04/05/shane-burcar-leaving-mesa-become-assistant-basketball-coach-nau/491675002/"
+      "https://www.azcentral.com/story/sports/high-school/2018/04/05/shane-burcar-leaving-mesa-become-assistant-basketball-coach-nau/491675002/",
+      "https://everycollegecoach.com/coaches/shane-burcar/"
     ],
     "ResearchDate": "2026-09-05"
   },
