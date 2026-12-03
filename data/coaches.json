@@ -17923,7 +17923,13 @@
         "WinPct": 0.475
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Marquette",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "Communications"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2024-25",
@@ -17937,7 +17943,8 @@
       "https://advantagenews.com/sports/college-basketball-brian-barone-named-siue-interim-head-coac/",
       "https://hoopdirt.com/siue-extends-barone-through-2023-24-season/",
       "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/brian-barone/1590",
-      "https://web.archive.org/web/20190411214624/https://www.siuecougars.com/sports/m-baskbl/2018-19/releases/20190312o7ljb4"
+      "https://web.archive.org/web/20190411214624/https://www.siuecougars.com/sports/m-baskbl/2018-19/releases/20190312o7ljb4",
+      "https://siuecougars.com/sports/mens-basketball/roster/coaches/brian-barone/1380"
     ],
     "ResearchDate": "2026-09-05"
   },
