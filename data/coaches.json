@@ -5723,7 +5723,13 @@
         "End": "2019"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Howard",
+        "UndergraduateYear": 1985,
+        "UndergraduateDegree": "Radio/Television and Film Production"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2002-03",
@@ -5743,7 +5749,8 @@
       "http://blogs.usatoday.com/gameon/2009/01/paper-reports-f.html",
       "http://tulsahurricane.com/coaches.aspx?rc=175",
       "http://usatoday30.usatoday.com/sports/college/mensbasketball/sec/2009-01-29-georgia-felton-fired_N.htm",
-      "http://www.ajc.com/sports/uga/recalling-the-tornado-of-866637.html"
+      "http://www.ajc.com/sports/uga/recalling-the-tornado-of-866637.html",
+      "https://csuvikings.com/news/2017/3/24/3_24_2017_1416.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
