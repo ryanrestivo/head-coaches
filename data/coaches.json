@@ -25323,7 +25323,12 @@
         "WinPct": 0.7006
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Wisconsin-Whitewater",
+        "UndergraduateYear": 2001
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "South Dakota State",
