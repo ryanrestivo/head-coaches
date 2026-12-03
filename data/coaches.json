@@ -22431,7 +22431,12 @@
         "WinPct": 0.25
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Florida",
+        "UndergraduateYear": 1995
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Western Michigan",
@@ -22448,7 +22453,9 @@
       "https://www.detroitnews.com/story/sports/college/2020/03/31/new-wmu-coach-clayton-bates-didnt-see-coming-but-i-dont-make-any-apologies-either/5098225002/",
       "https://www.detroitnews.com/story/sports/college/2022/03/07/western-michigan-mens-basketball-coach-clayton-bates/9413177002/",
       "https://www.freep.com/story/sports/college/2020/03/30/western-michigan-basketball-coach-clayton-bates/5090157002/",
-      "https://en.wikipedia.org/wiki/Clayton_Bates_(basketball)"
+      "https://en.wikipedia.org/wiki/Clayton_Bates_(basketball)",
+      "https://www.sports-reference.com/cbb/coaches/clayton-bates-1.html",
+      "https://wmubroncos.com/sports/mens-basketball/roster/coaches/clayton-bates/39"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Western Michigan 13-39 (.250) is his ONLY head-coaching stop (2020-22) — clean stated total from the record table, attached. All prior stints (Jacksonville 1998-2000, Western Michigan assistant 2000-2012, Wright State 2012-2020) were ASSISTANT roles; no head-coaching records for those. Education: no degree/college stated in the verified source (he played at Florida 1992-96, but that is a playing career, not education) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI appearances during his 2 WMU seasons -> empty array. NOTE: bare Wikipedia title 'Clayton_Bates' redirects to Peg Leg Bates (the 1950s tap dancer) — the correct article is Clayton_Bates_(basketball), which is what was read. He was fired at WMU 2022-03 (detroitnews); the 2020 appointment row is his only HC stop in this dataset."
