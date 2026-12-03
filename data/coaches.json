@@ -17021,7 +17021,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Montana State",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "Health and Human Development"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2021-23",
@@ -17041,7 +17047,8 @@
       "http://gomatadors.cstv.com/sports/m-baskbl/mtt/sprinkle_danny00.html",
       "http://www.fullertontitans.com/sports/m-baskbl/coaches/Sprinkle_Danny?view=bio",
       "https://msubobcats.com/coaches.aspx?rc=582",
-      "https://msubobcats.com/news/2019/4/4/danny-sprinkle-selected-to-lead-montana-state-mens-basketball-program.aspx"
+      "https://msubobcats.com/news/2019/4/4/danny-sprinkle-selected-to-lead-montana-state-mens-basketball-program.aspx",
+      "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
     ],
     "ResearchDate": "2026-09-05"
   },
