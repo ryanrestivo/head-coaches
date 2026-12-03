@@ -20071,9 +20071,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Memphis",
-        "Undergraduate Year": 2002,
-        "Undergraduate Degree": "B.S."
+        "Undergraduate College": "Alabama",
+        "UndergraduateYear": 2003
       }
     ],
     "PostseasonExperience": [
@@ -28539,7 +28538,10 @@
       "Inducted into the Mississippi Sports Hall of Fame in the summer of 2025; on March 30, 2026 Williams was hired as an ASSISTANT COACH AT KENTUCKY (Wikipedia + JSU official + HBCU Sports)"
     ],
     "Education": [
-      "Alabama (2003, two seasons - left before junior year for the NBA draft) (Wikipedia + JSU official)"
+      {
+        "Undergraduate College": "Alabama",
+        "UndergraduateYear": 2003
+      }
     ],
     "HeadCoachingRecords": [
       "Alabama State (SWAC) 2020-22: 2020-21: 4-14 (4-14, 8th), 2021-22: 9-21 (8-10, T-8th); 13-35 (JSU official); SR: 14-35 (JSU official + SR)",
@@ -36095,13 +36097,7 @@
     "Education": [
       {
         "Undergraduate College": "Alabama",
-        "UndergraduateYear": 2003,
-        "UndergraduateDegree": null
-      },
-      {
-        "Graduate College": "Union Institute & University",
-        "GraduateYear": 2016,
-        "GraduateDegree": null
+        "UndergraduateYear": 2003
       }
     ],
     "HeadCoachingRecords": [
@@ -36133,7 +36129,8 @@
     "Sources": [
       "https://gojsutigers.com/sports/mens-basketball/roster/coaches/mo-williams/237",
       "https://www.sports-reference.com/cbb/coaches/mo-williams-1.html",
-      "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx"
+      "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx",
+      "https://en.wikipedia.org/wiki/Mo_Williams"
     ],
     "ResearchDate": "2026-12-01"
   },
