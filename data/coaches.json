@@ -27207,7 +27207,12 @@
       "Prior head-coaching stops: LIU Brooklyn 2002-12 (10 seasons; 2010-11: 27-6; 2011-12: 25-9), Duquesne 2012-17 (5 seasons), Adelphi 1999-2002 (3 seasons), Plymouth State 1998-99 (umbcretrievers + Onward State)",
       "UMBC 2021-present: in his 6th season in 2026-27; 2025-26: 24-9 with the America East Tournament title (first undefeated home conference season in program history), America East Coach of the Year, Hugh Durham national Coach of the Year finalist, and his 400th career win (first in program history); signed a multi-year contract extension that spring (umbcretrievers)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Keene State",
+        "UndergraduateYear": 1990
+      }
+    ],
     "HeadCoachingRecords": [
       "Plymouth State (D-II) 1998-99: 22-8 (umbcretrievers)",
       "Adelphi (D-II) 1999-2002: 23-7, 31-1, 28-3 (NCAA Sweet 16 in 2000; NCAA Elite Eight in 2001 and 2002) (umbcretrievers)",
@@ -27227,7 +27232,8 @@
       "https://umbc.edu/stories/umbc-welcomes-jim-ferry-as-new-mens-basketball-head-coach",
       "https://umbcretrievers.com/sports/mens-basketball/roster/coaches/jim-ferry/549",
       "https://onwardstate.com/2021-04-12/jim-ferry-hired-as-umbc-basketballs-head-coach",
-      "https://foxbaltimore.com/sports/sports-unlimited/umbc-introduces-new-basketball-coach"
+      "https://foxbaltimore.com/sports/sports-unlimited/umbc-introduces-new-basketball-coach",
+      "https://gopsusports.com/staff/jim-ferry"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "The 'Penn State / Interim Head Coach' previous cell matches: Ferry was Penn State's interim HC in 2020-21 and was then hired at UMBC in April 2021 (a PERMANENT hire, 10th HC in program history - not an interim role at UMBC)."
