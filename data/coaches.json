@@ -22078,7 +22078,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Dixie College (JC); Utah State",
+        "UndergraduateYear": 1988,
+        "UndergraduateDegree": "B.S. Physical Education"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Snow College",
@@ -22104,7 +22110,9 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Jon_Judkins"
+      "https://en.wikipedia.org/wiki/Jon_Judkins",
+      "https://utahtechtrailblazers.com/sports/mens-basketball/roster/coaches/jon-judkins/1170",
+      "https://www.sports-reference.com/cbb/players/jon-judkins-1.html"
     ],
     "ResearchDate": "2026-10-11",
     "ReviewNote": "Snow College stint (12 seasons, 1993-2005) has a clean stated W-L (284-128, 0.6897) per Wikipedia — attached per-stint. Utah Tech stint (2005+ through 2020-21 DI transition) has NO clean W-L total in the verified source (only '11-straight winning seasons, six PJAC champs, eight NCAA D2 appearances') — no Record attached per no-fabrication rule. Brother = Jeff Judkins (former NBA player / former BYU women's HC) is a playing-career/personal link, kept only for disambiguation context if useful, NOT part of his coaching record."
