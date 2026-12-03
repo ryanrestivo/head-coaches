@@ -7876,14 +7876,21 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Baylor",
+        "UndergraduateYear": 1999,
+        "UndergraduateDegree": "B.S. Entrepreneurship and Management"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Grant_Mccasland",
       "https://en.wikibooks.org/wiki/Special:Search/Grant_Mccasland",
       "https://en.wikiquote.org/wiki/Special:Search/Grant_Mccasland",
       "https://en.wikisource.org/wiki/Special:Search/Grant_Mccasland",
-      "https://en.wikiversity.org/wiki/Special:Search/Grant_Mccasland"
+      "https://en.wikiversity.org/wiki/Special:Search/Grant_Mccasland",
+      "https://meangreensports.com/news/2017/3/13/Grant_McCasland_Named_Mean_Green_Basketball_Coach"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia article is a bare stub (no coaching-career table). Oklahoma asst 2013-17 \u2192 North Texas HC 2017-20 \u2192 Clemson asst 2020-25 \u2192 Georgia Tech HC 2025- present is well-documented; record/specifics not extracted."
