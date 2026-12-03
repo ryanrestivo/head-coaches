@@ -10147,7 +10147,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Minnesota",
+        "UndergraduateYear": 1997,
+        "UndergraduateDegree": "Kinesiology"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2016-17",
@@ -10167,7 +10173,8 @@
       "http://godrakebulldogs.com/news/2017/3/26/niko-medved-named-drake-university-head-mens-basketball-coach.aspx",
       "http://www.furmanpaladins.com/sports/m-baskbl/2012-13/releases/20130412dhl7bc",
       "http://www.furmanpaladins.com/sports/m-baskbl/2016-17/releases/20170126eamulr",
-      "http://www.twincities.com/sports/ci_23079049/shooter-now-ex-gophers-assistant-niko-medved-savors"
+      "http://www.twincities.com/sports/ci_23079049/shooter-now-ex-gophers-assistant-niko-medved-savors",
+      "https://csurams.com/sports/mens-basketball/roster/coaches/niko-medved/3446"
     ],
     "ResearchDate": "2026-09-05"
   },
