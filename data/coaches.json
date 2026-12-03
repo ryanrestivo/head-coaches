@@ -18160,10 +18160,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Siena",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "Marketing and Management"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Carmen_Marciariello_(basketball)"
+      "https://en.wikipedia.org/wiki/Carmen_Marciariello_(basketball)",
+      "https://sienasaints.com/news/2019/3/25/carmen-maciariello-01-named-siena-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "No clean Wikipedia article for the Siena basketball coach (Carmen Marciariello). Hired 2019; prior roles and record not extracted - flagged for Ryan to verify."
