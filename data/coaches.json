@@ -8594,10 +8594,16 @@
         "End": "2021"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Penn State",
+        "UndergraduateYear": 1989
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Scott_Pera_(basketball)"
+      "https://en.wikipedia.org/wiki/Scott_Pera_(basketball)",
+      "https://riceowls.com/sports/mens-basketball/roster/coaches/scott-pera/1773"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia infobox lists his career; Rice HC 2017-21 is from CSV + infobox context. College career record/tenure-end not clearly stated \u2014 flagged."
