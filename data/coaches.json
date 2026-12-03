@@ -48817,7 +48817,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "South Carolina",
+        "UndergraduateYear": 2003
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Oklahoma State",
@@ -48869,7 +48874,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Mike_Boynton",
       "https://mgoblue.com/sports/mens-basketball/roster/coaches/mike-boynton-jr/6723",
-      "https://bigten.org/news/2026/7/11/boynton-jr-named-head-coach-of-men-s-basketball-program-071126-60163.aspx"
+      "https://bigten.org/news/2026/7/11/boynton-jr-named-head-coach-of-men-s-basketball-program-071126-60163.aspx",
+      "https://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
