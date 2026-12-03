@@ -4113,9 +4113,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": null,
-        "Undergraduate Year": 1996,
-        "Undergraduate Degree": null
+        "Undergraduate College": "Hampden-Sydney",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Economics"
       }
     ],
     "PostseasonExperience": [
@@ -4137,7 +4137,8 @@
       "http://www.richmond.com/sports/college/men/ryan-odom-knows-not-just-anyone-can-whistle-like-tony/article_9a809acd-b65f-526f-95bd-03dc5d7c3f1c.html",
       "http://www.umbcretrievers.com/sports/mbkb/2015-16/releases/20160330o02ktb",
       "http://www2.hokiesports.com/mbasketball/mbb05mg.pdf",
-      "https://247sports.com/college/virginia/article/virginia-basketballs-season-ends-in-heartbreak-the-culture-and-foundation-remains-278684326/"
+      "https://247sports.com/college/virginia/article/virginia-basketballs-season-ends-in-heartbreak-the-culture-and-foundation-remains-278684326/",
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -27477,7 +27478,11 @@
       "After Utah State: head coach at VCU (2023-25, 52-21) and then at Virginia (2025-present) (Virginia bio + sports-reference)"
     ],
     "Education": [
-      "Hampden-Sydney College (1996) - B.S. in economics (USU PR + sports-reference)"
+      {
+        "Undergraduate College": "Hampden-Sydney",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Economics"
+      }
     ],
     "HeadCoachingRecords": [
       "Charlotte (C-USA, interim 2014-15): 8-11 (USU PR + sports-reference)",
@@ -27498,7 +27503,8 @@
       "https://www.sports-reference.com/cbb/coaches/ryan-odom-1.html",
       "https://www.capitalgazette.com/2021-04-05/ryan-odom-who-led-umbc-mens-basketball-to-historic-ncaa-tournament-upset-leaving-for-utah-state/",
       "https://virginiasports.com/staff/ryan-odom",
-      "https://www.ksl.com/article/sports/utah-state-aggies/utah-state-names-umbcs-ryan-odom-as-new-mens-basketball-coach/50140411"
+      "https://www.ksl.com/article/sports/utah-state-aggies/utah-state-names-umbcs-ryan-odom-as-new-mens-basketball-coach/50140411",
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-11-30"
   },
@@ -33203,8 +33209,8 @@
     "Education": [
       {
         "Undergraduate College": "Hampden-Sydney",
-        "Undergraduate Year": 1996,
-        "Undergraduate Degree": "B.A. (Economics)"
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Economics"
       }
     ],
     "HeadCoachingRecords": [
@@ -33309,7 +33315,8 @@
       "https://en.wikipedia.org/wiki/Ryan_Odom",
       "https://www.newsday.com/sports/college/college-basketball/virginia-basketball-coach-ryan-odom-b72278",
       "https://barttorvik.com/coach-history.php?coach=Ryan%20Odom",
-      "https://www.hoopshq.com/conferences/ryan-odom-virginia"
+      "https://www.hoopshq.com/conferences/ryan-odom-virginia",
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -46049,7 +46056,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Hampden-Sydney",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Economics"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Lenoir-Rhyne",
@@ -46123,7 +46136,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Ryan_Odom",
       "https://virginiasports.com/sports/mbball/roster/season/2026-27/staff/ryan-odom",
-      "https://sports-reference.com/cbb/coaches/ryan-odom-1.html"
+      "https://sports-reference.com/cbb/coaches/ryan-odom-1.html",
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
