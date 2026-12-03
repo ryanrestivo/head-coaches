@@ -14328,9 +14328,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Mayville State (per playing/coaching start)",
-        "Undergraduate Year": null,
-        "Undergraduate Degree": null
+        "Undergraduate College": "North Dakota",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Secondary Education"
       }
     ],
     "PostseasonExperience": [],
@@ -14339,7 +14339,8 @@
       "http://csurams.com/news/2007/4/10/CSU_Adds_Three_to_Men_s_Basketball_Staff.aspx?path=mbball",
       "http://dac10.org:80/mbb.htm",
       "http://www.csurams.com/sports/m-baskbl/mtt/smith_craig00.html",
-      "http://www.gobison.com:80/mens/basketball/coaches/index.cgi?id=4"
+      "http://www.gobison.com:80/mens/basketball/coaches/index.cgi?id=4",
+      "https://utahutes.com/sports/mens-basketball/roster/coaches/craig-smith/3841"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -27425,7 +27426,13 @@
       "HIRED AS THE 16TH HEAD COACH IN UTAH PROGRAM HISTORY on March 27, 2021 (announced by AD Mark Harlan), replacing Larry Krystkowiak, who was fired on March 16, 2021 (Wikipedia + ABC4 + The Athletic)",
       "Utah 2021-25: 2021-22: 11-20 (4-16 Pac-12, 11th), 2022-23: 17-15 (10-10, 7th), 2023-24: 22-15 (9-11, T-6th, NIT semifinals), 2024-25: 15-12 (7-9 Big 12); FIRED on February 24, 2025 with a 65-62 overall record; owed ~$5 million on his guaranteed contract (Wikipedia + ESPN)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "North Dakota",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Secondary Education"
+      }
+    ],
     "HeadCoachingRecords": [
       "Mayville State 2004-07: 72-29 (USU PR)",
       "South Dakota 2014-18: 79-55 (USU PR)",
