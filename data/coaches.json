@@ -50948,7 +50948,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Kent State",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.S. Finance"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Tarleton St.",
@@ -50963,7 +50969,8 @@
     "Sources": [
       "https://tarletonsports.com/staff-directory/eric-haut/438",
       "https://en.wikipedia.org/wiki/Eric_Haut",
-      "https://tarletonsports.com/news/2026/3/12/mens-basketball-tarleton-state-names-eric-haut-mens-basketball-head-coach.aspx"
+      "https://tarletonsports.com/news/2026/3/12/mens-basketball-tarleton-state-names-eric-haut-mens-basketball-head-coach.aspx",
+      "https://kentstatesports.com/sports/mens-basketball/roster/coaches/eric-haut/457"
     ],
     "ResearchDate": "2026-12-01"
   },
