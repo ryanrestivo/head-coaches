@@ -45967,7 +45967,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UC Davis",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.A. History"
+      },
+      {
+        "Graduate College": "Arizona State",
+        "GraduateYear": 2005,
+        "GraduateDegree": "M.A. (Education)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "UC Riverside",
@@ -45982,7 +45993,9 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Gus_Argenal",
       "https://gohighlanders.com/staff-directory/gus-argenal/490",
-      "https://www.sports-reference.com/cbb/coaches/gus-argenal-1.html"
+      "https://www.sports-reference.com/cbb/coaches/gus-argenal-1.html",
+      "https://gohighlanders.com/news/2025/5/1/mens-basketball-gus-argenal-named-uc-riverside-head-mens-basketball-coach.aspx",
+      "https://arkansasrazorbacks.com/coache/gus-argenal"
     ],
     "ResearchDate": "2026-12-01"
   },
