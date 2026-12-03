@@ -19179,7 +19179,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Miami (Ohio)",
+        "UndergraduateYear": 1986,
+        "UndergraduateDegree": "B.A. Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2002-06",
@@ -19199,7 +19205,8 @@
       "https://georgiastatesports.com/news/2012/1/4/205356193.aspx",
       "https://georgiastatesports.com/news/2017/11/20/211686556.aspx",
       "https://georgiastatesports.com/sports/2017/10/28/211675545.aspx",
-      "https://iupuijags.com/documents/2014/12/3/2014_15_MBB_Record_Book.pdf"
+      "https://iupuijags.com/documents/2014/12/3/2014_15_MBB_Record_Book.pdf",
+      "https://tulanegreenwave.com/sports/mens-basketball/roster/coaches/ron-hunter/8152"
     ],
     "ResearchDate": "2026-09-05"
   },
