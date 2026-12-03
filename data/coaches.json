@@ -8424,7 +8424,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Clemson",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "Secondary Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-21",
@@ -8438,7 +8444,8 @@
       "http://athletics.wofford.edu/coaches.aspx?path=mbball&amp;rc=367",
       "http://www.gobluehose.com/ViewArticle.dbml?ATCLID=211604691&amp;DB_OEM_ID=18100",
       "https://appstatesports.com/news/2019/3/28/app-state-hires-dustin-kerns-as-mens-basketball-head-coach.aspx",
-      "https://appstatesports.com/sports/mens-basketball/roster/coaches/dustin-kerns/1217"
+      "https://appstatesports.com/sports/mens-basketball/roster/coaches/dustin-kerns/1217",
+      "https://gobluehose.com/sports/mens-basketball/roster/coaches/dustin-kerns/624"
     ],
     "ResearchDate": "2026-09-05"
   },
