@@ -49851,7 +49851,16 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of Wisconsin-Green Bay",
+        "UndergraduateDegree": "B.A. Business Management"
+      },
+      {
+        "Graduate College": "Chadron State",
+        "GraduateDegree": "Master's (Organizational Management)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Bryant & Stratton",
@@ -49907,7 +49916,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Matt_Majkrzak",
       "https://niuhuskies.com/sports/mens-basketball/roster/coaches/matt-majkrzak/2625",
-      "https://niuhuskies.com/news/2026/3/17/mens-basketball-matt-majkrzak-named-niu-mens-basketball-head-coach.aspx"
+      "https://niuhuskies.com/news/2026/3/17/mens-basketball-matt-majkrzak-named-niu-mens-basketball-head-coach.aspx",
+      "https://nmuwildcats.com/sports/mens-basketball/roster/coaches/matt-majkrzak/499"
     ],
     "ResearchDate": "2026-12-01"
   },
