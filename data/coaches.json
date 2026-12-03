@@ -37735,7 +37735,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Morningside (IA)",
+        "UndergraduateYear": 2010,
+        "UndergraduateDegree": "B.S. English"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Emporia State",
@@ -37756,7 +37762,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Craig_Doty",
       "https://hcuhuskies.com/sports/mens-basketball/roster/coaches/craig-doty/1327",
-      "https://hoopdirt.com/official-doty-named-head-basketball-coach-at-houston-christian/"
+      "https://hoopdirt.com/official-doty-named-head-basketball-coach-at-houston-christian/",
+      "https://www.sports-reference.com/cbb/coaches/craig-doty-1.html"
     ],
     "ResearchDate": "2026-12-01"
   },
