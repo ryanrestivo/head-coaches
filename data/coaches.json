@@ -19595,10 +19595,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Stanford",
+        "UndergraduateYear": 2000,
+        "UndergraduateDegree": "Economics"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Mark_Madsen_(basketball)"
+      "https://en.wikipedia.org/wiki/Mark_Madsen_(basketball)",
+      "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Utah Valley HC 2019-23 (per TOC). College career record not cleanly extracted (player/NBA-biased article) - flagged."
