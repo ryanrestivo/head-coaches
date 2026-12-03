@@ -28242,7 +28242,11 @@
       "FDU 2022-23: 21-16 (10-6 NEC) (SR + basketballimmersion.com); then moved to IONA for 2023-25 (33-34, including 2024-25: 17-17 with a MAAC title-game appearance; released after two seasons); currently at TENNESSEE TECH for 2025-26 (ESPN reported the hire being finalized; 13-19 season) (SR + ESPN + Facebook/Tennessean)"
     ],
     "Education": [
-      "Wesleyan, B.A. American Studies (1995); Florida State, M.A. sport management (1996) (FDU official)"
+      {
+        "Undergraduate College": "Wesleyan",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "American Studies"
+      }
     ],
     "HeadCoachingRecords": [
       "Clarkson (D3) 1999-2004: best five-season record in program history; 2003-04 UCAA/Liberty League regular-season champion (FDU official)",
@@ -28263,7 +28267,8 @@
       "https://www.espn.com/mens-college-basketball/story/_/id/48189397/sources-tennessee-tech-finalizing-deal-hire-tobin-anderson-head-coach",
       "https://www.sports-reference.com/cbb/coaches/tobin-anderson-1.html",
       "https://en.wikipedia.org/wiki/Tobin_Anderson",
-      "https://www.ttusports.com/sports/mbkb/coaches/Tobin_Anderson"
+      "https://www.ttusports.com/sports/mbkb/coaches/Tobin_Anderson",
+      "https://www.iona.edu/news/tobin-anderson-named-iona-mbb-head-coach"
     ],
     "ResearchDate": "2026-11-30"
   },
@@ -30916,7 +30921,11 @@
       "Iona (MAAC): 2023-24: 16-17 (.485, 10-10, 7th); 2024-25: 17-17 (.500, 12-8, T-4th); 33-34 (.493) - FIRED MARCH 17, 2025 after two seasons; then South Florida special assistant (2025-26) and named TENNESSEE TECH HEAD COACH on March 13, 2026 (Wikipedia + ESPN + ttusports)"
     ],
     "Education": [
-      "Wesleyan (1995, American Studies); Florida State (1996, MA, athletic administration) (Wikipedia + Iona official)"
+      {
+        "Undergraduate College": "Wesleyan",
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "American Studies"
+      }
     ],
     "HeadCoachingRecords": [
       "Clarkson (Liberty League/D-III) 1999-2004: 14-12, 7-18, 19-10 (school win record; ECAC regional final), 11-14, 16-12; 67-66 (.504) (Wikipedia + Iona official)",
@@ -30935,7 +30944,8 @@
       "https://ionagaels.com/sports/mens-basketball/roster/coaches/tobin-anderson/1341",
       "https://en.wikipedia.org/wiki/Tobin_Anderson",
       "https://www.espn.com/mens-college-basketball/story/_/id/44290433/iona-fires-coach-tobin-anderson-just-two-seasons",
-      "https://www.ttusports.com/sports/mbkb/coaches/Tobin_Anderson"
+      "https://www.ttusports.com/sports/mbkb/coaches/Tobin_Anderson",
+      "https://www.iona.edu/news/tobin-anderson-named-iona-mbb-head-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -50497,8 +50507,8 @@
     "Education": [
       {
         "Undergraduate College": "Wesleyan",
-        "UndergraduateYear": null,
-        "UndergraduateDegree": null
+        "UndergraduateYear": 1995,
+        "Undergraduate Degree": "American Studies"
       }
     ],
     "HeadCoachingRecords": [
@@ -50550,7 +50560,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Tobin_Anderson",
       "https://ttusports.com/sports/mbkb/2025-26/releases/20260313j0kn5a",
-      "https://espn.com/mens-college-basketball/story/_/id/48189397/sources-tennessee-tech-finalizing-deal-hire-tobin-anderson-head-coach"
+      "https://espn.com/mens-college-basketball/story/_/id/48189397/sources-tennessee-tech-finalizing-deal-hire-tobin-anderson-head-coach",
+      "https://www.iona.edu/news/tobin-anderson-named-iona-mbb-head-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
