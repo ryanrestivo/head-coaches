@@ -41,7 +41,7 @@
     "Education": [
       {
         "Undergraduate College": "Baylor",
-        "Undergraduate Year": 1999,
+        "UndergraduateYear": 1999,
         "Undergraduate Degree": "B.S."
       },
       {
@@ -7884,7 +7884,7 @@
       {
         "Undergraduate College": "Baylor",
         "UndergraduateYear": 1999,
-        "UndergraduateDegree": "B.S. Entrepreneurship and Management"
+        "Undergraduate Degree": "B.S."
       }
     ],
     "PostseasonExperience": [],
@@ -32644,7 +32644,7 @@
     "Education": [
       {
         "Undergraduate College": "Baylor",
-        "Undergraduate Year": 1999,
+        "UndergraduateYear": 1999,
         "Undergraduate Degree": "B.S."
       },
       {
