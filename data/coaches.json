@@ -10875,8 +10875,7 @@
     "Education": [
       {
         "Undergraduate College": "Indiana",
-        "Undergraduate Year": null,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 2000
       }
     ],
     "PostseasonExperience": [
@@ -38677,8 +38676,7 @@
     "Education": [
       {
         "Undergraduate College": "Indiana",
-        "UndergraduateYear": 2000,
-        "UndergraduateDegree": null
+        "UndergraduateYear": 2000
       }
     ],
     "HeadCoachingRecords": [
