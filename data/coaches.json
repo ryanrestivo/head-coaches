@@ -2959,9 +2959,17 @@
       "http://usfdons.com/coaches.aspx?rc=420&amp;path=mbball",
       "http://www.gocolumbialions.com/ViewArticle.dbml?SPSID=43664&amp;SPID=3886&amp;DB_OEM_ID=9600&amp;ATCLID=204940599&amp;Q_SEASON=2010",
       "https://core.ac.uk/download/pdf/289237672.pdf",
-      "https://usfdons.com/news/2016/3/30/kyle-smith-named-head-mens-basketball-coach-Kyle-Smith-USF-Columbia.aspx"
+      "https://usfdons.com/news/2016/3/30/kyle-smith-named-head-mens-basketball-coach-Kyle-Smith-USF-Columbia.aspx",
+      "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Hamilton College",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "B.S. English Literature"
+      }
+    ]
   },
   {
     "School": "Santa Clara",
