@@ -27532,7 +27532,11 @@
       "Coastal Carolina: 2024-25: 10-22 (3-15 Sun Belt); 2025-26: 19-13 (11-7, tied for 2nd in the Sun Belt, No. 3 seed) - 'one of the nation's top turnarounds'; in his third season (2026-27) (Wikipedia + Coastal Carolina staff directory)"
     ],
     "Education": [
-      "Wake Forest (2011-15) (Winthrop bio + Wikipedia)"
+      {
+        "Undergraduate College": "Wake Forest",
+        "UndergraduateYear": 2006,
+        "Undergraduate Degree": "Communications"
+      }
     ],
     "HeadCoachingRecords": [
       "Western Carolina 2021-24: three seasons - 2021-22: 16-13 (8-8 SoCon), 2023-24: 22-11 (SoCon Tournament semifinals, CBI) (citizen-times + Coastal Carolina bio)",
@@ -27550,7 +27554,8 @@
       "https://en.wikipedia.org/wiki/Justin_Gray_(basketball)",
       "https://winthropeagles.com/sports/mens-basketball/roster/coaches/justin-gray/1110",
       "https://myhorrynews.com/sports/college/coastal-carolina-wins-tight-battle-over-western-michigan-in-justin-grays-debut-as-coach/article_bee83092-9b1d-11ef-8ef9-4352cde0a82a.html",
-      "https://espn.com/mens-college-basketball/story/_/id/39727048/gardner-webb-tim-craft-hired-western-carolina-head-coach"
+      "https://espn.com/mens-college-basketball/story/_/id/39727048/gardner-webb-tim-craft-hired-western-carolina-head-coach",
+      "https://godeacs.com/news/2018/8/28/mens-basketball-justin-gray-joins-deacon-club-staff"
     ],
     "ResearchDate": "2026-11-30"
   },
@@ -34856,8 +34861,8 @@
     "Education": [
       {
         "Undergraduate College": "Wake Forest",
-        "UndergraduateYear": null,
-        "UndergraduateDegree": null
+        "UndergraduateYear": 2006,
+        "Undergraduate Degree": "Communications"
       }
     ],
     "HeadCoachingRecords": [
@@ -34902,7 +34907,8 @@
       "https://goccusports.com/sports/mens-basketball/roster/coaches/justin-gray/2712",
       "https://en.wikipedia.org/wiki/Justin_Gray_(basketball)",
       "https://www.sports-reference.com/cbb/coaches/justin-gray-1.html",
-      "https://www.espn.com/mens-college-basketball/story/_/id/39706937/coastal-carolina-hires-justin-gray-men-basketball-coach"
+      "https://www.espn.com/mens-college-basketball/story/_/id/39706937/coastal-carolina-hires-justin-gray-men-basketball-coach",
+      "https://godeacs.com/news/2018/8/28/mens-basketball-justin-gray-joins-deacon-club-staff"
     ],
     "ResearchDate": "2026-12-01"
   },
