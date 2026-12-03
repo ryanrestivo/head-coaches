@@ -6579,9 +6579,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Central State",
-        "UndergraduateYear": 2003,
-        "UndergraduateDegree": "B.S. Education"
+        "Undergraduate College": "Central State (OH)",
+        "UndergraduateYear": 2003
       }
     ],
     "PostseasonExperience": [],
@@ -41615,8 +41614,7 @@
     "Education": [
       {
         "Undergraduate College": "Central State (OH)",
-        "UndergraduateYear": 2003,
-        "UndergraduateDegree": "B.S. Education"
+        "UndergraduateYear": 2003
       },
       {
         "Graduate College": "Central State (OH)",
