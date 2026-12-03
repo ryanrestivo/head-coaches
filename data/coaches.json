@@ -11420,14 +11420,21 @@
         "End": "2024"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Purdue",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "History"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Carson_Cunningham",
       "http://406mtsports.com/college/frontier-conference/carroll-college/carroll-college-coach-pens-book-to-honor-athletes-who-died/article_e7cb0260-9a94-56bd-a025-adb3f265685f.html",
       "http://carrollathletics.com/coaches.aspx?rc=35",
       "http://frontierconference.com/news/2018/3/6/basketball-carroll-men-capture-second-straight-frontier-conference-tournament-crown.aspx?path=mbball",
-      "http://www.diversionbooks.com/authors/carson-cunningham/"
+      "http://www.diversionbooks.com/authors/carson-cunningham/",
+      "https://missouristatebears.com/sports/mens-basketball/roster/coaches/dr-carson-cunningham/1410"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia article lists his coaching stints but the combined HC record/years not cleanly extracted. Incarnate Word 2018-23 tenure is well-documented."
