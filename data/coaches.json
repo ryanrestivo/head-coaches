@@ -14862,9 +14862,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Memphis",
-        "Undergraduate Year": 1991,
-        "Undergraduate Degree": null
+        "Undergraduate College": "Kentucky",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "English"
       }
     ],
     "PostseasonExperience": [
@@ -14880,7 +14880,8 @@
       "http://blogs.ajc.com/uga-sports-blog/2010/04/17/ugas-pope-headed-to-wake-forest-as-assistant-coach-and-other-notes/?cxntfid=blogs_uga_sports_blog",
       "http://www.deseretnews.com/article/700136488/BYU-basketball-Dave-Rose-hires-Mark-Pope-to-replace-Dave-Rice.html",
       "https://byucougars.com/staff/m-basketball/80934/Mark-Pope",
-      "https://kslsports.com/477336/tiktok-mark-pope-byu-basketball-pushin-p-gunna/"
+      "https://kslsports.com/477336/tiktok-mark-pope-byu-basketball-pushin-p-gunna/",
+      "https://ukathletics.com/roster/coach/mark-pope"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -37941,7 +37942,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Kentucky",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "English"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "BYU",
@@ -37977,7 +37984,8 @@
     "Sources": [
       "https://ukathletics.com/sports/mbball/roster/coach/mark-pope/",
       "https://en.wikipedia.org/wiki/Mark_Pope",
-      "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html"
+      "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html",
+      "https://ukathletics.com/roster/coach/mark-pope"
     ],
     "ResearchDate": "2026-12-01"
   },
