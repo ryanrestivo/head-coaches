@@ -29211,7 +29211,10 @@
       "Rhode Island (A-10): 2022-23: 9-22 (.290, 5-13, 14th), 2023-24: 12-20 (.375, 6-12, T-10th), 2024-25: 18-13 (.581, 7-11, T-10th), 2025-26: 16-16 (.500, 7-11, 10th); 62-72 (.463) (Wikipedia + SR + URI official)"
     ],
     "Education": [
-      "North Carolina State (2003) (SR)"
+      {
+        "Undergraduate College": "NC State",
+        "UndergraduateYear": 2002
+      }
     ],
     "HeadCoachingRecords": [
       "Dayton (A-10) 2011-17: 139-63 (.688) - A-10 regular-season champs 2016-17 (also 2015-16), A-10 COY 2016-17; four NCAAs (2014-17) incl. 2014 Elite Eight; NIT 2012 (URI official + Wikipedia + SR)",
