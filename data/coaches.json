@@ -19513,7 +19513,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Wisconsin-Whitewater",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "Business Administration"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2016-19",
@@ -19533,7 +19539,8 @@
       "http://big12sports.com/documents/2024/3/10/2023_24_All_Big_12_MBB_Teams.pdf",
       "http://big12sports.com/news/2024/3/16/mens-basketball-no-7-iowa-state-wins-phillips-66-big-12-mbb-championship-final-69-41-over-no-1-houston.aspx",
       "http://big12sports.com/news/2025/3/10/phillips-66-all-big-12-mens-basketball-awards-announced.aspx",
-      "http://hoopedia.nba.com/index.php?title=Chipola_College"
+      "http://hoopedia.nba.com/index.php?title=Chipola_College",
+      "https://unlvrebels.com/sports/mens-basketball/roster/coaches/tj-otzelberger/3303"
     ],
     "ResearchDate": "2026-09-05"
   },
