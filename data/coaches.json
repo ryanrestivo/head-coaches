@@ -11848,10 +11848,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Kenyon",
+        "UndergraduateYear": 1991,
+        "UndergraduateDegree": "B.S. Biology"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Richard_Barron"
+      "https://en.wikipedia.org/wiki/Richard_Barron",
+      "https://goblackbears.com/sports/mens-basketball/roster/coaches/richard-barron/523"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Richard Barron' is a disambig page (books/translations/academic); no clean article for the Maine basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
