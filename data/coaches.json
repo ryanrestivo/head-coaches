@@ -14022,7 +14022,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Maryland",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "Government and Politics"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2021-22",
@@ -14032,7 +14038,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Dave_Dickerson_(basketball)"
+      "https://en.wikipedia.org/wiki/Dave_Dickerson_(basketball)",
+      "https://upstatespartans.com/sports/mens-basketball/roster/coaches/dave-dickerson/264"
     ],
     "ResearchDate": "2026-09-05"
   },
