@@ -5591,8 +5591,8 @@
     "Education": [
       {
         "Undergraduate College": "Wooster",
-        "Undergraduate Year": 1997,
-        "Undergraduate Degree": "B.S."
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Business Economics"
       }
     ],
     "PostseasonExperience": [
@@ -5608,7 +5608,8 @@
       "http://www.coachesdatabase.com/lamont-paris-hired-chattanooga/",
       "http://www.uwbadgers.com/mobile/staff.aspx?staff=247",
       "https://naismithtrophy.com/2024-werner-ladder-naismith-college-coach-of-the-year-finalists/",
-      "https://thecourier.com/news/376904/ap-source-findlay-high-graduate-paris-heading-to-south-carolina/"
+      "https://thecourier.com/news/376904/ap-source-findlay-high-graduate-paris-heading-to-south-carolina/",
+      "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -29509,7 +29510,11 @@
       "Career: 155-141 (.524) (Wikipedia + SR)"
     ],
     "Education": [
-      "College of Wooster (1996, business economics); Indiana State (2000, recreation and sports management) (USC official)"
+      {
+        "Undergraduate College": "Wooster",
+        "UndergraduateYear": 1996,
+        "Undergraduate Degree": "Business Economics"
+      }
     ],
     "HeadCoachingRecords": [
       "Chattanooga (SoCon) 2017-22: 87-72 (.547) - 2021-22 SoCon regular-season + tournament champions and NCAA first round; 2022 SoCon COY (USC official + Wikipedia + SR)",
@@ -29525,7 +29530,8 @@
       "https://gamecocksonline.com/sports/mbball/roster/coach/lamont-paris/",
       "https://gamecocksonline.com/news/2022/03/24/paris-named-33rd-head-mens-basketball-coach-at-university-of-south-carolina/",
       "https://en.wikipedia.org/wiki/Lamont_Paris",
-      "https://www.sports-reference.com/cbb/coaches/lamont-paris-1.html"
+      "https://www.sports-reference.com/cbb/coaches/lamont-paris-1.html",
+      "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday"
     ],
     "ResearchDate": "2026-12-01"
   },
