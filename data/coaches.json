@@ -24447,7 +24447,12 @@
         "WinPct": 0.3293
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Indiana; Evansville",
+        "UndergraduateYear": 1988
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Wartburg",
@@ -24530,7 +24535,9 @@
       "https://en.wikipedia.org/wiki/Marty_Simmons",
       "https://eiupanthers.com/news/2021/3/31/mens-basketball-eiu-announces-marty-simmons-as-next-basketball-coach.aspx",
       "https://www.espn.com/mens-college-basketball/story/_/id/24132731/ex-evansville-coach-marty-simmons-join-clemson-basketball-staff",
-      "https://www.courierpress.com/story/sports/college/evansville/2021/03/31/former-evansville-coach-marty-simmons-hired-eastern-illinois/4819899001/"
+      "https://www.courierpress.com/story/sports/college/evansville/2021/03/31/former-evansville-coach-marty-simmons-hired-eastern-illinois/4819899001/",
+      "https://www.sports-reference.com/cbb/coaches/marty-simmons-1.html",
+      "https://www.dailyeasternnews.com/2022/04/20/how-life-basketball-brought-simmons-to-eiu/"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "FOUR head-coaching stints, each with a source-printed per-stop total from the Wikipedia record table (all seasons sum exactly): Wartburg 10-14 (.417, 1996-97, D3), SIU Edwardsville 88-59 (.599, 2002-07, D2), Evansville 184-175 (.513, 2007-18, D1 MVA), Eastern Illinois 54-110 (.329, 2021-present, D1 OVC); the table's 'Total: 336-358' line corroborates all four (10+88+184+54 wins, 14+59+175+110 losses). UNUSUAL FOR THIS DATASET: I included the D3 (Wartburg) and D2 (SIU Edwardsville) stints in HeadCoachingRecords because complete per-stop W-L is stated in the source - if the dataset is meant to be D1-only, drop the first two entries and I'll re-commit. Named EIU head coach March 31, 2021 per the official EIU PR (verified 200); CSV row 'Previous = Clemson / Special Assistant to HC' - the Wikipedia infobox says Clemson 2018-21 'asst. to the HC' and the 2018 ESPN piece is the Clemson-staff hire story; I used 'Assistant Coach' (flag if 'Special Assistant' is the exact title you want). His 2014-15 CIT championship with Evansville is in PostseasonExperience (per the record table). Postseason otherwise per the table's Postseason column (no D1 postseason for the EIU seasons so far). Education empty: the article's 'graduated in 1983' line is about his HIGH SCHOOL career (2,986 career points, 3rd in Illinois state history) - he then played at Indiana 1983-85 and Evansville 1986-88 (both excluded as playing); no college degree is stated. Stints otherwise per the Wikipedia infobox, cross-checked against the official EIU PR and the 2018 ESPN Clemson hire story (202 redirect, real URL). Sources verified from this IP: Wikipedia (200), official EIU PR (200), ESPN (202, real URL); the Courier-Press hire story is a real URL but 402 (paywall) from this IP; the old Clemson profile (clemsontigers.com/coaches/marty-simmons) 404s - excluded."
