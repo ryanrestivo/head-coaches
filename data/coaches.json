@@ -25178,7 +25178,7 @@
     "Education": [
       {
         "Undergraduate College": "Florida Atlantic",
-        "Undergraduate Year": 2000,
+        "UndergraduateYear": 2000,
         "Undergraduate Degree": "(degree type not stated)"
       }
     ],
@@ -39823,7 +39823,7 @@
       {
         "Undergraduate College": "Florida Atlantic",
         "UndergraduateYear": 2000,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "(degree type not stated)"
       },
       {
         "Graduate College": "Lynn",
