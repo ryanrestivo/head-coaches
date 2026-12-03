@@ -4748,7 +4748,12 @@
         "WinPct": 0.644
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Delta State",
+        "UndergraduateYear": 1988
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2011-12",
@@ -4774,7 +4779,8 @@
       "https://gojacks.com/news/2012/3/29/205405755.aspx",
       "https://openprairie.sdstate.edu/cgi/viewcontent.cgi?article=1007&amp;context=basketball-guides",
       "https://siusalukis.com/news/2024/3/28/mens-basketball-news-scott-nagy-named-southern-illinois-mens-basketball-coach",
-      "https://siusalukis.com/news/2024/3/8/mens-basketball-news-southern-illinois-parts-ways-with-mens-basketball-head-coach-bryan-mullins"
+      "https://siusalukis.com/news/2024/3/8/mens-basketball-news-southern-illinois-parts-ways-with-mens-basketball-head-coach-bryan-mullins",
+      "https://wsuraiders.com/news/2016/4/4/210860904"
     ],
     "ResearchDate": "2026-09-05"
   },
