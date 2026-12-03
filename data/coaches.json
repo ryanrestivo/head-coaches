@@ -31262,7 +31262,10 @@
       "NAMED THE 24TH HEAD COACH AT WEST VIRGINIA on March 26, 2025 (a five-year deal; one of the nation's top defensive masterminds; 213-62 (.775) in eight seasons as a head coach) - 2025-26: 21-14 (.600, 9-9) + the 2026 COLLEGE BASKETBALL CROWN TITLE (wins over Stanford, Creighton + Oklahoma in Las Vegas); 2026-27: 5-2 so far (WVU official + SR)"
     ],
     "Education": [
-      "Texas A&M-Commerce (2003) (UNT official + WVU official)"
+      {
+        "Undergraduate College": "Texas A&M-Commerce",
+        "UndergraduateYear": 2003
+      }
     ],
     "HeadCoachingRecords": [
       "Paris Junior College (NJCAA) 2006-2009: 26-4, 30-7 (NJCAA D-I Elite Eight), 25-6 (UNT official + WVU official)",
