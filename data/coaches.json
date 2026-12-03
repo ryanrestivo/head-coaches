@@ -3888,8 +3888,8 @@
     "Education": [
       {
         "Undergraduate College": "UC Davis",
-        "Undergraduate Year": 2005,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 2005,
+        "Undergraduate Degree": "Economics"
       }
     ],
     "PostseasonExperience": [],
@@ -3898,7 +3898,8 @@
       "https://gostanford.com/news/2021/4/27/mens-basketball-ehsan-joins-mens-basketball-staff.aspx",
       "https://uabsports.com/coaches.aspx?rc=1257&amp;path=mbball",
       "https://uicflames.com/news/2024/4/1/mens-basketball-rob-ehsan-named-uic-mens-basketball-head-coach.aspx",
-      "https://www.al.com/sports/index.ssf/2016/04/rob_ehsan_uab.html"
+      "https://www.al.com/sports/index.ssf/2016/04/rob_ehsan_uab.html",
+      "https://uicflames.com/staff-directory/rob-ehsan/2555"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -37710,7 +37711,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UC Davis",
+        "UndergraduateYear": 2005,
+        "Undergraduate Degree": "Economics"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "UAB",
