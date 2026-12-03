@@ -27345,7 +27345,10 @@
       "May 21, 2024: joined UMass as assistant coach under Frank Martin (Wikipedia)"
     ],
     "Education": [
-      "Eastern Kentucky University (Wikipedia + UTRGV game notes)"
+      {
+        "Undergraduate College": "Eastern Kentucky",
+        "UndergraduateYear": 1995
+      }
     ],
     "HeadCoachingRecords": [
       "Austin Peay (OVC) 2017-21: 76-51 (.598), 49-25 OVC (Wikipedia + letsgopeay + goutrgv)",
@@ -27361,7 +27364,8 @@
       "https://goutrgv.com/sports/mens-basketball/roster/coaches/matt-figger/2667",
       "https://goutrgv.com/news/2021-03-29/utrgv-athletics-taps-matt-figger-to-lead-mens-basketball-program.aspx",
       "https://letsgopeay.com/news/2021-03-29/mens-basketball-figger-resigns-national-search-for-replacement-to-begin-immediately.aspx",
-      "https://utrgvrider.com/a-story-far-from-finished"
+      "https://utrgvrider.com/a-story-far-from-finished",
+      "https://letsgopeay.com/coaches.aspx?rc=583&amp;path=mbball"
     ],
     "ResearchDate": "2026-11-30"
   },
