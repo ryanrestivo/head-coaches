@@ -19097,7 +19097,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UT Arlington",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.S. Marketing"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2025-26",
@@ -19107,7 +19113,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Scott_Cross_(basketball)"
+      "https://en.wikipedia.org/wiki/Scott_Cross_(basketball)",
+      "https://troytrojans.com/sports/mens-basketball/roster/coaches/scott-cross/1974"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Combined UT Arlington + Troy record not cleanly extracted; 2019 Troy tenure well-documented."
