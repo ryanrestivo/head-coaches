@@ -18382,10 +18382,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Southern Illinois",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": "Finance"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Bryan_Mullins_(basketball)"
+      "https://en.wikipedia.org/wiki/Bryan_Mullins_(basketball)",
+      "https://siusalukis.com/news/2019/3/20/mens-basketball-bryan-mullins-named-saluki-basketball-head-coach"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Bryan Mullins (basketball)' stub; no coaching-career table. Hired at Southern Illinois 2019; prior roles and record not extracted - flagged for Ryan to verify."
