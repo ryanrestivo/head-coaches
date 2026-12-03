@@ -1728,7 +1728,7 @@
       {
         "Undergraduate College": "Butler",
         "UndergraduateYear": 2001,
-        "UndergraduateDegree": "B.A. Journalism"
+        "Undergraduate Degree": "B.A."
       }
     ]
   },
@@ -6486,7 +6486,7 @@
     "Education": [
       {
         "Undergraduate College": "Butler",
-        "Undergraduate Year": 2001,
+        "UndergraduateYear": 2001,
         "Undergraduate Degree": "B.A."
       }
     ],
