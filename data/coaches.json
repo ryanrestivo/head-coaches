@@ -16141,14 +16141,21 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Cal State Los Angeles",
+        "UndergraduateYear": 1999,
+        "UndergraduateDegree": "B.A. Liberal Studies"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Byron_Rimm_(basketball)",
       "http://goislanders.com/news/2016/10/12/mens-basketball-wilson-adds-byron-rimm-to-staff.aspx",
       "http://naia.org/basketball/wdi/championship/2002/qualplan.html",
       "http://web1.ncaa.org/app_data/statsPDFArchive/MBB2/A/Men's%20Basketball_Men's_Division%20II_1997_100_California%20State%20University,%20Los%20Angeles.pdf",
-      "http://www.chron.com/sports/college/article/Byron-Rimm-resigns-as-Prairie-View-A-M-basketball-6787759.php"
+      "http://www.chron.com/sports/college/article/Byron-Rimm-resigns-as-Prairie-View-A-M-basketball-6787759.php",
+      "https://iupuijags.com/news/2019/8/28/rimm-promoted-to-interim-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
