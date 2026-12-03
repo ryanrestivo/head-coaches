@@ -17822,14 +17822,21 @@
         "WinPct": 0.355
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Presbyterian",
+        "UndergraduateYear": 2007,
+        "UndergraduateDegree": "B.S. Accounting"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Quinton_Ferrell",
       "http://www.gobluehose.com/ViewArticle.dbml?ATCLID=211799326&amp;DB_OEM_ID=18100",
       "https://cofcsports.com/coaches.aspx?rc=544",
       "https://issuu.com/armyathletics/docs/2013_14_armymbbmediaguide",
-      "https://web.archive.org/web/20190411213301/https://issuu.com/armyathletics/docs/2013_14_armymbbmediaguide"
+      "https://web.archive.org/web/20190411213301/https://issuu.com/armyathletics/docs/2013_14_armymbbmediaguide",
+      "https://presby.edu/directory/quinton-ferrell"
     ],
     "ResearchDate": "2026-09-05"
   },
