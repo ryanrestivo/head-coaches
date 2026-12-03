@@ -13873,7 +13873,13 @@
         "Note": "college career (combined)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UAB",
+        "UndergraduateYear": 1985,
+        "UndergraduateDegree": "B.A. Business Administration"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2003-04",
@@ -13893,7 +13899,8 @@
       "http://www.espn.com/mens-college-basketball/story/_/id/12470420/etsu-buccaneers-fire-murry-bartow-coach",
       "http://www.espn.com/mens-college-basketball/story/_/id/25651854/ucla-bruins-fire-coach-steve-alford-woeful-start-season",
       "http://www.latimes.com/sports/ucla/la-sp-ucla-basketball-grace-20180414-story.html",
-      "https://gousfbulls.com/news/2016/8/16/211126793.aspx"
+      "https://gousfbulls.com/news/2016/8/16/211126793.aspx",
+      "https://uclabruins.com/sports/mens-basketball/roster/coaches/murry-bartow/3430"
     ],
     "ResearchDate": "2026-09-05"
   },
