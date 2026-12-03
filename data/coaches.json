@@ -28241,7 +28241,10 @@
       "Florida as head coach (fifth season, 2026-27): 2022-23: 16-17 (9-9; won at No. 2 Tennessee), 2023-24: 24-12 (11-7; SEC Tournament championship game), 2024-25: 36-4 (14-4; SEC Tournament CHAMPION and 2025 NCAA CHAMPION - the program's first national title since 2007 and third overall; Naismith Coach of the Year finalist), 2025-26: 27-8 (16-2, SEC regular-season champion, 2025-26 SEC Coach of the Year); 103-41 (.715) through four seasons; signed a six-year, $40.5 million extension in May 2025 (floridagators.com + SR + everycollegecoach.com)"
     ],
     "Education": [
-      "Saint Mary's (CA), business administration (2008) (floridagators.com + SR)"
+      {
+        "Undergraduate College": "Saint Mary's",
+        "UndergraduateYear": 2008
+      }
     ],
     "HeadCoachingRecords": [
       "San Francisco (WCC) 2019-22: 57-36 (.613); 2021-22: 24-10, first NCAA Tournament since 1998 (floridagators.com + SR)",
