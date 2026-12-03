@@ -49113,7 +49113,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Detroit Mercy; West Liberty",
+        "UndergraduateYear": 2013
+      },
+      {
+        "Graduate College": "Detroit Mercy",
+        "GraduateYear": 2015,
+        "GraduateDegree": "Master's"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Gannon",
@@ -49149,7 +49159,9 @@
     "Sources": [
       "https://lamarcardinals.com/sports/mens-basketball/roster/coaches/jordan-fee/3301",
       "https://lamarcardinals.com/news/2026/3/31/mens-basketball-lu-holds-introductory-press-conference-for-jordan-fee.aspx",
-      "https://www.lamaruniversitypress.com/2026/03/fee-named-mens-hoops-coach.php"
+      "https://www.lamaruniversitypress.com/2026/03/fee-named-mens-hoops-coach.php",
+      "https://en.wikipedia.org/wiki/Jordan_Fee",
+      "https://lamarcardinals.com/news/2026/3/14/mens-basketball-jordan-fee-tabbed-to-lead-cardinals-basketball-program.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
