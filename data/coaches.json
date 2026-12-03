@@ -3700,7 +3700,13 @@
         "WinPct": 0.411
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Mount Union",
+        "UndergraduateYear": 1993,
+        "UndergraduateDegree": "B.A. Business Management"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2016-17",
@@ -3714,7 +3720,8 @@
       "http://www.ohiobobcats.com/sports/m-baskbl/mtt/stewart_anthony00.html",
       "http://www.utmsports.com/coach.cfm?id=265&amp;sport=",
       "http://www.utmsports.com/fullstory.cfm?id=9203&amp;sport=MEN'S+BASKETBALL",
-      "https://catalog.utm.edu/content.php?catoid=5&amp;navoid=95"
+      "https://catalog.utm.edu/content.php?catoid=5&amp;navoid=95",
+      "https://hoopdirt.com/breaking-anthony-stewart-officially-named-head-basketball-coach-at-ut-martin"
     ],
     "ResearchDate": "2026-09-05"
   },
