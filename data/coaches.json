@@ -17641,7 +17641,13 @@
         "Note": "college career (WKU/SC/UNK)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Western Kentucky",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "B.A. Allied Language Arts"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2005-08",
@@ -17661,7 +17667,8 @@
       "http://espn.go.com/mens-college-basketball/tournament/history/_/team1/7903",
       "http://www.allcoachnetwork.com/horn/bio.html",
       "http://www.gamecocksonline.com/sports/m-baskbl/mtt/horn_darrin00.html",
-      "http://www.gamecocksonline.com/sports/m-baskbl/spec-rel/082609aab.html"
+      "http://www.gamecocksonline.com/sports/m-baskbl/spec-rel/082609aab.html",
+      "https://wkusports.com/news/2003/4/15/Darrin_Horn_Selected_Western_Kentucky_Men_s_Basketball_Head_Coach"
     ],
     "ResearchDate": "2026-09-05"
   },
