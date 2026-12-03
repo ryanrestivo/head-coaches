@@ -16711,10 +16711,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Tulane",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "B.S. Sport Management"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Greg_Gary_(basketball)"
+      "https://en.wikipedia.org/wiki/Greg_Gary_(basketball)",
+      "https://mercerbears.com/sports/mens-basketball/roster/coaches/greg-gary/2835"
     ],
     "ResearchDate": "2026-09-05"
   },
