@@ -2859,9 +2859,17 @@
       "https://slubillickens.com/sports/mens-basketball/roster/coaches/travis-ford/",
       "https://okstate.com/sports/mens-basketball/roster/coaches/travis-ford/",
       "https://umassminutemen.com/sports/mens-basketball/roster/coaches/travis-ford/",
-      "http://www.ekusports.com/sports/m-baskbl/mtt/ford_travis00.html"
+      "http://www.ekusports.com/sports/m-baskbl/mtt/ford_travis00.html",
+      "https://slubillikens.com/sports/mens-basketball/roster/coaches/travis-ford/1899"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "University of Kentucky",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Communications"
+      }
+    ]
   },
   {
     "School": "San Francisco",
