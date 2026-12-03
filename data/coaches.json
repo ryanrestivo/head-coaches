@@ -24740,9 +24740,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Lehigh University",
-        "Undergraduate Year": 2007,
-        "Undergraduate Degree": "Journalism (degree type not stated)"
+        "Undergraduate College": "Lehigh",
+        "UndergraduateYear": 2007
       }
     ],
     "HeadCoachingRecords": [
@@ -29847,7 +29846,10 @@
       "FIRED BY VILLANOVA on March 15, 2025 after a 51-47 tenure (the Wildcats never advanced past the Big East Tournament second round or reached the NCAA Tournament); joined the CHARLOTTE HORNETS as an assistant coach under Charles Lee on August 29, 2025 (Wikipedia)"
     ],
     "Education": [
-      "Lehigh (2007) (SR)"
+      {
+        "Undergraduate College": "Lehigh",
+        "UndergraduateYear": 2007
+      }
     ],
     "HeadCoachingRecords": [
       "Fordham (A-10) 2021-22: 16-16 (.500, 8-10, 8th) (Fordham official + Wikipedia + SR)",
@@ -29861,7 +29863,8 @@
       "https://fordhamsports.com/news/2022/4/20/mens-basketball-kyle-neptune-steps-down-as-fordham-head-mens-basketball-coach.aspx",
       "https://en.wikipedia.org/wiki/Kyle_Neptune",
       "https://www.sports-reference.com/cbb/coaches/kyle-neptune-1.html",
-      "https://www.sports-reference.com/cbb/schools/villanova/men/coaches.html"
+      "https://www.sports-reference.com/cbb/schools/villanova/men/coaches.html",
+      "https://fordhamsports.com/staff-directory/kyle-neptune/1479"
     ],
     "ResearchDate": "2026-12-01"
   },
