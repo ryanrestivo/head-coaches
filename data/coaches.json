@@ -22604,7 +22604,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Western State",
+        "UndergraduateYear": 2000
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Northern Colorado",
@@ -22641,7 +22646,8 @@
       "https://web.archive.org/web/20160129150113/http://www.kauffmansports.com/jeff-linder.php",
       "https://web.archive.org/web/20170802193157/http://www.broncosports.com/sports/m-baskbl/mtt/jeff_linder_843538.html",
       "https://issuu.com/usfdonsathletics/docs/usf_mens_bball_media_guide",
-      "https://en.wikipedia.org/wiki/Jeff_Linder"
+      "https://en.wikipedia.org/wiki/Jeff_Linder",
+      "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table \u2014 Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles \u2014 no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain."
