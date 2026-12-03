@@ -19953,7 +19953,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of Georgia",
+        "UndergraduateYear": 2006,
+        "UndergraduateDegree": "B.A. Business Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2021-22",
@@ -19967,7 +19973,8 @@
       "http://woffordterriers.com/news/2019/4/14/wofford-names-jay-mcauley-mens-basketball-head-coach.aspx",
       "http://woffordterriers.com/staff.aspx?staff=278",
       "http://www.espn.com/mens-college-basketball/story/_/id/26523852",
-      "http://www.furmanpaladins.com/sports/m-baskbl/mtt/MBKB_Assistant_2?view=bio"
+      "http://www.furmanpaladins.com/sports/m-baskbl/mtt/MBKB_Assistant_2?view=bio",
+      "https://woffordterriers.com/news/2019/4/14/wofford-names-jay-mcauley-mens-basketball-head-coach"
     ],
     "ResearchDate": "2026-09-05"
   },
