@@ -24368,7 +24368,16 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Genesee CC; Dominican College (NY)",
+        "UndergraduateYear": 1992
+      },
+      {
+        "Graduate College": "Buffalo State",
+        "Graduate Degree": "Master's (Student Personnel Administration)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "East Tennessee State",
@@ -24385,7 +24394,9 @@
       "https://soconsports.com/news/2021/4/5/desmond-oliver-named-etsu-mens-basketball-head-coach.aspx",
       "https://etsubucs.com/news/2023/3/10/IMPORTED_STORY_19596.aspx",
       "https://gousfbulls.com/news/2023/5/12/mens-basketball-usf-mens-basketball-names-desmond-oliver-assistant-coach.aspx",
-      "https://cornellbigred.com/sports/mens-basketball/roster/coaches/desmond-oliver/2190"
+      "https://cornellbigred.com/sports/mens-basketball/roster/coaches/desmond-oliver/2190",
+      "https://gousfbulls.com/sports/mens-basketball/roster/coaches/desmond-oliver/4944",
+      "https://utsports.com/sports/mens-basketball/roster/coaches/desmond-oliver/3322"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "East Tennessee State 27-37 (.422) is his only D1 head-coaching stop (2021-2023), from the Wikipedia record table per-stop line 'East Tennessee State: 27-37 (.422) 15-21 (.417)' - the two listed seasons (15-17, 12-20) sum exactly to it. Named ETSU head coach April 5, 2021 per the official SoCon PR (verified 200); CSV row 'Previous = Tennessee / Assistant Coach' matches. Parted ways with ETSU March 10, 2023 (official ETSU PR, 200), then South Florida assistant 2023-25 (official USF PR, 200), and head boys' basketball coach at North Tampa Christian Academy HS (FL) 2025-present per the Wikipedia infobox (SI announcement corroborates) - the in-progress high-school stint is Background-only with no record. Stints per the Wikipedia infobox and cross-checked verbatim against the official SoCon PR: Niagara 1994-97, Texas A&M 1997-98, Cornell 1998-2000, St. Bonaventure 2000-01, Rhode Island 2001-04, Georgia 2004-09, Canisius 2009-10, Charlotte 2010-15, Tennessee 2015-21 - all consistent. NOTE: his live Cornell staff bio (200) lists him as Cornell assistant coach, which the Wikipedia infobox does not mention at all (it goes USF 2023-25 -> North Tampa Christian 2025-present) - he may hold both jobs or the infobox may be stale; I followed the infobox and flag this for Ryan. Education empty: no degree is stated in the article (playing career was Genesee CC one season then Dominican College NY, both D2/JUCO - excluded). Postseason: no postseason tournament entries in the record table -> empty array. Sources verified from this IP: Wikipedia (200), official SoCon hire PR (200), official ETSU 2023 separation PR (200), official USF 2023 PR (200), live Cornell bio (200). The old ETSU 2021 hire URL from Wikipedia 404s (site restructure); the SoCon PR above is the verified 2021 hire source instead. AP and ESPN hiring stories are real URLs (AP 403 from this IP)."
