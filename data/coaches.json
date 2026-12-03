@@ -22860,7 +22860,13 @@
         "WinPct": 0.3929
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UMass; Hampton",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Sports Management"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Albany",
@@ -22877,7 +22883,11 @@
       "https://goterriers.com/sports/mens-basketball/roster/coaches/dwayne-killings/48",
       "https://owlsports.com/sports/mens-basketball/roster/coaches/dwayne-killings/710",
       "https://web.archive.org/web/20160804123112/http://www.uconnhuskies.com/sports/m-baskbl/spec-rel/070616aaa.html",
-      "https://en.wikipedia.org/wiki/Dwayne_Killings"
+      "https://en.wikipedia.org/wiki/Dwayne_Killings",
+      "https://www.sports-reference.com/cbb/coaches/dwayne-killings-1.html",
+      "https://www.albany.edu/news-center/news/2021-5-questions-coach-dwayne-killings",
+      "https://gomarquette.com/sports/mens-basketball/roster/coaches/dwayne-killings/610",
+      "https://uconnhuskies.com/news/2016/7/6/Dwayne_Killings_Joins_Men_s_Basketball_Coaching_Staff"
     ],
     "ResearchDate": "2026-11-29",
     "ReviewNote": "Albany 66-102 (.393) is his ONLY head-coaching stop (2021-present, per the record table) — attached. He was named Albany head coach 2021-03-17 (per the UAlbany hire PR), promoted from Marquette assistant/associate HC (2018-21). Earlier stints — Charlotte Hornets special assistant 2003-06, Temple asst. director of basketball ops 2006-09, Boston University assistant 2010-11, Temple assistant 2011-16, Connecticut assistant 2016-18, Marquette assistant/associate HC 2018-21 — were all ASSISTANT / administrative roles, no head-coaching records. The CSV 'Previous School / Role = UConn / Assistant Coach' matches (he was a UConn assistant 2016-18). Education: no college degree stated in the verified source (he played at UMass 1999-2001 and Hampton 2001-2003, but that is a playing career) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI/CIT appearances during his Albany seasons per the record table -> empty array."
