@@ -5116,14 +5116,21 @@
         "WinPct": 0.097
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Franklin & Marshall",
+        "UndergraduateYear": 1979,
+        "UndergraduateDegree": "History and Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Donnie_Marsh",
       "http://fgcuathletics.com/news/2018/5/21/mens-basketball-veteran-donnie-marsh-named-fgcu-mbb-associate-head-coach.aspx",
       "http://www.al.com/sports/index.ssf/2017/04/former_uab_assistant_basketbal.html",
       "http://www.cstv.com/sports/m-baskbl/stories/021606aay.html",
-      "http://www.trentonian.com/articles/2010/10/26/sports/doc4cc79837dda6f515486050.txt"
+      "http://www.trentonian.com/articles/2010/10/26/sports/doc4cc79837dda6f515486050.txt",
+      "https://aamusports.com/news/2017/4/12/mens-basketball-donnie-marsh-named-bulldogs-mens-head-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
