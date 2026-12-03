@@ -16785,10 +16785,17 @@
         "Note": "Merrimack tenures (2019-, per current record)"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Merrimack",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.S. Business"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Joe_Gallo_(basketball)"
+      "https://en.wikipedia.org/wiki/Joe_Gallo_(basketball)",
+      "https://merrimackathletics.com/news/2016/5/9/5_9_2016_1697.aspx?path=mbball"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "2019 hire at Merrimack (2nd stint). Prior HC at Robert Morris (2012-16). 2019- record/seasons not cleanly extracted - flagged."
