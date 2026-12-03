@@ -8340,14 +8340,21 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Southern Utah",
+        "UndergraduateYear": 1996,
+        "UndergraduateDegree": "B.S. Physical Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Barret_Peery",
       "http://goviks.com/news/2017/4/10/portland-state-names-barret-peery-as-new-mens-basketball-coach.aspx",
       "http://sodaho_ftp.sidearmsports.com/custompages/Men's%20Basketball/mediaguides/20142015mbbmediaguide.pdf",
       "http://www.santaclarabroncos.com/sports/m-baskbl/coaches/peery_barret?view=bio",
-      "https://web.archive.org/web/20170416044909/http://sodaho_ftp.sidearmsports.com/custompages/Men's%20Basketball/mediaguides/20142015mbbmediaguide.pdf"
+      "https://web.archive.org/web/20170416044909/http://sodaho_ftp.sidearmsports.com/custompages/Men's%20Basketball/mediaguides/20142015mbbmediaguide.pdf",
+      "https://goviks.com/sports/mens-basketball/roster/coaches/barret-peery/726"
     ],
     "ResearchDate": "2026-09-05"
   },
