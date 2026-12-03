@@ -40492,7 +40492,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Middle Tennessee State",
+        "UndergraduateYear": 2003,
+        "UndergraduateDegree": "B.S. Criminal Justice"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Eastern Florida State",
