@@ -8201,7 +8201,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Texas A&M",
+        "UndergraduateYear": 1996,
+        "UndergraduateDegree": "Finance"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-21",
@@ -8215,7 +8221,8 @@
       "http://www.baylorbears.com/sports/m-baskbl/mtt/paul_mills_95177.html",
       "http://www.coachesdatabase.com/paul-mills-oral-roberts-head-coach/",
       "http://www.riceowls.com:80/sports/mbball/bio.asp?PLAYER_ID=592",
-      "https://goshockers.com/news/2023/3/22/mens-basketball-mills-selected-to-lead-shocker-hoops-program.aspx"
+      "https://goshockers.com/news/2023/3/22/mens-basketball-mills-selected-to-lead-shocker-hoops-program.aspx",
+      "https://goshockers.com/sports/mens-basketball/roster/coaches/paul-mills/1372"
     ],
     "ResearchDate": "2026-09-05"
   },
