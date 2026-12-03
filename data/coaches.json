@@ -35162,8 +35162,7 @@
     "Education": [
       {
         "Undergraduate College": "Providence College",
-        "UndergraduateYear": 2005,
-        "UndergraduateDegree": "B.A. History"
+        "UndergraduateYear": 2005
       }
     ],
     "HeadCoachingRecords": [
@@ -46358,9 +46357,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Providence",
-        "UndergraduateYear": 2005,
-        "UndergraduateDegree": null
+        "Undergraduate College": "Providence College",
+        "UndergraduateYear": 2005
       }
     ],
     "HeadCoachingRecords": [
