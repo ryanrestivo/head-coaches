@@ -6096,7 +6096,13 @@
         "End": "2024"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Akron",
+        "UndergraduateYear": 1982,
+        "UndergraduateDegree": "B.S. Management"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2008-13",
@@ -6116,7 +6122,8 @@
       "http://gozips.com/sports/mbkb/coaches/dambrot_keith00?view=bio",
       "http://jewishcoaches.com/index.php/2013/04/08/keith-dambrot-wins-2013-red-auerbach-award/",
       "http://www.atlantic10.com/ViewArticle.dbml?DB_OEM_ID=31600&amp;ATCLID=211536292",
-      "http://www.clevelandjewishnews.com/features/sports/local_sports/james-high-school-coach-keith-dambrot-great-for-the-community/article_7cb3150a-0930-11e4-a1dc-0019bb2963f4.html"
+      "http://www.clevelandjewishnews.com/features/sports/local_sports/james-high-school-coach-keith-dambrot-great-for-the-community/article_7cb3150a-0930-11e4-a1dc-0019bb2963f4.html",
+      "https://gozips.com/sports/mens-basketball/roster/coaches/keith-dambrot/413"
     ],
     "ResearchDate": "2026-09-05"
   },
