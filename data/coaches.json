@@ -1146,7 +1146,7 @@
     "Education": [
       {
         "Undergraduate College": "Arizona",
-        "Undergraduate Year": 1998,
+        "UndergraduateYear": 1998,
         "Undergraduate Degree": "B.S. (Family Studies)"
       },
       {
@@ -45681,7 +45681,7 @@
       {
         "Undergraduate College": "Arizona",
         "UndergraduateYear": 1998,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "B.S. (Family Studies)"
       }
     ],
     "HeadCoachingRecords": [
