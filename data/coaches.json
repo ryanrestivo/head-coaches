@@ -9847,7 +9847,13 @@
         "Note": "combined college career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Alabama",
+        "UndergraduateYear": 1987,
+        "UndergraduateDegree": "Communications"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "1995-98",
@@ -9873,7 +9879,8 @@
       "http://grfx.cstv.com/photos/schools/alab/sports/m-baskbl/auto_pdf/2010-11-guide.pdf",
       "http://northcarolinastate.scout.com/2/1166587.html",
       "http://www.basketballreference.com/draft/draftyear.htm?yr=1987&amp;lg=N",
-      "http://www.gomatadors.com/coaches.aspx?rc=443&amp;path=mbball"
+      "http://www.gomatadors.com/coaches.aspx?rc=443&amp;path=mbball",
+      "https://gomatadors.com/staff-directory/mark-gottfried/248"
     ],
     "ResearchDate": "2026-09-05"
   },
