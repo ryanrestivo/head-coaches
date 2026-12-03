@@ -21526,10 +21526,19 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Ranger JC; Southwest Texas State (now Texas State)",
+        "UndergraduateYear": 1983,
+        "UndergraduateDegree": "B.S. Education"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Billy_Gillespie"
+      "https://en.wikipedia.org/wiki/Billy_Gillespie",
+      "https://en.wikipedia.org/wiki/Billy_Gillispie",
+      "https://www.sports-reference.com/cbb/coaches/billy-gillispie-1.html",
+      "https://12thman.com/news/2004/03/24/gillispie-named-am-basketball-coach"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia 'Billy Gillespie' article (12KB) has no coaching-career table (article may cover another Billy Gillespie). Hired at Tarleton 2020; prior roles and record not extracted - flagged for Ryan to verify."
