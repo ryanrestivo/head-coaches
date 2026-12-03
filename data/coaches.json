@@ -5431,8 +5431,7 @@
     "Education": [
       {
         "Undergraduate College": "Embry-Riddle (per playing career note)",
-        "Undergraduate Year": null,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 2008
       }
     ],
     "PostseasonExperience": [
@@ -27075,7 +27074,7 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Embry-Riddle",
+        "Undergraduate College": "Embry-Riddle (per playing career note)",
         "UndergraduateYear": 2008
       }
     ],
@@ -38514,9 +38513,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Embry-Riddle",
-        "UndergraduateYear": 2008,
-        "UndergraduateDegree": "B.S. Aerospace Studies"
+        "Undergraduate College": "Embry-Riddle (per playing career note)",
+        "UndergraduateYear": 2008
       },
       {
         "Graduate College": "California (Pa.)",
