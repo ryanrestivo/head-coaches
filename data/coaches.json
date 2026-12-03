@@ -2332,8 +2332,7 @@
     "Education": [
       {
         "Undergraduate College": "Arizona",
-        "Undergraduate Year": 1995,
-        "Undergraduate Degree": null
+        "UndergraduateYear": 2008
       }
     ],
     "PostseasonExperience": [
@@ -2348,7 +2347,8 @@
       "https://en.wikipedia.org/wiki/Damon_Stoudamire",
       "https://tigerswcc.com/sports/mens-basketball/roster/coaches/damon-stoudamire/",
       "http://pacifica.com/sports/mens-basketball/roster/coaches/damon-stoudamire/",
-      "https://www.nba.com/celtics/staff-directories/damon-stoudamire-assistant-coach"
+      "https://www.nba.com/celtics/staff-directories/damon-stoudamire-assistant-coach",
+      "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -30661,7 +30661,10 @@
       "Georgia Tech (ACC): 2023-24: 14-18 (.438, 7-13, T-12th) - three WINS OVER TOP-25 TEAMS (Mississippi State, Duke, North Carolina) and five wins over postseason teams (incl. Sweet 16 teams Clemson, Duke, North Carolina); 2024-25: 17-15 (.533, 8-11, 8th) - a 7-3 final-ten finish, the team's FIRST ACC TOURNAMENT OPENING-ROUND BYE SINCE THE 2021 ACC TITLE and first ACC Tournament win since 2021, plus an NIT bid; a 2025 Ben Jobe Award finalist; 2025-26: 11-22 (.333) - finished LAST in the ACC; recruiting classes ranked No. 20 (2024) and No. 13 (2025) nationally (247Sports Composite); 42-55 (.432) overall, 19-39 (.327) in the ACC; LEFT AFTER THREE SEASONS (2026) to join LSU as an assistant (Wikipedia + SR + ramblinwreck + LSU)"
     ],
     "Education": [
-      "Arizona (2008, bachelor's; played 1991-1995) (Wikipedia + ramblinwreck)"
+      {
+        "Undergraduate College": "Arizona",
+        "UndergraduateYear": 2008
+      }
     ],
     "HeadCoachingRecords": [
       "Pacific (WCC) 2016-2021: 2019-20: 23-10 (WCC COY; Ben Jobe Award); 2020-21: 9-9; 71-77 (.480) (Wikipedia + SR + ramblinwreck)",
@@ -30676,7 +30679,8 @@
       "https://ramblinwreck.com/staff/damon-stoudamire-2",
       "https://en.wikipedia.org/wiki/Damon_Stoudamire",
       "https://www.sports-reference.com/cbb/coaches/damon-stoudamire-1.html",
-      "https://lsusports.net/sports/mb/roster/season/2026-27/staff/damon-stoudamire"
+      "https://lsusports.net/sports/mb/roster/season/2026-27/staff/damon-stoudamire",
+      "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff"
     ],
     "ResearchDate": "2026-12-01"
   },
