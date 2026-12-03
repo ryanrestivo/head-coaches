@@ -39619,7 +39619,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Queen's University (Ontario, Canada)",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.S. Sociology"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Carleton",
@@ -39653,7 +39659,9 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Dave_Smart",
       "https://pacifictigers.com/sports/mens-basketball/roster/coaches/dave-smart/1237",
-      "https://pacific.edu/pacific-newsroom/pacific-names-dave-smart-mens-basketball-head-coach"
+      "https://pacific.edu/pacific-newsroom/pacific-names-dave-smart-mens-basketball-head-coach",
+      "https://coachesdatabase.com/dave-smart",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/11/24/G7_Jacksonville.pdf"
     ],
     "ResearchDate": "2026-12-01"
   },
