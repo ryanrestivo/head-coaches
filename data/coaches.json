@@ -4962,9 +4962,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Taylor",
-        "UndergraduateYear": 1994,
-        "UndergraduateDegree": "B.S. Mathematics"
+        "Undergraduate College": "Taylor (IN)",
+        "UndergraduateYear": 1994
       }
     ],
     "PostseasonExperience": [
@@ -47499,8 +47498,7 @@
     "Education": [
       {
         "Undergraduate College": "Taylor (IN)",
-        "UndergraduateYear": 1994,
-        "UndergraduateDegree": null
+        "UndergraduateYear": 1994
       }
     ],
     "HeadCoachingRecords": [
