@@ -11628,13 +11628,7 @@
     "Education": [
       {
         "Undergraduate College": "Hampden-Sydney",
-        "Undergraduate Year": null,
-        "Undergraduate Degree": "B.A."
-      },
-      {
-        "Undergraduate College": "University of Virginia",
-        "Undergraduate Year": null,
-        "Undergraduate Degree": "JD"
+        "UndergraduateYear": 1996
       }
     ],
     "PostseasonExperience": [],
@@ -11643,7 +11637,8 @@
       "http://longwoodlancers.com/news/2018/3/21/longwood-names-umbcs-griff-aldrich-head-mens-basketball-coach.aspx",
       "http://longwoodlancers.com/staff.aspx?staff=236",
       "http://umbcretrievers.com/sports/mbkb/coaches/Griff_Aldrich?view=bio",
-      "http://www.hscathletics.com/sports/mbkb/2017-18/releases/20180316k79tgw"
+      "http://www.hscathletics.com/sports/mbkb/2017-18/releases/20180316k79tgw",
+      "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -49617,7 +49612,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Hampden-Sydney",
+        "UndergraduateYear": 1996
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Longwood",
@@ -49640,7 +49640,8 @@
     "Sources": [
       "https://pepperdinewaves.com/staff-directory/griff-aldrich/490",
       "https://www.pepperdine.edu/newsroom/articles/griff-aldrich-named-pepperdine-head-mens-basketball-coach-2026.htm",
-      "https://en.wikipedia.org/wiki/Griff_Aldrich"
+      "https://en.wikipedia.org/wiki/Griff_Aldrich",
+      "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach"
     ],
     "ResearchDate": "2026-12-01"
   },
