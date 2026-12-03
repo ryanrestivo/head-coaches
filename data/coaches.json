@@ -44487,7 +44487,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "East Tennessee State",
+        "UndergraduateYear": 2002,
+        "UndergraduateDegree": "B.S. Sport Management"
+      },
+      {
+        "Graduate College": "East Tennessee State",
+        "GraduateYear": 2004,
+        "GraduateDegree": "Master of Arts (Sports Management)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Navy",
@@ -44515,7 +44526,8 @@
     "Sources": [
       "https://navysports.com/sports/mens-basketball/roster/coaches/jon-perry/2787",
       "https://en.wikipedia.org/wiki/Jon_Perry",
-      "https://sports-reference.com/cbb/coaches/jon-perry-1.html"
+      "https://sports-reference.com/cbb/coaches/jon-perry-1.html",
+      "https://navysports.com/sports/mens-basketball/roster/coaches/jon-perry/105"
     ],
     "ResearchDate": "2026-12-01"
   },
