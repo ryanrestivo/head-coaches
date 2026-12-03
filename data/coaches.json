@@ -49797,7 +49797,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Loyola (MD)",
+        "UndergraduateYear": 1994,
+        "UndergraduateDegree": "B.A. History"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "North Carolina",
@@ -49812,7 +49818,11 @@
     "Sources": [
       "https://www.sportingnews.com/us/ncaa-basketball/news/north-carolina-hiring-michael-malone-tar-heels/3e80a30abfe052f28a8244f6",
       "https://www.forbes.com/sites/adamzagoria/2026/04/06/north-carolina-to-hire-former-nba-championship-coach-michael-malone/",
-      "https://africa.espn.com/mens-college-basketball/story/_/id/48413731/michael-malone-north-carolina-how-nba-college-coaches-recruits"
+      "https://africa.espn.com/mens-college-basketball/story/_/id/48413731/michael-malone-north-carolina-how-nba-college-coaches-recruits",
+      "https://goheels.com/sports/mens-basketball/roster/coaches/michael-malone/4755",
+      "https://en.wikipedia.org/wiki/Michael_Malone",
+      "https://www.shp.org/list-detail?pk=145047",
+      "https://www.newsobserver.com/sports/college/acc/unc/article315317930.html"
     ],
     "ResearchDate": "2026-12-01"
   },
