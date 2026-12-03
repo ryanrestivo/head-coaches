@@ -27415,7 +27415,17 @@
       "2023-24: 21-13; 2024-25: 18-15 (sports-reference + lvsportsbiz)",
       "FIRED by AD Erick Harper in March 2025 after four seasons (76-55); the Rebels never reached the NCAA Tournament during his tenure (ESPN + lvsportsbiz)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Arizona State; UNLV",
+        "UndergraduateYear": 2006,
+        "UndergraduateDegree": "B.A. Justice Studies"
+      },
+      {
+        "Graduate College": "Oklahoma",
+        "Graduate Degree": "Master's (Human Relations)"
+      }
+    ],
     "HeadCoachingRecords": [
       "UNLV (Mountain West) 2021-25: 76-55 (.580) - 2021-22: 18-14, 2022-23: 19-13, 2023-24: 21-13, 2024-25: 18-15 (sports-reference + ESPN + lvsportsbiz + unlvrebels)"
     ],
@@ -27426,7 +27436,9 @@
       "https://espn.com/mens-college-basketball/story/_/id/44266303/head-coach-kevin-kruger-fired-4-season-rebels",
       "https://sports-reference.com/cbb/coaches/kevin-kruger-1.html",
       "https://lvsportsbiz.com/2025-03-15/unlv-basketball-coach-wanted-athletic-director-erick-harper-fires-kevin-kruger",
-      "https://nytimes.com/athletic/2902518/2021-10-21/staying-on-the-strip-new-unlv-coach-kevin-kruger-wants-to-start-a-successful-vegas-residency"
+      "https://nytimes.com/athletic/2902518/2021-10-21/staying-on-the-strip-new-unlv-coach-kevin-kruger-wants-to-start-a-successful-vegas-residency",
+      "https://en.wikipedia.org/wiki/Kevin_Kruger",
+      "https://coachesdatabase.com/kevin-kruger"
     ],
     "ResearchDate": "2026-11-30",
     "ReviewNote": "Data conflict: Wikipedia's 'List of UNLV Runnin' Rebels head coaches' shows Kruger at 58-40 (2021-2025), but ESPN, sports-reference and LVSportsBiz all show 76-55, and the four-season sum (18-14 + 19-13 + 21-13 + 18-15) equals 76-55 - I used the latter."
