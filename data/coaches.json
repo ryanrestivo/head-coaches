@@ -16230,14 +16230,21 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Eastern Washington",
+        "UndergraduateYear": 1998,
+        "UndergraduateDegree": "B.A. Communications"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Zac_Claus_(basketball)",
       "http://nevadasportsnet.com/news/reporters/ex-nevada-assistant-zac-claus-gets-idahos-full-time-head-coaching-job",
       "https://govandals.com/news/2020/2/25/zac-claus-named-head-coach-of-vandal-mens-basketball.aspx",
       "https://govandals.com/news/2023/2/27/mens-basketball-idaho-athletics-announces-leadership-change-for-vandal-mens-basketball.aspx",
-      "https://govandals.com/staff-directory/zac-claus/63"
+      "https://govandals.com/staff-directory/zac-claus/63",
+      "https://govandals.com/sports/mens-basketball/roster/coaches/zac-claus/10"
     ],
     "ResearchDate": "2026-09-05"
   },
