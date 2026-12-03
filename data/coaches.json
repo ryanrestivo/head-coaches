@@ -9571,10 +9571,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "UAB",
+        "UndergraduateYear": 1992,
+        "UndergraduateDegree": "Criminal Justice"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Dylan_Howard"
+      "https://en.wikipedia.org/wiki/Dylan_Howard",
+      "https://alcornsports.com/news/2022/5/19/braves-hire-dylan-howard-as-mens-basketball-associate-head-coach.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Thin Wikipedia article; no coaching-career table rendered. Hired at Alabama A&M 2018; prior roles and record not extracted \u2014 flagged for Ryan to verify."
