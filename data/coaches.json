@@ -2494,9 +2494,17 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Terry_Porter",
       "https://gopilots.com/sports/mens-basketball/roster/coaches/terry-porter/",
-      "https://www.nba.com/bucks/coaches/terry-porter/"
+      "https://www.nba.com/bucks/coaches/terry-porter/",
+      "https://www.nba.com/suns/news/porter_080609.html"
     ],
-    "ResearchDate": "2026-09-05"
+    "ResearchDate": "2026-09-05",
+    "Education": [
+      {
+        "Undergraduate College": "Wisconsin-Stevens Point",
+        "UndergraduateYear": 1985,
+        "UndergraduateDegree": "B.S. Communications"
+      }
+    ]
   },
   {
     "School": "Rutgers",
