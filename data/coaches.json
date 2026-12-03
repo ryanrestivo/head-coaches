@@ -13353,8 +13353,7 @@
     "Education": [
       {
         "Undergraduate College": "Mount St. Mary's",
-        "UndergraduateYear": 2004,
-        "UndergraduateDegree": "B.A. Rhetoric and Communications"
+        "UndergraduateYear": 2004
       }
     ],
     "PostseasonExperience": [
@@ -15670,8 +15669,7 @@
     "Education": [
       {
         "Undergraduate College": "Mount St. Mary's",
-        "UndergraduateYear": 2004,
-        "UndergraduateDegree": "B.A. Rhetoric and Communications"
+        "UndergraduateYear": 2004
       }
     ],
     "PostseasonExperience": [
@@ -41922,9 +41920,8 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Mt. St. Mary's",
-        "UndergraduateYear": 2004,
-        "UndergraduateDegree": null
+        "Undergraduate College": "Mount St. Mary's",
+        "UndergraduateYear": 2004
       }
     ],
     "HeadCoachingRecords": [
