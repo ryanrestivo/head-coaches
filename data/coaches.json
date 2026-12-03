@@ -13359,7 +13359,13 @@
         "Note": "college HC career"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Mount St. Mary's",
+        "UndergraduateYear": 2004,
+        "UndergraduateDegree": "B.A. Rhetoric and Communications"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2013-17",
@@ -13375,7 +13381,8 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Jamion_Christian_(basketball)"
+      "https://en.wikipedia.org/wiki/Jamion_Christian_(basketball)",
+      "https://mountathletics.com/staff-directory/jamion-christian/289"
     ],
     "ResearchDate": "2026-09-05"
   },
