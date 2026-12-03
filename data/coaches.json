@@ -10701,10 +10701,17 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Kentucky",
+        "UndergraduateYear": 1996,
+        "UndergraduateDegree": "B.A. Communications"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Walter_McCarty_(basketball)"
+      "https://en.wikipedia.org/wiki/Walter_McCarty_(basketball)",
+      "https://kentucky.com/sports/college/kentucky-sports/ex-cats/article206368169.html"
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Wikipedia page is a player/football-focused disambig; no college coaching-career table rendered. Prior stints (Evansville 2018-, NBA asst) and record not extracted \u2014 flagged for Ryan to verify."
