@@ -20359,14 +20359,21 @@
         "WinPct": 0.52
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Iowa",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "Health Promotion"
+      }
+    ],
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jason_Shay_(basketball)",
       "http://www.etsubucs.com/mbasketball/coaches/",
       "https://web.archive.org/web/20150702111427/http://www.etsubucs.com/mbasketball/coaches/",
       "https://web.archive.org/web/20200508201724/https://www.thehawkeye.com/news/20200507/jason-shay-takes-reins-at-east-tennessee-state",
-      "https://www.cbssports.com/college-basketball/news/college-basketball-coaching-changes-tracker-east-tennessee-state-stays-in-house-for-steve-forbes-replacement/"
+      "https://www.cbssports.com/college-basketball/news/college-basketball-coaching-changes-tracker-east-tennessee-state-stays-in-house-for-steve-forbes-replacement/",
+      "https://etsubucs.com/sports/mens-basketball/roster/coaches/jason-shay/842"
     ],
     "ResearchDate": "2026-09-05"
   },
