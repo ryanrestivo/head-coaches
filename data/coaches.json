@@ -40139,7 +40139,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "University of San Diego",
+        "UndergraduateYear": 1987
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Nevada",
@@ -40207,7 +40212,8 @@
     "Sources": [
       "https://wikipedia.org/wiki/Eric_Musselman",
       "https://usctrojans.com/news/2024/4/4/musselman-named-usc-mens-basketball-head-coach",
-      "https://sports-reference.com/cbb/coaches/eric-musselman-1.html"
+      "https://sports-reference.com/cbb/coaches/eric-musselman-1.html",
+      "https://en.wikipedia.org/wiki/Eric_Musselman"
     ],
     "ResearchDate": "2026-12-01"
   },
