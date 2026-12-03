@@ -15294,7 +15294,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "California",
+        "UndergraduateYear": 2001,
+        "UndergraduateDegree": "B.A. Sociology"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-22",
@@ -15308,7 +15314,8 @@
       "https://abc17news.com/news/2025/03/20/mizzou-falls-victim-to-an-upset-season-comes-to-an-close-in-first-round-of-ncaa-tournament/",
       "https://blackbride.com/inspiration/modern-upscale-san-francisco-wedding/",
       "https://ftw.usatoday.com/2017/01/grayson-allen-duke-shove-florida-state-coach-loose-ball-video",
-      "https://gophersports.com/sports/mens-basketball/roster/coaches/armon-gates/3782"
+      "https://gophersports.com/sports/mens-basketball/roster/coaches/armon-gates/3782",
+      "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx"
     ],
     "ResearchDate": "2026-09-05"
   },
