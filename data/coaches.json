@@ -6335,7 +6335,13 @@
         "WinPct": 0.373
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Birmingham Southern",
+        "UndergraduateYear": 1976,
+        "UndergraduateDegree": "Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2020-21",
@@ -6349,7 +6355,8 @@
       "http://blogs.orlandosentinel.com/sports_college_ucf/2009/07/ucf-officially-hires-for-usf-head-coach-to-join-mens-basketball-staff.html",
       "http://www.goducks.com/coaches.aspx?rc=1535&amp;path=mbball",
       "http://www.tallahassee.com/story/sports/college/famu/2017/05/16/robert-mccullum-introduced-famus-new-basketball-coach/101752642/",
-      "http://www.tampabay.com/blogs/bulls/2007/12/mccullum-back-i.html"
+      "http://www.tampabay.com/blogs/bulls/2007/12/mccullum-back-i.html",
+      "https://famuathletics.com/sports/mens-basketball/roster/coaches/robert-mccullum/549"
     ],
     "ResearchDate": "2026-09-05"
   },
