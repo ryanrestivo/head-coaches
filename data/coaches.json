@@ -48545,7 +48545,18 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "FIU; Eckerd",
+        "UndergraduateYear": 2009,
+        "UndergraduateDegree": "B.A. Business Management"
+      },
+      {
+        "Graduate College": "Florida State",
+        "GraduateYear": 2011,
+        "GraduateDegree": "M.S. (Sports Management)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Daytona State",
@@ -48591,7 +48602,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Joey_Cantens",
       "https://fiusports.com/sports/mens-basketball/roster/coaches/joey-cantens/3476",
-      "https://miamiherald.com/sports/college/conference-usa/florida-international-university/article315233953.html"
+      "https://miamiherald.com/sports/college/conference-usa/florida-international-university/article315233953.html",
+      "https://www.miamiherald.com/sports/college/conference-usa/florida-international-university/article315546745.html"
     ],
     "ResearchDate": "2026-12-01"
   },
