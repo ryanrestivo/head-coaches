@@ -31015,7 +31015,10 @@
       "Then NC STATE HEAD COACH (2025-26): 20-14 (.588, 10-8, T-7th; an NCAA First Four); and named back to LSU (his second stint) as head coach in 2026 (Wikipedia + ESPN + SR)"
     ],
     "Education": [
-      "Clemson (2005) (Wikipedia + McNeese official)"
+      {
+        "Undergraduate College": "Clemson",
+        "UndergraduateYear": 2005
+      }
     ],
     "HeadCoachingRecords": [
       "Chattanooga (SoCon) 2013-2015: 18-15 (2nd; CIT), 22-10 (2nd); 40-25 (.615) (Wikipedia + SR)",
@@ -31035,7 +31038,8 @@
       "https://mcneesesports.com/sports/mens-basketball/roster/coaches/will-wade/1842",
       "https://en.wikipedia.org/wiki/Will_Wade",
       "https://www.sports-reference.com/cbb/coaches/will-wade-1.html",
-      "https://lsusports.net/sports/mb/roster/season/2026-27/staff/will-wade"
+      "https://lsusports.net/sports/mb/roster/season/2026-27/staff/will-wade",
+      "https://lsusports.net/roster/coach/will-wade"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -43990,7 +43994,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Clemson",
+        "UndergraduateYear": 2005
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "McNeese State",
@@ -44020,7 +44029,8 @@
     "Sources": [
       "https://www.sports-reference.com/cbb/coaches/will-wade-1.html",
       "https://en.wikipedia.org/wiki/Will_Wade",
-      "https://www.si.com/college/ncstate/looking-at-will-wade-s-record-in-the-ncaa-tournament"
+      "https://www.si.com/college/ncstate/looking-at-will-wade-s-record-in-the-ncaa-tournament",
+      "https://lsusports.net/roster/coach/will-wade"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -48391,7 +48401,12 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Clemson",
+        "UndergraduateYear": 2005
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Chattanooga",
@@ -48505,7 +48520,8 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Will_Wade",
       "https://lsusports.net/sports/mb/roster/season/2026-27/staff/will-wade",
-      "https://apnews.com/article/lsu-will-wade-coach-e2d346efb0d0f3b01b7151cc9b22ac8a"
+      "https://apnews.com/article/lsu-will-wade-coach-e2d346efb0d0f3b01b7151cc9b22ac8a",
+      "https://lsusports.net/roster/coach/will-wade"
     ],
     "ResearchDate": "2026-12-01"
   },
