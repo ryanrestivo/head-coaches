@@ -43887,7 +43887,18 @@
         "End": "2026"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Campbellsville",
+        "UndergraduateYear": 1990,
+        "UndergraduateDegree": "B.S. Business Administration"
+      },
+      {
+        "Graduate College": "Mississippi State",
+        "GraduateYear": 1992,
+        "GraduateDegree": "Master's (Sports Administration)"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Troy",
@@ -43910,7 +43921,10 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Phil_Cunningham_(basketball_coach)",
       "https://sports-reference.com/cbb/coaches/phil-cunningham-1.html",
-      "https://hoopsipedia.com/coaches/phil-cunningham"
+      "https://hoopsipedia.com/coaches/phil-cunningham",
+      "https://ulmwarhawks.com/sports/mens-basketball/roster/coaches/phil-cunningham/4240",
+      "http://kstatesports.com/staff-directory/phil-cunningham/1888",
+      "https://ulmwarhawks.com/news/2025/3/18/phil-cunningham-named-ulm-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01"
   },
