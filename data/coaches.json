@@ -15805,9 +15805,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Suffolk (per player career note)",
-        "Undergraduate Year": null,
-        "Undergraduate Degree": null
+        "Undergraduate College": "St. Bonaventure",
+        "UndergraduateYear": 1990,
+        "Undergraduate Degree": "Psychology"
       }
     ],
     "PostseasonExperience": [
@@ -15829,7 +15829,8 @@
       "http://texassports.com/coaches.aspx?rc=126",
       "http://utsports.com/coaches.aspx?rc=1892",
       "http://www.georgiastatesports.com/ViewArticle.dbml?ATCLID=211798542&amp;DB_OEM_ID=12700",
-      "http://www.georgiastatesports.com/ViewArticle.dbml?ATCLID=211798571&amp;DB_OEM_ID=12700"
+      "http://www.georgiastatesports.com/ViewArticle.dbml?ATCLID=211798571&amp;DB_OEM_ID=12700",
+      "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299"
     ],
     "ResearchDate": "2026-09-05"
   },
@@ -29361,7 +29362,11 @@
       "HIRED AT RICE on March 24, 2024 (the 26th head coach in program history) - 2024-25: 29-39 per SR (Wikipedia + riceowls + SR)"
     ],
     "Education": [
-      "St. Bonaventure (1990) (SR)"
+      {
+        "Undergraduate College": "St. Bonaventure",
+        "UndergraduateYear": 1990,
+        "Undergraduate Degree": "Psychology"
+      }
     ],
     "HeadCoachingRecords": [
       "Siena (MAAC) 2001-05: 58-70 (.453) - 2002 MAAC tournament champions, NCAA first-round win (SMU official + Wikipedia + SR)",
@@ -29380,7 +29385,8 @@
       "https://smumustangs.com/sports/mens-basketball/roster/coaches/rob-lanier/6127",
       "https://en.wikipedia.org/wiki/Rob_Lanier",
       "https://www.sports-reference.com/cbb/coaches/rob-lanier-1.html",
-      "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3131"
+      "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3131",
+      "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299"
     ],
     "ResearchDate": "2026-12-01"
   },
@@ -39563,7 +39569,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "St. Bonaventure",
+        "UndergraduateYear": 1990,
+        "Undergraduate Degree": "Psychology"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Siena",
