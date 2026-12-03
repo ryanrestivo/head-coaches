@@ -30258,7 +30258,10 @@
       "California: 2023-24 (Pac-12): 13-19 (.406, 9-11, T-6th); 2024-25 (ACC): 14-19 (.424, 6-14, 15th); 2025-26 (ACC): 22-12 (.647, 9-9, T-9th) + NIT second round; 49-50 (.495); signed a two-year contract extension through 2029-30 (March 12, 2024) (Wikipedia + SR + calbears)"
     ],
     "Education": [
-      "Stanford (2000); Stanford Graduate School of Business (MBA, 2012) (Wikipedia)"
+      {
+        "Undergraduate College": "Stanford",
+        "UndergraduateYear": 2000
+      }
     ],
     "HeadCoachingRecords": [
       "Utah Valley (WAC) 2019-23: 11-19, 11-11 (WAC regular-season co-champions), 20-12, 28-9 (WAC regular-season champions; NIT semifinals); 70-51 (.579); 2023 WAC COY (Wikipedia + SR + Cal Sports Camps)",
@@ -30273,7 +30276,8 @@
       "https://en.wikipedia.org/wiki/Mark_Madsen_(basketball)",
       "https://www.sports-reference.com/cbb/coaches/mark-madsen-1.html",
       "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6378",
-      "https://www.basketball-reference.com/coaches/madsema01c.html"
+      "https://www.basketball-reference.com/coaches/madsema01c.html",
+      "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140"
     ],
     "ResearchDate": "2026-12-01"
   },
