@@ -23832,7 +23832,7 @@
     "Education": [
       {
         "Undergraduate College": "University of North Carolina",
-        "Undergraduate Year": "2007",
+        "UndergraduateYear": 2007,
         "Undergraduate Degree": "Bachelor's (Political Science)"
       }
     ],
@@ -47655,9 +47655,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "North Carolina",
+        "Undergraduate College": "University of North Carolina",
         "UndergraduateYear": 2007,
-        "UndergraduateDegree": null
+        "Undergraduate Degree": "Bachelor's (Political Science)"
       }
     ],
     "HeadCoachingRecords": [
