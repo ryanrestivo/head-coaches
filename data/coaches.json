@@ -42284,7 +42284,13 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Fairleigh Dickinson",
+        "UndergraduateYear": 2011,
+        "UndergraduateDegree": "B.S. Media Communications"
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Cal St. Bakersfield",
@@ -42299,7 +42305,10 @@
     "Sources": [
       "https://www.turnto23.com/news/in-your-neighborhood/bakersfield/csub-mens-basketball-head-coach-rod-barnes-steps-down",
       "https://www.turnto23.com/news/in-your-neighborhood/bakersfield/csub-athletics-sees-many-transitions-as-president-forms-commission-to-address-improvements-to-programs",
-      "https://basketballquant.com/coaches/mike-scott"
+      "https://basketballquant.com/coaches/mike-scott",
+      "https://en.wikipedia.org/wiki/Mike_Scott_(basketball,_born_1986)",
+      "https://bamastatesports.com/sports/mens-basketball/roster/coaches/mike-scott/1568",
+      "https://recruit.prephero.com/colleges/california-state-university-bakersfield/mens-basketball"
     ],
     "ResearchDate": "2026-12-01"
   },
