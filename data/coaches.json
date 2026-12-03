@@ -5328,7 +5328,13 @@
         "End": "2024"
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Eastern Kentucky",
+        "UndergraduateYear": 1995,
+        "UndergraduateDegree": "Physical Education"
+      }
+    ],
     "PostseasonExperience": [
       {
         "Season": "2017-18",
