@@ -28391,7 +28391,10 @@
       "Twin brother Jarvis Hayes was a first-round pick in the 2003 NBA draft and joined the Georgia State staff as an assistant coach in 2019 (UGA Wire)"
     ],
     "Education": [
-      "Georgia (2004, child and family development) (Georgia State official + goxavier)"
+      {
+        "Undergraduate College": "Georgia",
+        "UndergraduateYear": 2004
+      }
     ],
     "HeadCoachingRecords": [
       "Xavier (interim) 2021-22: 4-0 (2022 NIT CHAMPIONSHIP - first in 64 years) (Georgia State official + ESPN)",
@@ -28408,7 +28411,8 @@
       "https://www.espn.com/mens-college-basketball/story/_/id/33683063/georgia-state-panthers-hires-former-xavier-musketeers-interim-coach-jonas-hayes-new-men-basketball-coach",
       "https://goxavier.com/sports/mens-basketball/roster/coaches/jonas-hayes/3560",
       "https://sports.yahoo.com/articles/georgia-state-moving-head-coach-124424104.html",
-      "https://www.sports-reference.com/cbb/coaches/jonas-hayes-1.html"
+      "https://www.sports-reference.com/cbb/coaches/jonas-hayes-1.html",
+      "https://georgiadogs.com/sports/mens-basketball/roster/coaches/jonas-hayes/3778"
     ],
     "ResearchDate": "2026-11-30"
   },
