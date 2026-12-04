@@ -9024,10 +9024,25 @@
    "http://www.daytondailynews.com/dayton-sports/university-of-dayton-flyers/uds-gregory-bids-farewell-in-emotional-team-meeting-1119831.html",
    "http://www.daytonflyers.com/mens/basketball/news/index.html?article_id=3546",
    "http://www.msuspartans.com/sports/m-baskbl/mtt/brian_gregory_15555.html",
-   "https://gousfbulls.com/sports/mens-basketball/roster/coaches/brian-gregory/5018"
+   "https://gousfbulls.com/sports/mens-basketball/roster/coaches/brian-gregory/5018",
+   "https://en.wikipedia.org/wiki/Brian_Gregory"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia TOC confirms stints (MSU, Dayton, GT, MSU, USF) but the coaching career table didn't parse. Records per-stint not extracted — flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia TOC confirms stints (MSU, Dayton, GT, MSU, USF) but the coaching career table didn't parse. Records per-stint not extracted — flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "Navy",
+    "Position": "G",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Navy Midshipman (4 years)"
+    ]
+   }
+  ]
  },
  {
   "School": "Southern",
