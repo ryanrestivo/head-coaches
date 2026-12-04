@@ -3799,9 +3799,25 @@
    "http://web1.ncaa.org/stats/StatsSrv/careercoach",
    "http://www.espn.com/mens-college-basketball/game?gameId=400989273",
    "http://www.heartlandsports.org/custompages/mbball/2013/confsked.htm",
-   "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
+   "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301",
+   "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/chris-beard/3057"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Texas",
+    "Position": "n/a",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "B.S. kinesiology (1995)",
+     "Student assistant under Tom Penders"
+    ]
+   }
+  ]
  },
  {
   "School": "Tulane",
@@ -27177,7 +27193,22 @@
    "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "School corrected Oakland->Texas Tech: Beard was Texas Tech HC (hired 2016); Oakland's 2021 HC was Greg Kampe. 'Oakland' did not match any Beard move. | Source: https://www.riotnorm.com/news/2016/4/11/chris-beard-named-texas-techs-head-basketball-coach"
+  "ReviewNote": "School corrected Oakland->Texas Tech: Beard was Texas Tech HC (hired 2016); Oakland's 2021 HC was Greg Kampe. 'Oakland' did not match any Beard move. | Source: https://www.riotnorm.com/news/2016/4/11/chris-beard-named-texas-techs-head-basketball-coach",
+  "Playing": [
+   {
+    "Team": "Texas",
+    "Position": "n/a",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "B.S. kinesiology (1995)",
+     "Student assistant under Tom Penders"
+    ]
+   }
+  ]
  },
  {
   "School": "Tulsa",
@@ -27526,7 +27557,22 @@
    "https://texastech.com/sports/mens-basketball/roster/coaches/chris-beard/2375",
    "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Texas",
+    "Position": "n/a",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "B.S. kinesiology (1995)",
+     "Student assistant under Tom Penders"
+    ]
+   }
+  ]
  },
  {
   "School": "Texas A&M Corpus Christi",
@@ -31603,9 +31649,25 @@
    "https://en.wikipedia.org/wiki/Chris_Beard",
    "https://www.sports-reference.com/cbb/coaches/chris-beard-1.html",
    "https://apnews.com/article/chris-beard-texas-ole-miss-b6b2fa526e721d9c40de49b967625271",
-   "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301"
+   "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301",
+   "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/chris-beard/3057"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Texas",
+    "Position": "n/a",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "B.S. kinesiology (1995)",
+     "Student assistant under Tom Penders"
+    ]
+   }
+  ]
  },
  {
   "School": "Montana St.",
