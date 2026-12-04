@@ -4,6 +4,17 @@
     "Conference": "SB",
     "Coach Name": "Grant McCasland",
     "Year": 2016,
+    "Playing": [
+      {
+        "School": "Baylor",
+        "Years": "1995-1999",
+        "Position": "Point guard",
+        "Points": null,
+        "Rebounds": null,
+        "Assists": null,
+        "Note": "walk-on, 4-season letterman, 7.3 PPG career over 47 games; Academic All-Big 12 HM senior (sports-reference + Texas Tech PR + Arkansas State PR + Wikipedia)"
+      }
+    ],
     "Background": [
       {
         "Organization": "Texas Tech",
