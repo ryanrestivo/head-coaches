@@ -13243,10 +13243,25 @@
    "http://grfx.cstv.com/photos/schools/pitt/sports/m-baskbl/auto_pdf/DavidCoxBio.pdf",
    "http://scarletknights.com/news/2010/5/18/David_Cox_Named_Associate_Head_Men_s_Basketball_Coach.aspx?path=mbball",
    "http://www.gorhody.com/sports/m-baskbl/2017-18/releases/20180404ld5s09",
-   "http://www.gorhody.com/sports/m-baskbl/coaches/cox_david?view=bio"
+   "http://www.gorhody.com/sports/m-baskbl/coaches/cox_david?view=bio",
+   "https://sports-reference.com/cbb/players/david-cox-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "The 2018 CSV row says 'Rhode Island' — Cox's 2018 stint is at **Maryland** (hired 2018 after leaving Rhode Island at end of 2017-18); the CSV may be mis-labeled. Flagged for Ryan to verify."
+  "ReviewNote": "The 2018 CSV row says 'Rhode Island' — Cox's 2018 stint is at **Maryland** (hired 2018 after leaving Rhode Island at end of 2017-18); the CSV may be mis-labeled. Flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "William & Mary",
+    "Position": "G",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "6.1 PPG (career)",
+    "Rebounds": "2.1 RPG (career)",
+    "Assists": "2.1 APG (career)",
+    "Honors": [
+     "4-year starter (CAA)"
+    ]
+   }
+  ]
  },
  {
   "School": "Saint Peter's",
