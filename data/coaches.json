@@ -17510,20 +17510,38 @@
   "Year": 2019,
   "Background": [
    {
-    "Organization": "Mesa HS",
+    "Organization": "Fort Scott CC (Kan.)",
+    "Role": "Assistant Coach",
+    "Start": "2004",
+    "End": "2005"
+   },
+   {
+    "Organization": "Mesa Community College (Ariz.)",
+    "Role": "Assistant Coach",
+    "Start": "2005",
+    "End": "2006"
+   },
+   {
+    "Organization": "Westwood HS (Mesa, Ariz.)",
+    "Role": "Head Coach",
+    "Start": "2005",
+    "End": "2006"
+   },
+   {
+    "Organization": "Mesa HS (Ariz.)",
     "Role": "Head Coach",
     "Start": "2006",
     "End": "2018"
    },
    {
     "Organization": "Northern Arizona",
-    "Role": "Assistant",
+    "Role": "Assistant Coach",
     "Start": "2018",
     "End": "2019"
    },
    {
     "Organization": "Northern Arizona",
-    "Role": "Interim HC",
+    "Role": "Interim Head Coach",
     "Start": "2019",
     "End": "2020"
    },
@@ -17536,40 +17554,28 @@
   ],
   "HeadCoachingRecords": [
    {
-    "Organization": "Mesa HS",
+    "Organization": "Mesa HS (Ariz.)",
     "Role": "Head Coach",
     "Start": "2006",
     "End": "2018",
     "Record": "277-110",
-    "WinPct": 0.716,
-    "Note": "high school"
+    "WinPct": 0.715
    },
    {
     "Organization": "Northern Arizona",
     "Role": "Head Coach",
     "Start": "2020",
-    "End": null,
-    "Record": "85-133",
-    "WinPct": 0.39,
-    "Note": "college career"
+    "End": null
    }
   ],
-  "Education": [
-   {
-    "Undergraduate College": "Ottawa",
-    "UndergraduateYear": 2004
-   }
-  ],
+  "Education": [],
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Shane_Burcar",
-   "https://azdailysun.com/sports/local/nau-removes-interim-tag-names-shane-burcar-head-men-s/article_9c8d66ee-1d9f-5d71-8ec7-ebb9e0948c8c.html",
-   "https://nauathletics.com/news/2020/3/27/burcar-formally-introduced-as-nau-mens-basketball-head-coach.aspx",
-   "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/388",
-   "https://www.azcentral.com/story/sports/high-school/2018/04/05/shane-burcar-leaving-mesa-become-assistant-basketball-coach-nau/491675002/",
-   "https://everycollegecoach.com/coaches/shane-burcar/"
+   "https://nauathletics.com/staff-directory/shane-burcar/204"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "ReviewNote": "Coach re-pointed from 'Jamelle Hoard' (not a verified HC) to Shane Burcar — NAU's 26th HC (named permanent March 25, 2020; interim 2019-20); was the 2021 HC. Career + sources added. (Undergraduate college not in source — Education left empty.)"
  },
  {
   "School": "Northern Kentucky",
@@ -26714,18 +26720,103 @@
   "Conference": "Big Sky",
   "Coach Name": "Travis DeCuire",
   "Year": 2021,
-  "Background": [],
-  "Education": [],
-  "HeadCoachingRecords": [],
-  "PostseasonExperience": [],
+  "Background": [
+   {
+    "Organization": "Chaminade",
+    "Role": "Player (PG)",
+    "Start": "1990",
+    "End": "1991"
+   },
+   {
+    "Organization": "Montana",
+    "Role": "Player (PG)",
+    "Start": "1991",
+    "End": "1994"
+   },
+   {
+    "Organization": "Sammamish HS (Wash.)",
+    "Role": "Head Coach",
+    "Start": "2000",
+    "End": "2001"
+   },
+   {
+    "Organization": "Green River CC (Wash.)",
+    "Role": "Head Coach",
+    "Start": "2001",
+    "End": "2003"
+   },
+   {
+    "Organization": "Old Dominion",
+    "Role": "Assistant Coach",
+    "Start": "2003",
+    "End": "2008"
+   },
+   {
+    "Organization": "UC Berkeley (Cal)",
+    "Role": "Associate Head Coach",
+    "Start": "2008",
+    "End": "2014"
+   },
+   {
+    "Organization": "Montana",
+    "Role": "Head Coach",
+    "Start": "2014",
+    "End": null
+   }
+  ],
+  "Education": [
+   {
+    "Undergraduate College": "Montana",
+    "UndergraduateYear": 1994,
+    "Undergraduate Degree": "B.S. (Business Marketing)"
+   }
+  ],
+  "HeadCoachingRecords": [
+   {
+    "Organization": "Green River CC (Wash.)",
+    "Role": "Head Coach",
+    "Start": "2001",
+    "End": "2003"
+   },
+   {
+    "Organization": "Montana",
+    "Role": "Head Coach",
+    "Start": "2014",
+    "End": null
+   }
+  ],
+  "PostseasonExperience": [
+   {
+    "Season": "2005",
+    "Tournament": "NCAA",
+    "Result": "(as assistant)",
+    "School": "Old Dominion"
+   },
+   {
+    "Season": "2006",
+    "Tournament": "NIT",
+    "Result": "Semifinals (as assistant)",
+    "School": "Old Dominion"
+   },
+   {
+    "Season": "2007",
+    "Tournament": "NCAA",
+    "Result": "(as assistant)",
+    "School": "Old Dominion"
+   },
+   {
+    "Season": "2008",
+    "Tournament": "CBI",
+    "Result": "Quarterfinals (as assistant)",
+    "School": "Old Dominion"
+   }
+  ],
   "Sources": [
-   "https://gogriz.com/staff-directory/travis-decuire/56",
    "https://en.wikipedia.org/wiki/Travis_DeCuire",
-   "https://en.wikipedia.org/wiki/List_of_Montana_Grizzlies_basketball_head_coaches",
-   "https://gogriz.com/documents/download/2022-03-11/2021_22_Montana_men_s_basketball_yearbook.pdf"
+   "https://gogriz.com/news/2014/6/2/Travis_DeCuire_formally_introduced_as_Griz_hoop_coach"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Coach re-pointed 'Greg Gerstner' (not a verified HC) -> Travis DeCuire: DeCuire was Montana's 2021 HC (8th season, 2021-22). | Source: https://gogriz.com/sports/mens-basketball/roster/coaches/travis-decuire/1894"
+  "ReviewNote": "Coach re-pointed from 'Greg Gerstner' (not a verified HC) to Travis DeCuire — Montana's 27th HC (named May 31, 2014); was the 2021 HC (8th season). Career + sources added."
  },
  {
   "School": "Murray St.",
