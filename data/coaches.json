@@ -28855,9 +28855,37 @@
    "https://en.wikipedia.org/wiki/Jaret_von_Rosenberg",
    "https://www.sports-reference.com/cbb/coaches/jaret-von-rosenberg-1.html",
    "https://www.sports-reference.com/cbb/players/jaret-von-rosenberg-1.html",
-   "https://everycollegecoach.com/coaches/jaret-von-rosenberg/"
+   "https://everycollegecoach.com/coaches/jaret-von-rosenberg/",
+   "https://hartfordhawks.com/sports/mens-basketball/roster/jaret-von-rosenberg/424"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Collin County CC",
+    "Position": "G",
+    "Start": "2005",
+    "End": "2006",
+    "Points": "10.6 PPG",
+    "Rebounds": "4.6 RPG",
+    "Assists": "107 (season)",
+    "Honors": [
+     "First-team all-conference"
+    ]
+   },
+   {
+    "Team": "Hartford",
+    "Position": "G",
+    "Start": "2006",
+    "End": "2009",
+    "Points": "10.5 PPG (2006-07)",
+    "Rebounds": "3.2 RPG",
+    "Assists": "80 (team leader, 2006-07)",
+    "Honors": [
+     "Led team in assists & steals (2006-07)",
+     "30-point game vs Maine"
+    ]
+   }
+  ]
  },
  {
   "School": "Elon",
