@@ -19897,10 +19897,30 @@
   ],
   "PostseasonExperience": [],
   "Sources": [
-   "https://en.wikipedia.org/wiki/Jerry_Stackhouse"
+   "https://en.wikipedia.org/wiki/Jerry_Stackhouse",
+   "https://goheels.com/news/1999/8/3/205464626"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Vanderbilt HC 2019-24 (per infobox). Prior NBA/NBDL roles listed."
+  "ReviewNote": "Vanderbilt HC 2019-24 (per infobox). Prior NBA/NBDL roles listed.",
+  "Playing": [
+   {
+    "Team": "North Carolina",
+    "Position": "F",
+    "Start": "1993",
+    "End": "1995",
+    "Points": "19.2 PPG (sophomore)",
+    "Rebounds": "8.2 RPG (sophomore)",
+    "Assists": "6 (vs Kentucky 1995)",
+    "Honors": [
+     "1994 ACC Tournament MOP",
+     "1995 Final Four",
+     "Sports Illustrated National POY",
+     "First-team All-American",
+     "All-ACC",
+     "No. 3 NBA pick 1995 (Philadelphia 76ers)"
+    ]
+   }
+  ]
  },
  {
   "School": "Virginia Tech",
