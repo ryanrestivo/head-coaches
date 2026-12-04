@@ -7418,7 +7418,22 @@
    "https://mutigers.com/staff/cuonzo-martin"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia TOC has a Coaching career section I couldn't extract cleanly (Purdue, Missouri State, Tennessee, California, Missouri are the documented stints per TOC). Specific year-ranges for Missouri (2013-17) need verification."
+  "ReviewNote": "Wikipedia TOC has a Coaching career section I couldn't extract cleanly (Purdue, Missouri State, Tennessee, California, Missouri are the documented stints per TOC). Specific year-ranges for Missouri (2013-17) need verification.",
+  "Playing": [
+   {
+    "Team": "Purdue",
+    "Position": "G/F",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Played alongside Glenn Robinson (Wooden Award)",
+     "Under Gene Keady"
+    ]
+   }
+  ]
  },
  {
   "School": "Morehead St.",
@@ -26893,7 +26908,22 @@
    "https://en.wikipedia.org/wiki/List_of_Missouri_State_Bears_basketball_head_coaches"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Year corrected 2021->2024: Martin's Missouri State return (his 2021 season was at Missouri). Record Background shows MoState 2008-11 and 2024-. | Source: https://missouristatebears.com/sports/mens-basketball/roster/coaches/cuonzo-martin/1405"
+  "ReviewNote": "Year corrected 2021->2024: Martin's Missouri State return (his 2021 season was at Missouri). Record Background shows MoState 2008-11 and 2024-. | Source: https://missouristatebears.com/sports/mens-basketball/roster/coaches/cuonzo-martin/1405",
+  "Playing": [
+   {
+    "Team": "Purdue",
+    "Position": "G/F",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Played alongside Glenn Robinson (Wooden Award)",
+     "Under Gene Keady"
+    ]
+   }
+  ]
  },
  {
   "School": "Montana",
@@ -39609,9 +39639,25 @@
   "Sources": [
    "https://missouristatebears.com/sports/mens-basketball/roster/coaches/cuonzo-martin/1405",
    "https://www.sports-reference.com/cbb/coaches/cuonzo-martin-1.html",
-   "https://missouristatebears.com/news/2024/3/27/mens-basketball-martin-returns-to-lead-basketball-bears"
+   "https://missouristatebears.com/news/2024/3/27/mens-basketball-martin-returns-to-lead-basketball-bears",
+   "https://en.wikipedia.org/wiki/Cuonzo_Martin"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Purdue",
+    "Position": "G/F",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Played alongside Glenn Robinson (Wooden Award)",
+     "Under Gene Keady"
+    ]
+   }
+  ]
  },
  {
   "School": "Morehead St.",
