@@ -30479,9 +30479,27 @@
    "https://citadelsports.com/sports/mens-basketball/roster/coaches/ed-conroy/1889",
    "https://today.citadel.edu/conroy-named-head-basketball-coach-at-the-citadel/",
    "https://en.wikipedia.org/wiki/Ed_Conroy_(basketball)",
-   "https://www.sports-reference.com/cbb/coaches/ed-conroy-1.html"
+   "https://www.sports-reference.com/cbb/coaches/ed-conroy-1.html",
+   "https://tulanegreenwave.com/news/2010/4/7/The_Ed_Conroy_File"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "The Citadel",
+    "Position": "n/a",
+    "Start": "1985",
+    "End": "1989",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year letterwinner",
+     "3-year starter",
+     "Team captain (1989)",
+     "Lt. Colonel (highest rank for a player, modern era)"
+    ]
+   }
+  ]
  },
  {
   "School": "Tulsa",
