@@ -16959,10 +16959,26 @@
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Joe_Gallo_(basketball)",
-   "https://merrimackathletics.com/news/2016/5/9/5_9_2016_1697.aspx?path=mbball"
+   "https://merrimackathletics.com/news/2016/5/9/5_9_2016_1697.aspx?path=mbball",
+   "https://en.wikipedia.org/wiki/Joe_Gallo_%28basketball%29"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "2019 hire at Merrimack (2nd stint). Prior HC at Robert Morris (2012-16). 2019- record/seasons not cleanly extracted - flagged."
+  "ReviewNote": "2019 hire at Merrimack (2nd stint). Prior HC at Robert Morris (2012-16). 2019- record/seasons not cleanly extracted - flagged.",
+  "Playing": [
+   {
+    "Team": "Merrimack",
+    "Position": "n/a",
+    "Start": "2000",
+    "End": "2004",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player (NEC)",
+     "B.S. business (2004)"
+    ]
+   }
+  ]
  },
  {
   "School": "Michigan",
