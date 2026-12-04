@@ -29211,9 +29211,24 @@
    "https://cbs17.com/ncaa/ncaa-basketball/high-point-university-fires-head-mens-basketball-coach-g-g-smith",
    "https://si.com/college/2022/02/16/tubby-smith-stepping-down-high-point-coach-covid-retirement",
    "https://sports-reference.com/cbb/coaches/gg-smith-1.html",
-   "https://coachesdatabase.com/gg-smith"
+   "https://coachesdatabase.com/gg-smith",
+   "https://sports-reference.com/cbb/players/gg-smith-1.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Georgia",
+    "Position": "G",
+    "Start": "1995",
+    "End": "1999",
+    "Points": "8.8 PPG (career)",
+    "Rebounds": "2.1 RPG (career)",
+    "Assists": "0.9 APG (career)",
+    "Honors": [
+     "4-year player (SEC)"
+    ]
+   }
+  ]
  },
  {
   "School": "Illinois State",
