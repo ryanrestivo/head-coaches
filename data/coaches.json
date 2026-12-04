@@ -18598,10 +18598,25 @@
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball)",
-   "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html"
+   "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html",
+   "https://sports-reference.com/cbb/players/mike-anderson-7.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Mike Anderson (basketball)' stub/disambig; no clean article for the St. John's basketball coach. Hired 2019; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Mike Anderson (basketball)' stub/disambig; no clean article for the St. John's basketball coach. Hired 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "Texas Southern",
+    "Position": "C",
+    "Start": "1978",
+    "End": "1982",
+    "Points": "7.1 PPG (senior)",
+    "Rebounds": "3.4 RPG (senior)",
+    "Assists": "1.0 APG (senior)",
+    "Honors": [
+     "4-year letterman (SWAC)"
+    ]
+   }
+  ]
  },
  {
   "School": "Stetson",
@@ -28452,10 +28467,25 @@
    "https://en.wikipedia.org/wiki/Mike_Anderson_%28basketball%2C_born_1959%29",
    "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html",
    "https://apnews.com/st-johns-hires-mike-anderson-as-basketball-coach-21ee6e760092469bb0505c174a93cecd",
-   "https://www.stjohns.edu/news-media/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach"
+   "https://www.stjohns.edu/news-media/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach",
+   "https://sports-reference.com/cbb/players/mike-anderson-7.html"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "School corrected FAU->St. John's: Anderson was St. John's HC (2020-22). FAU's HC was Dusty May (2018-24). | Source: https://www.sportsnetwork.com/"
+  "ReviewNote": "School corrected FAU->St. John's: Anderson was St. John's HC (2020-22). FAU's HC was Dusty May (2018-24). | Source: https://www.sportsnetwork.com/",
+  "Playing": [
+   {
+    "Team": "Texas Southern",
+    "Position": "C",
+    "Start": "1978",
+    "End": "1982",
+    "Points": "7.1 PPG (senior)",
+    "Rebounds": "3.4 RPG (senior)",
+    "Assists": "1.0 APG (senior)",
+    "Honors": [
+     "4-year letterman (SWAC)"
+    ]
+   }
+  ]
  },
  {
   "School": "Grand Canyon",
