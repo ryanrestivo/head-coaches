@@ -30992,9 +30992,36 @@
   "Sources": [
    "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/aaron-fearne/2121",
    "https://www.sports-reference.com/cbb/coaches/aaron-fearne-1.html",
-   "https://aussiehoopla.com/aaron-fearne/"
+   "https://aussiehoopla.com/aaron-fearne/",
+   "http://cofcsports.com/sports/mens-basketball/roster/coaches/aaron-fearne/1353"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Mayville State (ND)",
+    "Position": "n/a",
+    "Start": "1995",
+    "End": "1997",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "B.S. Business Administration (1997)"
+    ]
+   },
+   {
+    "Team": "Cairns Marlins (AUS, NBL)",
+    "Position": "n/a",
+    "Start": "1998",
+    "End": "2005",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "2 Australian national championships (player)"
+    ]
+   }
+  ]
  },
  {
   "School": "Coastal Carolina",
