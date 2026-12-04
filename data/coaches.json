@@ -29940,7 +29940,35 @@
    "https://www.espn.com/mens-college-basketball/story/_/id/45988565/new-mexico-state-former-coach-greg-heiar-settle-lawsuit",
    "https://www.tvccsports.com/sports/mbkb/coaches/Greg_Heiar"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Kirkwood CC",
+    "Position": "n/a",
+    "Start": "1996",
+    "End": "1998",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Transferred to Mount St. Clare"
+    ]
+   },
+   {
+    "Team": "Mount St. Clare",
+    "Position": "n/a",
+    "Start": "1998",
+    "End": "2000",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "2-year captain",
+     "All-conference",
+     "Team MVP"
+    ]
+   }
+  ]
  },
  {
   "School": "North Carolina A&T",
