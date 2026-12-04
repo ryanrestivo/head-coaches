@@ -35750,10 +35750,25 @@
    "https://www.sports-reference.com/cbb/coaches/richard-pitino-1.html",
    "https://golobos.com/news/2021/03/16/richard-pitino-named-lobo-mens-basketball-coach",
    "https://golobos.com/news/2021-03-16/richard-pitino-named-lobo-mens-basketball-coach",
-   "https://golobos.com/staff/richard-pitino"
+   "https://golobos.com/staff/richard-pitino",
+   "https://www.hoophall.com/hall-of-famers/rick-pitino"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "CSV row originally read \"Craig Fagan\" (no such coach); verified hire was Richard Pitino (2021). Sources: golobos.com + sports-reference + Wikipedia."
+  "ReviewNote": "CSV row originally read \"Craig Fagan\" (no such coach); verified hire was Richard Pitino (2021). Sources: golobos.com + sports-reference + Wikipedia.",
+  "Playing": [
+   {
+    "Team": "UMass",
+    "Position": "G",
+    "Start": "1970",
+    "End": "1974",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Accomplished player (St. Dominic HS then UMass)"
+    ]
+   }
+  ]
  },
  {
   "School": "North Carolina",
@@ -47138,9 +47153,24 @@
   "Sources": [
    "https://www.sports-reference.com/cbb/coaches/richard-pitino-1.html",
    "https://goxavier.com/sports/mens-basketball/roster/coaches/richard-pitino/4878",
-   "https://goxavier.com/news/2025/4/1/mens-basketball-richard-pitino-introduced-as-sedler-family-mens-basketball-head-coach"
+   "https://goxavier.com/news/2025/4/1/mens-basketball-richard-pitino-introduced-as-sedler-family-mens-basketball-head-coach",
+   "https://www.hoophall.com/hall-of-famers/rick-pitino"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "UMass",
+    "Position": "G",
+    "Start": "1970",
+    "End": "1974",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Accomplished player (St. Dominic HS then UMass)"
+    ]
+   }
+  ]
  },
  {
   "School": "Akron",
