@@ -40414,9 +40414,25 @@
    "https://en.wikipedia.org/wiki/Andy_Enfield",
    "https://nytimes.com/athletic/5375398/2024/03/28/andy-enfield-coach-smu",
    "https://www.coachesdatabase.com/andy-enfield/",
-   "https://hopkinssports.com/news/2023/6/5/mens-basketball-enfield-inducted-into-mac-hall-of-fame.aspx"
+   "https://hopkinssports.com/news/2023/6/5/mens-basketball-enfield-inducted-into-mac-hall-of-fame.aspx",
+   "https://hopkinssports.com/honors/hall-of-fame/andy-enfield/19"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Johns Hopkins",
+    "Position": "G",
+    "Start": "1986",
+    "End": "1990",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Led JHU to 2 NCAA Tournaments (1990, 1991)",
+     "Sweet 16 (1991)"
+    ]
+   }
+  ]
  },
  {
   "School": "Sacramento St.",
