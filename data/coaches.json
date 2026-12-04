@@ -37772,9 +37772,37 @@
   "Sources": [
    "https://goduquesne.com/staff-directory/dru-joyce-iii/497",
    "https://goduquesne.com/news/2024/3/28/joyce-iii-named-duquesne-mens-basketball-head-coach",
-   "https://www.sports-reference.com/cbb/coaches/dru-joyce-1.html"
+   "https://www.sports-reference.com/cbb/coaches/dru-joyce-1.html",
+   "https://goduquesne.com/sports/mens-basketball/roster/coaches/dru-joyce-iii/4333"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Akron",
+    "Position": "PG",
+    "Start": "2003",
+    "End": "2007",
+    "Points": "1,046 career pts",
+    "Rebounds": "n/a",
+    "Assists": "503 career ast (school record)",
+    "Honors": [
+     "2x All-MAC (2006, 2007)",
+     "Akron Varsity 'A' Hall of Fame (2019)"
+    ]
+   },
+   {
+    "Team": "Pro (Europe, 12 seasons)",
+    "Position": "PG",
+    "Start": "2007",
+    "End": "2019",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "All-time assists leader, Germany's Basketball Bundesliga"
+    ]
+   }
+  ]
  },
  {
   "School": "Eastern Washington",
