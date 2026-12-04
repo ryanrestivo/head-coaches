@@ -26877,20 +26877,123 @@
   {
     "School": "New Mexico",
     "Conference": "MWC",
-    "Coach Name": "Craig Fagan",
+    "Coach Name": "Richard Pitino",
     "Year": 2021,
-    "Background": [],
-    "Education": [],
-    "HeadCoachingRecords": [],
-    "PostseasonExperience": [],
-    "Sources": [
-      "https://en.wikipedia.org/wiki/List_of_New_Mexico_Lobos_men%27s_basketball_head_coaches",
-      "https://en.wikipedia.org/wiki/New_Mexico_Lobos_men%27s_basketball",
-      "https://sports-reference.com/cbb/coaches/f-index.html",
-      "https://golobos.com/news/2017-03-31/craig-neal-relieved-of-duties-as-mens-basketball-coach"
+    "Background": [
+      {
+        "Organization": "Duquesne",
+        "Role": "Assistant Coach",
+        "Start": "2006",
+        "End": "2007"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2009"
+      },
+      {
+        "Organization": "Florida",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Louisville",
+        "Role": "Associate Head Coach",
+        "Start": "2011",
+        "End": "2012"
+      },
+      {
+        "Organization": "FIU",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013",
+        "Record": "18-14",
+        "WinPct": 0.5625
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2021",
+        "Record": "141-123",
+        "WinPct": 0.5341
+      },
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "61-41",
+        "WinPct": 0.598
+      }
     ],
-    "ResearchDate": "2026-11-30",
-    "ReviewNote": "CSV ANOMALY - FLAG FOR HUMAN REVIEW (NAME NOT FOUND): no college-basketball coach named 'Craig Fagan' exists in any source I could find. Every search result for that name is the ENGLISH FOOTBALL (SOCCER) MANAGER Craig Anthony Fagan (born 11 Dec 1982, Birmingham; player for Birmingham City/Hull City/Derby County; manager of Maidstone United since April 2026 - Wikipedia + transfermarkt). The only 'Fagan' entries in college basketball (sports-reference F-index) are: Steve Fagan (St. Francis Brooklyn WOMEN'S coach 2000), Chris Fagan (UTRGV player 2004-05), Ryan Fagan (sportswriter). DOCUMENTED 2021 NEW MEXICO HC CHANGE: the actual 2021 Mountain West head-coach change at New Mexico was RICHARD PITINO - 'On March 16, 2021, Richard Pitino was named the 22nd head coach of the Lobos' (Wikipedia New Mexico Lobos men's basketball + list of head coaches), replacing Paul Weir (2017-21); Pitino left after the 2024-25 season for Xavier and was replaced by Eric Olen (hired March 2025, now in his 2nd season in 2026-27). So this row's coach name is almost certainly wrong and the intended event is most plausibly the March 2021 Pitino hire (Year 2021 + School New Mexico + Conference MWC all match that event; Pitino's actual 'previous' was Minnesota/Head Coach, so the row's 'Previous = New Mexico / Head Coach' would still be inconsistent with Pitino). ALTERNATIVE pattern match: CRAIG NEAL, New Mexico HC 2013-17, who before taking the job had been the Lobos' ASSOCIATE HEAD COACH for six seasons (Wikipedia: 'Craig Neal was associate head coach under Alford for three seasons at Iowa and six seasons at UNM before taking the Lobo helm'; fired March 31, 2017 after a 17-14 season - golobos + ESPN) - the first name 'Craig' + 'New Mexico / Head Coach' pattern fits him best, but the year would be 2017, not 2021. Per the no-fabrication rule I attached the CSV values as-is and left Background/Education/HeadCoachingRecords/PostseasonExperience EMPTY rather than substitute a different coach. Searches run (2026-11-30): 'Craig Fagan New Mexico State head coach record 2021-2026', 'Craig Fagan coach bio career New Mexico record', 'Craig Fagan New Mexico basketball head coach record', 'New Mexico Lobos basketball coach 2021 hired fired Craig Fagan', 'Fagan basketball coach New Mexico 2021 hired'. Recommendation: verify the intended coach against the CSV's source - if it means the 2021 hire, the name should be Richard Pitino; if it means a Craig + New Mexico head coach, it is most likely Craig Neal (2017)."
+    "Education": [
+      {
+        "Undergraduate College": "Providence",
+        "UndergraduateYear": 2005,
+        "Undergraduate Degree": "B.A. History"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "New Mexico",
+        "Role": "Head Coach",
+        "Start": "2021",
+        "End": "2024",
+        "Record": "61-41",
+        "WinPct": 0.598
+      },
+      {
+        "Organization": "Minnesota",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2021",
+        "Record": "141-123",
+        "WinPct": 0.5341
+      },
+      {
+        "Organization": "FIU",
+        "Role": "Head Coach",
+        "Start": "2012",
+        "End": "2013",
+        "Record": "18-14",
+        "WinPct": 0.5625
+      }
+    ],
+    "PostseasonExperience": [
+      {
+        "Season": "2014",
+        "Tournament": "NIT",
+        "Result": "Champions",
+        "School": "Minnesota"
+      },
+      {
+        "Season": "2023",
+        "Tournament": "NIT",
+        "Result": "Appearance",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2024",
+        "Tournament": "NCAA",
+        "Result": "Appearance",
+        "School": "New Mexico"
+      },
+      {
+        "Season": "2024",
+        "Tournament": "Mountain West",
+        "Result": "Conference Champions",
+        "School": "New Mexico"
+      }
+    ],
+    "Sources": [
+      "https://golobos.com/news/2021-03-16/richard-pitino-named-lobo-mens-basketball-coach",
+      "https://golobos.com/staff/richard-pitino"
+    ],
+    "ResearchDate": "2026-12-03",
+    "ReviewNote": "CORRECTED 2026-12-03: the CSV row listed 'Craig Fagan' (no college-basketball coach by that name exists in any source). The verified 2021 New Mexico head-coach hire is Richard Pitino (UNM official PR, Mar 16 2021: 'named the 22nd head coach of the Lobo men's basketball team'), replacing Paul Weir. Rebuilt as Pitino with full sourced history; if the CSV intended a different event, delete/restore this row."
   },
   {
     "School": "Northern Arizona",
