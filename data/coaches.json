@@ -32986,9 +32986,25 @@
    "https://cuse.com/documents/download/2024/4/17/FinalNotes4.17.24.pdf",
    "https://www.sports-reference.com/cbb/coaches/adrian-autry-2.html",
    "https://en.wikipedia.org/wiki/Adrian_Autry",
-   "https://virginiasports.com/staff/adrian-autry"
+   "https://virginiasports.com/staff/adrian-autry",
+   "https://www.sports-reference.com/cbb/players/adrian-autry-2.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Syracuse",
+    "Position": "G",
+    "Start": "1990",
+    "End": "1994",
+    "Points": "12.7 PPG (career)",
+    "Rebounds": "3.8 RPG (career)",
+    "Assists": "5.2 APG (career)",
+    "Honors": [
+     "2x All-Big East",
+     "1993 All-Big East Tournament"
+    ]
+   }
+  ]
  },
  {
   "School": "Temple",
