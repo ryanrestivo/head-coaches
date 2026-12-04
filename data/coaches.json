@@ -18899,10 +18899,26 @@
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Aaron_McKie_(basketball)",
-   "https://now.temple.edu/news/2018-04-11/fran-dunphy-coach-2018-19-season-aaron-mckie-named-successor"
+   "https://now.temple.edu/news/2018-04-11/fran-dunphy-coach-2018-19-season-aaron-mckie-named-successor",
+   "https://www.basketball-reference.com/players/m/mckieaa01.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Aaron McKie (basketball)' stub; no coaching-career table. Hired at Temple 2019; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Aaron McKie (basketball)' stub; no coaching-career table. Hired at Temple 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "Temple",
+    "Position": "G",
+    "Start": "1990",
+    "End": "1994",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player",
+     "1994 NBA draft 1st rd (17th, Portland Trail Blazers)"
+    ]
+   }
+  ]
  },
  {
   "School": "Tennessee Tech",
