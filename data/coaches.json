@@ -13157,9 +13157,24 @@
    "http://newsok.com/records-connect-ex-ou-basketball-assistant-oronde-taliaferro-with-financial-adviser/article/3462472",
    "http://pittsburghpanthers.com/coaches.aspx?rc=1567&amp;path=mbball",
    "http://www.cbssports.com/college-basketball/news/dukes-mike-krzyzewski-to-have-back-surgery-expected-to-miss-four-weeks/",
-   "https://pittsburghpanthers.com/staff-directory/jeff-capel/2489"
+   "https://pittsburghpanthers.com/staff-directory/jeff-capel/2489",
+   "https://en.wikipedia.org/wiki/Jeff_Capel_III"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "G",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Duke Blue Devil (4 years)"
+    ]
+   }
+  ]
  },
  {
   "School": "Rhode Island",
