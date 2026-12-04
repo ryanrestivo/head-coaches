@@ -26567,10 +26567,27 @@
    "http://www.umsportshalloffame.com/jim-larrantildeaga.html",
    "https://www.sports-reference.com/cbb/coaches/jim-larranaga-1.html",
    "https://en.wikipedia.org/wiki/Jim_Larra%C3%B1aga",
-   "https://miamihurricanes.com/news/2011/04/22/205542032-2"
+   "https://miamihurricanes.com/news/2011/04/22/205542032-2",
+   "https://friars.com/honors/hall-of-fame/jim-larranaga/66"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Flag cleared — record verified CORRECT: Larranaga was Miami's 12th HC (hired April 22, 2011, through 2024). Year already corrected 2021->2011. | Source: https://miamihurricanes.com/news/2011/04/22/205542032-2"
+  "ReviewNote": "Flag cleared — record verified CORRECT: Larranaga was Miami's 12th HC (hired April 22, 2011, through 2024). Year already corrected 2021->2011. | Source: https://miamihurricanes.com/news/2011/04/22/205542032-2",
+  "Playing": [
+   {
+    "Team": "Providence",
+    "Position": "G",
+    "Start": "1967",
+    "End": "1971",
+    "Points": "16.3 PPG (career)",
+    "Rebounds": "6.0 RPG (career)",
+    "Assists": "n/a",
+    "Honors": [
+     "5th all-time scorer (1,258 pts)",
+     "Team captain (senior), led Friars to NIT",
+     "1971 NBA draft 6th rd (96th, Detroit Pistons)"
+    ]
+   }
+  ]
  },
  {
   "School": "Missouri St.",
