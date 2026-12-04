@@ -10717,9 +10717,36 @@
    "http://grfx.cstv.com/photos/schools/mars/sports/m-baskbl/auto_pdf/2017-18/misc_non_event/Fact_Book.pdf",
    "http://hargravesports.com/schedule.aspx?schedule=209&amp;path=pgbball",
    "http://hargravesports.com/schedule.aspx?schedule=223&amp;path=pgbball",
-   "http://hargravesports.com/schedule.aspx?schedule=243&amp;path=pgbball"
+   "http://hargravesports.com/schedule.aspx?schedule=243&amp;path=pgbball",
+   "https://herdzone.com/news/2002/1/17/Wake_Forest_Point_Guard_Transfers_to_Marshall"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Wake Forest",
+    "Position": "PG",
+    "Start": "2000",
+    "End": "2002",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Point guard (sophomore)"
+    ]
+   },
+   {
+    "Team": "Marshall",
+    "Position": "PG",
+    "Start": "2002",
+    "End": "2005",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Transferred from Wake Forest"
+    ]
+   }
+  ]
  },
  {
   "School": "Evansville",
