@@ -26971,9 +26971,67 @@
   "Conference": "Big Sky",
   "Coach Name": "Shane Burcar",
   "Year": 2021,
-  "Background": [],
+  "Background": [
+   {
+    "Organization": "Fort Scott CC (Kan.)",
+    "Role": "Assistant Coach",
+    "Start": "2004",
+    "End": "2005"
+   },
+   {
+    "Organization": "Mesa Community College (Ariz.)",
+    "Role": "Assistant Coach",
+    "Start": "2005",
+    "End": "2006"
+   },
+   {
+    "Organization": "Westwood HS (Mesa, Ariz.)",
+    "Role": "Head Coach",
+    "Start": "2005",
+    "End": "2006"
+   },
+   {
+    "Organization": "Mesa HS (Ariz.)",
+    "Role": "Head Coach",
+    "Start": "2006",
+    "End": "2018"
+   },
+   {
+    "Organization": "Northern Arizona",
+    "Role": "Assistant Coach",
+    "Start": "2018",
+    "End": "2019"
+   },
+   {
+    "Organization": "Northern Arizona",
+    "Role": "Interim Head Coach",
+    "Start": "2019",
+    "End": "2020"
+   },
+   {
+    "Organization": "Northern Arizona",
+    "Role": "Head Coach",
+    "Start": "2020",
+    "End": null
+   }
+  ],
   "Education": [],
-  "HeadCoachingRecords": [],
+  "HeadCoachingRecords": [
+   {
+    "Organization": "Mesa HS (Ariz.)",
+    "Role": "Head Coach",
+    "Start": "2006",
+    "End": "2018",
+    "Record": "277-110",
+    "WinPct": 0.715
+   },
+   {
+    "Organization": "Northern Arizona",
+    "Role": "Head Coach",
+    "Start": "2020",
+    "End": null
+   }
+  ],
   "PostseasonExperience": [],
   "Sources": [
    "https://nauathletics.com/news/2020-03-25/shane-burcar-named-nau-mens-basketball-head-coach.aspx",
@@ -26982,7 +27040,7 @@
    "https://www.sports-reference.com/cbb/schools/northern-arizona/men/coaches.html"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Coach re-pointed 'Jamelle Hoard' (not a verified HC) -> Shane Burcar: Burcar was NAU's 2021 HC (named 26th HC). | Source: https://nauathletics.com/staff-directory/shane-burcar/204"
+  "ReviewNote": "Coach re-pointed 'Jamelle Hoard' (not a verified HC) -> Shane Burcar: Burcar was NAU's 2021 HC (named 26th HC). | Source: https://nauathletics.com/staff-directory/shane-burcar/204 | Background + HeadCoachingRecords added (verified: Wikipedia + nauathletics.com). Undergraduate college not in source — Education left empty."
  },
  {
   "School": "Texas Tech",
