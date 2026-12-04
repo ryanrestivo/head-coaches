@@ -31225,7 +31225,21 @@
    "https://www.sports-reference.com/cbb/schools/fairfield/men/coaches.html",
    "https://everycollegecoach.com/coaches/chris-casey/"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Western Connecticut State",
+    "Position": "G",
+    "Start": "1982",
+    "End": "1986",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player (LI)"
+    ]
+   }
+  ]
  },
  {
   "School": "Fairleigh Dickinson",
