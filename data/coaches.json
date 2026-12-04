@@ -26847,7 +26847,35 @@
    "https://gogriz.com/news/2014/6/2/Travis_DeCuire_formally_introduced_as_Griz_hoop_coach"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Coach re-pointed from 'Greg Gerstner' (not a verified HC) to Travis DeCuire — Montana's 27th HC (named May 31, 2014); was the 2021 HC (8th season). Career + sources added."
+  "ReviewNote": "Coach re-pointed from 'Greg Gerstner' (not a verified HC) to Travis DeCuire — Montana's 27th HC (named May 31, 2014); was the 2021 HC (8th season). Career + sources added.",
+  "Playing": [
+   {
+    "Team": "Chaminade",
+    "Position": "PG",
+    "Start": "1990",
+    "End": "1991",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Starter + team MVP (freshman)"
+    ]
+   },
+   {
+    "Team": "Montana",
+    "Position": "PG",
+    "Start": "1991",
+    "End": "1994",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "435 career (school record), 199 single-season (school record, 7.1 APG senior)",
+    "Honors": [
+     "All-Big Sky (junior, senior)",
+     "Carl Dragstedt Award (MVP) junior + senior",
+     "John Eaheart Award (defensive) senior"
+    ]
+   }
+  ]
  },
  {
   "School": "Murray St.",
