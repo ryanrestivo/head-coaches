@@ -9297,9 +9297,24 @@
    "https://en.wikibooks.org/wiki/Special:Search/CB_McGrath",
    "https://en.wikiquote.org/wiki/Special:Search/CB_McGrath",
    "https://en.wikisource.org/wiki/Special:Search/CB_McGrath",
-   "https://en.wikiversity.org/wiki/Special:Search/CB_McGrath"
+   "https://en.wikiversity.org/wiki/Special:Search/CB_McGrath",
+   "https://sports-reference.com/cbb/players/cb-mcgrath-1.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Kansas",
+    "Position": "G",
+    "Start": "1994",
+    "End": "1998",
+    "Points": "0.7 PPG (career, limited role)",
+    "Rebounds": "0.3 RPG (career)",
+    "Assists": "0.3 APG (career)",
+    "Honors": [
+     "4-year player at Kansas (Big 8/Big 12)"
+    ]
+   }
+  ]
  },
  {
   "School": "USC Upstate",
