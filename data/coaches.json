@@ -3553,7 +3553,37 @@
    "https://archive.org/details/floorburnsinside0000haas",
    "https://gostanford.com/news/2016/03/25/haase-named-head-coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "California",
+    "Position": "Guard",
+    "Start": "1992",
+    "End": "1993",
+    "Points": "7.2 PPG",
+    "Rebounds": "1.6 RPG",
+    "Assists": "2.5 APG",
+    "Honors": [
+     "Played with Jason Kidd at Cal",
+     "Sourced from sports-reference, Stanford, Wikipedia"
+    ]
+   },
+   {
+    "Team": "Kansas",
+    "Position": "Guard",
+    "Start": "1994",
+    "End": "1997",
+    "Points": "12.5 PPG",
+    "Rebounds": "3.8 RPG",
+    "Assists": "3.4 APG",
+    "Honors": [
+     "Big 8 Newcomer of Year (1994-95)",
+     "Naismith + Wooden Award candidate",
+     "3x Big 8/12 conference titles",
+     "Sourced from sports-reference, Stanford, Wikipedia"
+    ]
+   }
+  ]
  },
  {
   "School": "Stephen F. Austin",
