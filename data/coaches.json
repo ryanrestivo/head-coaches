@@ -3831,7 +3831,26 @@
    "http://pittsburghpanthers.cstv.com/sports/m-baskbl/mtt/dixon_jamie00.html",
    "http://sports.espn.go.com/espn/blog/index?entryID=4323444&amp;name=katz_andy"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "TCU",
+    "Position": "Point guard",
+    "Start": "1983",
+    "End": "1987",
+    "Points": "8.1 PPG",
+    "Rebounds": "2.5 RPG",
+    "Assists": "3.2 APG",
+    "Honors": [
+     "All-SWC (1987)",
+     "Led SWC in assists (senior)",
+     "1987 NCAA Tournament",
+     "TCU Hall of Fame (2007)",
+     "SWC Hall of Fame (2025)",
+     "Sourced from sports-reference, Wikipedia, TCU"
+    ]
+   }
+  ]
  },
  {
   "School": "Tennessee Martin",
