@@ -2522,7 +2522,35 @@
    "https://illinoisstate.com/sports/mens-basketball/roster/coaches/kevin-stallings/",
    "https://www.espn.com/mens-college-basketball/story/_/id/31038575/pittsburgh-names-kevin-stallings-head-coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Belleville JC",
+    "Position": "Guard",
+    "Start": "1978",
+    "End": "1979",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "1 season at Belleville JC",
+     "Sourced from Purdue Exponent, Facebook"
+    ]
+   },
+   {
+    "Team": "Purdue",
+    "Position": "Guard",
+    "Start": "1979",
+    "End": "1982",
+    "Points": "3.4 PPG",
+    "Rebounds": "1.0 RPG",
+    "Assists": "1.9 APG",
+    "Honors": [
+     "Purdue (1979-1982)",
+     "Sourced from lookup, Purdue Exponent"
+    ]
+   }
+  ]
  },
  {
   "School": "Portland",
