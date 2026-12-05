@@ -2412,7 +2412,25 @@
    "https://www.nba.com/celtics/staff-directories/damon-stoudamire-assistant-coach",
    "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Arizona",
+    "Position": "Point guard",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "15.0 PPG",
+    "Rebounds": "3.8 RPG",
+    "Assists": "5.4 APG",
+    "Honors": [
+     "Consensus First-team All-American (1995)",
+     "Pac-10 Player of the Year (1995)",
+     "3x All-Pac-10",
+     "NBA 7th overall pick (1995)",
+     "Sourced from sports-reference, Wikipedia, LSU"
+    ]
+   }
+  ]
  },
  {
   "School": "Pittsburgh",
