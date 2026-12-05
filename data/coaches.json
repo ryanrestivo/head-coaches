@@ -4208,7 +4208,24 @@
    "http://ucfknights.com/ViewArticle.dbml?DB_OEM_ID=34100&amp;ATCLID=211793507",
    "http://www.cbssports.com/collegebasketball/eye-on-college-basketball/25516745/stanford-fires-johnny-dawkins"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "Point guard",
+    "Start": "1982",
+    "End": "1986",
+    "Points": "19.2 PPG",
+    "Rebounds": "4.0 RPG",
+    "Assists": "4.2 APG",
+    "Honors": [
+     "Duke all-time leading scorer (2,556 points)",
+     "Duke Hall of Fame (1996)",
+     "NBA 10th overall pick (1986)",
+     "Sourced from sports-reference, Duke HOF, Wikipedia"
+    ]
+   }
+  ]
  },
  {
   "School": "UMBC",
