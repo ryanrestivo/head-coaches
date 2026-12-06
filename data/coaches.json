@@ -1289,7 +1289,12 @@
    "https://www.espn.com/mens-college-basketball/story/_/id/4527261",
    "https://unlvrebels.com/sports/mens-basketball/roster/coaches/josh-pastner/"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$2,602,000 (2023-24, Georgia Tech)",
+   "Extras": "$1.9M (2022-23); now at UNLV: $250K base + media/appearance money",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1422, si.com (UNLV contract)"
+  }
  },
  {
   "School": "Jacksonville St.",
@@ -1833,7 +1838,12 @@
      "Sourced from Wikipedia"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2,800,000 (Year 1, Memphis)",
+   "Extras": "5-yr $15.45M contract (2016-2021): $2.8M (Y1), $2.9M (Y2), $3.25M (Y3-5); $200K base + $1.1M TV/radio + $1.1M PR + $400K fundraising; $500K buyout clause; fired 2018, owed $9.75M",
+   "Sources": "commercialappeal.com (contract details), usatoday.com (buyout details), espn.com (dead money)"
+  }
  },
  {
   "School": "Milwaukee",
@@ -2905,7 +2915,12 @@
      "Sources: en.wikipedia.org/wiki/Steve_Pikiell, scarletknights.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,050,000 (2025-26, Rutgers)",
+   "Extras": "$3.85M base; +$100K/yr through 2031; up to $455K incentives; buyout $20.25M; prior: $3.8M (2024-25), $3.55M (2023-24)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2700, nj.com (contract details)"
+  }
  },
  {
   "School": "SMU",
