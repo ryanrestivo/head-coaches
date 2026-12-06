@@ -7142,7 +7142,12 @@
    "https://www.espn.com/mens-college-basketball/story/_/id/35874027/no-13-furman-deals-no-4-virginia-another-early-ncaa-tourney-exit",
    "https://furmanpaladins.com/sports/mens-basketball/roster/coaches/bob-richey/1118"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$2,200,000 (New Mexico, 2025)",
+   "Extras": "Prior: Furman $760K (FY2024) + $100K/yr raises; now New Mexico: $2.2M (2025) + $100K/yr raises; NCAA champion at St. John's (1999)",
+   "Sources": "sportskeeda.com (salary details), philanthropy.org (990 filings), greenvilleonline.com (extension details)"
+  }
  },
  {
   "School": "Butler",
@@ -7238,7 +7243,12 @@
    "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "94-98 (.490) is Jordan's COMBINED head-coaching career at Milwaukee (2016-17) + Butler (2017-22); per-stint split not given by source."
+  "ReviewNote": "94-98 (.490) is Jordan's COMBINED head-coaching career at Milwaukee (2016-17) + Butler (2017-22); per-stint split not given by source.",
+  "Compensation": {
+   "AnnualSalary": "$350,000 (Milwaukee, 2016-17)",
+   "Extras": "$350K/yr (Milwaukee, 1 season) + buyout clause (activated when left for Butler); now at Butler (2017-)",
+   "Sources": "onmilwaukee.com (salary details), stories.butler.edu (hiring details), butlersports.com (hiring details)"
+  }
  },
  {
   "School": "Georgetown",
