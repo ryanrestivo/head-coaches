@@ -15858,7 +15858,25 @@
    "http://emuss.blogspot.com/2008/07/finding-right-schemes-for-your-team.html",
    "https://en.wikipedia.org/wiki/Eric_Musselman"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "San Diego",
+    "Position": "n/a",
+    "Start": "1983",
+    "End": "1987",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at San Diego (1983-87)",
+     "1986-87 team: 24-6 record, best in school history",
+     "1987 NCAA Tournament (San Diego)",
+     "3x WCC All-Academic Team",
+     "Sources: en.wikipedia.org/wiki/Eric_Musselman, usctrojans.com"
+    ]
+   }
+  ]
  },
  {
   "School": "BYU",
@@ -15946,7 +15964,40 @@
    "https://kslsports.com/477336/tiktok-mark-pope-byu-basketball-pushin-p-gunna/",
    "https://ukathletics.com/roster/coach/mark-pope"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Washington",
+    "Position": "Center",
+    "Start": "1991",
+    "End": "1993",
+    "Points": "11.2 PPG (56 games, 2-yr)",
+    "Rebounds": "8.1 RPG",
+    "Assists": "2.4 APG",
+    "Honors": [
+     "1991-92 Pac-10 Freshman of the Year (Washington)",
+     "234 rebounds (school + conf freshman record)",
+     "Sources: sports-reference.com/cbb/players/mark-pope-1.html, wildcatworld.com"
+    ]
+   },
+   {
+    "Team": "Kentucky",
+    "Position": "Center",
+    "Start": "1994",
+    "End": "1996",
+    "Points": "7.9 PPG (69 games, 2-yr)",
+    "Rebounds": "5.7 RPG",
+    "Assists": "1.0 APG",
+    "Honors": [
+     "1996 NCAA Champion (Kentucky 'Untouchables')",
+     "1995 SEC Regular Season + Tournament Champion",
+     "1995 All-SEC Tournament",
+     "Senior captain",
+     "1996 NBA draft (Pacers, 2nd rd)",
+     "Sources: sports-reference.com/cbb/players/mark-pope-1.html, wildcatworld.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Belmont",
@@ -16895,7 +16946,25 @@
    "http://www.georgiastatesports.com/ViewArticle.dbml?ATCLID=211798571&amp;DB_OEM_ID=12700",
    "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "St. Bonaventure",
+    "Position": "n/a",
+    "Start": "n/a",
+    "End": "1990",
+    "Points": "868 career pts",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year letterman at St. Bonaventure",
+     "868 career points",
+     "3-year starter",
+     "Team captain (senior)",
+     "Sources: utsports.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Holy Cross",
