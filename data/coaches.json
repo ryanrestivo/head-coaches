@@ -1495,7 +1495,37 @@
    "https://csuvikings.com/news/2025/4/24/mens-basketball-louis-rowe-added-to-cleveland-state-mens-basketball-staff-as-assistant-coach.aspx",
    "https://www.fiba.basketball/en/players/122607-louis-benton-rowe"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Florida",
+    "Position": "Forward",
+    "Start": "1990",
+    "End": "1992",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "2 years at Florida (SEC)",
+     "Sources: en.wikipedia.org/wiki/Louis_Rowe_(basketball), sports-reference.com/cbb/players/louis-rowe-1.html"
+    ]
+   },
+   {
+    "Team": "James Madison",
+    "Position": "Forward",
+    "Start": "1993",
+    "End": "1995",
+    "Points": "11.1 PPG (111 games, career)",
+    "Rebounds": "3.6 RPG",
+    "Assists": "2.0 APG",
+    "Honors": [
+     "2x All-CAA (1995 All-CAA Tournament)",
+     "5th on JMU career scoring list",
+     "Played pro in Europe",
+     "Sources: en.wikipedia.org/wiki/Louis_Rowe_(basketball), sports-reference.com/cbb/players/louis-rowe-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Little Rock",
@@ -1588,7 +1618,24 @@
    "http://www.espn.com/mens-college-basketball/story/_/id/22703788/university-arkansas-little-rock-fires-coach-team-loses-school-record-25-games",
    "http://www.uabsports.com/sports/m-baskbl/mtt/flanigan_wes00.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Auburn",
+    "Position": "Point Guard",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "10.1 PPG (120 games)",
+    "Rebounds": "2.4 RPG",
+    "Assists": "4.8 APG",
+    "Honors": [
+     "All-SEC (junior)",
+     "2nd all-time in assists at Auburn (573)",
+     "22nd all-time in scoring at Auburn (1,228 pts)",
+     "Sources: en.wikipedia.org/wiki/Wes_Flanigan, thedraftreview.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Memphis",
@@ -20258,7 +20305,22 @@
    "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Utah Valley HC 2019-23 (per TOC). College career record not cleanly extracted (player/NBA-biased article) - flagged."
+  "ReviewNote": "Utah Valley HC 2019-23 (per TOC). College career record not cleanly extracted (player/NBA-biased article) - flagged.",
+  "Playing": [
+   {
+    "Team": "Stanford",
+    "Position": "n/a",
+    "Start": "n/a",
+    "End": "n/a",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Former Stanford standout",
+     "Sources: midutahradio.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Vanderbilt",
@@ -21686,7 +21748,22 @@
    "https://jmusports.com/sports/mens-basketball/roster/coaches/mark-byington/3392"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "JMU 2020-24 and Vanderbilt 2024-present confirmed. Article lists 'CAA regular season (2021)' and 'Sun Belt tournament (2024)' among career honors - the Sun Belt 2024 attribution to a specific stint could not be cleanly verified - flagged."
+  "ReviewNote": "JMU 2020-24 and Vanderbilt 2024-present confirmed. Article lists 'CAA regular season (2021)' and 'Sun Belt tournament (2024)' among career honors - the Sun Belt 2024 attribution to a specific stint could not be cleanly verified - flagged.",
+  "Playing": [
+   {
+    "Team": "UNC Wilmington",
+    "Position": "n/a",
+    "Start": "n/a",
+    "End": "n/a",
+    "Points": "9.5 PPG (114 games)",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Alma Mater: UNCW (1998)",
+     "Sources: sports-reference.com/cbb/coaches/mark-byington-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Loyola Marymount",
