@@ -3595,7 +3595,12 @@
     "UndergraduateYear": 2001,
     "UndergraduateDegree": "B.A. Business Administration"
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$400,000 (2019, South Dakota State)",
+   "Extras": "$300K (2017) \u2192 $325K (2018) \u2192 $350K (2019) \u2192 $400K (2020); extension through 2023; now at Iowa State",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/5330, argusleader.com (salary details), sports.usatoday.com/ncaa/salaries/mens-basketball/coach/245"
+  }
  },
  {
   "School": "Southern Utah",
