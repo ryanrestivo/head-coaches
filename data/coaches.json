@@ -4041,7 +4041,12 @@
      "Sourced from sports-reference, Wikipedia, TCU"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,512,107 (2022-23, TCU)",
+   "Extras": "$4,365,321 (2025-26, TCU \u2014 private school, from tax filing)",
+   "Sources": "marketwatch.com (2022-23 salary), on3.com (2023 salary), boydsbets.com (2025-26 salary)"
+  }
  },
  {
   "School": "Tennessee Martin",
@@ -4243,7 +4248,12 @@
      "Student assistant under Tom Penders"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,873,592 (2020-21, Texas Tech)",
+   "Extras": "Year-by-year: $1.34M (2016-17), $2.8M (2018-19), $4.44M (2019-20), $4.87M (2020-21); 6-yr ext. >$4.5M/yr (2019); now at Ole Miss: $5M/yr",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1656, wikipedia.org/wiki/Chris_Beard, usatoday.com (contract details)"
+  }
  },
  {
   "School": "Tulane",
