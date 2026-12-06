@@ -8437,9 +8437,27 @@
    "http://www.okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach.aspx?path=mbball",
    "https://247sports.com/college/michigan/article/michigan-basketball-retaining-entire-elite-incoming-class-despite-dusty-mays-departure-288229889/",
    "https://mgoblue.com/news/2026/7/10/boynton-jr-named-head-coach-of-mens-basketball-program",
-   "https://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach"
+   "https://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach",
+   "http://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "South Carolina",
+    "Position": "Point guard",
+    "Start": "2000",
+    "End": "2004",
+    "Points": "n/a (senior yr 9.9 ppg)",
+    "Rebounds": "n/a",
+    "Assists": "n/a (senior yr 3.5 apg)",
+    "Honors": [
+     "4-year letterwinner (125 games)",
+     "top-10 career 3PM (129)",
+     "led Gamecocks to NCAA Tourney as senior",
+     "Sources: Wikipedia, okstate.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Oral Roberts",
@@ -10619,9 +10637,28 @@
    "https://ecelebritymirror.com/entertainment/dan-hurley-wife-andrea-hurley/",
    "https://nypost.com/2018/11/05/dan-hurley-talks-like-the-perfect-coach-for-difficult-uconn-job/",
    "https://nypost.com/2021/03/01/andrea-hurley-gives-look-into-world-of-ncaa-basketball-wags/",
-   "https://www.sports-reference.com/cbb/coaches/dan-hurley-1.html"
+   "https://www.sports-reference.com/cbb/coaches/dan-hurley-1.html",
+   "https://www.sports-reference.com/cbb/players/dan-hurley-1.html",
+   "https://www.usatoday.com/story/sports/ncaab/bigeast/2024/04/10/dan-hurley-bio-uconn-coach-career-playing/73275199007/"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Seton Hall",
+    "Position": "Point guard",
+    "Start": "1991",
+    "End": "1996",
+    "Points": "1,070 (8.8 ppg)",
+    "Rebounds": "228 (1.9 rpg)",
+    "Assists": "437 (3.6 apg)",
+    "Honors": [
+     "starting PG (final 2 seasons)",
+     "3 NCAA Tournament appearances",
+     "121 career games; graduated 1996",
+     "Sources: sports-reference, usatoday.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Delaware St.",
@@ -24698,7 +24735,34 @@
    "https://b100quadcities.com/clinton-native-hired-as-mens-head-basketball-coach-at-depaul/"
   ],
   "ResearchDate": "2026-11-29",
-  "ReviewNote": "Two completed head-coaching stints, both with source-printed totals from the Wikipedia record table: New Mexico State interim 2005, 2-12 (.143, the single 2004-05 season line), and DePaul 28-54 (.341, 15-16/10-23/3-15 sum exactly - the 2023-24 season is cut short because he was fired Jan 22, 2024 per the Sun-Times, confirmed by the official DePaul firing coverage cycle); the table's 'Total: 33-68' line corroborates both (2+28+3). Named DePaul head coach April 6, 2021 per the official DePaul PR (verified 200); CSV row 'Previous = Oregon / Associate Head Coach' - the Wikipedia infobox lists Oregon 2010-21 as plain assistant (the Chicago Tribune hire story says 'an Oregon assistant'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. Current status: returned to Oregon as assistant 2024-26 (NBC16, 200), then interim head coach 2026-present (Wikipedia infobox + his live Oregon staff bio, 200) - the in-progress interim Oregon stint (3-2) is Background-only with no record, consistent with how in-progress stints are handled elsewhere in the dataset. Stints per the Wikipedia infobox (all 11 in order, incl. the brief interim HC sandwich inside his long NMSU assistant run). Education empty: the infobox lists only his playing career (Laramie County CC 1989-91, Nebraska-Omaha 1991-93) and no degree is stated in the article. Postseason: no postseason tournament entries in the record table for any stint -> empty array. Sources verified from this IP: Wikipedia (200), official DePaul hire PR (200), Sun-Times firing (200), NBC16 Oregon return (200), live Oregon staff bio (200, note: the URL from Wikipedia 301-redirects to the new bio id /5570, which is what I listed)."
+  "ReviewNote": "Two completed head-coaching stints, both with source-printed totals from the Wikipedia record table: New Mexico State interim 2005, 2-12 (.143, the single 2004-05 season line), and DePaul 28-54 (.341, 15-16/10-23/3-15 sum exactly - the 2023-24 season is cut short because he was fired Jan 22, 2024 per the Sun-Times, confirmed by the official DePaul firing coverage cycle); the table's 'Total: 33-68' line corroborates both (2+28+3). Named DePaul head coach April 6, 2021 per the official DePaul PR (verified 200); CSV row 'Previous = Oregon / Associate Head Coach' - the Wikipedia infobox lists Oregon 2010-21 as plain assistant (the Chicago Tribune hire story says 'an Oregon assistant'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. Current status: returned to Oregon as assistant 2024-26 (NBC16, 200), then interim head coach 2026-present (Wikipedia infobox + his live Oregon staff bio, 200) - the in-progress interim Oregon stint (3-2) is Background-only with no record, consistent with how in-progress stints are handled elsewhere in the dataset. Stints per the Wikipedia infobox (all 11 in order, incl. the brief interim HC sandwich inside his long NMSU assistant run). Education empty: the infobox lists only his playing career (Laramie County CC 1989-91, Nebraska-Omaha 1991-93) and no degree is stated in the article. Postseason: no postseason tournament entries in the record table for any stint -> empty array. Sources verified from this IP: Wikipedia (200), official DePaul hire PR (200), Sun-Times firing (200), NBC16 Oregon return (200), live Oregon staff bio (200, note: the URL from Wikipedia 301-redirects to the new bio id /5570, which is what I listed).",
+  "Playing": [
+   {
+    "Team": "Laramie County CC",
+    "Position": "n/a",
+    "Start": "1989",
+    "End": "1991",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "JUCO (2 seasons)"
+    ]
+   },
+   {
+    "Team": "Nebraska-Omaha",
+    "Position": "n/a",
+    "Start": "1991",
+    "End": "1993",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "D1; team captain (senior year)",
+     "Sources: Wikipedia, sports-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "Delaware St.",
@@ -29756,9 +29820,27 @@
    "https://www.liuathletics.com/sports/mens-basketball/roster/coaches/rod-strickland/549",
    "https://www.sports-reference.com/cbb/coaches/rod-strickland-1.html",
    "https://www.nytimes.com/athletic/7129061/2026/03/20/rod-strickland-liu-basketball-coach-career",
-   "https://www.nba.com/news/rod-strickland-liu-brooklyn-march-madness"
+   "https://www.nba.com/news/rod-strickland-liu-brooklyn-march-madness",
+   "https://www.sports-reference.com/cbb/players/rod-strickland-1.html",
+   "https://www.basketball-reference.com/players/s/stricro02.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "Guard",
+    "Start": "1985",
+    "End": "1989",
+    "Points": "1,448 (16.6 ppg)",
+    "Rebounds": "295 (3.4 rpg)",
+    "Assists": "557 (6.4 apg)",
+    "Honors": [
+     "legendary Duke walk-on",
+     "87 career games; 5-year player",
+     "Sources: sports-reference, basketball-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "LSU",
@@ -50705,9 +50787,27 @@
    "https://en.wikipedia.org/wiki/Mike_Boynton",
    "https://mgoblue.com/sports/mens-basketball/roster/coaches/mike-boynton-jr/6723",
    "https://bigten.org/news/2026/7/11/boynton-jr-named-head-coach-of-men-s-basketball-program-071126-60163.aspx",
-   "https://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach"
+   "https://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach",
+   "http://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach.aspx"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "South Carolina",
+    "Position": "Point guard",
+    "Start": "2000",
+    "End": "2004",
+    "Points": "n/a (senior yr 9.9 ppg)",
+    "Rebounds": "n/a",
+    "Assists": "n/a (senior yr 3.5 apg)",
+    "Honors": [
+     "4-year letterwinner (125 games)",
+     "top-10 career 3PM (129)",
+     "led Gamecocks to NCAA Tourney as senior",
+     "Sources: Wikipedia, okstate.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Mississippi Valley St.",
