@@ -2834,6 +2834,20 @@
     "UndergraduateYear": 1990,
     "UndergraduateDegree": "B.S. Finance"
    }
+  ],
+  "Playing": [
+   {
+    "Team": "UConn",
+    "Position": "n/a",
+    "Start": "1987",
+    "End": "1991",
+    "Points": "8.2 PPG (106 games)",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Sources: en.wikipedia.org/wiki/Steve_Pikiell, scarletknights.com"
+    ]
+   }
   ]
  },
  {
@@ -3311,6 +3325,21 @@
     "Undergraduate College": "Carnegie Mellon",
     "UndergraduateYear": 1985,
     "UndergraduateDegree": "B.A. Industrial Management"
+   }
+  ],
+  "Playing": [
+   {
+    "Team": "Carnegie Mellon",
+    "Position": "n/a",
+    "Start": "1981",
+    "End": "1984",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "3-year letterman at Carnegie Mellon",
+     "Sources: thesundevils.com/herb-sendek-bio"
+    ]
    }
   ]
  },
@@ -4132,7 +4161,25 @@
    "https://www.sports-reference.com/cbb/coaches/mike-dunleavy-1.html"
   ],
   "ReviewNote": "FLAG for review: CSV lists Tulane 'Mike Dunleavy' (2016). Wikipedia's Mike_Dunleavy_Jr. article is the Duke-alum NBA player/GM (Duke 1999-2002). The article credits 'Mike Dunleavy Sr.' as a former Tulane head coach. Cannot confirm WHICH Dunleavy was Tulane's 2016 hire from a single reliable source. Left as minimal flagged stub - no fabricated record or sources. Need one more source to resolve before finalizing.",
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "South Carolina",
+    "Position": "Guard (PG/SG)",
+    "Start": "1972",
+    "End": "1976",
+    "Points": "n/a (1,586 career pts)",
+    "Rebounds": "n/a",
+    "Assists": "led team in assists as freshman",
+    "Honors": [
+     "1976 NBA draft (76ers, 99th overall)",
+     "NBA Finals as rookie (76ers, 1976-77)",
+     "3rd all-time in SC scoring (1,586 pts)",
+     "111 consecutive games, 105 starts",
+     "Sources: tulanegreenwave.com, basketball-reference.com"
+    ]
+   }
+  ]
  },
  {
   "School": "UAB",
@@ -23629,7 +23676,49 @@
    "https://en.wikipedia.org/wiki/Tommy_Lloyd"
   ],
   "ResearchDate": "2026-11-29",
-  "ReviewNote": "Arizona 155-37 (.807) is his ONLY college head-coaching stop (2021-present, per the record table; the infobox 'Overall 155-37 (.807)' matches exactly). He was a Gonzaga assistant 2001-2021 (with an admin assistant stint 2000-01) before becoming Arizona head coach 2021-11; the CSV 'Previous School / Role = Gonzaga / Assistant Coach' matches. Note: Arizona is shown as 'Big 12' in the 2024-present rows of the record table (the team moved to the Big 12 in 2024) and 'Pac-12' for 2021-24; the CSV row is P12 (the conference at the 2021 hire), which is what is recorded here. Education: no college degree stated in the verified source (he played at Walla Walla CC 1993-95, CSU-Pueblo 1995-96, Whitman 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason per the record table: Sweet 16 (2021-22, 2023-24, 2024-25), Round of 64 (2022-23), Final Four (2025-26)."
+  "ReviewNote": "Arizona 155-37 (.807) is his ONLY college head-coaching stop (2021-present, per the record table; the infobox 'Overall 155-37 (.807)' matches exactly). He was a Gonzaga assistant 2001-2021 (with an admin assistant stint 2000-01) before becoming Arizona head coach 2021-11; the CSV 'Previous School / Role = Gonzaga / Assistant Coach' matches. Note: Arizona is shown as 'Big 12' in the 2024-present rows of the record table (the team moved to the Big 12 in 2024) and 'Pac-12' for 2021-24; the CSV row is P12 (the conference at the 2021 hire), which is what is recorded here. Education: no college degree stated in the verified source (he played at Walla Walla CC 1993-95, CSU-Pueblo 1995-96, Whitman 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason per the record table: Sweet 16 (2021-22, 2023-24, 2024-25), Round of 64 (2022-23), Final Four (2025-26).",
+  "Playing": [
+   {
+    "Team": "Walla Walla CC",
+    "Position": "Small forward",
+    "Start": "1993",
+    "End": "1995",
+    "Points": "20+ PPG (sophomore)",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "52-point single-game record (WWCC)",
+     "All-Northwest JACCC All-East Region (1995)",
+     "Sources: en.wikipedia.org/wiki/Tommy_Lloyd, arizonawildcats.com"
+    ]
+   },
+   {
+    "Team": "CSU-Pueblo",
+    "Position": "Small forward",
+    "Start": "1995",
+    "End": "1996",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "1 season at CSU-Pueblo",
+     "Sources: en.wikipedia.org/wiki/Tommy_Lloyd"
+    ]
+   },
+   {
+    "Team": "Whitman",
+    "Position": "Small forward",
+    "Start": "1996",
+    "End": "1998",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Senior season at Whitman College; played pro in Australia + Germany",
+     "Sources: en.wikipedia.org/wiki/Tommy_Lloyd, arizonawildcats.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Arkansas Pine Bluff",
