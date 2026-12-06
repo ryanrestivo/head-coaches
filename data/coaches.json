@@ -30684,7 +30684,12 @@
    "https://en.wikipedia.org/wiki/Michael_White_(basketball)",
    "https://www.alligator.org/article/2026/10/florida-georgia-shared-coaches"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$3,910,000 (2025-26, Georgia)",
+   "Extras": "3-yr extension (2025-2031): $410K base + $3.5M-4M supplemental (+$100K/yr); up to $450K incentives; buyout $16M",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3810, ajc.com (extension details), 247sports.com (extension details)"
+  }
  },
  {
   "School": "Georgia State",
@@ -35997,7 +36002,12 @@
    "https://www.sports-reference.com/cbb/schools/west-virginia/men/coaches.html",
    "https://fanstake.com/coaches/cd26e54b3c87/josh-eilert"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1,500,000 (2023-24, West Virginia, interim)",
+   "Extras": "10-month interim contract; national search to follow",
+   "Sources": "wvusports.com (hiring announcement)"
+  }
  },
  {
   "School": "Western Illinois",
