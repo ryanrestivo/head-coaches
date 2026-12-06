@@ -47494,7 +47494,12 @@
    "https://www.sports-reference.com/cbb/coaches/fran-mccaffery-1.html",
    "https://pennathletics.com/news/2025/3/27/fran-mccaffery-named-john-r-rockwell-head-mens-basketball-coach.aspx"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3,402,000 (2024-25, Iowa)",
+   "Extras": "$1.8M (2015) \u2192 $3M (2022) \u2192 $3.2M (2023) \u2192 $3.3M (2024) \u2192 $3.4M (2025); up to $600K bonuses; +88.8% growth over 10 years",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1449, thecoachingledger.com (salary growth)"
+  }
  },
  {
   "School": "Radford",
@@ -47614,7 +47619,12 @@
    "https://www.sports-reference.com/cbb/coaches/mike-bibby-1.html",
    "https://hornetsports.com/staff-directory/mike-bibby/649"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$521,004 (Sacramento State)",
+   "Extras": "$300K base + $200K supplemental/talent + $21K retention; 5-yr contract (2025-2030); up to $335K performance/academic bonuses; 50% buyout (coach) / 75% (school)",
+   "Sources": "sportico.com (contract details), newsweek.com (contract details), celebritynetworth.com (contract details)"
+  }
  },
  {
   "School": "Saint Francis",
@@ -48337,7 +48347,12 @@
    "https://www.sportingnews.com/us/ncaa-basketball/news/sean-miller-coaching-timeline-xavier-arizona-texas-record/bcf9906219a9cce70e6c2f29",
    "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/sean-miller/3775"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$5,055,000 (2025-26, Texas)",
+   "Extras": "$1.9M (2025) \u2192 $5.055M (2026); up to $850K incentives; buyout $22.95M",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2451, texascollegesalaries.com (2025 salary), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1651"
+  }
  },
  {
   "School": "Texas A&M",
