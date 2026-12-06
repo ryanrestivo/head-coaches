@@ -44264,7 +44264,12 @@
    "https://en.wikipedia.org/wiki/Steven_Pearl",
    "https://www.sports-reference.com/cbb/coaches/steven-pearl-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$5,958,852 (2024-25, Auburn)",
+   "Extras": "Up to $925,000 bonus (2024-25, $175K paid); 2022 contract: $50.2M over 8 years through 2030 ($5.4M base, +$250K/yr, top $7.15M); $2.575M/yr endorsement rights (+$125K/yr); buyout $11.69M",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2582, essentiallysports.com (contract details)"
+  }
  },
  {
   "School": "Bellarmine",
