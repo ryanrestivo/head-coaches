@@ -19802,7 +19802,12 @@
      "Sources: sports-reference.com/cbb/players/todd-golden-1.html, espn.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$6,000,000 (2025-26, Florida)",
+   "Extras": "$49.5M contract through 2032 (avg $8.25M/yr); $3M (2024) \u2192 $3.6M (2025) \u2192 $6M (2026); up to $650K incentives; buyout $34M; 2nd-highest paid in SEC",
+   "Sources": "apnews.com (extension details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1407, sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/6522"
+  }
  },
  {
   "School": "Siena",
@@ -21260,7 +21265,12 @@
    "http://hoopedia.nba.com/index.php?title=Chipola_College",
    "https://unlvrebels.com/sports/mens-basketball/roster/coaches/tj-otzelberger/3303"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$6,000,000 (2026-27, Iowa State)",
+   "Extras": "10-yr extension through 2036; $6M/yr; one of the highest paid basketball coaches in the country",
+   "Sources": "cyclones.com (contract details), apnews.com (contract details), reuters.com (contract details)"
+  }
  },
  {
   "School": "Utah Valley",
@@ -21512,7 +21522,12 @@
    "https://en.wikipedia.org/wiki/Mike_Young_(basketball)",
    "https://en.wikipedia.org/wiki/Mike_Young"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$3,000,000 (2026-27, Virginia Tech)",
+   "Extras": "$600K base + $2.4M supplemental; buyout $4M; 1-yr extension (2026-27, 2027-28)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2604, augustafreepress.com (buyout details), sports.yahoo.com (extension details)"
+  }
  },
  {
   "School": "Washington St.",
