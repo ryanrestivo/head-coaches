@@ -7377,7 +7377,23 @@
    "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 \u2192 Indiana 2014-2018 \u2192 Memphis 2018-2021 is well-documented; specific records/titles not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 \u2192 Indiana 2014-2018 \u2192 Memphis 2018-2021 is well-documented; specific records/titles not extracted \u2014 flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "NC State",
+    "Position": "Guard (PG)",
+    "Start": "1998",
+    "End": "2002",
+    "Points": "7.7 PPG (123 games)",
+    "Rebounds": "1.2 RPG",
+    "Assists": "2.0 APG",
+    "Honors": [
+     "4-year letterwinner at NC State",
+     "2002 All-ACC Tournament",
+     "Sources: iuhoosiers.com, sports-reference.com/cbb/players/archie-miller-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "LIU",
@@ -10051,7 +10067,26 @@
    "https://247sports.com/college/penn-state/Article/Penn-State-hires-Mike-Rhoades-as-new-basketball-coach-207522417/",
    "https://vcuathletics.com/sports/mens-basketball/roster/coaches/mike-rhoades/457"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Lebanon Valley",
+    "Position": "Guard",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "2,050 career pts (all-time leader)",
+    "Rebounds": "n/a",
+    "Assists": "5.9 APG (668 career, record)",
+    "Honors": [
+     "1995 USA Today National Player of the Year",
+     "2x All-American",
+     "3x MAC Player of the Year",
+     "1994 NCAA D-III National Champion (Outstanding Player)",
+     "LVC all-time scoring leader (2,050 pts)",
+     "Sources: lvc.edu, gopsusports.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Washington",
@@ -10129,7 +10164,24 @@
    "https://en.wikipedia.org/wiki/Mike_Hopkins_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/mike-hopkins-1.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Syracuse",
+    "Position": "Shooting Guard",
+    "Start": "1989",
+    "End": "1993",
+    "Points": "5.7 PPG (111 games)",
+    "Rebounds": "2.8 RPG",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at Syracuse",
+     "1992 Big East Championship (game-winning FTs vs. UConn)",
+     "Team captain (senior)",
+     "Sources: en.wikipedia.org/wiki/Mike_Hopkins_(basketball)"
+    ]
+   }
+  ]
  },
  {
   "School": "Youngstown St.",
@@ -10244,7 +10296,22 @@
    "https://www.ncnewsonline.com/sports/local_sports/youngstown-state-names-calhoun-its-new-coach/article_cb30e158-ad8b-59c9-a0e5-42201a7f6f51.html",
    "https://ysusports.com/sports/mens-basketball/roster/coaches/jerrod-calhoun/1142"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Cleveland State",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2003",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "2 seasons at Cleveland State (under Rollie Massimino)",
+     "Sources: en.wikipedia.org/wiki/Jerrod_Calhoun"
+    ]
+   }
+  ]
  },
  {
   "School": "Alabama A&M",
