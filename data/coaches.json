@@ -4158,7 +4158,38 @@
     "Undergraduate Degree": "Kinesiology"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2015-16",
+    "Tournament": "NCAA",
+    "Result": "Round of 32",
+    "School": "Little Rock"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight",
+    "School": "Texas Tech"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "NCAA",
+    "Result": "Final Four / National Runner-Up",
+    "School": "Texas Tech"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "NCAA",
+    "Result": "Second Round",
+    "School": "Texas Tech"
+   },
+   {
+    "Season": "2024-25",
+    "Tournament": "NCAA",
+    "Result": "Round of 32",
+    "School": "Mississippi"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Chris_Beard",
    "http://texastech.com/news/2018/3/23/mens-basketball-red-raider-recap-texas-tech-v-purdue.aspx",
@@ -4708,7 +4739,14 @@
     "Graduate Degree": "M.A. Education"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "career",
+    "Tournament": "NCAA",
+    "Result": "5 appearances (0-5)",
+    "School": "UNLV / Florida Atlantic / others"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Marvin_Menzies",
    "http://nevadasportsnet.com/news/reporters/making-sense-of-unlv-replacing-marvin-menzies-with-tj-otzelberger",
@@ -7032,7 +7070,20 @@
     "UndergraduateDegree": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2018-19",
+    "Tournament": "NIT",
+    "Result": "First Round",
+    "School": "Georgetown"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "Georgetown"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Patrick_Ewing",
    "https://ncaa.com/news/basketball-men/article/2022-03-07/patrick-ewing-college-basketball-stats-best-moments-quotes",
