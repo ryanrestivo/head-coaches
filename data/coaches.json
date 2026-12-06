@@ -4815,7 +4815,12 @@
      "Sourced from UNLV, NCAA"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$700,000 (2016-19, UNLV)",
+   "Extras": "5-yr $3.7M contract (2016-2021): $350K base + $350K media (2016-19), $400K base + $400K media (2019-21); bonuses for MW regular season/tournament/NCAA/NIT",
+   "Sources": "rgj.com (contract details), system.nevada.edu (Nevada Board of Regents filing)"
+  }
  },
  {
   "School": "UT Rio Grande Valley",
@@ -5025,7 +5030,12 @@
    "https://soonersports.com/news/2013/5/20/208803376",
    "https://www.basketball-reference.com/players/h/hensost01.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$325,000 (base, 2018-2024, UTSA)",
+   "Extras": "$280K base (2016) raised to $325K (2018 extension through 2024)",
+   "Sources": "goutsa.com (extension details), thejbreplay.com (extension details)"
+  }
  },
  {
   "School": "Vanderbilt",
@@ -5221,7 +5231,12 @@
    "http://www.clarionledger.com/story/sports/college/kentuckiana/2016/03/28/its-official-wku-hires-stansbury-as-new-basketball-coach/82335644/",
    "http://www.espn.com/mens-college-basketball/story/_/id/10897307/rick-stansbury-joins-texas-aggies-coaching-staff"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$650,000 (base, 2018-2026, Western Kentucky)",
+   "Extras": "$500K base (2016) raised to $650K (2018); +$50K retention bonus/yr + $50K APR bonus + 2 months salary for conference/NCAA bid + 1 month for NIT; extension through 2026",
+   "Sources": "wku.edu (Board of Regents filings), opengovpay.com (2023 salary)"
+  }
  },
  {
   "School": "Wright State",
