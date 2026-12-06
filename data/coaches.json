@@ -2450,7 +2450,9 @@
    "https://tigerswcc.com/sports/mens-basketball/roster/coaches/damon-stoudamire/",
    "http://pacifica.com/sports/mens-basketball/roster/coaches/damon-stoudamire/",
    "https://www.nba.com/celtics/staff-directories/damon-stoudamire-assistant-coach",
-   "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff"
+   "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff",
+   "https://www.sports-reference.com/cbb/players/damon-stoudamire-1.html",
+   "https://www.basketball-reference.com/players/s/stoudda01.html"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -2459,15 +2461,15 @@
     "Position": "Point guard",
     "Start": "1991",
     "End": "1995",
-    "Points": "15.0 PPG",
-    "Rebounds": "3.8 RPG",
-    "Assists": "5.4 APG",
+    "Points": "1,849 (15.0 ppg)",
+    "Rebounds": "466 (3.8 rpg)",
+    "Assists": "663 (5.4 apg)",
     "Honors": [
-     "Consensus First-team All-American (1995)",
-     "Pac-10 Player of the Year (1995)",
-     "3x All-Pac-10",
-     "NBA 7th overall pick (1995)",
-     "Sourced from sports-reference, Wikipedia, LSU"
+     "1994-95 Consensus All-American",
+     "1994-95 Pac-10 POY",
+     "3x All-Pac-12",
+     "123 career games; #7 NBA pick (1995)",
+     "Sources: sports-reference, basketball-reference"
     ]
    }
   ]
@@ -13346,9 +13348,37 @@
    "http://arizonawildcats.com/coaches.aspx?rc=713&amp;path=mbball",
    "http://tucson.com/sports/arizonawildcats/basketball/seen-and-heard-at-hec-ed-pavilion-lorenzo-romar-s/collection_82a3706e-0971-11e8-b0bc-5f82b8bae037.html",
    "http://tucson.com/three-ways-lorenzo-romar-could-help-sean-miller-arizona-wildcats/article_8e40d68c-1c9b-11e7-8375-eb3a5870beec.html",
-   "http://www.coachesdatabase.com/lorenzo-romar-hired-arizona-associate-head-coach/"
+   "http://www.coachesdatabase.com/lorenzo-romar-hired-arizona-associate-head-coach/",
+   "https://blackpast.org/african-american-history/romar-lorenzo-1958"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Cerritos College",
+    "Position": "Guard",
+    "Start": "1976",
+    "End": "1978",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "JUCO (2 seasons)"
+    ]
+   },
+   {
+    "Team": "Washington",
+    "Position": "Guard",
+    "Start": "1978",
+    "End": "1980",
+    "Points": "7.7 ppg (55 games)",
+    "Rebounds": "1.6 rpg",
+    "Assists": "3.5 apg",
+    "Honors": [
+     "D1 (2 seasons); then NBA (Golden State, Milwaukee, Detroit)",
+     "Sources: Wikipedia, blackpast.org"
+    ]
+   }
+  ]
  },
  {
   "School": "Pittsburgh",
@@ -28051,9 +28081,26 @@
    "https://swac.org/news/2022-04-11/tony-madlock-named-new-head-mens-basketball-coach-at-alabama-state.aspx",
    "https://www.sports-reference.com/cbb/coaches/tony-madlock-1.html",
    "https://gotigersgo.com/sports/mens-basketball/roster/coaches/tony-madlock/4132",
-   "https://gotigersgo.com/news/2026-03-30/hardaway-announces-new-additions-to-mens-basketball-staff"
+   "https://gotigersgo.com/news/2026-03-30/hardaway-announces-new-additions-to-mens-basketball-staff",
+   "https://www.sports-reference.com/cbb/players/tony-madlock-1.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Memphis",
+    "Position": "Guard",
+    "Start": "1988",
+    "End": "1992",
+    "Points": "7.0 ppg (128 games)",
+    "Rebounds": "1.7 rpg",
+    "Assists": "2.5 apg",
+    "Honors": [
+     "4 seasons at Memphis (1988-92)",
+     "notable scorer",
+     "Sources: sports-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "St. Thomas",
@@ -28775,9 +28822,26 @@
    "https://www.sports-reference.com/cbb/coaches/tony-madlock-1.html",
    "https://swac.org/news/2022-04-11/tony-madlock-named-new-head-mens-basketball-coach-at-alabama-state.aspx",
    "https://bamastatesports.com/sports/mens-basketball/roster/coaches/tony-madlock/1356",
-   "https://gotigersgo.com/sports/mens-basketball/roster/coaches/tony-madlock/4132"
+   "https://gotigersgo.com/sports/mens-basketball/roster/coaches/tony-madlock/4132",
+   "https://www.sports-reference.com/cbb/players/tony-madlock-1.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Memphis",
+    "Position": "Guard",
+    "Start": "1988",
+    "End": "1992",
+    "Points": "7.0 ppg (128 games)",
+    "Rebounds": "1.7 rpg",
+    "Assists": "2.5 apg",
+    "Honors": [
+     "4 seasons at Memphis (1988-92)",
+     "notable scorer",
+     "Sources: sports-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "Ball St.",
@@ -32018,9 +32082,29 @@
    "https://en.wikipedia.org/wiki/Damon_Stoudamire",
    "https://www.sports-reference.com/cbb/coaches/damon-stoudamire-1.html",
    "https://lsusports.net/sports/mb/roster/season/2026-27/staff/damon-stoudamire",
-   "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff"
+   "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff",
+   "https://www.sports-reference.com/cbb/players/damon-stoudamire-1.html",
+   "https://www.basketball-reference.com/players/s/stoudda01.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Arizona",
+    "Position": "Point guard",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "1,849 (15.0 ppg)",
+    "Rebounds": "466 (3.8 rpg)",
+    "Assists": "663 (5.4 apg)",
+    "Honors": [
+     "1994-95 Consensus All-American",
+     "1994-95 Pac-10 POY",
+     "3x All-Pac-12",
+     "123 career games; #7 NBA pick (1995)",
+     "Sources: sports-reference, basketball-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "Green Bay",
