@@ -33343,7 +33343,12 @@
      "Sources: sports-reference, basketball-reference"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$1,400,000 (Georgia Tech)",
+   "Extras": "5-yr contract (2023-2028); $1.4M reported compensation (IRS 990 filing)",
+   "Sources": "forbes.com (contract details), philanthropy.org (990 filing)"
+  }
  },
  {
   "School": "Green Bay",
@@ -33737,7 +33742,12 @@
    "https://lsusports.net/sports/mb/roster/season/2026-27/staff/will-wade",
    "https://lsusports.net/roster/coach/will-wade"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$700,000 (2025-26, McNeese St.)",
+   "Extras": "$200K-250K (2023-25) \u2192 $700K (2026); now at NC State: $2.5M (2026) \u2192 $3.25M (2032), 6-yr contract; buyout $1.25M (McNeese)",
+   "Sources": "espn.com (extension details), on3.com (NC State contract), packinsider.com (McNeese contract details)"
+  }
  },
  {
   "School": "Mississippi",
@@ -33797,7 +33807,12 @@
      "Student assistant under Tom Penders"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$6,000,000 (2025-26, Ole Miss)",
+   "Extras": "$3.25M (2024) \u2192 $5M (2025) \u2192 $6M (2026); up to $875K incentives; buyout $23.63M; prior: Texas $5.005M (2023), $5.255M (2022), Texas Tech $4.87M (2021)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/992, sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach, boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "Montana St.",
