@@ -2617,7 +2617,12 @@
      "Sources: sports-reference, basketball-reference"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$546,123 (FY2019, Pacific)",
+   "Extras": "$520K (FY2020) \u2192 $589K (FY2021) \u2192 $335K (FY2022, outgoing); extension through 2026; now at Arkansas",
+   "Sources": "projects.propublica.org (990 filings), azdesertswarm.com (extension details)"
+  }
  },
  {
   "School": "Pittsburgh",
@@ -3204,7 +3209,12 @@
     "Undergraduate College": "University of Kentucky",
     "UndergraduateYear": 1994
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2,340,000 (Saint Louis, 2016-2023)",
+   "Extras": "Prior: OSU $1.8M (2009) \u2192 $2.45M (2014) \u2192 $2.63M (2015); Saint Louis: ~$2.34M/yr (7-yr contract); accepted $3.9M buyout on remaining $7.2M",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1559, okstate.com (contract details), sportskeeda.com (salary details)"
+  }
  },
  {
   "School": "San Francisco",
