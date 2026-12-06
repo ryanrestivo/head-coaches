@@ -10204,7 +10204,12 @@
      "Sources: lvc.edu, gopsusports.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1,722,950 (2021-23, VCU)",
+   "Extras": "Now at Penn State: $3.5M (2024-25), $4.23M (2025-26); up to $1.075M incentives",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3680, boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "Washington",
@@ -11179,7 +11184,12 @@
      "Sources: sports-reference, usatoday.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$8,025,000 (2025-26, UConn)",
+   "Extras": "$5M (2023-24) \u2192 $7.775M (2024-25) \u2192 $8.025M (2025-26); up to $1.5M incentives; buyout $34.79M; 2-yr extension through 2032 (Oct 2026)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4756, washingtonpost.com (extension details), boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "Delaware St.",
@@ -11383,7 +11393,12 @@
    "https://gocreighton.com/mobile/staff.aspx?staff=53",
    "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$3,000,000 avg (5-yr contract, Drake)",
+   "Extras": "Now at Indiana: $27M over 6 years (avg $4.5M/yr); prior: $2.8M (West Virginia, 2024-25)",
+   "Sources": "nbcsports.com (Indiana contract), hailwv.com (West Virginia contract), timesdelphic.com (Drake contract)"
+  }
  },
  {
   "School": "East Carolina",
