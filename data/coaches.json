@@ -29309,7 +29309,12 @@
    "https://en.wikipedia.org/wiki/List_of_Texas_Tech_Red_Raiders_head_basketball_coaches"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Note: Adams was named PERMANENT head coach (18th in program history) on April 5-6, 2021 - not interim. The Texas Tech bio's '16-16 / 43-26' for his second season conflicts with Wikipedia and sports-reference (16-15 / 43-25); I used the latter."
+  "ReviewNote": "Note: Adams was named PERMANENT head coach (18th in program history) on April 5-6, 2021 - not interim. The Texas Tech bio's '16-16 / 43-26' for his second season conflicts with Wikipedia and sports-reference (16-15 / 43-25); I used the latter.",
+  "Compensation": {
+   "AnnualSalary": "$3,108,000 (2022-23, Texas Tech)",
+   "Extras": "5-yr $15.5M contract (2022-2027): $3M base (2022-23) +$50K/yr to $3.2M (2026-27); up to $500K incentives; buyout $7.5M (2023)",
+   "Sources": "espn.com (contract details), usatoday.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1656"
+  }
  },
  {
   "School": "UMBC",
@@ -35211,7 +35216,12 @@
      "Honorable Mention Academic All-Big XII (senior)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$5,000,000 (2025-26, Texas Tech)",
+   "Extras": "6-yr $31.5M extension (2025, after Elite Eight run); top-25 highest-paid in college basketball",
+   "Sources": "texastech.com (extension announcement), sportsdata.usatoday.com (salary), sports.yahoo.com (contract details)"
+  }
  },
  {
   "School": "UT Arlington",
