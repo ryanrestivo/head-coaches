@@ -3706,7 +3706,12 @@
    "http://www.unlvrebels.com/sports/m-baskbl/spec-rel/070213aaa.html",
    "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$246,108 (2023, Southern Utah)",
+   "Extras": "$149K (early) \u2192 $246K (2023); extension through 2027; Big Sky Coach of the Year (2021)",
+   "Sources": "openpayrolls.com (payroll records), bozemandailychronicle.com (salary chart), suutbirds.com (extension details)"
+  }
  },
  {
   "School": "Stanford",
@@ -3942,7 +3947,12 @@
    "https://collegebasketball.ap.org/article/stephen-f-austin-stuns-no-1-duke-85-83-ot",
    "https://hoopdirt.com/official-kyle-keller-selected-as-head-mens-basketball-coach-at-stephen-f-austin"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$346,573 (2018, Stephen F. Austin)",
+   "Extras": "~$347K (2018); prior: Texas A&M assistant, Kansas assistant (Bill Self), Oklahoma State assistant",
+   "Sources": "openpayrolls.com (payroll records), sfajacks.com (hiring details)"
+  }
  },
  {
   "School": "Stony Brook",
@@ -6436,7 +6446,12 @@
    "http://www.ajc.com/sports/uga/recalling-the-tornado-of-866637.html",
    "https://csuvikings.com/news/2017/3/24/3_24_2017_1416.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$350,000 (Cleveland State, 2017-2022)",
+   "Extras": "5-yr contract (2017-2022); $350K/yr; fired July 2019; + $5K APR bonus (score 950+); prior: Georgia, Western Kentucky",
+   "Sources": "hoopdirt.com (salary details), en.wikipedia.org (contract details), horizoneroundtable.com (court documents)"
+  }
  },
  {
   "School": "Coppin St.",
