@@ -300,7 +300,22 @@
    "https://gogriffs.com/sports/mens-basketball/roster/coaches/reggie-witherspoon/673",
    "https://www.ubbullrun.com/2016/5/28/11772736/canisius-golden-griffins-reggie-witherspoon-hire-head-coach-buffalo-bulls"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Erie CC",
+    "Position": "n/a",
+    "Start": "n/a",
+    "End": "n/a",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Played at Erie CC, then Wheeling Jesuit",
+     "Sources: en.wikipedia.org/wiki/Reggie_Witherspoon_(basketball)"
+    ]
+   }
+  ]
  },
  {
   "School": "Central Connecticut",
@@ -369,7 +384,22 @@
    "http://www.courant.com/sports/college/hc-central-hartford-mens-basketball-1112-20161111-story.html",
    "http://www.gobroncs.com/ViewArticle.dbml?SPSID=96740&SPID=11878&DB_OEM_ID=20200&ATCLID=209256041"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Villanova",
+    "Position": "Forward",
+    "Start": "1989",
+    "End": "1993",
+    "Points": "18.1 PPG (91 games)",
+    "Rebounds": "7.6 RPG",
+    "Assists": "1.4 APG",
+    "Honors": [
+     "1993 NCAA champion (Villanova)",
+     "Sources: sports-reference.com/cbb/players/donyell-marshall-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Columbia",
@@ -1007,7 +1037,22 @@
    "http://www.goarmywestpoint.com/coaches.aspx?rc=388",
    "https://cornellbigred.com/sports/mens-basketball/roster/coaches/zach-spiker/516"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Ithaca",
+    "Position": "Point guard",
+    "Start": "1996",
+    "End": "2000",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-season player at Ithaca College; point guard",
+     "Sources: en.wikipedia.org/wiki/Zach_Spiker"
+    ]
+   }
+  ]
  },
  {
   "School": "George Washington",
@@ -1091,6 +1136,34 @@
     "Undergraduate College": "University of Vermont",
     "UndergraduateYear": 2009,
     "UndergraduateDegree": "B.S. Psychology"
+   }
+  ],
+  "Playing": [
+   {
+    "Team": "Michigan State",
+    "Position": "Guard",
+    "Start": "2005",
+    "End": "2007",
+    "Points": "3.8 PPG (52 games)",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Part of two NCAA Tournament squads at Michigan State",
+     "Sources: en.wikipedia.org/wiki/Maurice_Joseph, sports-reference.com/cbb/players/maurice-joseph-1.html"
+    ]
+   },
+   {
+    "Team": "Vermont",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2010",
+    "Points": "13.9 PPG",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Second-leading scorer at Vermont (2 seasons)",
+     "Sources: en.wikipedia.org/wiki/Maurice_Joseph, sports-reference.com/cbb/players/maurice-joseph-1.html"
+    ]
    }
   ]
  },
