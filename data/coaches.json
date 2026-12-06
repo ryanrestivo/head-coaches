@@ -1434,7 +1434,12 @@
    "http://www.okcu.edu/athletics/coachdetail.aspx?id=260&c=1",
    "http://www.bgdailynews.com/sports/wku/wku-s-ray-harper-resigns-following-suspension-of-three-players/article_d32bd8ee-ec92-11e5-adb1-f78176a70948.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$175,000 (Jacksonville State, 2016-2019)",
+   "Extras": "$175K/yr; up to $222.5K max bonus; lowest-paid coach in 2018 NCAA tournament field",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3172, jacksonville.com (salary comparison)"
+  }
  },
  {
   "School": "James Madison",
@@ -5645,7 +5650,12 @@
      "Sources: cofcsports.com, gozips.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$925,000 (Akron, 2017-)",
+   "Extras": "Prior: Illinois $2.2M (2018); Akron: $400K base + $450K supplemental = $925K; extension through 2030: $650K + $75K retention bonuses (2025, 2028)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/477, beaconjournal.com (extension details), espn.com (extension details)"
+  }
  },
  {
   "School": "Alabama A&M",
@@ -5902,7 +5912,12 @@
    "https://web.archive.org/web/20170714142332/http://www.astateredwolves.com/ViewArticle.dbml?DB_OEM_ID=7200&amp;ATCLID=211528904",
    "https://astateredwolves.com/sports/mens-basketball/roster/coaches/mike-balado/802"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$375,000 (Arkansas State, 2017-2022)",
+   "Extras": "5-yr $1.875M contract; buyout: $1M (yr 1), $500K (yr 2), $300K (yr 3), $200K (yr 4), $100K (yr 5); prior: Louisville assistant",
+   "Sources": "kasu.org (contract details), arkansasonline.com (contract details), midmajormadness.com (salary database)"
+  }
  },
  {
   "School": "Austin Peay",
