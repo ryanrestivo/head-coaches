@@ -1944,7 +1944,12 @@
     "UndergraduateYear": 2001,
     "Undergraduate Degree": "B.A."
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$350,000 (Milwaukee, 2016-)",
+   "Extras": "$350K/yr + incentives; prior: Michigan assistant ($230K, 2015-16)",
+   "Sources": "onmilwaukee.com (salary details), wrn.com (salary details), hoopdirt.com (Michigan salary)"
+  }
  },
  {
   "School": "NJIT",
@@ -5403,7 +5408,12 @@
      "Sources: en.wikipedia.org/wiki/Scott_Nagy"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$500,000 (base, Wright State, 2016-2021)",
+   "Extras": "5-yr contract: $500K base; + bonuses: $41,667 (NCAA bid), $10K (NCAA win), $20,833 (NIT); prior: South Dakota State (21 seasons)",
+   "Sources": "daytondailynews.com (contract details)"
+  }
  },
  {
   "School": "Wyoming",
@@ -5492,7 +5502,12 @@
    "http://www.umsportshalloffame.com/steve-edwards.html",
    "http://www.usbasket.com/player.asp?Cntry=USA&amp;PlayerID=22433"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$490,004 (total, Wyoming, 2016-2021)",
+   "Extras": "5-yr contract: $200K base + $290K other guaranteed; + performance-based incentives; buyout = $200K/yr base",
+   "Sources": "wyomingnews.com (contract details), wtvq.com (contract details), beaconjournal.com (contract details)"
+  }
  },
  {
   "School": "Akron",
