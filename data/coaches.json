@@ -5016,7 +5016,12 @@
      "Sources: en.wikipedia.org/wiki/Lew_Hill_(basketball), goshockers.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$294,000 (UT Rio Grande Valley, 2016-2024)",
+   "Extras": "5-yr contract (2016-2024): $250K (initial) \u2192 $294K (later); + 100% of youth camp proceeds; max bonus $54K; buyout: 100% of remaining $1.47M",
+   "Sources": "utrgvrider.com (hiring details), csnbbs.com (salary database), goutrgv.com (hiring details)"
+  }
  },
  {
   "School": "UTSA",
@@ -6834,7 +6839,12 @@
    "http://www.clevelandjewishnews.com/features/sports/local_sports/james-high-school-coach-keith-dambrot-great-for-the-community/article_7cb3150a-0930-11e4-a1dc-0019bb2963f4.html",
    "https://gozips.com/sports/mens-basketball/roster/coaches/keith-dambrot/413"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$1,000,000 (Duquesne, 2017-2024)",
+   "Extras": "7-yr contract: ~$1M/yr; prior: Akron $600K (2016)",
+   "Sources": "beaconjournal.com (contract details), post-gazette.com (salary details), sportskeeda.com (contract details)"
+  }
  },
  {
   "School": "Eastern Washington",
@@ -6911,7 +6921,12 @@
    "https://goeags.com/news/2020/3/12/mens-basketball-big-sky-conference-cancels-tournament.aspx",
    "https://portlandpilots.com/sports/mens-basketball/roster/coaches/shantay-legans/2462"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$130,000 (Eastern Washington, 2017-2022)",
+   "Extras": "5-yr contract: $130K base + $5K/yr raises \u2192 $150K (2022); + incentives: $2,500 (20 wins), $3,000 (Big Sky title), $5,000 (NCAA win), $5,000 (APR 950+)",
+   "Sources": "spokesman.com (contract details), spokesman.com (2021 salary details)"
+  }
  },
  {
   "School": "Florida A&M",
