@@ -24664,7 +24664,12 @@
      "Sources: en.wikipedia.org/wiki/Tommy_Lloyd, arizonawildcats.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$7.19M Year 1 (new contract) rising to $7.81M Year 5; avg $7.5M/yr",
+   "Extras": "2026 contract extension: avg $7.5M/yr, starting $6.85M; prior salary $4M (2023), $2.9M (2022)",
+   "Sources": "arizonasports.com (contract details), nytimes.com (contract details), sportsdata.usatoday.com"
+  }
  },
  {
   "School": "Arkansas Pine Bluff",
@@ -36555,7 +36560,12 @@
    "https://sports-reference.com/cbb/coaches/john-calipari-1.html",
    "https://kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article287473265.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$7,750,000 (2025-26, Arkansas)",
+   "Extras": "$1M signing bonus (2024); $500K/yr retention bonuses; NCAA Tournament performance incentives; 5-year deal through 2029 (+2 rollover years); buyout $22.2M",
+   "Sources": "wikipedia.org/wiki/John_Calipari, sports.usatoday.com/ncaa/salaries/mens-basketball/coach/321, legionreport.com"
+  }
  },
  {
   "School": "BYU",
