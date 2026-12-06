@@ -12165,7 +12165,24 @@
    "http://sportsday.dallasnews.com/college-sports/collegesports/2016/03/13/10-things-know-texas-tech-coach-tubby-smith-including-got-name-humiliating-wipeout",
    "https://highpointpanthers.com/sports/mens-basketball/roster/coaches/tubby-smith/1361"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "High Point",
+    "Position": "n/a",
+    "Start": "1969",
+    "End": "1973",
+    "Points": "7th all-time leading scorer (High Point)",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year letterman at High Point",
+     "All-conference (senior)",
+     "7th all-time leading scorer (High Point)",
+     "Sources: en.wikipedia.org/wiki/Tubby_Smith, ncaa.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Incarnate Word",
@@ -12565,7 +12582,39 @@
    "http://www.goxavier.com/sports/m-baskbl/spec-rel/041409aaa.html",
    "https://goxavier.com/sports/mens-basketball/roster/coaches/chris-mack/2365"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Evansville",
+    "Position": "Forward",
+    "Start": "1988",
+    "End": "1990",
+    "Points": "8.7 PPG (63 games, 2-yr)",
+    "Rebounds": "5.0 RPG",
+    "Assists": "3.3 APG",
+    "Honors": [
+     "2 seasons at Evansville (under Jim Crews)",
+     "1989 NCAA Tournament 2nd round (Evansville)",
+     "MCC Regular Season Champion (1989)",
+     "Sources: goxavier.com, sports-reference.com/cbb/players/chris-mack-1.html"
+    ]
+   },
+   {
+    "Team": "Xavier",
+    "Position": "Forward",
+    "Start": "1992",
+    "End": "1993",
+    "Points": "1.0 PPG (21 games)",
+    "Rebounds": "0.6 RPG",
+    "Assists": "0.5 APG",
+    "Honors": [
+     "2x team captain at Xavier",
+     "1993 NCAA Tournament 2nd round (Xavier)",
+     "MCC Regular Season Champion (1993)",
+     "Sources: goxavier.com, sports-reference.com/cbb/players/chris-mack-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Loyola MD",
@@ -12630,7 +12679,36 @@
    "http://www.ramblinwreck.com/sports/m-baskbl/mtt/tavaras_hardy_1014411.html",
    "https://loyolagreyhounds.com/news/2018/3/28/Tavaras_Hardy_Named_Head_Men_s_Basketball_Coach_At_Loyola_University_Maryland"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Northwestern",
+    "Position": "Forward",
+    "Start": "1998",
+    "End": "2002",
+    "Points": "12.3 PPG (29 games, senior)",
+    "Rebounds": "6.4 RPG",
+    "Assists": "2.4 APG",
+    "Honors": [
+     "2x All-Big Ten (Northwestern)",
+     "Top 10 in blocks, games played, games started (Northwestern)",
+     "Sources: en.wikipedia.org/wiki/Tavaras_Hardy, espn.com"
+    ]
+   },
+   {
+    "Team": "Namika Lahti",
+    "Position": "Forward",
+    "Start": "2002",
+    "End": "2003",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "1 season pro in Finland (Namika Lahti)",
+     "Sources: en.wikipedia.org/wiki/Tavaras_Hardy"
+    ]
+   }
+  ]
  },
  {
   "School": "Maine",
