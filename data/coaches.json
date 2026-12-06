@@ -8927,7 +8927,12 @@
      "Sources: Wikipedia, okstate.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,000,000 (Oklahoma State, 2021-2028)",
+   "Extras": "7-yr extension (2021-2028): $1.73M (2020) \u2192 $3M (2021-28); up to $500K bonuses; buyout: $8M (2024) \u2192 $6.67M (2025)",
+   "Sources": "okstate.com (extension details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/676, eu.oklahoman.com (buyout details)"
+  }
  },
  {
   "School": "Oral Roberts",
@@ -9794,7 +9799,12 @@
      "Navy Midshipman (4 years)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1,000,000 (South Florida, 2017-18)",
+   "Extras": "6-yr $6.58M contract (2017-2023): $1M (2017) \u2192 $1.13M (2023); ~$400K actual pay (2019-22)",
+   "Sources": "usforacle.com (contract details), openpayrolls.com (actual pay), openthebooks.com (salary history)"
+  }
  },
  {
   "School": "Southern",
@@ -18859,7 +18869,12 @@
      "Sources: en.wikipedia.org/wiki/Fred_Hoiberg, basketball-reference.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$5,000,000 (2026-27, Nebraska)",
+   "Extras": "Extension through 2032: $5M (2026) + $100K/yr raises \u2192 $5.5M (2031); prior: Iowa State $1.2M (2013) \u2192 $1.6M \u2192 $2.2M (extension)",
+   "Sources": "dailynebraskan.com (extension details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/244, reddit.com (Iowa State salary increase)"
+  }
  },
  {
   "School": "Nevada",
