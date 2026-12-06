@@ -53500,7 +53500,12 @@
      "Sources: cuse.com, sports-reference"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$800,000-3,000,000 (Syracuse, 2026)",
+   "Extras": "~$400K-600K (Siena, 2024); left for Syracuse 2026; estimated $800K-3M+ (varies by source)",
+   "Sources": "sports.yahoo.com (Siena salary), sienahoop.proboards.com (Syracuse salary), facebook.com (Syracuse salary)"
+  }
  },
  {
   "School": "Tarleton St.",
@@ -53921,7 +53926,12 @@
    "https://kcroos.com/staff-directory/mark-turgeon/460",
    "https://kcroos.com/sports/mens-basketball/roster/coaches/mark-turgeon/1378"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$200,000 (base, UMKC, 2026)",
+   "Extras": "5-yr contract; + up to $167K incentives; $200K minimum NIL budget; prior: $1.2M (Maryland, 2025, buyout)",
+   "Sources": "kansascity.com (contract details), 247sports.com (Maryland salary), kcur.org (contract details)"
+  }
  },
  {
   "School": "UNC Greensboro",
@@ -54242,7 +54252,12 @@
    "https://utahstateaggies.com/staff-directory/ben-jacobson/784",
    "https://www.sports-reference.com/cbb/schools/utah-state/men/coaches.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1,200,000 (2026-27, Utah State)",
+   "Extras": "5-yr contract: $1.2M \u2192 $1.25M \u2192 $1.3M \u2192 $1.35M \u2192 $1.4M ($50K/yr raises); 75% buyout ($4.875M at signing); prior: $400K (Northern Iowa, 2025)",
+   "Sources": "cachevalleydaily.com (contract details), abc4.com (salary details), kcci.com (Northern Iowa salary)"
+  }
  },
  {
   "School": "Weber St.",
