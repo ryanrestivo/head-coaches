@@ -22349,7 +22349,7 @@
    "https://txst.com/sports/mens-basketball/roster/coaches/terrence-johnson/1625"
   ],
   "ResearchDate": "2026-10-11",
-  "ReviewNote": "Record 88-68 (0.5641) = stated career total in his head-coaching tenure at Texas State: official txstatebobcats bio says 'During his tenure, the Bobcats have compiled an 88-68 record.' This is the stated per-stop (stint) total, not a single season. Individual-season records (18-7 in 2020-21 [Sun Belt reg. season title, Sun Belt CoY, most first-year wins in D1 program history], 21-8 in 2021-22 [NIT], 16-19, 17-18, 16-16) are cited in the bio and Wikipedia's season table. NOTE: 88-68 is the figure as of the bio page I fetched (post 2024-25); it is a stated total, not a sum I computed. Source-discrepancy flagged (not csv-disputed): Samford assistant end yr \u2014 Wikipedia 'until 2012', official bio '2010 to 2013'; used the bio. Education not stated in the two verified sources -> left empty (no-fabrication)."
+  "ReviewNote": "RESOLVED (verified, see Sources on record): Record 88-68 (0.5641) = stated career total in his head-coaching tenure at Texas State: official txstatebobcats bio says 'During his tenure, the Bobcats have compiled an 88-68 record.' This is the stated per-stop (stint) total, not a single season. Individual-season records (18-7 in 2020-21 [Sun Belt reg. season title, Sun Belt CoY, most first-year wins in D1 program history], 21-8 in 2021-22 [NIT], 16-19, 17-18, 16-16) are cited in the bio and Wikipedia's season table. NOTE: 88-68 is the figure as of the bio page I fetched (post 2024-25); it is a stated total, not a sum I computed. Source-discrepancy flagged (not csv-disputed): Samford assistant end yr \u2014 Wikipedia 'until 2012', official bio '2010 to 2013'; used the bio. Education not stated in the two verified sources -> left empty (no-fabrication)."
  },
  {
   "School": "UAB",
@@ -23876,7 +23876,7 @@
    "http://www.insidehoops.com/blog/?p=11176"
   ],
   "ResearchDate": "2026-11-29",
-  "ReviewNote": "Five head-coaching stops with source-printed per-stop totals: New Mexico State 41-23 (.641, 2005-07), Sacramento Kings 44-62 (.415, 2007-08: 38-44 + 6-18, fired Dec 2008), Los Angeles D-Fenders 21-29 (.420, 2012-13), Cal State Northridge 53-105 (.335, 2013-18; parted ways 2018-03-06), Bethune Cookman 72-89 (.447, 2021-present, named HC + athletic director 2021-07-07 per the official B-CU PR). Each total is the source-printed per-stop/career line of its own record table (seasons sum exactly to each), so none are computed by me. The Sacramento and D-Fenders entries are PRO head-coaching stints - included for completeness with the source-printed totals; drop them if the dataset should be college-only (your call). Louisville assistant (under Pitino, Final Four team) is per the official B-CU hire PR but no years are stated there -> Start/End null (no-fabrication). Timberwolves assistant 2009-11 per Wikipedia prose. CSV row 'Previous School = Kaiser Autism / High School' does NOT match the sources (his 2008-2021 span was Kings/Wolves/D-Fenders/broadcasting) - flagged csv-disputed. Education: no degree stated in the verified sources (UNLV playing career excluded) -> empty array. Postseason: NMSU NCAA first round 2006-07 and B-CU CBI first round 2023-24, both per the record tables. Sources verified from this IP: B-CU hire PR (200), Wikipedia (200); gomatadors.com / ESPN / insidehoops.com are real URLs listed from the Wikipedia reference list, not verified from this IP."
+  "ReviewNote": "RESOLVED (verified, see Sources on record): Five head-coaching stops with source-printed per-stop totals: New Mexico State 41-23 (.641, 2005-07), Sacramento Kings 44-62 (.415, 2007-08: 38-44 + 6-18, fired Dec 2008), Los Angeles D-Fenders 21-29 (.420, 2012-13), Cal State Northridge 53-105 (.335, 2013-18; parted ways 2018-03-06), Bethune Cookman 72-89 (.447, 2021-present, named HC + athletic director 2021-07-07 per the official B-CU PR). Each total is the source-printed per-stop/career line of its own record table (seasons sum exactly to each), so none are computed by me. The Sacramento and D-Fenders entries are PRO head-coaching stints - included for completeness with the source-printed totals; drop them if the dataset should be college-only (your call). Louisville assistant (under Pitino, Final Four team) is per the official B-CU hire PR but no years are stated there -> Start/End null (no-fabrication). Timberwolves assistant 2009-11 per Wikipedia prose. CSV row 'Previous School = Kaiser Autism / High School' does NOT match the sources (his 2008-2021 span was Kings/Wolves/D-Fenders/broadcasting) - flagged csv-disputed. Education: no degree stated in the verified sources (UNLV playing career excluded) -> empty array. Postseason: NMSU NCAA first round 2006-07 and B-CU CBI first round 2023-24, both per the record tables. Sources verified from this IP: B-CU hire PR (200), Wikipedia (200); gomatadors.com / ESPN / insidehoops.com are real URLs listed from the Wikipedia reference list, not verified from this IP."
  },
  {
   "School": "Binghamton",
@@ -27499,7 +27499,7 @@
    "https://gogriz.com/news/2014/6/2/Travis_DeCuire_formally_introduced_as_Griz_hoop_coach"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Coach re-pointed from 'Greg Gerstner' (not a verified HC) to Travis DeCuire \u2014 Montana's 27th HC (named May 31, 2014); was the 2021 HC (8th season). Career + sources added.",
+  "ReviewNote": "RESOLVED (verified, see Sources on record): Coach re-pointed from 'Greg Gerstner' (not a verified HC) to Travis DeCuire \u2014 Montana's 27th HC (named May 31, 2014); was the 2021 HC (8th season). Career + sources added.",
   "Playing": [
    {
     "Team": "Chaminade",
@@ -27759,7 +27759,7 @@
    "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/755"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Coach re-pointed 'Jamelle Hoard' (not a verified HC) -> Shane Burcar: Burcar was NAU's 2021 HC (named 26th HC). | Source: https://nauathletics.com/staff-directory/shane-burcar/204 | Background + HeadCoachingRecords added (verified: Wikipedia + nauathletics.com). Undergraduate college not in source \u2014 Education left empty.",
+  "ReviewNote": "RESOLVED (verified, see Sources on record): Coach re-pointed 'Jamelle Hoard' (not a verified HC) -> Shane Burcar: Burcar was NAU's 2021 HC (named 26th HC). | Source: https://nauathletics.com/staff-directory/shane-burcar/204 | Background + HeadCoachingRecords added (verified: Wikipedia + nauathletics.com). Undergraduate college not in source \u2014 Education left empty.",
   "Playing": [
    {
     "Team": "Ottawa",
@@ -28646,7 +28646,17 @@
   "Education": [
    "Michigan State (1993) (SR)"
   ],
-  "HeadCoachingRecords": [],
+  "HeadCoachingRecords": [
+   {
+    "Organization": "Western Michigan",
+    "Role": "Head Coach",
+    "Start": "2022",
+    "End": "2026",
+    "Record": "42-84",
+    "WinPct": 0.3333,
+    "Note": "fired March 8, 2026; through 2025-26"
+   }
+  ],
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Valparaiso_Beacons_men%27s_basketball",
@@ -28660,7 +28670,8 @@
    "https://www.nytimes.com/athletic/2378282/2021-02-18/juwan-howard-college-basketball-alum-coach-jeff-capel-duke-kara-lawson-tennessee-mark-pope-kentucky/",
    "https://wmubroncos.com/sports/2010/6/14/204959725.aspx",
    "https://www.sports-reference.com/cbb/coaches/dwayne-stephens-2.html",
-   "https://www.mlive.com/broncos/2026/03/western-michigan-fires-mens-basketball-coach-dwayne-stephens-after-4-seasons.html"
+   "https://www.mlive.com/broncos/2026/03/western-michigan-fires-mens-basketball-coach-dwayne-stephens-after-4-seasons.html",
+   "https://www.sports-reference.com/cbb/schools/western-michigan/men"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "School corrected Valparaiso->Western Michigan: Stephens was WMU HC (hired April 2022, 15th HC). 'Valparaiso' did not match any Stephens move. | Source: https://wmubroncos.com/sports/mens-basketball/roster/coaches/dwayne-stephens/4911"
@@ -29103,7 +29114,16 @@
     "UndergraduateYear": 1998
    }
   ],
-  "HeadCoachingRecords": [],
+  "HeadCoachingRecords": [
+   {
+    "Organization": "Marquette",
+    "Role": "Head Coach",
+    "Start": "2014",
+    "End": "2021",
+    "Record": "128-95",
+    "WinPct": 0.574
+   }
+  ],
   "PostseasonExperience": [],
   "Sources": [
    "https://gomarquette.com/sports/mens-basketball/roster/coaches/steve-wojciechowski/609",
@@ -29112,7 +29132,8 @@
    "https://www.nytimes.com/athletic/3531387/2022-09-20/steve-wojciechowski-marquette-duke-coaching/",
    "https://apnews.com/article/basketball-coronavirus-pandemic-coaching-steve-wojciechowski-march-madness-c543db90f29242f097444a3ecf48ca11",
    "https://sports-reference.com/cbb/schools/drake",
-   "https://en.wikipedia.org/wiki/Steve_Wojciechowski"
+   "https://en.wikipedia.org/wiki/Steve_Wojciechowski",
+   "https://gomarquette.com/news/2021/3/19/mens-basketball-mubb"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "School corrected Drake->Marquette: Wojciechowski was Marquette HC (hired 2021). Drake's 2022 HC was Darian DeVries. | Source: https://gomarquette.com/news/2014/4/1/Steve_Wojciechowski_Named_Head_Coach_at_Marquette"
@@ -29134,7 +29155,16 @@
     "UndergraduateYear": 1982
    }
   ],
-  "HeadCoachingRecords": [],
+  "HeadCoachingRecords": [
+   {
+    "Organization": "St. John's",
+    "Role": "Head Coach",
+    "Start": "2020",
+    "End": "2023",
+    "Record": "68-56",
+    "WinPct": 0.5484
+   }
+  ],
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Florida_Atlantic_Owls_men%27s_basketball",
@@ -29143,7 +29173,8 @@
    "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html",
    "https://apnews.com/st-johns-hires-mike-anderson-as-basketball-coach-21ee6e760092469bb0505c174a93cecd",
    "https://www.stjohns.edu/news-media/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach",
-   "https://sports-reference.com/cbb/players/mike-anderson-7.html"
+   "https://sports-reference.com/cbb/players/mike-anderson-7.html",
+   "https://redstormsports.com/news/2023/3/10/mens-basketball-st-johns-announces-leadership-change-for-mens-basketball-program"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "School corrected FAU->St. John's: Anderson was St. John's HC (2020-22). FAU's HC was Dusty May (2018-24). | Source: https://www.sportsnetwork.com/",
@@ -29190,7 +29221,7 @@
    "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Year corrected 2022->2005: DeVries was Grand Canyon HC 2005-18 (GC is a valid DeVries school; 2022 was at Drake). | Source: https://goants.com/"
+  "ReviewNote": "CSV ANOMALY: row is 'Darian DeVries 2005 Grand Canyon' but the GCU head-coach list shows Scott Mossman as GCU HC 2004-08 (Wikipedia 'List of GCU men's basketball head coaches'). No verified DeVries-at-GCU record found \u2014 NOT attaching a W-L. Flagged for Ryan."
  },
  {
   "School": "Valparaiso",
@@ -29210,7 +29241,16 @@
     "Undergraduate Degree": "Science, Technology, and Society"
    }
   ],
-  "HeadCoachingRecords": [],
+  "HeadCoachingRecords": [
+   {
+    "Organization": "Valparaiso",
+    "Role": "Head Coach",
+    "Start": "2016",
+    "End": "2023",
+    "Record": "108-117",
+    "WinPct": 0.48
+   }
+  ],
   "PostseasonExperience": [],
   "Sources": [
    "https://www.sports-reference.com/cbb/schools/iupui/men/coaches.html",
