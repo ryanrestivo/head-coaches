@@ -12350,7 +12350,12 @@
      "Sources: en.wikipedia.org/wiki/Tubby_Smith, ncaa.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1,067,471 (FY2019, High Point)",
+   "Extras": "5-yr contract; $794K (2018) \u2192 $1.07M (2019-21) \u2192 $2.4M (2022, buyout); lifetime $6.5M; prior: Memphis $15.45M 5-yr (fired after 2 yrs, owed $3.25M/yr)",
+   "Sources": "projects.propublica.org (990 filings), furp.org (990 details), apnews.com (Memphis contract details)"
+  }
  },
  {
   "School": "Incarnate Word",
@@ -18939,7 +18944,12 @@
      "Sources: en.wikipedia.org/wiki/Steve_Alford, basketball-reference.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1,553,500 (2025, Nevada)",
+   "Extras": "$1.25M (2024) \u2192 $1.4M (2025) \u2192 $1.55M (2026); largest salary in school history; +$250K retention payment",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/506, nevadasportsnet.com (salary details)"
+  }
  },
  {
   "School": "Niagara",
@@ -32656,7 +32666,12 @@
    "https://www.sportingnews.com/us/ncaa-basketball/news/sean-miller-coaching-timeline-xavier-arizona-texas-record/bcf9906219a9cce70e6c2f29",
    "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/sean-miller/3775"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1,900,000 (2025, Texas)",
+   "Extras": "Prior: Arizona $4.05M (2018) \u2192 $2.7M (2019) \u2192 $3.25M (2020) \u2192 $2.77M (2021); now Texas: $1.9M (2025) \u2192 $5.055M (2026); up to $850K incentives; buyout $22.95M",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2451, texascollegesalaries.com (2025 salary)"
+  }
  },
  {
   "School": "American",
