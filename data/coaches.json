@@ -2498,7 +2498,12 @@
      "Sourced from SFA, Wikipedia"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$5,400,000 (2026, Illinois)",
+   "Extras": "6-yr $18M contract (2017-2023) \u2192 extended through 2026: $3.4M base (2021) \u2192 $4.6M (2023) \u2192 $4.7M (2024) \u2192 $4.8M (2025) \u2192 $5.4M (2026); + up to $1.075M bonuses; buyout $32.7M; prior: OSU $2.76M (2018)",
+   "Sources": "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1443, en.wikipedia.org (contract details), sports.yahoo.com (guaranteed pay details)"
+  }
  },
  {
   "School": "Pacific",
@@ -19292,7 +19297,12 @@
      "Alma mater (graduated 2004)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$198,000 (Northern Arizona, 2019-2025)",
+   "Extras": "5-yr contract (2019-2025): $198K base; + incentives: GPA, academic progress, athletic performance",
+   "Sources": "hoopdirt.com (contract details), bozemandailychronicle.com (salary chart), standard.net (2026 salary list)"
+  }
  },
  {
   "School": "Northern Kentucky",
@@ -20169,7 +20179,12 @@
    "https://siusalukis.com/news/2019/3/20/mens-basketball-bryan-mullins-named-saluki-basketball-head-coach"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Bryan Mullins (basketball)' stub; no coaching-career table. Hired at Southern Illinois 2019; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Bryan Mullins (basketball)' stub; no coaching-career table. Hired at Southern Illinois 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$475,000 (Southern Illinois, 2019-2024)",
+   "Extras": "5-yr contract: $475K/yr; actual pay: $477,627 (2020)",
+   "Sources": "siusalukis.com (contract details), salary.illinoisanswers.org (actual pay), bnd.com (salary details)"
+  }
  },
  {
   "School": "Southern Miss",
