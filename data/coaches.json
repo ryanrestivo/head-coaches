@@ -8664,7 +8664,12 @@
      "Honorable Mention Academic All-Big XII (senior)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$5,000,000 (2026, Texas Tech)",
+   "Extras": "6-yr $31.5M extension (2025-2031): $3.9M (2025) \u2192 $5M (2026) \u2192 $5.5M (2031); + $100K/yr raises; up to $500K bonuses; buyout $18.55M; prior: North Texas (2017-23), Arkansas State (2016-17)",
+   "Sources": "reuters.com (extension details), sports.usatoday.com/ncaa/salaries/mens-basketball/coach, sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1656"
+  }
  },
  {
   "School": "Ohio St.",
@@ -17376,7 +17381,12 @@
      "Sources: utsports.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$575,000 (Georgia State, 2020-21)",
+   "Extras": "~$575K (2020-21); ~$525K (2022)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1421, openpayrolls.com (salary details)"
+  }
  },
  {
   "School": "Holy Cross",
