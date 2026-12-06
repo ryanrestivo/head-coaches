@@ -51603,7 +51603,12 @@
    "https://apnews.com/article/lsu-will-wade-coach-e2d346efb0d0f3b01b7151cc9b22ac8a",
    "https://lsusports.net/roster/coach/will-wade"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$4,000,000 (2026-27, LSU)",
+   "Extras": "7-yr contract (2026-2033): $400K base + $3.6M supplemental (2026-27), escalating to $4.5M (2032-33); + bonuses: $50K (SEC), $50K (SEC tournament), $50K (NCAA bid), $100K (R32), $150K (S16), $200K (E8), $300K (F4), $500K (Finals), $800K (National Title); buyout $5M (decreasing $1M/yr)",
+   "Sources": "louisianasports.net (contract details), boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "Lamar",
@@ -52058,7 +52063,12 @@
      "Sources: Wikipedia, okstate.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,600,000 (2026-27, Michigan)",
+   "Extras": "2-yr contract: $3.6M (2026-27) \u2192 $4M (2027-28); up to $200K bonuses (Big Ten regular season, tournament, NCAA)",
+   "Sources": "maizenbrew.com (contract details), freep.com (contract details)"
+  }
  },
  {
   "School": "Mississippi Valley St.",
@@ -52377,7 +52387,12 @@
    "https://www.shp.org/list-detail?pk=145047",
    "https://www.newsobserver.com/sports/college/acc/unc/article315317930.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$7,500,000 (2026-27, North Carolina)",
+   "Extras": "6-yr $50M contract (2026-2032): $7.5M \u2192 $8M \u2192 $8.5M (yrs 3-5) \u2192 $9M (yr 6); up to $1.475M bonuses/yr; buyout $8M (decreasing $1.5M/yr); 2nd-highest paid in college basketball",
+   "Sources": "newsobserver.com (contract details), tarheeltribune.com (contract details), cbssports.com (contract details)"
+  }
  },
  {
   "School": "Northern Illinois",
