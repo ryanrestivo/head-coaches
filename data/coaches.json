@@ -1545,7 +1545,12 @@
      "Sources: en.wikipedia.org/wiki/Louis_Rowe_(basketball), sports-reference.com/cbb/players/louis-rowe-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$260,000 (James Madison, 2016-2021)",
+   "Extras": "5-yr fully guaranteed contract: $260K/yr; staff: Mike Deane $107K, Byron Taylor $95K, David Kontaxis $70K",
+   "Sources": "breezejmu.org (contract details), dnronline.com (salary details)"
+  }
  },
  {
   "School": "Little Rock",
@@ -1655,7 +1660,12 @@
      "Sources: en.wikipedia.org/wiki/Wes_Flanigan, thedraftreview.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$300,000 (base, Little Rock, 2016-17)",
+   "Extras": "$300K base + bonuses; now assistant at Georgia Tech",
+   "Sources": "nwaonline.com (salary details), en.wikipedia.org (current position)"
+  }
  },
  {
   "School": "Memphis",
