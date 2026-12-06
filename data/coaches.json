@@ -15979,7 +15979,12 @@
    "https://appstatesports.com/news/2019/3/28/app-state-hires-dustin-kerns-as-mens-basketball-head-coach.aspx",
    "https://appstatesports.com/sports/mens-basketball/roster/coaches/dustin-kerns/1217"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$375,000 (Appalachian State)",
+   "Extras": "5-yr contract (2019-2024) extended to 2030; +$10K-15K APR bonuses + postseason bonuses (NCAA/NIT/Sun Belt)",
+   "Sources": "s3.us-east-2.amazonaws.com (contract PDF), openpayrolls.com (2025 salary)"
+  }
  },
  {
   "School": "Arkansas",
@@ -16328,7 +16333,12 @@
    "https://web.archive.org/web/20150906083428/http://www.lipscombsports.com/mbasketball/news/2012-13/8234/a-sun-veteran-alexander-tabbed-to-lead-mens-hoops-program/",
    "https://www.kstatesports.com/news/2026/3/13/mens-basketball-k-state-announces-casey-alexander-as-mens-basketball-coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$3,300,000 (2026-27, Kansas State)",
+   "Extras": "5-yr $17M contract (2026-2031): $3.3M \u2192 $3.5M ($50K/yr raises); +bonuses; K-State paid Belmont up to $600K buyout; prior: ~$1M-1.6M (Belmont, 2021-2024)",
+   "Sources": "kstatesports.com (contract details), kansas.com (contract details), data.charitysense.com (Belmont 990 filings)"
+  }
  },
  {
   "School": "Buffalo",
@@ -16463,7 +16473,12 @@
    "https://buffalonews.com/2019/04/06/ub-announces-jim-whitesell-as-new-basketball-coach/",
    "https://coachesdatabase.com/jim-whitesell"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$406,147 (2024, Buffalo)",
+   "Extras": "$300K base + $100K-140K supplemental; $500K buyout (fired 2025)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3685, empirecenter.org (salary ranking), wivb.com (buyout details)"
+  }
  },
  {
   "School": "Cal Poly",
