@@ -30294,7 +30294,12 @@
    "https://www.cbssports.com/college-basketball/news/jon-scheyer-duke-grade-four-years-march-struggles/",
    "https://100.duke.edu/story/jon-scheyer/"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$2,383,769 (2025-26, Duke)",
+   "Extras": "$1.15M bonus (2025, ACC Championship + Final Four); contract extension through 2031 (Oct 2025)",
+   "Sources": "dukechronicle.com (FY2025 Form 990), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4807"
+  }
  },
  {
   "School": "East Carolina",
@@ -31202,7 +31207,12 @@
    "https://www.cbssports.com/college-basketball/news/he-played-us-like-a-drum-inside-kevin-willards-turbulent-maryland-departure",
    "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$4,100,000 (2024-25, Maryland)",
+   "Extras": "7-year contract (2022-2029) worth $29M; $500K base + $3.4M-4M supplemental; up to $695K performance incentives; buyout $15.66M (2025)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4264, capitalgazette.com (contract details)"
+  }
  },
  {
   "School": "Massachusetts",
