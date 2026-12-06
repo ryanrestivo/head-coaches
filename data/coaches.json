@@ -6820,10 +6820,29 @@
   ],
   "PostseasonExperience": [],
   "Sources": [
-   "https://en.wikipedia.org/wiki/Patrick_Ewing"
+   "https://en.wikipedia.org/wiki/Patrick_Ewing",
+   "https://ncaa.com/news/basketball-men/article/2022-03-07/patrick-ewing-college-basketball-stats-best-moments-quotes",
+   "https://hoyabasketball.com/features/40for40/p_ewing.htm"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article is heavily player-biased; no dedicated coaching-career table. Record/seasons not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia article is heavily player-biased; no dedicated coaching-career table. Record/seasons not extracted \u2014 flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "Georgetown",
+    "Position": "Center",
+    "Start": "1981",
+    "End": "1985",
+    "Points": "2,184 (15.3 ppg)",
+    "Rebounds": "1,316 (9.2 rpg)",
+    "Assists": "n/a",
+    "Honors": [
+     "3x consensus All-American (1983-85)",
+     "1984 NCAA champion (MOP of tournament)",
+     "1985 Naismith POY; #1 NBA pick (1985)",
+     "Sources: ncaa.com, Georgetown basketball history project"
+    ]
+   }
+  ]
  },
  {
   "School": "Grambling St.",
@@ -12623,10 +12642,29 @@
    "http://m.commercialappeal.com/news/2008/aug/21/penny-hardaway-give-1-million-university-memphis",
    "http://usatodayhss.com/2016/video-jayden-hardaway-pennys-son-can-light-it-up",
    "http://www.campbellclinic.com/?p=600",
-   "http://www.cnn.com/2012/03/16/us/penny-hardaway-memphis-school/index.html"
+   "http://www.cnn.com/2012/03/16/us/penny-hardaway-memphis-school/index.html",
+   "https://www.basketball-reference.com/players/h/hardaan01.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Page is player-biased. Memphis HC 2018-25 is well-documented (per TOC 'Memphis (2018-present)'); prior San Antonio assistant role not cleanly extracted."
+  "ReviewNote": "Page is player-biased. Memphis HC 2018-25 is well-documented (per TOC 'Memphis (2018-present)'); prior San Antonio assistant role not cleanly extracted.",
+  "Playing": [
+   {
+    "Team": "Memphis",
+    "Position": "Guard",
+    "Start": "1991",
+    "End": "1993",
+    "Points": "1,319 (20.0 ppg)",
+    "Rebounds": "510 (7.7 rpg)",
+    "Assists": "392 (5.9 apg)",
+    "Honors": [
+     "consensus All-American (1993)",
+     "2x Great Midwest POY (1992, 1993)",
+     "Naismith POY finalist; #3 NBA pick (1993)",
+     "Memphis retired #25",
+     "Sources: wikipedia, basketball-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "Middle Tennessee",
@@ -17252,10 +17290,30 @@
    }
   ],
   "Sources": [
-   "https://en.wikipedia.org/wiki/Juwan_Howard_(basketball)"
+   "https://en.wikipedia.org/wiki/Juwan_Howard_(basketball)",
+   "https://mgoblue.com/sports/mens-basketball/roster/coaches/juwan-howard/5943",
+   "https://www.sports-reference.com/cbb/players/juwan-howard-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Per-stink Michigan (2019-24) record not cleanly extracted from the player-biased article. Tenure is well-documented."
+  "ReviewNote": "Per-stink Michigan (2019-24) record not cleanly extracted from the player-biased article. Tenure is well-documented.",
+  "Playing": [
+   {
+    "Team": "Michigan",
+    "Position": "Center",
+    "Start": "1991",
+    "End": "1994",
+    "Points": "1,526 (15.3 ppg)",
+    "Rebounds": "745 (7.5 rpg)",
+    "Assists": "202 (2.0 apg)",
+    "Honors": [
+     "Fab Five; 2x All-American (1993, 1994)",
+     "3x All-Big Ten (unanimous 1st team 1994)",
+     "1992 & 1993 Final Four; 100 career games",
+     "#5 NBA pick (1994)",
+     "Sources: mgoblue.com, ncaa.com, sports-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "Mississippi Valley St.",
@@ -21360,10 +21418,27 @@
    "http://cf.newsday.com/911/victimsearch.cfm?id=1251",
    "http://gocards.com/coaches.aspx?rc=338&amp;path=mbball",
    "http://grfx.cstv.com/photos/schools/umas/sports/m-baskbl/auto_pdf/records.pdf",
-   "https://ionagaels.com/staff-directory/rick-pitino/374"
+   "https://ionagaels.com/staff-directory/rick-pitino/374",
+   "https://ionagaels.com/sports/mens-basketball/roster/coaches/rick-pitino/1141"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Final Four list (1987, 1993, 1996, 1997, 2005, 2012, 2013) spans BU/Kentucky/Louisville; NCAA records by stint not cleanly extracted in article table."
+  "ReviewNote": "Final Four list (1987, 1993, 1996, 1997, 2005, 2012, 2013) spans BU/Kentucky/Louisville; NCAA records by stint not cleanly extracted in article table.",
+  "Playing": [
+   {
+    "Team": "UMass",
+    "Position": "Point guard",
+    "Start": "1970",
+    "End": "1974",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4 seasons at UMass (1970-74)",
+     "Team-mate of future coach Al Skinner",
+     "Sources: Iona official bio, Wikipedia"
+    ]
+   }
+  ]
  },
  {
   "School": "James Madison",
@@ -33441,9 +33516,27 @@
    "https://redstormsports.com/news/2023/3/20/mens-basketball-st-johns-names-hall-of-famer-rick-pitino-head-mens-basketball-coach",
    "https://www.sports-reference.com/cbb/coaches/rick-pitino-1.html",
    "https://redstormsports.com/documents/download/2023/10/17/2023-24_St._John_s_Men_s_Basketball_Prospectus.pdf",
-   "https://ionagaels.com/staff-directory/rick-pitino/374"
+   "https://ionagaels.com/staff-directory/rick-pitino/374",
+   "https://ionagaels.com/sports/mens-basketball/roster/coaches/rick-pitino/1141",
+   "https://en.wikipedia.org/wiki/Rick_Pitino"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "UMass",
+    "Position": "Point guard",
+    "Start": "1970",
+    "End": "1974",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4 seasons at UMass (1970-74)",
+     "Team-mate of future coach Al Skinner",
+     "Sources: Iona official bio, Wikipedia"
+    ]
+   }
+  ]
  },
  {
   "School": "Syracuse",
@@ -41261,9 +41354,29 @@
    "https://en.wikipedia.org/wiki/Gerry_McNamara",
    "https://sienasaints.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/4815",
    "https://www.espn.com/mens-college-basketball/story/_/id/48278903/sources-syracuse-hire-gerry-mcnamara-basketball-coach",
-   "https://cuse.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/6243"
+   "https://cuse.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/6243",
+   "https://www.sports-reference.com/cbb/players/gerry-mcnamara-1.html",
+   "https://cuse.com/documents/download/2006/3/21/gmac3.15.06.pdf"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Syracuse",
+    "Position": "Guard",
+    "Start": "2002",
+    "End": "2006",
+    "Points": "2,099 (15.5 ppg)",
+    "Rebounds": "333 (2.5 rpg)",
+    "Assists": "648 (4.8 apg)",
+    "Honors": [
+     "2002-03 NCAA Champion",
+     "3x All-Big East (1st team 2005, 2006)",
+     "2005-06 Big East Tournament MVP",
+     "#4 NBA pick (2006, Bob Cousy Award)",
+     "Sources: cuse.com, sports-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "South Florida",
@@ -52014,9 +52127,29 @@
   "Sources": [
    "https://www.sports-reference.com/cbb/coaches/gerry-mcnamara-1.html",
    "https://en.wikipedia.org/wiki/Gerry_McNamara",
-   "https://cuse.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/6243"
+   "https://cuse.com/sports/mens-basketball/roster/coaches/gerry-mcnamara/6243",
+   "https://www.sports-reference.com/cbb/players/gerry-mcnamara-1.html",
+   "https://cuse.com/documents/download/2006/3/21/gmac3.15.06.pdf"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Syracuse",
+    "Position": "Guard",
+    "Start": "2002",
+    "End": "2006",
+    "Points": "2,099 (15.5 ppg)",
+    "Rebounds": "333 (2.5 rpg)",
+    "Assists": "648 (4.8 apg)",
+    "Honors": [
+     "2002-03 NCAA Champion",
+     "3x All-Big East (1st team 2005, 2006)",
+     "2005-06 Big East Tournament MVP",
+     "#4 NBA pick (2006, Bob Cousy Award)",
+     "Sources: cuse.com, sports-reference"
+    ]
+   }
+  ]
  },
  {
   "School": "Tarleton St.",
