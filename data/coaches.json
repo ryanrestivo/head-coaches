@@ -7579,7 +7579,12 @@
    "http://umassathletics.cstv.com/sports/m-baskbl/spec-rel/042308aab.html",
    "http://www.coachesdatabase.com/liu-brooklyn-hires-derek-kellogg/"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$994,500 (UMass, through 2018-19)",
+   "Extras": "$2.2M owed through 2019 (fired before completion); highest-paid state employee in Massachusetts",
+   "Sources": "commonwealthbeacon.org (buyout details), valleyadvocate.com (salary details), umasshoops.com (contract details)"
+  }
  },
  {
   "School": "LSU",
@@ -8285,7 +8290,12 @@
      "Sources: en.wikipedia.org/wiki/Kevin_Keatts"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,668,265 (2024-25, NC State)",
+   "Extras": "$1.35M base + $1.95M supplemental; up to $1.15M incentives; contract through 2030 (2-yr auto extensions after 2024 Final Four); buyout $6.75M",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1538, wral.com (contract details), axios.com (salary ranking)"
+  }
  },
  {
   "School": "New Mexico",
@@ -8554,7 +8564,12 @@
    "https://web.archive.org/web/20140416191726/http://toledoblade.typepad.com/falconfodder/mens-basketball/",
    "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$4,400,000 (2025-26, Mississippi State)",
+   "Extras": "Year-by-year: $250K (2018, NMSU), $429K (2019), $529K (2020), $506K (2021), $644K (2022); now Mississippi State: $2.4M (2023), $3.2M (2024), $4.2M (2025), $4.4M (2026); up to $825K incentives; buyout $12M",
+   "Sources": "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/5033, ktsm.com (NMSU contract), espn.com (Mississippi State extension)"
+  }
  },
  {
   "School": "North Texas",
