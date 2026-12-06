@@ -4720,7 +4720,12 @@
      "Sources: en.wikipedia.org/wiki/Ryan_Odom"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$425,000 (UMBC, 2018-2023)",
+   "Extras": "7-yr contract (2016): $225K-230K (2016-18) \u2192 $425K (2018-23); buyout: $168.75K (2020) \u2192 $225K (rest of contract)",
+   "Sources": "washingtonpost.com (original contract), baltimoresun.com (new contract), espn.com (contract details)"
+  }
  },
  {
   "School": "UNLV",
