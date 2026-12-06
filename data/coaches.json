@@ -6611,7 +6611,12 @@
    "http://www.nba.com/thunder/news/coaching_staff_150629",
    "https://daytonflyers.com/sports/mens-basketball/roster/coaches/anthony-grant/5807"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$2,715,236 (FY2024, Dayton)",
+   "Extras": "$1.8M (2019) \u2192 $2.0M (2020) \u2192 $2.2M (2021) \u2192 $2.4M (2022) \u2192 $2.5M (2023) \u2192 $2.7M (2024); prior: Alabama $1.8M-1.9M (2011-13), VCU (2004-07); + up to $415K bonuses",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2441, philanthropy.org (990 filings), daytonflyers.com (hiring details)"
+  }
  },
  {
   "School": "Drake",
@@ -6718,7 +6723,12 @@
    "http://www.furmanpaladins.com/sports/m-baskbl/2016-17/releases/20170126eamulr",
    "http://www.twincities.com/sports/ci_23079049/shooter-now-ex-gophers-assistant-niko-medved-savors"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$425,000 (Drake, 2017-18)",
+   "Extras": "Drake: ~$425K (5-yr contract, 2017-18); then Colorado State: $700K (2018) + $25K/yr raises \u2192 $800K (2023); then Minnesota: $3M (2025) \u2192 $3.2M (2026)",
+   "Sources": "coloradoan.com (contract details), denverpost.com (contract details), source.colostate.edu (hiring details)"
+  }
  },
  {
   "School": "Duquesne",
