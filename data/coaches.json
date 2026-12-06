@@ -7412,7 +7412,12 @@
      "Sources: iuhoosiers.com, sports-reference.com/cbb/players/archie-miller-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1,400,000 (Year 1-2, Indiana)",
+   "Extras": "$550K base; $1.4M (Year 1-2) rising to $1.9M (Year 3-5) + incentives",
+   "Sources": "indystar.com (contract details)"
+  }
  },
  {
   "School": "LIU",
@@ -7653,7 +7658,12 @@
    "http://www.wrcbtv.com/story/22235138/will-wade-named-utc-mens-basketball-coach",
    "https://lsusports.net/roster/coach/will-wade"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$4,000,000 (2026-27, LSU \u2014 7-yr contract)",
+   "Extras": "$400K base + $3.6M-4.1M supplemental (escalating); up to $900K post-season incentives + $150K coaching recognition; 7-yr contract through 2033",
+   "Sources": "ath-ems.lsu.edu (employment agreement), wbrz.com (contract details)"
+  }
  },
  {
   "School": "Louisville",
