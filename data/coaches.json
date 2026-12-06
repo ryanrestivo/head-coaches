@@ -15778,7 +15778,12 @@
    "http://www.detroitnews.com/story/sports/college/2015/04/16/ex-romulus-coach-oats-realizes-lifelong-dream-with-buffalo-job/25892763/",
    "https://en.wikipedia.org/wiki/Nate_Oats"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "avg $7.25M/yr (6-yr extension through 2032)",
+   "Extras": "6-yr extension (2026-2032): $7.1M-7.4M/yr; prior avg $6.275M/yr; buyout $15M (through 2027), $12M (through 2028)",
+   "Sources": "on3.com (extension details), si.com (extension details)"
+  }
  },
  {
   "School": "Appalachian St.",
@@ -15959,7 +15964,12 @@
      "Sources: en.wikipedia.org/wiki/Eric_Musselman, usctrojans.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,100,000 (2022-23, Arkansas)",
+   "Extras": "$4,000,000 (2021-22, Arkansas)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/assistant/3698, openpayrolls.com (2019 pay)"
+  }
  },
  {
   "School": "BYU",
