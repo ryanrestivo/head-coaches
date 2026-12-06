@@ -15027,7 +15027,12 @@
      "Sources: en.wikipedia.org/wiki/Murry_Bartow, uabsports.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$220,400 (2018-19, UCLA, assistant)",
+   "Extras": "Named interim HC Dec 31, 2018; $40K max bonus (assistant); buyout $55K",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2602, uclabruins.com (hiring announcement)"
+  }
  },
  {
   "School": "UNC Asheville",
@@ -18239,7 +18244,12 @@
      "Sources: mgoblue.com, ncaa.com, sports-reference"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,761,300 (2023-24, Michigan)",
+   "Extras": "5-yr $16.9M contract (2021-2026): $400K base + $2.85M-3.1M supplemental; up to $600K incentives; buyout $3M",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/5902, apnews.com (extension details), mlive.com (contract details)"
+  }
  },
  {
   "School": "Mississippi Valley St.",
