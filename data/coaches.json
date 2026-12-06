@@ -7082,7 +7082,12 @@
    "http://www.tampabay.com/blogs/bulls/2007/12/mccullum-back-i.html",
    "https://famuathletics.com/sports/mens-basketball/roster/coaches/robert-mccullum/549"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$150,000 (Florida A&M, 2017-2020)",
+   "Extras": "3-yr contract: $150K/yr; + incentives: $5K (85% graduation/APR), $12.5K (MEAC title/COTY); $150K staff budget",
+   "Sources": "tallahassee.com (contract details), famu.edu (contract PDF)"
+  }
  },
  {
   "School": "Furman",
@@ -7939,7 +7944,12 @@
    "https://www.sports-reference.com/cbb/coaches/david-padgett-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia page has a 'Coaching career 5' section I couldn't parse cleanly. Duke 2000-2016 \u2192 Providence 2016-17 \u2192 Louisville 2017-18 is well-documented; specific record/season-year ranges may be off by one \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia page has a 'Coaching career 5' section I couldn't parse cleanly. Duke 2000-2016 \u2192 Providence 2016-17 \u2192 Louisville 2017-18 is well-documented; specific record/season-year ranges may be off by one \u2014 flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$800,000 (Louisville, 2017-18)",
+   "Extras": "1-yr contract: $400K base + $400K media appearances; + bonuses: $25K (top 20), $25K (S16), $50K (F4), $50K (National Title), $25K-50K (GPA); potential earnings $1M+",
+   "Sources": "hoopdirt.com (contract details), louisvillecardinal.com (contract details), apnews.com (salary details)"
+  }
  },
  {
   "School": "Massachusetts",
