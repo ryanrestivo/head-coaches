@@ -40513,7 +40513,12 @@
    "https://uicflames.com/staff-directory/rob-ehsan/2555",
    "https://en.wikipedia.org/wiki/Ehsan,_Robert"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$544,846 (2026-27, Illinois Chicago)",
+   "Extras": "$397K (2025) \u2192 $500K (2025-26) \u2192 $545K (2026-27); extension through 2030",
+   "Sources": "chicagotribune.com (extension details), trustees.uillinois.edu (2025-26 salary), graphics.stltoday.com (2025 salary)"
+  }
  },
  {
   "School": "Indiana St.",
@@ -40768,7 +40773,12 @@
    "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html",
    "https://ukathletics.com/roster/coach/mark-pope"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$5,000,000 (2024-25, Kentucky)",
+   "Extras": "5-yr $27.5M contract (2024-2029): $5M \u2192 $5.25M \u2192 $5.5M \u2192 $5.75M \u2192 $6M ($250K/yr raises); + bonuses: $100K (SEC reg season), $50K (SEC tournament), $50K (Sweet 16), $100K (Elite 8), $250K (Final 4), $500K (National Title); 75% buyout; opt-out: 33% (if Barnhart still AD) or 20% (if not)",
+   "Sources": "kentucky.com (contract details), on3.com (contract details), cbssports.com (contract details)"
+  }
  },
  {
   "School": "Long Beach St.",
@@ -40981,7 +40991,12 @@
    "https://en.wikipedia.org/wiki/Pat_Kelsey",
    "https://www.sports-reference.com/cbb/coaches/pat-kelsey-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3,300,000 (2025-26, Louisville)",
+   "Extras": "$2.3M (2024-25) \u2192 $3.3M (2025-26, 1-yr extension + $1M raise); contract through 2030; + $50K signing bonus",
+   "Sources": "courier-journal.com (contract details), espn.com (extension details), sportsdata.usatoday.com (salary details)"
+  }
  },
  {
   "School": "Loyola MD",
