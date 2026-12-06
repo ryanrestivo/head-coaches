@@ -3268,6 +3268,21 @@
     "Undergraduate College": "Hamilton College",
     "UndergraduateYear": 1992
    }
+  ],
+  "Playing": [
+   {
+    "Team": "Hamilton",
+    "Position": "n/a",
+    "Start": "1987",
+    "End": "1991",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at Hamilton College",
+     "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball)"
+    ]
+   }
   ]
  },
  {
@@ -7211,7 +7226,22 @@
    "http://newsok.com/article/5486689",
    "http://qctimes.com/sports/college/illinois/brad-underwood-to-triple-salary-at-illinois/article_c092df7e-a821-599b-8c7c-f365af8d3f4e.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Hardin-Simmons",
+    "Position": "Guard",
+    "Start": "1982",
+    "End": "1983",
+    "Points": "3.9 PPG (59 games, career)",
+    "Rebounds": "1.0 RPG",
+    "Assists": "n/a",
+    "Honors": [
+     "Played at Hardin-Simmons, then Independence CC",
+     "Sources: en.wikipedia.org/wiki/Brad_Underwood, sports-reference.com/cbb/players/brad-underwood-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Indiana",
@@ -8051,7 +8081,22 @@
    "http://www.cbssports.com/college-basketball/news/nc-state-hires-unc-wilmingtons-kevin-keatts-to-be-next-wolfpack-coach/",
    "http://www.gocards.com/sports/m-baskbl/mtt/keatts_kevin00.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Ferrum",
+    "Position": "Guard",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at Ferrum College",
+     "Sources: en.wikipedia.org/wiki/Kevin_Keatts"
+    ]
+   }
+  ]
  },
  {
   "School": "New Mexico",
@@ -22514,7 +22559,35 @@
    "https://utmsports.com/sports/mens-basketball/roster/coaches/montez-robinson/385"
   ],
   "ResearchDate": "2026-10-11",
-  "ReviewNote": "Head-coaching records now attached from verified sources. Alcorn State 69-86 (.445) 2015-20 (Wikipedia + sports-reference + utmsports.com/ungathletics); Tennessee Martin 8-16 (.333) 2020-21 (Wikipedia + sports-reference). Montez Robinson was interim HC at UT Martin (Dec 2020), not a permanent hire; the CSV '2020 Tennessee Martin' row reflects that interim appointment. SWAC COY 2016-17."
+  "ReviewNote": "Head-coaching records now attached from verified sources. Alcorn State 69-86 (.445) 2015-20 (Wikipedia + sports-reference + utmsports.com/ungathletics); Tennessee Martin 8-16 (.333) 2020-21 (Wikipedia + sports-reference). Montez Robinson was interim HC at UT Martin (Dec 2020), not a permanent hire; the CSV '2020 Tennessee Martin' row reflects that interim appointment. SWAC COY 2016-17.",
+  "Playing": [
+   {
+    "Team": "Kemper Military",
+    "Position": "n/a",
+    "Start": "1998",
+    "End": "2000",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "2-year starter + captain at Kemper Military",
+     "Sources: en.wikipedia.org/wiki/Montez_Robinson"
+    ]
+   },
+   {
+    "Team": "North Georgia",
+    "Position": "n/a",
+    "Start": "2000",
+    "End": "2002",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Completed playing career at North Georgia",
+     "Sources: en.wikipedia.org/wiki/Montez_Robinson"
+    ]
+   }
+  ]
  },
  {
   "School": "Texas St.",
