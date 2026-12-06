@@ -11512,7 +11512,12 @@
    "http://kuathletics.com/coaches.aspx?rc=367&amp;path=mbball",
    "http://www.kuathletics.com/coaches.aspx?rc=367&amp;path=Joe"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$900,000 (base $400K + $275K fundraising + $225K-325K broadcast, ECU)",
+   "Extras": "5-yr contract through 2023; broadcast fee increases from $225K (yr 1) to $325K (yr 5)",
+   "Sources": "witn.com (contract details), theathletic.com (salary details), nsjonline.com (contract details)"
+  }
  },
  {
   "School": "Eastern Kentucky",
@@ -11622,7 +11627,12 @@
      "Transferred from Wake Forest"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$350,000 (2025-26, Eastern Kentucky)",
+   "Extras": "$200K base (2020) + $25K retention bonus + other incentives; 1-yr extension (May 2025); contract through 2027-28",
+   "Sources": "kentucky.com (extension details), collegenetworth.com (salary details), openpayrolls.com (2020 salary)"
+  }
  },
  {
   "School": "Evansville",
@@ -11658,7 +11668,12 @@
    "https://kentucky.com/sports/college/kentucky-sports/ex-cats/article206368169.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia page is a player/football-focused disambig; no college coaching-career table rendered. Prior stints (Evansville 2018-, NBA asst) and record not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia page is a player/football-focused disambig; no college coaching-career table rendered. Prior stints (Evansville 2018-, NBA asst) and record not extracted \u2014 flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$240,000 (base, 2018, Evansville)",
+   "Extras": "5-yr contract; base increases $10K/yr; + performance-based incentives + 25% of fundraising revenue (if <20% of base salary)",
+   "Sources": "apnews.com (contract details), courierpress.com (contract details), projects.propublica.org (990 filings)"
+  }
  },
  {
   "School": "FIU",
