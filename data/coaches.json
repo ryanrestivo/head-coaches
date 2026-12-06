@@ -16607,7 +16607,12 @@
    "https://calbears.com/sports/mens-basketball/roster/coaches/mark-fox/4165"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Mark Fox' is a disambig/stub; no clean article for the California basketball coach. Prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Mark Fox' is a disambig/stub; no clean article for the California basketball coach. Prior roles and record not extracted - flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "~$2,000,000 (California, 2019-2023)",
+   "Extras": "~$2M/season (Cal); now at Georgetown as NIL czar",
+   "Sources": "nevadasportsnet.com (salary details), transparentcalifornia.com (salary history)"
+  }
  },
  {
   "School": "Cincinnati",
@@ -16675,7 +16680,12 @@
      "Sources: sports-reference.com/cbb/players/john-brannen-1.html, herdzone.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1,500,000 (Cincinnati, 2019-2025)",
+   "Extras": "6-yr $9M contract (2019-2025); $1.5M/yr; + bonuses: $50K (NCAA bid), $150K (S16); + $1M retention bonus (2022); 75% buyout",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1353, nytimes.com (contract details), cincinnati.com (contract details)"
+  }
  },
  {
   "School": "Cleveland St.",
