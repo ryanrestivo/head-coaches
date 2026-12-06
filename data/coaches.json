@@ -18395,7 +18395,24 @@
    "https://www.sports-reference.com/cbb/coaches/fred-hoiberg-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Nebraska HC 2019- (per infobox); combined NCAA/NBA career record not cleanly extracted - flagged."
+  "ReviewNote": "Nebraska HC 2019- (per infobox); combined NCAA/NBA career record not cleanly extracted - flagged.",
+  "Playing": [
+   {
+    "Team": "Iowa State",
+    "Position": "Shooting Guard",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at Iowa State (1991-95)",
+     "1995 NBA draft (Pacers, 52nd overall)",
+     "Played 10 NBA seasons (1995-2005)",
+     "Sources: en.wikipedia.org/wiki/Fred_Hoiberg, basketball-reference.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Nevada",
@@ -18494,7 +18511,28 @@
    "http://sportsillustrated.cnn.com/danpatrick/blog/102881/index.html",
    "http://www.cbssports.com/collegebasketball/writer/doug-gottlieb/24942044/unimpressive-ucla-has-plenty-of-problems"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Indiana",
+    "Position": "Point Guard",
+    "Start": "1983",
+    "End": "1987",
+    "Points": "19.5 PPG (125 games)",
+    "Rebounds": "2.8 RPG",
+    "Assists": "3.1 APG",
+    "Honors": [
+     "1987 NCAA Champion (Indiana)",
+     "2\u00d7 Consensus 1st-team All-American (1986, 1987)",
+     "3\u00d7 1st-team All-Big Ten (1985-87)",
+     "Big Ten MVP (1987)",
+     "Indiana all-time leading scorer (2,438 pts, at the time)",
+     "1987 NBA draft (Mavericks, 26th overall)",
+     "4 NBA seasons",
+     "Sources: en.wikipedia.org/wiki/Steve_Alford, basketball-reference.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Niagara",
@@ -18530,7 +18568,29 @@
    "https://purpleeagles.com/sports/mens-basketball/roster/coaches/greg-paulus/1163"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Greg Paulus (basketball)' is a stub; no coaching-career table. Hired at Niagara 2019; prior stints and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Greg Paulus (basketball)' is a stub; no coaching-career table. Hired at Niagara 2019; prior stints and record not extracted - flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "Point Guard",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "6.7 PPG (freshman, led ACC in assists)",
+    "Rebounds": "n/a",
+    "Assists": "5.2 APG (freshman; 468 career, top 10 at Duke)",
+    "Honors": [
+     "4-year player at Duke (2005-09)",
+     "3x ACC Championship teams",
+     "4x NCAA Tournament teams",
+     "2x team captain (Duke)",
+     "ACC All-Freshman First Team (2006)",
+     "2nd-team freshman All-American (2006)",
+     "1 of 4 freshmen in ACC history to lead the league in assists",
+     "1,193 career pts, 468 assists, 210 3PM (all Duke top 10)",
+     "Sources: purpleeagles.com, en.wikipedia.org/wiki/Greg_Paulus"
+    ]
+   }
+  ]
  },
  {
   "School": "North Carolina A&T",
@@ -19257,7 +19317,22 @@
    "https://www.sports-reference.com/cbb/coaches/billy-lange-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "College head coaching records (La Salle/USMMA/Villanova/Navy/St. Joseph's) not cleanly extracted (article is mostly D-III/NBA). St. Joseph's 2019-25 is well-documented via infobox."
+  "ReviewNote": "College head coaching records (La Salle/USMMA/Villanova/Navy/St. Joseph's) not cleanly extracted (article is mostly D-III/NBA). St. Joseph's 2019-25 is well-documented via infobox.",
+  "Playing": [
+   {
+    "Team": "Rowan",
+    "Position": "n/a",
+    "Start": "1990",
+    "End": "1994",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at Rowan College (1990-94)",
+     "Sources: en.wikipedia.org/wiki/Billy_Lange, navysports.com"
+    ]
+   }
+  ]
  },
  {
   "School": "San Francisco",
@@ -19335,7 +19410,22 @@
    "https://247sports.com/college/auburn/Article/Bruce-Pearl-adds-Todd-Golden-to-Auburn-staff-186293/",
    "https://www.sports-reference.com/cbb/coaches/todd-golden-1.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Saint Mary's",
+    "Position": "Guard",
+    "Start": "2004",
+    "End": "2008",
+    "Points": "5.5 PPG (109 games)",
+    "Rebounds": "2.4 RPG",
+    "Assists": "2.5 APG",
+    "Honors": [
+     "4-year player at Saint Mary's (2004-08)",
+     "Sources: sports-reference.com/cbb/players/todd-golden-1.html, espn.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Siena",
