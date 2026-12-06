@@ -51311,7 +51311,12 @@
    "https://ramblinwreck.com/sports/m-baskbl/roster/season/2026-27/staff/scott-cross",
    "https://www.wtoc.com/2026/03/20/scott-cross-named-georgia-tech-mens-basketball-coach"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$2,100,000 (2026-27, Georgia Tech)",
+   "Extras": "5-yr $11.5M contract (2026-2031): $2.1M \u2192 $2.2M \u2192 $2.3M \u2192 $2.4M \u2192 $2.5M ($100K/yr raises)",
+   "Sources": "ajc.com (contract details), boydsbets.com (2026-27 salary), reddit.com (contract details)"
+  }
  },
  {
   "School": "Jackson St.",
@@ -52353,7 +52358,12 @@
    "https://gopack.com/sports/mens-basketball/roster/coaches/justin-gainey/5272",
    "https://en.wikipedia.org/wiki/List_of_NC_State_Wolfpack_men's_basketball_head_coaches"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$2,350,000 (2026-27, NC State)",
+   "Extras": "5-yr $12.75M contract (2026-2031): $1.785M base + $565K supplemental (2026-27), +$35K base/yr + $65K supplemental/yr; up to $300K academic + $950K athletic bonuses; buyout: $5M (before 4/1/27), decreasing $1M/yr",
+   "Sources": "wr\u0430\u043b.com (contract details), boydsbets.com (2026-27 salary), assets.wral.com (contract PDF)"
+  }
  },
  {
   "School": "North Carolina",
