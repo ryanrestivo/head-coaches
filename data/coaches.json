@@ -30544,7 +30544,12 @@
    "https://everycollegecoach.com/coaches/todd-golden/",
    "https://www.kron4.com/sports/usf-coach-takes-job-at-florida-hours-after-ncaa-tournament-loss/"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$6,000,000 (2025-26, Florida)",
+   "Extras": "6-yr $49.5M deal (2026-2032): avg $8.25M/yr, $7.5M (2026-27) +$300K/yr to $9M (final); up to $650K incentives; buyout $34M; highest-paid coach in UF history",
+   "Sources": "apnews.com (extension details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/6522, orlandosentinel.com (contract details)"
+  }
  },
  {
   "School": "Florida Gulf Coast",
@@ -30957,7 +30962,12 @@
    "https://www.wkms.org/sports/2022-03-21/lsu-hiring-murray-state-mens-basketball-coach-matt-mcmahon",
    "https://www.on3.com/rivals/coach/matt-mcmahon-133525/"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$2,905,000 (2025-26, LSU)",
+   "Extras": "$400K base + $2.2M-2.9M supplemental (rising $100K/yr); $400K signing bonus; up to $625K incentives (post-season + coaching + academic); 7-yr contract through 2029 (6/30/2029)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3858, lsu.edu (employment agreement), si.com (contract details)"
+  }
  },
  {
   "School": "La Salle",
