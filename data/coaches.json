@@ -7176,7 +7176,12 @@
      "Sources: ncaa.com, Georgetown basketball history project"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,000,000 (FY2023, Georgetown)",
+   "Extras": "Salary growth: $2.3M (FY18) \u2192 $4M (FY23); $12.57M buyout (FY24, incl. $11.4M contract liquidation); lifetime reported pay $33.5M",
+   "Sources": "thehoya.com (tax filings), furp.org (lifetime pay), georgetownvoice.com (FY25 filings)"
+  }
  },
  {
   "School": "Grambling St.",
@@ -7361,7 +7366,12 @@
      "Sources: en.wikipedia.org/wiki/Brad_Underwood, sports-reference.com/cbb/players/brad-underwood-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,400,000 (base $937.5K + supplemental $3.46M, Illinois)",
+   "Extras": "$2.5M signing bonus (2026); retention bonuses: $2.12M (2027) \u2192 $3.5M (2036); contract through 2032 (+4 extension yrs through 2036); could earn >$9M in 2026-27",
+   "Sources": "247sports.com (extension details), news-gazette.com (amended contract), boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "Indiana",
@@ -8062,7 +8072,12 @@
      "Under Gene Keady"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,000,000 (2019-20, Missouri \u2014 reduced 10% May-Jul 2020)",
+   "Extras": "Now at Missouri State: $600K (2024-25) \u2192 $625K (2025-26) 5-yr contract through 2029",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2668, news-leader.com (Missouri State contract)"
+  }
  },
  {
   "School": "Morehead St.",
