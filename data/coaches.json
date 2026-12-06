@@ -53256,7 +53256,12 @@
    "https://forbes.com/sites/adamzagoria/2026/03/25/south-florida-names-chris-mack-head-coach",
    "https://apnews.com/article/south-florida-coach-chris-mack-hired-e4caa10634cd18cc4a280384c14d7d5c"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1,400,000 (2026-27, South Florida)",
+   "Extras": "5-yr $8.3M contract; $500K base + $900K supplemental; buyout $1.3M (CofC)",
+   "Sources": "usforacle.com (contract details), facebook.com (buyout details)"
+  }
  },
  {
   "School": "St. Bonaventure",
@@ -54423,6 +54428,11 @@
    "https://wmubroncos.com/news/2026/10/31/new-era-of-mens-basketball-begins-monday-night-at-old-dominion.aspx",
    "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$400,000 (base, 2026-27, Western Michigan)",
+   "Extras": "5-yr contract: $400K \u2192 $425K \u2192 $450K \u2192 $475K \u2192 $500K ($25K/yr raises); + bonuses: $5K (MAC winning record), $5K (nonconference winning record), $5K (MAC coach of the year), $2.5K (NIT bid), up to $7.5K (attendance), up to $5K (academic); 75% buyout (both ways)",
+   "Sources": "detroitnews.com (contract details), sports.yahoo.com (contract details), hoopcoach.org (salary range)"
+  }
  }
 ]
