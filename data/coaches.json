@@ -30830,7 +30830,12 @@
    "https://www.sports-reference.com/cbb/coaches/keith-urgo-1.html",
    "https://247sports.com/coach/keith-urgo-1286/"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$1,000,000 (2023-24, Fordham)",
+   "Extras": "Long-term extension through 2028; $528K (FY2023) \u2192 $1.05M (FY2024) \u2192 $974K (FY2025); + incentives",
+   "Sources": "nypost.com (extension details), projects.propublica.org (990 filings), furp.org (990 details)"
+  }
  },
  {
   "School": "George Washington",
@@ -31065,7 +31070,12 @@
    "https://www.sports-reference.com/cbb/coaches/mo-williams-1.html",
    "https://hbcusports.com/2025/07/06/mo-williams-to-be-honored-with-hall-of-fame-nod/"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$500,000 (2026-27, 2027-28, Kentucky)",
+   "Extras": "2-yr contract (2026-2028); + postseason bonuses: $20K (Sweet 16), $30K (Elite 8), $50K (Final 4), $100K (National Title); prior: Jackson State head coach",
+   "Sources": "kentucky.com (contract details), hbcusports.com (contract details)"
+  }
  },
  {
   "School": "Kansas State",
@@ -31251,7 +31261,12 @@
    "https://en.wikipedia.org/wiki/Mike_Jordan_(basketball,_born_1977)",
    "https://en.wikipedia.org/wiki/List_of_Lafayette_Leopards_men%27s_basketball_head_coaches"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "~$1,000,000 (5-yr contract, Lafayette)",
+   "Extras": "5-yr contract; sought $5M in damages after wrongful termination (2024); settled",
+   "Sources": "lafayettestudentnews.com (lawsuit details), inquirer.com (settlement details)"
+  }
  },
  {
   "School": "Lindenwood",
