@@ -20608,7 +20608,12 @@
    "http://virginiatech.sportswar.com/article/2017/01/30/tech-talk-live-notes-buzz-williams-parity-acc/",
    "http://www.espn.com/mens-college-basketball/story/_/id/26429544/virginia-tech-williams-taking-texas-job"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$4,600,000 (2024-25, Texas A&M)",
+   "Extras": "up to $850K incentives; buyout $14.4M (2025); now at Maryland: $4.875M (2026-27)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1652, boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "Troy",
@@ -20876,7 +20881,12 @@
    "https://en.wikipedia.org/wiki/Mick_Cronin_(basketball)",
    "https://uclabruins.com/staff/mick-cronin"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$4,500,000 (2025-26, UCLA)",
+   "Extras": "up to $395K incentives; buyout $18M (2026); prior: $6.1M (2024-25), $4.1M (2023-24)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/1485, boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "UMKC",
@@ -21276,7 +21286,12 @@
      "No. 3 NBA pick 1995 (Philadelphia 76ers)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,788,385 (2024, Vanderbilt \u2014 incl. $3.46M severance)",
+   "Extras": "$1.22M base + $3.5M other + $60K bonus; fired March 2024 after 9-23 season",
+   "Sources": "sports.yahoo.com (tax records), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/5904, school.chicardgo.com (FY25 Form 990)"
+  }
  },
  {
   "School": "Virginia Tech",
