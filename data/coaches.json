@@ -13112,7 +13112,23 @@
    "https://web.archive.org/web/20050215000513/http://goviks.com/sports/mbball/coach/bio.asp?COACH_ID=82",
    "https://byucougars.com/staff/heath-schroyer"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Armstrong Atlantic State",
+    "Position": "n/a",
+    "Start": "1993",
+    "End": "1995",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Junior + senior seasons at Armstrong Atlantic State",
+     "1994-95 Peach Belt Conference regular season title team",
+     "Sources: lsusports.net, byucougars.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Memphis",
@@ -13381,7 +13397,22 @@
    "https://news.google.com/newspapers?id=2ZhfAAAAIBAJ&amp;sjid=bTEMAAAAIBAJ&amp;pg=2833%2C113447",
    "https://olemisssports.com/sports/mens-basketball/roster/coaches/kermit-davis/973"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Mississippi State",
+    "Position": "Guard",
+    "Start": "1980",
+    "End": "1982",
+    "Points": "0.9 PPG (14 games)",
+    "Rebounds": "0.1 RPG",
+    "Assists": "0.5 APG",
+    "Honors": [
+     "2 years at Mississippi State (SEC)",
+     "Sources: sports-reference.com/cbb/players/kermit-davis-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Missouri St.",
@@ -14155,7 +14186,27 @@
    "http://news.bbc.co.uk/sport2/hi/other_sports/2147357.stm",
    "http://www.britball.com/profiles/shaheen_holloway.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Seton Hall",
+    "Position": "Point Guard",
+    "Start": "1996",
+    "End": "2000",
+    "Points": "13.7 PPG (116 games)",
+    "Rebounds": "3.9 RPG",
+    "Assists": "5.9 APG",
+    "Honors": [
+     "3x All-Big East (Seton Hall)",
+     "1996-97 Big East All-Freshman",
+     "1999-00 Big East MIP",
+     "McDonald's All-American MVP (1996, over Kobe Bryant)",
+     "2x Parade All-American (HS)",
+     "Played pro 7 seasons (USBL, Europe, ABA)",
+     "Sources: en.wikipedia.org/wiki/Shaheen_Holloway, sports-reference.com/cbb/players/shaheen-holloway-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "San Diego",
@@ -14233,7 +14284,22 @@
    "http://www.usdtoreros.com/sports/m-baskbl/mtt/sam_scholl_964591.html",
    "http://usdtoreros.com/sports/mens-basketball/roster/coaches/sam-scholl/1344"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "San Diego",
+    "Position": "Guard",
+    "Start": "n/a",
+    "End": "n/a",
+    "Points": "0.6 PPG (13 games)",
+    "Rebounds": "0.2 RPG",
+    "Assists": "0.3 APG",
+    "Honors": [
+     "Played at San Diego",
+     "Sources: sports-reference.com/cbb/players/sam-scholl-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Siena",
@@ -14451,7 +14517,22 @@
    "http://www.uabsports.com/sports/m-baskbl/mtt/riley_richie00.html",
    "https://www.coachesdatabase.com/richie-riley/"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Eastern Kentucky",
+    "Position": "n/a",
+    "Start": "2001",
+    "End": "2002",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "1 season at Eastern Kentucky (under Travis Ford)",
+     "Sources: en.wikipedia.org/wiki/Richie_Riley"
+    ]
+   }
+  ]
  },
  {
   "School": "South Dakota",
@@ -14862,7 +14943,25 @@
    "https://gousfbulls.com/news/2016/8/16/211126793.aspx",
    "https://uclabruins.com/sports/mens-basketball/roster/coaches/murry-bartow/3430"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "UAB",
+    "Position": "Point Guard",
+    "Start": "1981",
+    "End": "1985",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at UAB (1981-85)",
+     "4 NCAA Tournament teams (UAB)",
+     "3 Sun Belt Conference championship teams",
+     "1984 Great Alaska Shootout title team",
+     "Sources: en.wikipedia.org/wiki/Murry_Bartow, uabsports.com"
+    ]
+   }
+  ]
  },
  {
   "School": "UNC Asheville",
