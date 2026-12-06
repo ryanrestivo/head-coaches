@@ -4401,7 +4401,12 @@
      "Sources: uicflames.com"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$450,000 (5-yr contract, UAB)",
+   "Extras": "$400K base + $25K radio & talent + $25K promotional & fundraising; 5-yr contract",
+   "Sources": "espn.com (contract details), abc3340.com (contract details), al.com (salary breakdown)"
+  }
  },
  {
   "School": "UCF",
@@ -4497,7 +4502,12 @@
      "Sourced from sports-reference, Duke HOF, Wikipedia"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2,100,000 (2025-26, UCF)",
+   "Extras": "3-yr extension (2026-2029): $2.5M (2026-27), $2.6M (2027-28), $2.7M (2028-29); up to $1.45M bonus cap; 75% buyout",
+   "Sources": "on3.com (extension details), orlandosentinel.com (extension details), sportsdata.usatoday.com (2025-26 salary)"
+  }
  },
  {
   "School": "UMBC",
