@@ -50670,7 +50670,12 @@
    "https://charlotte49ers.com/staff-directory/wes-miller/1010",
    "https://charlotte49ers.com/documents/download/2026/11/2/2026CLTMBBNotes_GM01ISU.pdf"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$900,000 (base, 2026-27, Charlotte)",
+   "Extras": "5-yr contract (2026-2031): $900K \u2192 $950K \u2192 $1M (yrs 3-5); + bonuses: $25K (AAC regular season/tournament), $50K (NCAA tournament appearance); $1M salary pool for assistants; buyout up to $1.775M",
+   "Sources": "bizjournals.com (contract details), agent49.net (contract details), charlotteobserver.com (contract details)"
+  }
  },
  {
   "School": "Cincinnati",
@@ -51867,7 +51872,12 @@
    "https://lrtrojans.com/news/2026/3/26/mens-basketball-trojans-name-veteran-travis-ford-to-lead-mens-basketball-program.aspx",
    "https://lrtrojans.com/staff-directory/travis-ford/2382"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$2,625,000 (2024-25, Oklahoma State)",
+   "Extras": "$2.45M (2024) \u2192 $2.625M (2025); now at Little Rock (2026); prior: Saint Louis $2.83M (2024, 990 filing)",
+   "Sources": "sportskeeda.com (salary details), x.com (990 filing), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/627"
+  }
  },
  {
   "School": "Louisiana Monroe",
