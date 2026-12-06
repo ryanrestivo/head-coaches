@@ -41184,7 +41184,12 @@
    "https://www.sports-reference.com/cbb/coaches/dusty-may-1.html",
    "https://en.wikipedia.org/wiki/Dusty_May"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3,725,000 (2025-26, Michigan)",
+   "Extras": "Up to $600,000 bonus (2025-26); 2025 contract extension: $4.6M-$5.6M/year through 2029-30 ($25.5M total, avg $5.1M/year); buyout $9.67M as of 4/1/2026",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3812, mlive.com (contract details), usatoday.com (buyout details)"
+  }
  },
  {
   "School": "Morehead St.",
