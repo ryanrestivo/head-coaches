@@ -4303,7 +4303,24 @@
    "https://www.al.com/sports/index.ssf/2016/04/rob_ehsan_uab.html",
    "https://uicflames.com/staff-directory/rob-ehsan/2555"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "UC Davis",
+    "Position": "n/a",
+    "Start": "n/a",
+    "End": "n/a",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year letterwinner at UC Davis",
+     "Top-25 nationally in FT% (junior)",
+     "Team captain (senior)",
+     "Sources: uicflames.com"
+    ]
+   }
+  ]
  },
  {
   "School": "UCF",
@@ -4559,7 +4576,25 @@
    "https://247sports.com/college/virginia/article/virginia-basketballs-season-ends-in-heartbreak-the-culture-and-foundation-remains-278684326/",
    "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Hampden-Sydney",
+    "Position": "Point Guard",
+    "Start": "1992",
+    "End": "1996",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year starting PG (D-III)",
+     "NCAA D-III Elite Eight (1995)",
+     "HSU all-time leader in 3P made (82 in 1994-95)",
+     "24 consecutive games with a 3P (1995-96)",
+     "Sources: en.wikipedia.org/wiki/Ryan_Odom"
+    ]
+   }
+  ]
  },
  {
   "School": "UNLV",
@@ -4771,7 +4806,39 @@
    "https://goutrgv.com/news/2016/3/31/utrgv-athletics-tabs-lew-hill-to-lead-mens-basketball-team.aspx",
    "https://goutrgv.com/sports/mens-basketball/roster/coaches/lew-hill/2336"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "San Jacinto",
+    "Position": "Guard",
+    "Start": "1983",
+    "End": "1985",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "1984 NJCAA D-I champion",
+     "JUCO All-American",
+     "Sources: en.wikipedia.org/wiki/Lew_Hill_(basketball)"
+    ]
+   },
+   {
+    "Team": "Wichita State",
+    "Position": "Guard",
+    "Start": "1985",
+    "End": "1988",
+    "Points": "13.1 PPG (senior)",
+    "Rebounds": "4.0 RPG (senior)",
+    "Assists": "n/a",
+    "Honors": [
+     "2nd-team All-MVC (senior)",
+     "1988 NCAA Tournament team",
+     "54.8% FG, 44.6% 3P (senior)",
+     "Played pro in Germany (DTV Charlottenburg, 1988-89)",
+     "Sources: en.wikipedia.org/wiki/Lew_Hill_(basketball), goshockers.com"
+    ]
+   }
+  ]
  },
  {
   "School": "UTSA",
@@ -5153,7 +5220,22 @@
    "https://siusalukis.com/news/2024/3/8/mens-basketball-news-southern-illinois-parts-ways-with-mens-basketball-head-coach-bryan-mullins",
    "https://wsuraiders.com/news/2016/4/4/210860904"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Delta State",
+    "Position": "n/a",
+    "Start": "1984",
+    "End": "1988",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "4-year player at Delta State (1984-1988)",
+     "Sources: en.wikipedia.org/wiki/Scott_Nagy"
+    ]
+   }
+  ]
  },
  {
   "School": "Wyoming",
@@ -5365,7 +5447,22 @@
    "http://ohiobobcats.cstv.com/sports/m-baskbl/spec-rel/062708aab.html",
    "https://gozips.com/news/2017/4/6/4_6_2017_3031"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Taylor",
+    "Position": "n/a",
+    "Start": "n/a",
+    "End": "n/a",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Graduated from Taylor University (Mathematics)",
+     "Sources: cofcsports.com, gozips.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Alabama A&M",
