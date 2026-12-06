@@ -2732,7 +2732,12 @@
      "Sourced from lookup, Purdue Exponent"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2,500,000 (Pittsburgh, 2017-18, fired)",
+   "Extras": "6-yr contract; fired March 2018; ~$2.5M total comp (FY 2017-18, 990 filing); prior: Vanderbilt $2.06M-2.24M (2013-2016)",
+   "Sources": "utimes.pitt.edu (990 filings), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2587"
+  }
  },
  {
   "School": "Portland",
@@ -11062,7 +11067,12 @@
    "http://www.twincities.com/sports/ci_23079049/shooter-now-ex-gophers-assistant-niko-medved-savors",
    "https://csurams.com/sports/mens-basketball/roster/coaches/niko-medved/3446"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$3,200,000 (2026-27, Minnesota)",
+   "Extras": "$3M (2025-26) \u2192 $3.2M (2026-27); $400K base + $2.8M supplemental; extension through 2032; 17th out of 18 Big Ten head coaches",
+   "Sources": "on3.com (extension details), mprnews.org (extension details), bringmethesports.com (extension details)"
+  }
  },
  {
   "School": "Connecticut",
@@ -11855,7 +11865,12 @@
    "http://www.fausports.com/sports/m-baskbl/spec-rel/032218aab.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia TOC confirms stints (Eastern Michigan, North Carolina, Florida Atlantic, Michigan, U.S. Natl Team, Dallas Mavericks) but the detailed coaching-table didn't parse on first pass. Records per-stint not extracted \u2014 flagged."
+  "ReviewNote": "Wikipedia TOC confirms stints (Eastern Michigan, North Carolina, Florida Atlantic, Michigan, U.S. Natl Team, Dallas Mavericks) but the detailed coaching-table didn't parse on first pass. Records per-stint not extracted \u2014 flagged.",
+  "Compensation": {
+   "AnnualSalary": "$1,250,000 (2023-24, Florida Atlantic)",
+   "Extras": "10-yr $15.7M contract (2023-2033): $545K (2022) \u2192 $1.25M (2023) + 5%/yr raises; + bonuses: $25K (NCAA bid), $30K (NCAA win), $50K (S16), $75K (E8), $100K (F4), $150K (Finals), $250K (National Title); buyout: $1.5M (2024), decreasing to $500K (2027)",
+   "Sources": "usatoday.com (contract details), tcpalm.com (contract details), jacksonville.com (contract details)"
+  }
  },
  {
   "School": "Florida Gulf Coast",
