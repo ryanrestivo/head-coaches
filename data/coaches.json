@@ -28950,53 +28950,6 @@
   "ResearchDate": "2026-11-30"
  },
  {
-  "School": "DePaul",
-  "Conference": "AAC",
-  "Coach Name": "Chris Holtmann",
-  "Year": 2024,
-  "Background": [
-   "CSV row claims Nate Miller (formerly an Illinois assistant) became the DePaul head coach in 2022 - NO SUCH HIRE was found; DePaul's own official coaching history does not include a 2022 head-coaching hire (see ReviewNote)",
-   "The ACTUAL DePaul men's basketball head-coaching timeline around 2022: TONY STUBBLEFIELD was hired April 6, 2021 (after 11 seasons as an assistant at Oregon) and was the head coach in both 2021-22 (15-16, 6-14 Big East) and 2022-23; he was FIRED on January 22, 2024 after a 3-15 partial season; assistant Matt Brady served as interim for the rest of 2023-24 (3-29 overall, the worst season in program history); CHRIS HOLTMANN (former Butler/Ohio State head coach) was hired March 14, 2024 on a six-year deal and remains the head coach (DePaul official coaching history PDF + Wikipedia + AP)",
-   "Multiple targeted searches for a 'Nate Miller' who was an Illinois assistant and a 2022 head-coaching hire returned only unrelated people with the same name (Illinois high-school coaches, a soccer coach, college players) - no college basketball head coach matching this row was found (web searches, November 30, 2026)"
-  ],
-  "Education": [
-   {
-    "Undergraduate College": "Taylor",
-    "UndergraduateYear": 1994,
-    "UndergraduateDegree": "B.S. Psychology"
-   },
-   {
-    "Graduate College": "Ball State",
-    "GraduateYear": 2000,
-    "GraduateDegree": "M.S. Athletic Administration"
-   }
-  ],
-  "HeadCoachingRecords": [
-   {
-    "Organization": "DePaul",
-    "Role": "Head Coach",
-    "Start": "2024",
-    "End": null,
-    "Record": "36-37",
-    "WinPct": 0.4932,
-    "Note": "through 2026-27 (current HC); 2024-25 14-20, 2025-26 16-16, 2026-27 6-1 in progress"
-   }
-  ],
-  "PostseasonExperience": [],
-  "Sources": [
-   "https://depaulbluedemons.com/documents/download/2022-04-05/CoachingHistory_2022.pdf",
-   "https://en.wikipedia.org/wiki/DePaul_Blue_Demons_men%27s_basketball",
-   "https://apnews.com/ap-source-depaul-hires-oregons-tony-stubblefield-as-coach-d4bc4381516bbe6803d682480aaa0974",
-   "https://apnews.com/stubblefied-embraces-limitless-possibilities-at-depaul-a49383e33bd5e0a2f7f72a12d0753458",
-   "https://en.wikipedia.org/wiki/Chris_Holtmann",
-   "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723",
-   "https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html",
-   "https://depaulbluedemons.com/staff-directory/chris-holtmann/269"
-  ],
-  "ResearchDate": "2026-11-30",
-  "ReviewNote": "YEAR RE-POINTED (PR-content change, for Ryan to approve/revert): Holtmann was DePaul HC 2024-26 (he was at Ohio State in 2022). Re-pointed the row's year 2022 -> 2024 (his verified DePaul hire year). Source: https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html"
- },
- {
   "School": "Marquette",
   "Conference": "Big East",
   "Coach Name": "Steve Wojciechowski",
@@ -38026,8 +37979,9 @@
     "Role": "Head Coach",
     "Start": "2024",
     "End": null,
-    "Record": "30-36",
-    "WinPct": 0.4545
+    "Record": "36-37",
+    "WinPct": 0.4932,
+    "Note": "through 2026-27 (current HC); 2024-25 14-20, 2025-26 16-16, 2026-27 6-1 in progress"
    }
   ],
   "PostseasonExperience": [
@@ -38089,9 +38043,14 @@
   "Sources": [
    "https://depaulbluedemons.com/staff-directory/chris-holtmann/269",
    "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/667",
-   "https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html"
+   "https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html",
+   "https://depaulbluedemons.com/documents/download/2022-04-05/CoachingHistory_2022.pdf",
+   "https://en.wikipedia.org/wiki/DePaul_Blue_Demons_men%27s_basketball",
+   "https://en.wikipedia.org/wiki/Chris_Holtmann",
+   "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "YEAR RE-POINTED (PR-content change, for Ryan to approve/revert): original row was 2022 (Holtmann was at Ohio State then); re-pointed to 2024 = his verified DePaul hire year (named HC Mar 14, 2024). Source: https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html"
  },
  {
   "School": "Detroit Mercy",
