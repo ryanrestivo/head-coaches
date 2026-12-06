@@ -12150,7 +12150,12 @@
    "http://iuhoosiers.cstv.com/sports/m-baskbl/mtt/crean_tom00.html",
    "https://en.wikipedia.org/wiki/Tom_Crean_(basketball_coach)"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$3,200,000 (Georgia, 2018-2024)",
+   "Extras": "6-yr $19.2M contract; $400K base + $2.8M supplemental (radio/TV, endorsements); + bonuses: $50K (SEC reg season), $25K (SEC tournament), $50K (NCAA bid), $50K (S16), $75K (E8), $100K (F4); buyout: $16M (yr 1), $9.6M (yr 2), $7.2M (yr 3), $3.2M (yr 4), $1.6M (yr 5)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/842, 247sports.com (contract details), onlineathens.com (contract details)"
+  }
  },
  {
   "School": "High Point",
@@ -13375,7 +13380,12 @@
      "Sources: wikipedia, basketball-reference"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2,900,000 (2026-27, Memphis)",
+   "Extras": "6-yr $16.5M contract (2022-2028): $2.5M (2022-23) \u2192 $2.6M (2023-24) \u2192 $2.7M (2024-25) \u2192 $2.8M (2025-26) \u2192 $2.9M (2026-27) \u2192 $3M (2027-28); $200K base + supplemental (radio/TV, PR, speaking); $2.6M NIL contribution (2026-27)",
+   "Sources": "forbes.com (contract details), nytimes.com (NIL contribution), espn.com (NIL contribution)"
+  }
  },
  {
   "School": "Middle Tennessee",
@@ -13589,7 +13599,12 @@
      "Sources: sports-reference.com/cbb/players/kermit-davis-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,152,500 (2022-23, Ole Miss)",
+   "Extras": "$2.75M (2021) \u2192 $3.05M (2022) \u2192 $3.15M (2023); contract extension through 2025",
+   "Sources": "clarionledger.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2566, olemisssports.com (staff directory)"
+  }
  },
  {
   "School": "Missouri St.",
