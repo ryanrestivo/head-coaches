@@ -16393,7 +16393,39 @@
    "https://gobearcats.com/staff/john-brannen"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'John Brannen (basketball)' is a stub; coaching-career table did not render. Prior roles (Cincinnati 2019-) and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'John Brannen (basketball)' is a stub; coaching-career table did not render. Prior roles (Cincinnati 2019-) and record not extracted - flagged for Ryan to verify.",
+  "Playing": [
+   {
+    "Team": "Morehead State",
+    "Position": "Forward",
+    "Start": "1992",
+    "End": "1994",
+    "Points": "12.2 PPG (freshman)",
+    "Rebounds": "4.6 RPG",
+    "Assists": "1.0 APG",
+    "Honors": [
+     "1992-93 OVC All-Freshman (Morehead State)",
+     "Sources: sports-reference.com/cbb/players/john-brannen-1.html"
+    ]
+   },
+   {
+    "Team": "Marshall",
+    "Position": "Forward",
+    "Start": "1995",
+    "End": "1997",
+    "Points": "17.7 PPG (2-yr)",
+    "Rebounds": "5.3 RPG",
+    "Assists": "1.5 APG",
+    "Honors": [
+     "1997 All-Southern 1st-team (Marshall)",
+     "1997 Southern Conference Tournament MVP (Marshall)",
+     "Led Southern Conference in scoring (1997)",
+     "Marshall 1,000-point club (1,008 pts)",
+     "Rhodes Scholarship finalist",
+     "Sources: sports-reference.com/cbb/players/john-brannen-1.html, herdzone.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Cleveland St.",
@@ -16489,7 +16521,26 @@
    "https://gophersports.com/sports/mens-basketball/roster/coaches/armon-gates/3782",
    "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "California",
+    "Position": "Guard",
+    "Start": "1998",
+    "End": "2002",
+    "Points": "3.8 PPG (114 games)",
+    "Rebounds": "n/a",
+    "Assists": "148 career (1.3/game)",
+    "Honors": [
+     "4-year player at Cal (1998-02)",
+     "1999 NIT Championship (Cal)",
+     "NCAA Tournament teams (Cal): 2001, 2002",
+     "2x All-Academic (Pac-10)",
+     "34 starts in 114 career games",
+     "Sources: calbears.com, en.wikipedia.org/wiki/Dennis_Gates"
+    ]
+   }
+  ]
  },
  {
   "School": "Elon",
@@ -16705,7 +16756,49 @@
    "http://www.dakstats.com/WebSync/Pages/Team/TeamPage.aspx?association=10&amp;sg=MBB&amp;sea=NAIMBB_2013&amp;division=NAIMBB2&amp;team=552",
    "https://hawkeyesports.com/staff/todd-lickliter"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "UNC Wilmington",
+    "Position": "Guard",
+    "Start": "1975",
+    "End": "1976",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "1975-76 player at UNC Wilmington",
+     "Sources: en.wikipedia.org/wiki/Todd_Lickliter"
+    ]
+   },
+   {
+    "Team": "Central Florida CC",
+    "Position": "Guard",
+    "Start": "1976",
+    "End": "1977",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "1976-77 player at Central Florida CC (associate degree)",
+     "Sources: en.wikipedia.org/wiki/Todd_Lickliter"
+    ]
+   },
+   {
+    "Team": "Butler",
+    "Position": "Guard",
+    "Start": "1977",
+    "End": "1979",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "3-year starter guard at Butler (1977-79)",
+     "B.S. degree in secondary education (Butler, 1979)",
+     "Sources: en.wikipedia.org/wiki/Todd_Lickliter, hawkeyesports.com"
+    ]
+   }
+  ]
  },
  {
   "School": "Fairfield",
@@ -17114,7 +17207,27 @@
    "https://en.wikipedia.org/wiki/Brett_Nelson_(basketball)",
    "https://goholycross.com/news/2019/7/3/211806494.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Florida",
+    "Position": "Guard",
+    "Start": "1999",
+    "End": "2003",
+    "Points": "11.0 PPG (129 games)",
+    "Rebounds": "2.0 RPG",
+    "Assists": "3.1 APG",
+    "Honors": [
+     "3-year starter at Florida (1999-2003)",
+     "Florida school record: 3-pointers made (274) and attempted (689)",
+     "Florida all-time: 2nd in steals (199), 6th in assists (406)",
+     "2x All-SEC (Florida)",
+     "1999-00 NCAA All-Region (Florida)",
+     "Florida most improved player (freshman, sophomore)",
+     "Sources: floridagators.com, sports-reference.com/cbb/players/brett-nelson-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Howard",
