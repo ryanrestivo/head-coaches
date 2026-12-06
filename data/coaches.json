@@ -5121,7 +5121,12 @@
    "http://vanderbilt.edu/coachdrew/",
    "http://www.espn.com/colleges/basketball/recruiting/school/_/id/238/class/2018"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$1,800,000 (base, 2018, Vanderbilt)",
+   "Extras": "$578K base (2019, fired March); $3.2M total comp (2019); now at Grand Canyon: $1.37M (2025)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3871, beaconjournal.com (salary details)"
+  }
  },
  {
   "School": "Western Kentucky",
@@ -6120,7 +6125,12 @@
    "http://www.espn.com/blog/collegebasketballnation/post/_/id/108528/college-hoops-most-interesting-people-californias-wyking-jones",
    "http://www.lmulions.com/sports/m-baskbl/spec-rel/career-stats.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$873,849 (2017, California)",
+   "Extras": "$212K base + $661K other (2017) \u2192 $250K base + $790K other (2018) \u2192 $83K base + $918K other (2019); now at UC Berkeley",
+   "Sources": "transparentcalifornia.com (salary history), openpayrolls.com (2022 salary)"
+  }
  },
  {
   "School": "Chattanooga",
@@ -10309,7 +10319,12 @@
      "Sources: en.wikipedia.org/wiki/Mike_Hopkins_(basketball)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,100,004 (2024, Washington)",
+   "Extras": "6-yr $17.5M contract (2019-2025): $2.5M (2019) \u2192 $2.7M (2020) \u2192 $2.9M (2021) \u2192 $3.0M (2022) \u2192 $3.1M (2023) \u2192 $3.2M (2024); up to $370K bonuses; buyout: $6M (2021), $3M (2023), $1M (2024)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4814, seattletimes.com (contract details), opengovwa.com (salary history)"
+  }
  },
  {
   "School": "Youngstown St.",
