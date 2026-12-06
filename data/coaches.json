@@ -8277,6 +8277,11 @@
     "Undergraduate College": "Taylor",
     "UndergraduateYear": 1994,
     "UndergraduateDegree": "B.S. Psychology"
+   },
+   {
+    "Graduate College": "Ball State",
+    "GraduateYear": 2000,
+    "GraduateDegree": "M.S. Athletic Administration"
    }
   ],
   "PostseasonExperience": [
@@ -8310,7 +8315,8 @@
    "http://blogs.indystar.com/butler/2013/07/16/miller-fills-coaching-staff-with-former-gardner-webb-head-coach-chris-holtmann/",
    "http://butlersports.com/news/2017/3/8/mens-basketball-butlermbbs-holtmann-named-big-east-coach-of-the-year.aspx",
    "http://butlersports.com/sports/m-baskbl/2014-15/releases/20150102u4zob7",
-   "http://butlersports.com/sports/m-baskbl/coaches/holtmann_chris"
+   "http://butlersports.com/sports/m-baskbl/coaches/holtmann_chris",
+   "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723"
   ],
   "ResearchDate": "2026-09-05"
  },
@@ -17951,12 +17957,19 @@
     "End": null
    }
   ],
-  "Education": [],
+  "Education": [
+   {
+    "Undergraduate College": "Ottawa",
+    "UndergraduateYear": 2004,
+    "UndergraduateDegree": null
+   }
+  ],
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Shane_Burcar",
    "https://nauathletics.com/staff-directory/shane-burcar/204",
-   "https://www.sports-reference.com/cbb/coaches/shane-burcar-1.html"
+   "https://www.sports-reference.com/cbb/coaches/shane-burcar-1.html",
+   "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/755"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Coach re-pointed from 'Jamelle Hoard' (not a verified HC) to Shane Burcar \u2014 NAU's 26th HC (named permanent March 25, 2020; interim 2019-20); was the 2021 HC. Career + sources added. (Undergraduate college not in source \u2014 Education left empty.)",
@@ -27544,7 +27557,13 @@
     "End": null
    }
   ],
-  "Education": [],
+  "Education": [
+   {
+    "Undergraduate College": "Ottawa",
+    "UndergraduateYear": 2004,
+    "UndergraduateDegree": null
+   }
+  ],
   "HeadCoachingRecords": [
    {
     "Organization": "Mesa HS (Ariz.)",
@@ -27567,7 +27586,8 @@
    "https://nauathletics.com/staff-directory/shane-burcar/204",
    "https://en.wikipedia.org/wiki/Shane_Burcar",
    "https://www.sports-reference.com/cbb/schools/northern-arizona/men/coaches.html",
-   "https://www.sports-reference.com/cbb/coaches/shane-burcar-1.html"
+   "https://www.sports-reference.com/cbb/coaches/shane-burcar-1.html",
+   "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/755"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Coach re-pointed 'Jamelle Hoard' (not a verified HC) -> Shane Burcar: Burcar was NAU's 2021 HC (named 26th HC). | Source: https://nauathletics.com/staff-directory/shane-burcar/204 | Background + HeadCoachingRecords added (verified: Wikipedia + nauathletics.com). Undergraduate college not in source \u2014 Education left empty.",
@@ -28838,14 +28858,27 @@
    "The ACTUAL DePaul men's basketball head-coaching timeline around 2022: TONY STUBBLEFIELD was hired April 6, 2021 (after 11 seasons as an assistant at Oregon) and was the head coach in both 2021-22 (15-16, 6-14 Big East) and 2022-23; he was FIRED on January 22, 2024 after a 3-15 partial season; assistant Matt Brady served as interim for the rest of 2023-24 (3-29 overall, the worst season in program history); CHRIS HOLTMANN (former Butler/Ohio State head coach) was hired March 14, 2024 on a six-year deal and remains the head coach (DePaul official coaching history PDF + Wikipedia + AP)",
    "Multiple targeted searches for a 'Nate Miller' who was an Illinois assistant and a 2022 head-coaching hire returned only unrelated people with the same name (Illinois high-school coaches, a soccer coach, college players) - no college basketball head coach matching this row was found (web searches, November 30, 2026)"
   ],
-  "Education": [],
+  "Education": [
+   {
+    "Undergraduate College": "Taylor",
+    "UndergraduateYear": 1994,
+    "UndergraduateDegree": "B.S. Psychology"
+   },
+   {
+    "Graduate College": "Ball State",
+    "GraduateYear": 2000,
+    "GraduateDegree": "M.S. Athletic Administration"
+   }
+  ],
   "HeadCoachingRecords": [],
   "PostseasonExperience": [],
   "Sources": [
    "https://depaulbluedemons.com/documents/download/2022-04-05/CoachingHistory_2022.pdf",
    "https://en.wikipedia.org/wiki/DePaul_Blue_Demons_men%27s_basketball",
    "https://apnews.com/ap-source-depaul-hires-oregons-tony-stubblefield-as-coach-d4bc4381516bbe6803d682480aaa0974",
-   "https://apnews.com/stubblefied-embraces-limitless-possibilities-at-depaul-a49383e33bd5e0a2f7f72a12d0753458"
+   "https://apnews.com/stubblefied-embraces-limitless-possibilities-at-depaul-a49383e33bd5e0a2f7f72a12d0753458",
+   "https://en.wikipedia.org/wiki/Chris_Holtmann",
+   "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Coach re-pointed 'Nate Miller' (not a DePaul HC) -> Chris Holtmann: Holtmann was DePaul's 2022 HC (ex-Ohio State). | Source: https://depauliaonline.com/69246/sports/mens/basketball/depaul-introduces-chris-holtmann-as-next-mens-basketball-head-"
