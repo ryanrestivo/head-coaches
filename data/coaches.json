@@ -14930,7 +14930,12 @@
      "Sources: sports-reference.com/cbb/players/sam-scholl-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$481,000 (San Diego, 2018-2022)",
+   "Extras": "~$481K/yr (San Diego, 2018-22); 3rd highest paid at USD; prior: USD player (1990s), USD assistant (2002-07, 2015-18); then SDSU performance advisor ($37K, 2022-23), Montana State assistant (2023-)",
+   "Sources": "sandiegouniontribune.com (salary + firing details)"
+  }
  },
  {
   "School": "Siena",
