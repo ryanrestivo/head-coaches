@@ -15781,7 +15781,12 @@
    "https://en.wikipedia.org/wiki/Dave_Dickerson_(basketball)",
    "https://upstatespartans.com/sports/mens-basketball/roster/coaches/dave-dickerson/264"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$180,000 (USC Upstate, 2018-2023)",
+   "Extras": "$180K/yr (USC Upstate, 2018-23); prior: Ohio State associate HC (7 seasons, 181 wins, 2 Big Ten titles, 3 Big Ten Tourney titles, 5 NCAA Tournaments); then Ohio State assistant ($295K, 2024-26); buyout $43,750 (Ohio State covered)",
+   "Sources": "midmajormadness.com (salary data), 247sports.com (Ohio State contract + buyout), news.uscupstate.edu (hiring details)"
+  }
  },
  {
   "School": "UT Arlington",
