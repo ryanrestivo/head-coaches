@@ -12371,7 +12371,12 @@
    "http://www.sandiegouniontribune.com/sports/aztecs/sd-sp-sdsu-basketball-justin-hutson-fresno-state-20180405-story.html",
    "https://gobulldogs.com/sports/mens-basketball/roster/coaches/justin-hutson/4472"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$500,000 (Fresno State, 2018)",
+   "Extras": "5-yr contract (2018): $500K (yr 1) \u2192 $525K (yr 2) \u2192 $550K (yrs 3-5); prior: SDSU assistant (10 seasons under Fisher + Dutcher); settlement 2024: $241K for 5 months as special assistant",
+   "Sources": "sandiegouniontribune.com (contract details), hoopdirt.com (settlement details), timesofsandiego.com (hiring details)"
+  }
  },
  {
   "School": "Georgia",
@@ -12752,7 +12757,12 @@
    "https://missouristatebears.com/sports/mens-basketball/roster/coaches/dr-carson-cunningham/1410"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article lists his coaching stints but the combined HC record/years not cleanly extracted. Incarnate Word 2018-23 tenure is well-documented."
+  "ReviewNote": "Wikipedia article lists his coaching stints but the combined HC record/years not cleanly extracted. Incarnate Word 2018-23 tenure is well-documented.",
+  "Compensation": {
+   "AnnualSalary": "~$546,000 (Incarnate Word, 2024)",
+   "Extras": "~$546K/yr (UIW, 2024); prior: Carroll College NAIA (5 seasons, 107-52, 4 winning seasons, 2 conf titles, 3 NAIA tournament appearances)",
+   "Sources": "givefreely.com (Form 990 salary data), uiwcardinals.com (hiring details)"
+  }
  },
  {
   "School": "La Salle",
