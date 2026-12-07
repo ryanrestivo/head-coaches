@@ -18502,7 +18502,12 @@
    "https://cofcsports.com/coaches.aspx?rc=267",
    "https://gousfbulls.com/sports/mens-basketball/roster/coaches/amir-abdur-rahim/4932"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$200,000 (Kennesaw St., 2019) \u2192 $210,000 (2020) \u2192 $220,000 (2021) \u2192 $230,000 (2022)",
+   "Extras": "$200K (Kennesaw St., 2019) \u2192 $210K (2020) \u2192 $220K (2021) \u2192 $230K (2022); prior: Georgia assistant (2016-19, Mark Fox staff, 2 NCAA Tournaments), then Kennesaw St. (4 seasons, 2019-23, 26-9 NCAA Tournament 2023), then USF (2023-, $500K base + $1M staff pool, 6-yr $7.35M contract)",
+   "Sources": "theksusentinel.com (salary details), midmajormadness.com (salary data), orlandosentinel.com (USF contract details)"
+  }
  },
  {
   "School": "Lipscomb",
