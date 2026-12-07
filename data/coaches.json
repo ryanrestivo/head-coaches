@@ -18335,7 +18335,12 @@
    "https://govandals.com/staff-directory/zac-claus/63",
    "https://govandals.com/sports/mens-basketball/roster/coaches/zac-claus/10"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$130,000 (Idaho, 2019)",
+   "Extras": "$130K (Idaho, 2019); $20K for media programs and public appearances; prior: Idaho assistant (2015-19, Don Verlin staff, 2 NITs), Nevada assistant + director of operations (2005-15, 4 WAC regular season championships, 4 postseason appearances), then Idaho (1 season, 2019-20, fired 2020)",
+   "Sources": "content-hub.uidaho.edu (contract details), bigskyconf.com (hiring details)"
+  }
  },
  {
   "School": "Idaho St.",
@@ -18437,7 +18442,12 @@
    "http://usatoday30.usatoday.com/sports/college/mensbasketball/2011-11-02-3075312822_x.htm",
    "http://www.cascadeconference.org"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$115,000 (Idaho St., 2019)",
+   "Extras": "$115K (ISU, 2019); $15K for media obligations; $4,400 for Big Sky regular season championship/COTY/tournament win/at-large NCAA bid; $6K for 20+ wins; $30K for NCAA national championship; $1K-$6K per NIT win; $2,500-$5K for APR score; prior: Point Loma Nazarene head coach (2014-19, 2017 NCAA Tournament), then ISU (2019-)",
+   "Sources": "idahostatejournal.com (salary details), midmajormadness.com (salary data)"
+  }
  },
  {
   "School": "Kennesaw St.",
