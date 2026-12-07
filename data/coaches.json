@@ -15406,7 +15406,12 @@
    "https://tsutigers.com/sports/mens-basketball/roster/coaches/brian-penny-collins/639"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia confirms Tennessee State head coach 2018- (7-year program turnaround) but combined NCAA DI record and prior NJCAA years not cleanly extracted."
+  "ReviewNote": "Wikipedia confirms Tennessee State head coach 2018- (7-year program turnaround) but combined NCAA DI record and prior NJCAA years not cleanly extracted.",
+  "Compensation": {
+   "AnnualSalary": "~$200,000 (Tennessee St., 2018-2023)",
+   "Extras": "5-yr $1M contract (~$200K/yr, Tennessee St., 2018-23); $10K more/season than predecessor Dana Ford; NCAA tournament appearance incentive; prior: Tennessee St. assistant (2 seasons)",
+   "Sources": "collegenetworth.com (contract details), washingtonpost.com (salary details), openpayrolls.com (pay data)"
+  }
  },
  {
   "School": "Texas Southern",
