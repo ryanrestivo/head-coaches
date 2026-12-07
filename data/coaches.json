@@ -12980,7 +12980,12 @@
    "http://www.hscathletics.com/sports/mbkb/2017-18/releases/20180316k79tgw",
    "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$32,000-150,000 (Longwood, 2018)",
+   "Extras": "Prior: $800K/yr as CFO of private equity firm; took $32K job at Longwood (~2016); now earns $150K; led Longwood to first-ever NCAA D-I tournament appearance (2022)",
+   "Sources": "cnbc.com (career details), x.com/darrenrovell (salary comparison), crown.org (current salary)"
+  }
  },
  {
   "School": "Louisville",
@@ -13127,7 +13132,12 @@
      "Sources: goxavier.com, sports-reference.com/cbb/players/chris-mack-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,000,000 (Louisville, 2018-2022)",
+   "Extras": "7-yr $4M/yr contract (2018); + $250K raise (2021) + $250K raise (2023); buyout: $6M (before 2019) decreasing $500K/yr; + bonuses: $25K ACC CoY + $50K Nat CoY + $50K ACC title + $50K ACC tourney + $50K Sweet 16 + $50K Final Four + $100K Nat Title + $50K 3.0 GPA + $50K APR 990; $4.8M buyout paid (2022)",
+   "Sources": "beaconjournal.com (contract details), collegebasketball.nbcsports.com (buyout details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1472 (salary data)"
+  }
  },
  {
   "School": "Loyola MD",
