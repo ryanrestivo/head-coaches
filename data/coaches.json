@@ -6044,7 +6044,12 @@
    "https://goutrgv.com/sports/mens-basketball/roster/coaches/matt-figger/2667",
    "https://letsgopeay.com/coaches.aspx?rc=583&amp;path=mbball"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$270,000 (Austin Peay, 2017)",
+   "Extras": "5-yr $1.35M contract (2017); then UTRGV: $320K/yr; paid $250K to resign (2024)",
+   "Sources": "theleafchronicle.com (contract details), progresstimes.net (UTRGV salary + buyout)"
+  }
  },
  {
   "School": "Bethune Cookman",
