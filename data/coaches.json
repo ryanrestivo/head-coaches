@@ -17602,7 +17602,12 @@
    "https://www.sports-reference.com/cbb/coaches/jay-young-2.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Combined D-I + D-II career record 128-139; prior D-II head coaching stints not cleanly extracted. 2019 role at Fairfield is well-documented (2019-2023)."
+  "ReviewNote": "Combined D-I + D-II career record 128-139; prior D-II head coaching stints not cleanly extracted. 2019 role at Fairfield is well-documented (2019-2023).",
+  "Compensation": {
+   "AnnualSalary": "$230,000 (Rutgers, 2019-20) \u2192 Fairfield (2019-)",
+   "Extras": "$230K (Rutgers, 2019-20, bottom of assistant pool); prior: Rutgers assistant (3 seasons, 2016-19, Steve Pikiell staff); then Fairfield (5 seasons, 2019-24)",
+   "Sources": "nj.com (salary details), sportsdata.usatoday.com (salary data)"
+  }
  },
  {
   "School": "George Washington",
