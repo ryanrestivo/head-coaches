@@ -14185,7 +14185,12 @@
    "http://www.mountathletics.com/sports/mbkb/2017-18/releases/20180509io2on2",
    "http://www.svcathletics.com/information/staff_directory/bios/assistants/burt_asst_mbb_coach?view=bio"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$169,000-223,000 (Mount St. Mary's, 2018-2025)",
+   "Extras": "$169K (2019) \u2192 $175K (2020) \u2192 $194K (2022) \u2192 $208K (2024) \u2192 $223K (2025); prior: St. Mary's assistant (10+ seasons)",
+   "Sources": "projects.propublica.org (Form 990 data), midmajormadness.com (contract database)"
+  }
  },
  {
   "School": "Nicholls St.",
