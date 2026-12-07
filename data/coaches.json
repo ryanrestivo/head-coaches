@@ -7416,7 +7416,12 @@
    "https://aamusports.com/sports/mens-basketball/roster/coaches/donte-jackson/949"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article doesn't render a dedicated coaching-career table; prior roles (Grambling asst, UConn asst) not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia article doesn't render a dedicated coaching-career table; prior roles (Grambling asst, UConn asst) not extracted \u2014 flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$120,000 (Grambling St., 2017) \u2192 $130,000 (2021-23)",
+   "Extras": "$120K (Grambling St., 2017) \u2192 $127.6K (2019) \u2192 $130K (2021-23); prior: Houston assistant (2013-17, Kelvin Sampson staff, 2016 Sweet 16), then Grambling St. (4 seasons, 2017-21, SWAC championship 2017-18, beat Georgia Tech 2017-18, 11-game winning streak)",
+   "Sources": "thenewsstar.com (salary details), midmajormadness.com (salary data)"
+  }
  },
  {
   "School": "Illinois",
