@@ -19305,7 +19305,12 @@
    "https://gwsports.com/roster.aspx?path=mbball",
    "https://en.wikipedia.org/wiki/Kevin_Broadus"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$300,000 (Morgan St., 2019-2024)",
+   "Extras": "$300K (Morgan St., 2019-24); required to generate $395K in guarantee game revenue; prior: Towson head coach (2014-19, 2017 NCAA Tournament), Maryland assistant (2006-14, 2014 NCAA Tournament), then Morgan St. (3 seasons, 2019-22)",
+   "Sources": "midmajormadness.com (salary data), morgan.edu (hiring details)"
+  }
  },
  {
   "School": "Nebraska",
