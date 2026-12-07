@@ -15318,7 +15318,12 @@
    "https://en.wikipedia.org/wiki/Sean_Woods_(basketball)",
    "https://hoopdirt.com/official-woods-introduced-today-head-basketball-coach-southern/"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$125,000 (Southern, 2018-2021)",
+   "Extras": "3-yr $125K/yr contract (2018-21); bonuses: $10,417 (1 month) SWAC champ/tourney/NIT/CBI, $5K 20-win season, $25K Final Four, $50K national title; prior: Southern assistant (4 seasons)",
+   "Sources": "theadvocate.com (contract details), midmajormadness.com (salary data)"
+  }
  },
  {
   "School": "Tennessee St.",
