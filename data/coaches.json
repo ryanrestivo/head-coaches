@@ -13283,7 +13283,12 @@
    "https://goblackbears.com/sports/mens-basketball/roster/coaches/richard-barron/523"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Richard Barron' is a disambig page (books/translations/academic); no clean article for the Maine basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Richard Barron' is a disambig page (books/translations/academic); no clean article for the Maine basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$160,000 (Maine, 2018-2023)",
+   "Extras": "5-yr contract (2018): $160K (yr 1) \u2192 $165K (yr 2) + $5K/yr increases; prior: Princeton $150K (2014-18, 4-yr contract); lost hearing in right ear",
+   "Sources": "goblackbears.com (contract details), nytimes.com (Princeton salary), centralmaine.com (hiring details)"
+  }
  },
  {
   "School": "Marist",
@@ -13391,7 +13396,12 @@
    "https://goredfoxes.com/coaches.aspx?rc=796&amp;path=mbball",
    "https://maacsports.com/news/2018/4/3/marist-hires-john-dunne-as-head-mens-basketball-coach.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$358,000 (Marist, 2018-2022)",
+   "Extras": "$230K (St. Peter's, 2006-18, 12 seasons) \u2192 ~$358K (Marist, 2018); ext. through 2025; prior: Marist player (2002-06), St. Peter's 12 seasons incl. NCAA Tournament",
+   "Sources": "beaconjournal.com (St. Peter's salary), centerfieldmarist.com (Marist salary + extension), poughkeepsiejournal.com (hiring details)"
+  }
  },
  {
   "School": "Maryland Eastern Shore",
