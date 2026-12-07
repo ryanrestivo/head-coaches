@@ -15214,7 +15214,12 @@
    "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Todd Lee (basketball)' page is a stub; coaching-career table did not render. Hired at South Dakota 2018; prior stints and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Todd Lee (basketball)' page is a stub; coaching-career table did not render. Hired at South Dakota 2018; prior stints and record not extracted - flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$265,000 (South Dakota, 2018-2022)",
+   "Extras": "$265K/yr (South Dakota, 2018-22) \u2192 $276K (2022); $2,500 bonus per postseason game; prior: South Dakota State assistant (5 seasons), South Dakota head coach (4 seasons); fired 2022",
+   "Sources": "grandforksherald.com (salary details), usatoday.com (salary + firing details)"
+  }
  },
  {
   "School": "Southern",
