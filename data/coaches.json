@@ -769,7 +769,12 @@
     "UndergraduateYear": 2005,
     "UndergraduateDegree": "B.S. Business Management"
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$400,000 (Denver, 2016-2020)",
+   "Extras": "~$400K/yr (Denver, 2016-20); then Denver Nuggets assistant coach / Director of Player Development (2020-)",
+   "Sources": "midmajormadness.com (contract database), basketball.realgm.com (NBA staff details)"
+  }
  },
  {
   "School": "Detroit Mercy",
@@ -4024,7 +4029,12 @@
    "https://issuu.com/thepost23/docs/fullpaper_032119",
    "https://stonybrookathletics.com/sports/mens-basketball/roster/coaches/jeff-boals/874"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$365,000 (Stony Brook, 2016-2019)",
+   "Extras": "5-yr $1.875M contract (2016); $365K/yr + $3K location stipend + $500/mo auto stipend + $50K continued service bonus; + $10K NCAA bid + $2K scholar-athlete + $1K ranked team win; then Ohio: $581K/yr (2019-)",
+   "Sources": "newsday.com (contract details), thepostathens.com (Ohio salary details), grokipedia.com (career details)"
+  }
  },
  {
   "School": "TCU",
@@ -10843,7 +10853,12 @@
    "http://www.news12.com/story/34819538/fordham-fires-basketball-coach-in-7th-season",
    "https://northeastconference.org/news/2018/4/3/bryant-announces-jared-grasso-as-mens-basketball-head-coach.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$318,000-471,000 (Bryant, 2018-2023)",
+   "Extras": "$318K (2021) \u2192 $471K (2022) \u2192 $438K (2023); prior: Bryant player (2002-06), assistant (2010-18)",
+   "Sources": "projects.propublica.org (Form 990 data), furp.org (salary details), midmajormadness.com (contract database)"
+  }
  },
  {
   "School": "Cal Baptist",
