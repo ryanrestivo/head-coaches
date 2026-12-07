@@ -2856,7 +2856,12 @@
      "Sourced from Wikipedia"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$458,458 (UP, 2016) \u2192 $457,650 (2017) \u2192 $444,806 (2018) \u2192 $453,013 (2019)",
+   "Extras": "$458K (Portland, 2016) \u2192 $458K (2017) \u2192 $445K (2018) \u2192 $453K (2019); prior: NBA player (Trail Blazers 1990-97, 5x All-Star, 1996 Finals, 2x Defensive Player of the Year), Portland Trail Blazers assistant (2009-13, Nate McMillan staff), then Portland (4 seasons, 2016-20)",
+   "Sources": "projects.propublica.org (Form 990 data), portlandtribune.com (hiring details)"
+  }
  },
  {
   "School": "Rutgers",
