@@ -3095,7 +3095,12 @@
     "UndergraduateYear": 1982,
     "UndergraduateDegree": "B.S. Business Finance"
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1,750,000 (SMU, 2016-2021)",
+   "Extras": "Assistant: $700K (2012, highest-paid assistant); Head coach: $1.75M (2016) \u2192 $2M+ (2021); retired after 2021 season",
+   "Sources": "dallasnews.com (salary details), 247sports.com (salary progression), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1605"
+  }
  },
  {
   "School": "Saint Louis",
@@ -10129,7 +10134,12 @@
    "https://nsudemons.com/sports/mens-basketball/roster/coaches/morris-scott/1812",
    "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/333"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$90,000 (Southern, 2017, interim)",
+   "Extras": "Interim head coach (2017); 6 seasons as assistant under Roman Banks",
+   "Sources": "wwwcfprd.doa.louisiana.gov (salary details), wafb.com (hiring details)"
+  }
  },
  {
   "School": "UC Santa Barbara",
