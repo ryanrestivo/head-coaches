@@ -9877,7 +9877,12 @@
    "http://www.goseattleu.com/ViewArticle.dbml?DB_OEM_ID=18200&amp;ATCLID=211537574",
    "https://goseattleu.com/staff/jim-hayford"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$155,000 (Eastern WA, 2011-17)",
+   "Extras": "~$155K/yr at Eastern (2011-17); Seattle U: undisclosed (2017-); ext. through 2023",
+   "Sources": "spokesman.com (Eastern salary), seattletimes.com (contract extension)"
+  }
  },
  {
   "School": "South Florida",
