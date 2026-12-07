@@ -11638,7 +11638,12 @@
    "https://apnews.com/ee4f122271374fa7b5e42bf893e80dc4",
    "https://meacsports.com/news/2018/7/25/delaware-state-names-skeeters-as-next-mens-basketball-coach.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$77,000 (Delaware St., 2018)",
+   "Extras": "$77K (Delaware St., 2018); prior: UMBC assistant (2013-18, R.J. Jones staff, 2014 NCAA Tournament), then Delaware St. (3 seasons, 2018-21)",
+   "Sources": "bourbonstreet.sportswar.com (salary details), dsuhornets.com (hiring details)"
+  }
  },
  {
   "School": "Detroit Mercy",
@@ -20518,7 +20523,12 @@
    "https://sienasaints.com/news/2019/3/25/carmen-maciariello-01-named-siena-mens-basketball-head-coach.aspx"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "No clean Wikipedia article for the Siena basketball coach (Carmen Marciariello). Hired 2019; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "No clean Wikipedia article for the Siena basketball coach (Carmen Marciariello). Hired 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$362,450 (Siena, 2019-2024)",
+   "Extras": "$362K (Siena, 2019-24); prior: Siena assistant (2017-19, Jamion Christian staff), then Siena (5 seasons, 2019-24, 2020 MAAC regular season championship, 2021 MAAC regular season championship, fired 2024 after 4-28 season)",
+   "Sources": "timesunion.com (salary details), syracuse.com (salary details)"
+  }
  },
  {
   "School": "South Dakota St.",
