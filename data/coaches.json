@@ -11629,7 +11629,12 @@
    "https://www.sports-reference.com/cbb/coaches/mike-davis-6.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article (and disambiguation) doesn't distinguish which Mike Davis was Detroit Mercy's 2018-23 head coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia article (and disambiguation) doesn't distinguish which Mike Davis was Detroit Mercy's 2018-23 head coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "~$400,000-425,000 (Detroit Mercy, 2018)",
+   "Extras": "~$400-425K (2018, first year) \u2192 $594K (2019) \u2192 $638K (2020) \u2192 $445K (2021) \u2192 $549K (2022) \u2192 $561K (2023) \u2192 $689K (2024); prior: Texas Southern (6 seasons, SWAC CoY), Alabama Birmingham, Indiana",
+   "Sources": "ftw.usatoday.com (salary estimate), theshadowleague.com (contract details), projects.propublica.org (Form 990 data)"
+  }
  },
  {
   "School": "Drake",
@@ -12798,7 +12803,12 @@
    "https://goexplorers.com/news/2018/4/8/mens-basketball-head-coach.aspx?path=mbball"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Ashley Howard' is a disambig page; no clean article for the La Salle basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Ashley Howard' is a disambig page; no clean article for the La Salle basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "~$500,000 (La Salle, 2018-2022)",
+   "Extras": "~$500K/yr (La Salle, 2018-22); $504K (2020) \u2192 $509K (2021) \u2192 $487K (2022) \u2192 $530K (2023); 4 seasons: 40-61; departed Mar 2022",
+   "Sources": "projects.propublica.org (Form 990 data), inquirer.com (salary details)"
+  }
  },
  {
   "School": "Little Rock",
@@ -12903,7 +12913,12 @@
    "http://sportsillustrated.cnn.com/basketball/nba/news/2000/01/29/heard_fired_ap/",
    "https://web.archive.org/web/20180326165801/http://clarkatlantasports.com/coaches.aspx?rc=347&amp;path=mbball"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$275,000 (Little Rock, 2018-2022)",
+   "Extras": "4-yr $275K/yr contract through 3/1/2022; prior: Arkansas All-American, NBA coach (New Orleans, 2012-13)",
+   "Sources": "wholehogsports.com (contract details), arkansasonline.com (hiring details)"
+  }
  },
  {
   "School": "Longwood",
