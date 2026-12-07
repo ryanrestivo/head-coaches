@@ -6309,7 +6309,12 @@
    "https://thecourier.com/news/376904/ap-source-findlay-high-graduate-paris-heading-to-south-carolina/",
    "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$250,000 (Chattanooga, 2017-22)",
+   "Extras": "$250K/yr (Chattanooga); then South Carolina: 5-yr $12M contract: $2.2M (2022) \u2192 $2.6M (2027) + $100K/yr raises; + bonuses: $100K (SEC title), $600K (National Title); buyout: $5M (yr 1) \u2192 $500K (yr 5)",
+   "Sources": "thestate.com (salary details), apnews.com (contract details), thestate.com (contract details)"
+  }
  },
  {
   "School": "Cleveland St.",
@@ -7994,7 +7999,12 @@
    "https://umassathletics.com/sports/mens-basketball/roster/coaches/matt-mccall/1755"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Thin Wikipedia article; no detailed coaching career table. Flagged for Ryan to verify tenure span + record."
+  "ReviewNote": "Thin Wikipedia article; no detailed coaching career table. Flagged for Ryan to verify tenure span + record.",
+  "Compensation": {
+   "AnnualSalary": "$450,000 (Massachusetts, 2017-22)",
+   "Extras": "5-yr $3.25M contract: $450K (2017) \u2192 $850K (2022); prior: Chattanooga $232K (2016)",
+   "Sources": "masslive.com (contract details), gazettenet.com (salary details), commonwealthbeacon.org (salary details)"
+  }
  },
  {
   "School": "Miami OH",
@@ -8029,7 +8039,12 @@
    "https://miamiredhawks.com/sports/mens-basketball/roster/coaches/jack-owens/315"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Thin Wikipedia article; minimal coaching-table detail. Flagged for Ryan to verify."
+  "ReviewNote": "Thin Wikipedia article; minimal coaching-table detail. Flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$350,000 (Miami OH, 2017-2022)",
+   "Extras": "5-yr contract: $350K/yr; up to $326K max bonus; buyout $700K",
+   "Sources": "daytondailynews.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1497"
+  }
  },
  {
   "School": "Milwaukee",
