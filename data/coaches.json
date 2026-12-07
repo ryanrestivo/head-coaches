@@ -9828,7 +9828,12 @@
    "http://www.sjsuspartans.com/sports/m-baskbl/spec-rel/080417aaa.html",
    "https://cubuffs.com/sports/2010/5/11/204944377.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$276,000 (San Jose St., 2017-2022)",
+   "Extras": "~$276K (SJSU, 2017-22); ~$23K monthly base + ~$10K monthly supplemental; prior: 11 NCAA Division I post-season appearances in 18 seasons as assistant; then SJSU (4 seasons, 2017-21, fired 2021, 20-93 career)",
+   "Sources": "247sports.com (salary details), sjsuspartans.com (hiring details)"
+  }
  },
  {
   "School": "Seattle",
@@ -10392,7 +10397,12 @@
    "https://upstatespartans.com/staff-directory/kyle-perry/27"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "No clean Wikipedia article for the college basketball coach Kyle Perry at USC Upstate. Flagged for Ryan to verify (tenure, record, prior roles)."
+  "ReviewNote": "No clean Wikipedia article for the college basketball coach Kyle Perry at USC Upstate. Flagged for Ryan to verify (tenure, record, prior roles).",
+  "Compensation": {
+   "AnnualSalary": "$100,000 (USC Upstate, 2017) \u2192 $125,000 (2018) \u2192 $150,000 (2019-2022)",
+   "Extras": "$100K (USC Upstate, 2017) \u2192 $125K (2018) \u2192 $150K (2019-22); prior: USC Upstate assistant (9 seasons, Eddie Payne staff), then USC Upstate (1 season, 2017-18, fired 2018)",
+   "Sources": "sc.edu (contract details), espn.com (hiring details)"
+  }
  },
  {
   "School": "VCU",
