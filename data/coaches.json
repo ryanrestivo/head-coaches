@@ -10950,7 +10950,12 @@
    "https://calbaptist.edu/news/cbu_to_move_to_western_athletic_conference",
    "https://calbaptist.edu/news/rick-croy-named-cbu-mens-basketball-head-coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$432,500 (Cal Baptist, 2018)",
+   "Extras": "$433K (2018) \u2192 $511K (2019) \u2192 $523K (2020) \u2192 $579K (2021) \u2192 $643K (2022) \u2192 $669K (2023) \u2192 $727K (2024); prior: Cal Baptist assistant (2010-18)",
+   "Sources": "projects.propublica.org (Form 990 data), siviq.co (salary details)"
+  }
  },
  {
   "School": "Cal St. Northridge",
@@ -11053,7 +11058,12 @@
    "http://www.gomatadors.com/coaches.aspx?rc=443&amp;path=mbball",
    "https://gomatadors.com/staff-directory/mark-gottfried/248"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$400,000 (Cal St. Northridge, 2018, first year)",
+   "Extras": "6-yr contract through 2023-24: $400K (2018) \u2192 ~$500K avg; + 50% guarantee game revenue over $275K + $20K Big West title bonus + $800/mo car + country club; prior: NC State $760K (fired 2017)",
+   "Sources": "latimes.com (contract details), newsobserver.com (NC State salary)"
+  }
  },
  {
   "School": "Charlotte",
@@ -11155,7 +11165,12 @@
    "http://www.oneontaathletics.com/hof.aspx?hof=79",
    "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/ron-sanchez/973"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$650,000 (Charlotte, 2018-2023)",
+   "Extras": "5-yr $650K/yr contract: $450K university + $200K supplemental; prior: Virginia assistant $284K (2018); then Virginia head: $1.35M/yr (2025)",
+   "Sources": "charlotteobserver.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4083 (Virginia salary)"
+  }
  },
  {
   "School": "Chicago St.",
