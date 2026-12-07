@@ -13285,7 +13285,12 @@
      "Sources: en.wikipedia.org/wiki/Tavaras_Hardy"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$213,566 (Loyola MD, 2018) \u2192 $217,313 (2024)",
+   "Extras": "$214K (Loyola MD, 2018) \u2192 $217K (2024); prior: St. John assistant (2014-18, Chris Mullin staff), then Loyola MD (6 seasons, 2018-24)",
+   "Sources": "projects.propublica.org (Form 990 data), siviq.co (salary details)"
+  }
  },
  {
   "School": "Maine",
@@ -19216,7 +19221,12 @@
    "https://msubobcats.com/news/2019/4/4/danny-sprinkle-selected-to-lead-montana-state-mens-basketball-program.aspx",
    "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$167,280 (Montana St., 2019) \u2192 $185,711 (2022-23)",
+   "Extras": "$167K (MSU, 2019) \u2192 $186K (2022-23); $25K retention incentive Year 1, $30K Year 2, $35K Year 3, $40K Year 4; $50K for radio/TV appearances; $250K buyout; prior: Utah State assistant (2014-19, Larry Krystkowiak staff), then MSU (4 seasons, 2019-23, 2020-21 Big Sky tournament champ), then Utah State (2023-, $900K base + $25K annual increase)",
+   "Sources": "montanasports.com (salary details), missoulian.com (salary details)"
+  }
  },
  {
   "School": "Morgan St.",
