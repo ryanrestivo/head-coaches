@@ -9341,7 +9341,12 @@
    "https://web.archive.org/web/20170416044909/http://sodaho_ftp.sidearmsports.com/custompages/Men's%20Basketball/mediaguides/20142015mbbmediaguide.pdf",
    "https://goviks.com/sports/mens-basketball/roster/coaches/barret-peery/726"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$170,004 (Portland State, 2019)",
+   "Extras": "5-yr contract + extension through 2023: $170K base + $80K supplemental; + Nike promotional appearances; then Texas Tech assistant: $425K/yr",
+   "Sources": "midmajormadness.com (salary database), oregonlive.com (extension details), lubbockonline.com (Texas Tech salary)"
+  }
  },
  {
   "School": "Presbyterian",
@@ -9490,7 +9495,12 @@
    "https://www.coachesdatabase.com/baker-dunleavy-steps-down-quinnipiac/",
    "https://www.espn.com/mens-college-basketball/story/_/id/15067309"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$700,000-800,000 (Quinnipiac, 2017-)",
+   "Extras": "~$700K-800K/yr (highest paid MAAC coach); prior: Villanova assistant (Jay Wright staff)",
+   "Sources": "wtnh.com (salary reports), poughkeepsiejournal.com (salary comparison), theqbsn.com (contract reports)"
+  }
  },
  {
   "School": "Rice",
