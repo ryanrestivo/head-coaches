@@ -17335,7 +17335,12 @@
    "https://elonphoenix.com/news/2019/4/5/elon-names-mike-schrage-its-18th-head-mens-basketball-coach.aspx",
    "https://elonphoenix.com/sports/mens-basketball/roster/coaches/mike-schrage/912"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$335,575 (Elon, 2019) \u2192 $410,005 (2020) \u2192 $421,246 (2021)",
+   "Extras": "$336K (Elon, 2019) \u2192 $410K (2020) \u2192 $421K (2021); prior: Ohio State assistant (2017-19, Chris Holtmann staff, 2 NCAA Tournaments), Duke director of basketball operations (2002-08, 2001 national championship, 2 Final Fours), Indiana student assistant (1994-98, Bob Knight staff); then Elon (2 seasons, 2019-21)",
+   "Sources": "furp.org (Form 990 data), elonphoenix.com (hiring details)"
+  }
  },
  {
   "School": "Evansville",
