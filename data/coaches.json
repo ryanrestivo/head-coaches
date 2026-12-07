@@ -9672,7 +9672,12 @@
    "http://www.upi.com/Sports_News/College-Basketball/2017/04/10/San-Diego-States-Steve-Fisher-retires-replaced-by-Brian-Dutcher/4611491862106/",
    "https://themw.com/news/2020/3/3/mountain-west-announces-2019-20-mens-basketball-all-conference-team.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$2,300,000 (San Diego State, 2024)",
+   "Extras": "5-yr $10.7M contract (2024): $755K (2018) \u2192 $829K (2019) \u2192 $1.35M (2023) \u2192 $2.3M (2024); highest-paid employee in CSU system",
+   "Sources": "nbcsandiego.com (contract details), axios.com (salary details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1592"
+  }
  },
  {
   "School": "San Jose St.",
