@@ -14364,7 +14364,12 @@
    "http://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx",
    "https://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$150,000 (North Alabama, 2018-2022)",
+   "Extras": "4-yr $150K/yr contract (2018); prior: Wyoming assistant (2016-18, CBI champion 2017), Alabama assistant (2010-14), Appalachian St. (2004-06), VCU (2006-09)",
+   "Sources": "en.wikipedia.org (salary details), hooplions.com (hiring details), hoopdirt.com (contract estimate)"
+  }
  },
  {
   "School": "Pepperdine",
