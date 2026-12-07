@@ -19865,7 +19865,12 @@
    "http://www.gamecocksonline.com/sports/m-baskbl/spec-rel/082609aab.html",
    "https://wkusports.com/news/2003/4/15/Darrin_Horn_Selected_Western_Kentucky_Men_s_Basketball_Head_Coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$400,000 (Northern Kentucky, 2019-2023) \u2192 $544,000 (2023-28) \u2192 $574,000 (2025)",
+   "Extras": "$400K/yr (NKU, 2019-23) \u2192 $544K (2023-28, +$10K/yr) \u2192 $574K (2025); highest paid NKU employee; 2019-20 Horizon League Championship; 2022-23 NCAA Tournament (Elite Eight); prior: NKU player (2012-16, 2,000+ points, Horizon League POY); then NKU (6 seasons, 2025-26)",
+   "Sources": "midmajormadness.com (salary data), thenortherner.com (extension details), sansomsportsmedia.com (contract details)"
+  }
  },
  {
   "School": "Ohio",
