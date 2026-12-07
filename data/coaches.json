@@ -8977,7 +8977,12 @@
    "http://butlersports.com/sports/m-baskbl/coaches/holtmann_chris",
    "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$3,000,000 (Ohio State, 2017-2025)",
+   "Extras": "8-yr contract: $850K base + $1.315M media + $825K apparel + $10K Coca-Cola; + bonuses: $20K (Big Ten title), $40K (NCAA bid), $100K (National Title), $50K-150K (GPA); Ohio State paid $2M Butler buyout",
+   "Sources": "247sports.com (contract details), ohiostatebuckeyes.com (hiring details), apnews.com (contract details)"
+  }
  },
  {
   "School": "Oklahoma St.",
@@ -9199,7 +9204,12 @@
    "https://goshockers.com/news/2023/3/22/mens-basketball-mills-selected-to-lead-shocker-hoops-program.aspx",
    "https://goshockers.com/sports/mens-basketball/roster/coaches/paul-mills/1372"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$1,400,000 (Wichita State, 2026-27)",
+   "Extras": "10-yr $10.22M contract: $8M guaranteed + $1.57M other; $1.4M (2026) \u2192 $1.5M (2027); prior: Oral Roberts (2017)",
+   "Sources": "kansas.com (contract details), sports.yahoo.com (salary details), wichita.edu (contract PDF)"
+  }
  },
  {
   "School": "Portland St.",
