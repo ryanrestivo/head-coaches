@@ -14275,7 +14275,12 @@
    "https://web.archive.org/web/20170713195823/http://www.clemsontigers.com/ViewArticle.dbml?DB_OEM_ID=28500&amp;ATCLID=209225927",
    "https://geauxcolonels.com/staff.aspx?staff=207"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$95,000 (Nicholls State, 2018)",
+   "Extras": "$95K (2018, initial) \u2192 $130K (2020, 2-yr ext. through 2024) + $4.2K vehicle; + $10K Southland tourney + $5K conf title + $5K/NCAA win + $2.5K CoY; $65K buyout; prior: Clemson assistant (2013-16), George Mason (2012-13); then Alabama assistant (2023-)",
+   "Sources": "al.com (salary details), ftw.usatoday.com (contract details)"
+  }
  },
  {
   "School": "North Alabama",
