@@ -19648,7 +19648,12 @@
    "https://ncataggies.com/sports/mens-basketball/roster/coaches/will-jones/245"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Will Jones (basketball)' disambig/stub; no clean article for the NC A&T basketball coach. Prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Will Jones (basketball)' disambig/stub; no clean article for the NC A&T basketball coach. Prior roles and record not extracted - flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$125,000 (N.C. A&T, 2019)",
+   "Extras": "$125K (N.C. A&T, 2019); prior: N.C. A&T assistant (2016-19, Jay Joyner staff), then N.C. A&T (4 seasons, 2019-23, 2022 MEAC regular season championship, raised $250K for men's basketball)",
+   "Sources": "journalnow.com (salary details), ncataggies.com (hiring details)"
+  }
  },
  {
   "School": "North Dakota",
@@ -19751,7 +19756,12 @@
    "https://fightinghawks.com/news/2019/5/30/sather-named-head-mens-basketball-coach.aspx",
    "https://nsuwolves.com/sports/mens-basketball/roster/coaches/paul-sather/259"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$180,000 (North Dakota, 2019) \u2192 $200,000 (2023-24)",
+   "Extras": "$180K (UND, 2019) \u2192 $200K (2023-24); $5K for conference regular season champion; $2K for conference tournament championship; $2K for NCAA Tournament appearance; $2K per NCAA Tournament victory; $1K for NIT appearance; prior: Gonzaga assistant (2014-19, Mark Few staff, 2014-15 Sweet 16), then UND (5 seasons, 2019-24)",
+   "Sources": "grandforksherald.com (salary details), midmajormadness.com (salary data)"
+  }
  },
  {
   "School": "Northern Arizona",
