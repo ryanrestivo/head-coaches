@@ -112,7 +112,12 @@
    "https://astateredwolves.com/sports/2016/3/16/210809295.aspx",
    "https://astateredwolves.com/staff-directory/grant-mccasland/223"
   ],
-  "ResearchDate": "2026-09-04"
+  "ResearchDate": "2026-09-04",
+  "Compensation": {
+   "AnnualSalary": "$350,000 (Arkansas St., 2016-2021)",
+   "Extras": "$350K (Arkansas St., 2016-21); $10K for C-USA regular season title; $30K for C-USA regular season title + NCAA Tournament; $15K for NCAA Tournament without regular season title; $20K for first round NCAA win; $25K for second round win; $50K for Sweet Sixteen; $60K for Elite Eight; $100K for Final Four; one year of salary for NCAA Tournament win; $5K for NIT bid + $1K per NIT win; $5K for Sun Belt COTY; $10K for national COTY; $5K for AP/Coaches poll ranking; $5K for win over top 10 team; $2,500 for final RPI 1-30; $5K for 3,000+ season tickets; $2,500 for 1000 APR; then North Texas (2 seasons, 2017-19)",
+   "Sources": "arkansasonline.com (salary details), kait8.com (salary details), ntsportsstats.com (contract details)"
+  }
  },
  {
   "School": "Army",
@@ -315,7 +320,12 @@
      "Sources: en.wikipedia.org/wiki/Reggie_Witherspoon_(basketball)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$251,756 (Canisius, 2016-2021)",
+   "Extras": "$252K (Canisius, 2016-21); prior: UB (13 seasons, 198-228 career, 2x MAC COTY, fired 2013), Chattanooga assistant (2015-16); then Canisius (7 seasons, 2016-23)",
+   "Sources": "buffalonews.com (salary details), espn.com (hiring details), maacsports.com (hiring details)"
+  }
  },
  {
   "School": "Central Connecticut",
