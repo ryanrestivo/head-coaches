@@ -15447,7 +15447,12 @@
    "https://lsusports.net/staff/johnny-jones"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Johnny Jones' is a disambig page; no clean article for the TX Southern basketball coach. Prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'Johnny Jones' is a disambig page; no clean article for the TX Southern basketball coach. Prior roles and record not extracted - flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$50,000 (Texas Southern, 2018-19) \u2192 $250,000 (2019-21) \u2192 $283,000 (2025)",
+   "Extras": "$50K (2018-19, LSU buyout offset) \u2192 $250K (2019-21) \u2192 $275K (2023) \u2192 $283K (2025); $200K retention bonus (Aug 2018, back pay); prior: LSU (fired 2017, $400K/yr buyout), Louisville (2014-17, 25-win season 2016-17); then Texas Southern (7 seasons, 2025-26)",
+   "Sources": "sportsdata.usatoday.com (salary data), usatoday.com (salary + contract details)"
+  }
  },
  {
   "School": "UC Riverside",
