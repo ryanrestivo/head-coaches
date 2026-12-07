@@ -14724,7 +14724,12 @@
      "4-year starter (CAA)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$700,000 (Rhode Island, 2018-2022)",
+   "Extras": "5-yr $700K/yr contract (2018): $300K base + $225K gate receipts + $125K appearances + $50K media; $3.5M deal after 2017-18 season; highest-paid RI state employee ($715K in 2021); fired 2022 (4 seasons, no NCAA/NIT); prior: URI associate HC (4 seasons, replaced Dan Hurley)",
+   "Sources": "providencejournal.com (contract details), bostonglobe.com (firing + salary), atlantic10.com (hiring details)"
+  }
  },
  {
   "School": "Saint Peter's",
