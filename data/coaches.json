@@ -17024,7 +17024,12 @@
    "https://gopoly.com/sports/mens-basketball/roster/coaches/john-smith/915"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'John Smith (basketball, born 1968)' is a stub; no clean coaching-career table. Hired at Cal Poly 2019; prior stints and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia 'John Smith (basketball, born 1968)' is a stub; no clean coaching-career table. Hired at Cal Poly 2019; prior stints and record not extracted - flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$350,004 (Cal Poly, 2019-2024) \u2192 $264,799 (2024)",
+   "Extras": "$350,004/yr (Cal Poly, 2019-24) \u2192 $264,799 (2024); no First Four bonus; 50% base salary if early termination; prior: no D1 head coaching experience; then Cal Poly (5 seasons, 25-87, fired 2024)",
+   "Sources": "midmajormadness.com (salary data), ksby.com (firing + salary details), times-standard.com (salary details)"
+  }
  },
  {
   "School": "California",
