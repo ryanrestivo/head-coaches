@@ -16322,7 +16322,12 @@
    "https://en.wikipedia.org/wiki/Travis_Steele_(basketball)",
    "https://goxavier.com/news/2018/3/31/travis-steele-is-xaviers-new-head-mens-basketball-coach"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "~$1,700,000 (Xavier, 2018-2023)",
+   "Extras": "$1,696,282 (Xavier, 2022, 5-yr contract 2018-23); prior: Xavier assistant (10 seasons, 9 under Chris Mack, associate HC 2015-18), Indiana assistant (2006-08, John Calipari staff); brother of Akron HC John Groce; then Xavier (2 seasons, 51-37, fired 2020)",
+   "Sources": "sportsdata.usatoday.com (salary data), cbssports.com (hiring details), wcpo.com (hiring details)"
+  }
  },
  {
   "School": "Alabama",
