@@ -8107,7 +8107,12 @@
    "https://www.sports-reference.com/cbb/coaches/pat-baldwin-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Well-known coach. Marquette HC 1982-2003 (486-247) is the documented record. Milwaukee 2017-19 is from CSV + hire news; tenure-end needs verification."
+  "ReviewNote": "Well-known coach. Marquette HC 1982-2003 (486-247) is the documented record. Milwaukee 2017-19 is from CSV + hire news; tenure-end needs verification.",
+  "Compensation": {
+   "AnnualSalary": "~$350,000 (Milwaukee, 2017-22)",
+   "Extras": "5-yr contract (expected); prior: Northwestern assistant; similar to LaVall Jordan's $350K/yr deal",
+   "Sources": "jsonline.com (contract details), onmilwaukee.com (hiring details)"
+  }
  },
  {
   "School": "Missouri",
@@ -8331,7 +8336,12 @@
    "https://jmusports.com/staff-directory/preston-spradlin/6023"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "CSV lists 2017 hire; wiki shows Morehead HC 2016-24. Discrepancy noted."
+  "ReviewNote": "CSV lists 2017 hire; wiki shows Morehead HC 2016-24. Discrepancy noted.",
+  "Compensation": {
+   "AnnualSalary": "$260,000 (Morehead State, later)",
+   "Extras": "Assistant: $43K (2017); Head coach: $260K (reworked 2023); then JMU: $600K (2024-2030); buyout: $275K (Morehead State)",
+   "Sources": "openpayrolls.com (assistant salary), kentucky.com (head coach salary), jmusportsnews.com (JMU contract details)"
+  }
  },
  {
   "School": "N.C. State",
@@ -8577,7 +8587,12 @@
    "https://s3.amazonaws.com/sidearm.sites/hawkeyesports.com/documents/2016/6/29/mediaguide0607.pdf",
    "https://nmstatesports.com/news/2016/4/26/mens-basketball-paul-weir-named-25th-nm-state-basketball-coach.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$625,000 (New Mexico, 2017-2023)",
+   "Extras": "6-yr contract: $625K (2017) \u2192 $825K (2023); prior: NMSU $250K (2016-17); buyout: $375K-500K (NMSU)",
+   "Sources": "hoopshype.com (salary details), abqjournal.com (contract details), sports.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1532"
+  }
  },
  {
   "School": "New Mexico St.",
