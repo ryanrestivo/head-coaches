@@ -14832,7 +14832,12 @@
      "Sources: en.wikipedia.org/wiki/Shaheen_Holloway, sports-reference.com/cbb/players/shaheen-holloway-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$266,000-300,000 (Saint Peter's, 2018-2022)",
+   "Extras": "~$266-300K/yr (St. Peter's, 2018-22); Elite Eight 15-seed 2021 (first ever); then Seton Hall: $2.4M base (6-yr deal, 2022-); prior: Seton Hall player (2002-06)",
+   "Sources": "espn.com (salary details), frontofficesports.com (Seton Hall salary), wruf.com (hiring details)"
+  }
  },
  {
   "School": "San Diego",
