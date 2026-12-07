@@ -13806,7 +13806,12 @@
    "https://uncabulldogs.com/sports/mens-basketball/roster/coaches/nick-mcdevitt/218"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article is a stub; no coaching-career table. Hired at Middle Tennessee 2018; prior stints and record not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Wikipedia article is a stub; no coaching-career table. Hired at Middle Tennessee 2018; prior stints and record not extracted \u2014 flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$750,000 (Middle Tennessee, 2018)",
+   "Extras": "5-yr $750K/yr contract (2018): $575K base + $175K TV/radio obligations; prior: UNC-Asheville head coach; replaced Kermit Davis ($762K at MTSU)",
+   "Sources": "cjonline.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1500 (salary data)"
+  }
  },
  {
   "School": "Mississippi",
