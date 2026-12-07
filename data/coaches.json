@@ -19099,7 +19099,12 @@
    "https://www.sports-reference.com/cbb/coaches/lindsey-hunter-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Per-stink MV State (2019-22) record not cleanly extracted. Tenure well-documented; prior NBA roles (Pistons, Suns interim, Warriors) listed."
+  "ReviewNote": "Per-stink MV State (2019-22) record not cleanly extracted. Tenure well-documented; prior NBA roles (Pistons, Suns interim, Warriors) listed.",
+  "Compensation": {
+   "AnnualSalary": "$75,000 (Mississippi Valley St., 2019-2023)",
+   "Extras": "$75K (MVSU, 2019-23); up to one month pay for postseason appearance; prior: Buffalo assistant (2016-17, Tom Izzo staff), then MVSU (3 seasons, 2019-22, resigned 2022)",
+   "Sources": "midmajormadness.com (salary data), mvsusports.com (hiring details)"
+  }
  },
  {
   "School": "Montana St.",
