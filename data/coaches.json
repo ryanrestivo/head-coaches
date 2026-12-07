@@ -14490,7 +14490,12 @@
      "Sources: Wikipedia, blackpast.org"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$578,000 (Pepperdine, 2018)",
+   "Extras": "$578K (2018, Pepperdine) \u2192 $846K (2023); prior: Washington $1.9M (2017, 10 seasons); UConn 2002-09 (106-40, 2 NCAA titles, Final Four 2011); Pepperdine 1996-2001 (153-46)",
+   "Sources": "furp.org (Form 990 data), sports.usatoday.com (Washington salary), latimes.com (early career)"
+  }
  },
  {
   "School": "Pittsburgh",
