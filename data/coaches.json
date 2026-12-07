@@ -23253,7 +23253,12 @@
      "Sources: Iona official bio, Wikipedia"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "< $1,000,000 (Iona, 2020-2025)",
+   "Extras": "< $1M/yr (Iona, 2020-25, 5-yr contract); less than predecessor Tim Cluess (~$1.1M); prior: Louisville (fired 2018, $1.5M/yr), UMass (1980-2000, 800+ wins, 1995-96 NCAA championship), Louisville (1989-2009), Knicks (1990-94), Celtics (1994-96); then Iona (1 season, fired 2021)",
+   "Sources": "sports.yahoo.com (salary details), espn.com (hiring details), audacy.com (contract details)"
+  }
  },
  {
   "School": "James Madison",
