@@ -12077,7 +12077,12 @@
    "http://www.vcuathletics.com/information/directory/bios/ballard-jeremy-new",
    "https://gocolgateraiders.com/coaches.aspx?rc=108"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$300,000 (FIU, 2018)",
+   "Extras": "$300K (2018) \u2192 $303K (2019) \u2192 $450K (2023); prior: FIU assistant (2010-18)",
+   "Sources": "openpayrolls.com (salary data), fgcu360.com (hiring details)"
+  }
  },
  {
   "School": "Florida Atlantic",
@@ -12258,7 +12263,12 @@
    "https://www.naplesnews.com/story/sports/college/fgcu/2018/04/05/fgcu-name-longtime-assistant-michael-fly-new-mens-basketball-head-coach/488617002/",
    "https://fgcuathletics.com/sports/mens-basketball/roster/coaches/michael-fly/3909"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$225,000 (Florida Gulf Coast, 2018-2021)",
+   "Extras": "3-yr $225K/yr contract (2018); $125K less than Dan Dooley's first-year salary; prior: FGCU assistant (7 seasons)",
+   "Sources": "fgcu360.com (contract details), naplesnews.com (salary comparison)"
+  }
  },
  {
   "School": "Fresno St.",
