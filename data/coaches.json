@@ -3849,7 +3849,12 @@
      "Sourced from sports-reference, Stanford, Wikipedia"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$525,000 (UAB, 2015) \u2192 ~$3.1M avg (Stanford, 2016-20)",
+   "Extras": "$525K/yr at UAB (2012-16); Stanford: ~$3.1M avg over contract; prior: Kansas + UNC assistant (Roy Williams staff, 5 Final Fours, 2 titles)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/300 (UAB salary), mercurynews.com (Stanford contract details)"
+  }
  },
  {
   "School": "Stephen F. Austin",
@@ -11271,7 +11276,12 @@
    "http://www.cstv.com/sports/m-baskbl/stories/071006aai.html",
    "https://siusalukis.com/sports/mens-basketball/roster/coaches/lance-irvin/1256"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$110,000 (Chicago State, 2018-2021)",
+   "Extras": "$110K/yr (Chicago St., 2018-21) + $1.5K winning record bonus + $1K WAC winning record; 3 seasons: 7-54 (0-30 WAC); mutually parted ways 2021",
+   "Sources": "midmajormadness.com (contract details), gocsucougars.com (departure details)"
+  }
  },
  {
   "School": "Colorado St.",
