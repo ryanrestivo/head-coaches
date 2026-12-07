@@ -20506,7 +20506,12 @@
    "https://gobison.com/sports/mens-basketball/roster/coaches/eric-henderson/795"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "CSV says 2019 South Dakota St. but Wikipedia infobox shows Drake 2019-25. Possible CSV error or Henderson was at SDSU for one year not listed in infobox. Flagged for Ryan to verify."
+  "ReviewNote": "CSV says 2019 South Dakota St. but Wikipedia infobox shows Drake 2019-25. Possible CSV error or Henderson was at SDSU for one year not listed in infobox. Flagged for Ryan to verify.",
+  "Compensation": {
+   "AnnualSalary": "$275,000 (South Dakota St., 2019-2023) \u2192 $300,000 (2023-24)",
+   "Extras": "$275K/yr (South Dakota St., 2019-23) \u2192 $300K (2023-24); $10K for 20-win season; $5K for Power 5/AAC/Big East regular season win; prior: South Dakota St. assistant (2012-19, T.J. Otzelberger staff); then South Dakota St. (2 seasons, 2020-21 26-9 14-1 in Summit League, Summit League co-champ 2021, NCAA Tournament 2020-21)",
+   "Sources": "midmajormadness.com (salary data), sportsdata.usatoday.com (salary data), grandforksherald.com (salary details)"
+  }
  },
  {
   "School": "Southeastern Louisiana",
