@@ -15670,14 +15670,32 @@
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jamion_Christian_(basketball)",
-   "https://mountathletics.com/staff-directory/jamion-christian/289"
+   "https://mountathletics.com/staff-directory/jamion-christian/289",
+   "sports-reference.com (Christian, MStMarys 2002)",
+   "basketball.realgm.com (Christian)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "~$200,000 (Mount St. Mary's, 2012-2018) \u2014 Siena 5-yr contract (2018-23)",
    "Extras": "$200K/yr (Mount St. Mary's, 2012-18); 5-yr Siena contract (2018-23); prior: Mount St. Mary's 6 seasons, 2 NCAA Tournaments (15-seed 2017, 2018); then Siena (fired 2023)",
    "Sources": "poughkeepsiejournal.com (salary details), apnews.com (hiring details), promethean.siena.edu (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Mount St. Mary's",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2004",
+    "Points": "6.1 PPG (career); 11.3 PPG (SO)",
+    "Rebounds": "1.9 RPG",
+    "Assists": "1.4 APG",
+    "Honors": [
+     "Mount St. Mary's 2001-04 (4 seasons, MAAC), Guard, 6.1 PPG (career), 1.9 RPG; 11.3 PPG (SO); 2004 undrafted (NBA)",
+     "Then coaching (Siena, George Washington, Bryant)",
+     "Sources: sports-reference.com (Christian, MStMarys 2002); basketball.realgm.com (Christian)"
+    ]
+   }
+  ]
  },
  {
   "School": "South Alabama",
@@ -18485,9 +18503,27 @@
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jamion_Christian_(basketball)",
-   "https://gwsports.com/news/2019/3/21/jamion-christian-hired-as-gw-mens-basketball-head-coach"
+   "https://gwsports.com/news/2019/3/21/jamion-christian-hired-as-gw-mens-basketball-head-coach",
+   "sports-reference.com (Christian, MStMarys 2002)",
+   "basketball.realgm.com (Christian)"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Mount St. Mary's",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2004",
+    "Points": "6.1 PPG (career); 11.3 PPG (SO)",
+    "Rebounds": "1.9 RPG",
+    "Assists": "1.4 APG",
+    "Honors": [
+     "Mount St. Mary's 2001-04 (4 seasons, MAAC), Guard, 6.1 PPG (career), 1.9 RPG; 11.3 PPG (SO); 2004 undrafted (NBA)",
+     "Then coaching (Siena, George Washington, Bryant)",
+     "Sources: sports-reference.com (Christian, MStMarys 2002); basketball.realgm.com (Christian)"
+    ]
+   }
+  ]
  },
  {
   "School": "Georgia St.",
@@ -23516,9 +23552,26 @@
    "http://woffordterriers.com/staff.aspx?staff=278",
    "http://www.espn.com/mens-college-basketball/story/_/id/26523852",
    "http://www.furmanpaladins.com/sports/m-baskbl/mtt/MBKB_Assistant_2?view=bio",
-   "https://woffordterriers.com/news/2019/4/14/wofford-names-jay-mcauley-mens-basketball-head-coach"
+   "https://woffordterriers.com/news/2019/4/14/wofford-names-jay-mcauley-mens-basketball-head-coach",
+   "en.wikipedia.org/wiki/Jay_McAuley"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Georgia",
+    "Position": "\u2014 (not specified)",
+    "Start": "2003",
+    "End": "2006",
+    "Points": "\u2014 (46 games, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Georgia 2003-06 (4 seasons, SEC); 46 games",
+     "Then coaching (Wofford, Gardner-Webb, Furman, Wofford, Lassiter HS)",
+     "Sources: en.wikipedia.org/wiki/Jay_McAuley"
+    ]
+   }
+  ]
  },
  {
   "School": "Air Force",
@@ -28335,10 +28388,27 @@
    "https://denverpioneers.com/news/2021/3/29/mens-basketball-denver-names-jeff-wulbrun-head-mens-basketball-coach.aspx",
    "https://www.denverpost.com/2021/03/29/jeff-wulbrun-named-denver-pioneers-mens-basketball-head-coach/",
    "https://denverpioneers.com/sports/mens-basketball/roster/coaches/jeff-wulbrun/821",
-   "https://hoopdirt.com/former-denver-head-coach-jeff-wulbrun-takes-over-at-sacred-heart-prep-ca/"
+   "https://hoopdirt.com/former-denver-head-coach-jeff-wulbrun-takes-over-at-sacred-heart-prep-ca/",
+   "denverpioneers.com (Wulbrun bio, 821)",
+   "en.wikipedia.org/wiki/Jeff_Wulbrun"
   ],
   "ResearchDate": "2026-11-29",
-  "ReviewNote": "Denver 54-76 (.415) is his only D1 head-coaching stop (2021-2025), from the Wikipedia record table per-stop line 'Denver: 54-76 (.415) 24-44 (.353)' - the four listed seasons (11-21, 15-17, 17-17, 11-21) sum exactly to it. Named Denver head coach March 29, 2021 per the official Denver PR (verified 200); CSV row 'Previous = Stanford / Associate Head Coach' - the Wikipedia infobox lists Stanford 2016-21 as plain assistant (the 2016 gostanford.com hire PR title is 'Wulbrun Named Assistant Coach'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. The Wikipedia infobox's head-coaching-record block also prints '94-46 (.671) (high school)' - that is his Central Catholic HS stint (2002-07); since a complete W-L is stated I attached it to the Background entry (Record/WinPct), but kept HeadCoachingRecords to the D1 Denver stint only, consistent with how other high-school stints are treated in this dataset. After Denver he is back in high school: Sacred Heart Prep (Atherton, CA) head coach 2025-present per the Wikipedia infobox + HoopDirt announcement (200) - Background only, no record (none stated). Stint gaps the article does NOT cover: 1997-2002 and 2007-2011 are not in any verified source I found, so they are left out entirely (no-fabrication). Stints otherwise per the Wikipedia infobox: California asst 1986-93 (under Lou Campanelli per the article), Illinois State asst 1993-97, Central Catholic HS 2002-07, Virginia Tech DBO 2011-12 (official VT PR, 200), UAB asst 2012-16, Stanford asst 2016-21, Denver 2021-25, Sacred Heart Prep 2025-present. Education: infobox 'Cal State Fullerton ('84)' - college and year recorded, degree type not stated anywhere I checked -> null (flag for Ryan). Postseason: no postseason tournament entries in the Denver record table -> empty array. Sources verified from this IP: Wikipedia (200), official Denver PR (200), Denver Post (200), live Denver staff bio (200, URL 301-redirects to new id /821 which I listed), HoopDirt Sacred Heart hire (200); the 2011 Virginia Tech DBO PR (200) was a 6th candidate not needed in the list."
+  "ReviewNote": "Denver 54-76 (.415) is his only D1 head-coaching stop (2021-2025), from the Wikipedia record table per-stop line 'Denver: 54-76 (.415) 24-44 (.353)' - the four listed seasons (11-21, 15-17, 17-17, 11-21) sum exactly to it. Named Denver head coach March 29, 2021 per the official Denver PR (verified 200); CSV row 'Previous = Stanford / Associate Head Coach' - the Wikipedia infobox lists Stanford 2016-21 as plain assistant (the 2016 gostanford.com hire PR title is 'Wulbrun Named Assistant Coach'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. The Wikipedia infobox's head-coaching-record block also prints '94-46 (.671) (high school)' - that is his Central Catholic HS stint (2002-07); since a complete W-L is stated I attached it to the Background entry (Record/WinPct), but kept HeadCoachingRecords to the D1 Denver stint only, consistent with how other high-school stints are treated in this dataset. After Denver he is back in high school: Sacred Heart Prep (Atherton, CA) head coach 2025-present per the Wikipedia infobox + HoopDirt announcement (200) - Background only, no record (none stated). Stint gaps the article does NOT cover: 1997-2002 and 2007-2011 are not in any verified source I found, so they are left out entirely (no-fabrication). Stints otherwise per the Wikipedia infobox: California asst 1986-93 (under Lou Campanelli per the article), Illinois State asst 1993-97, Central Catholic HS 2002-07, Virginia Tech DBO 2011-12 (official VT PR, 200), UAB asst 2012-16, Stanford asst 2016-21, Denver 2021-25, Sacred Heart Prep 2025-present. Education: infobox 'Cal State Fullerton ('84)' - college and year recorded, degree type not stated anywhere I checked -> null (flag for Ryan). Postseason: no postseason tournament entries in the Denver record table -> empty array. Sources verified from this IP: Wikipedia (200), official Denver PR (200), Denver Post (200), live Denver staff bio (200, URL 301-redirects to new id /821 which I listed), HoopDirt Sacred Heart hire (200); the 2011 Virginia Tech DBO PR (200) was a 6th candidate not needed in the list.",
+  "Playing": [
+   {
+    "Team": "Cal State Fullerton",
+    "Position": "\u2014 (not a player)",
+    "Start": "1981",
+    "End": "1984",
+    "Points": "\u2014 (not a player; BA communications '84)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Cal State Fullerton 1981-84 (BA communications, not a player); career coach (California, Illinois State, UAB, Stanford, Denver, Sacred Heart Prep)",
+     "Sources: denverpioneers.com (Wulbrun bio, 821); en.wikipedia.org/wiki/Jeff_Wulbrun"
+    ]
+   }
+  ]
  },
  {
   "School": "East Tennessee St.",
@@ -33818,10 +33888,26 @@
    "https://en.wikipedia.org/wiki/Jerome_Tang",
    "https://www.cjonline.com/story/sports/college/cat-zone/2026/02/16/jerome-tang-kansas-state-basketball-career-fired-record-review/88398311007/",
    "https://baylorbears.com/sports/mens-basketball/roster/coaches/jerome-tang/3003",
-   "https://kstatesports.com/sports/mens-basketball/roster/coaches/jerome-tang/2820"
+   "https://kstatesports.com/sports/mens-basketball/roster/coaches/jerome-tang/2820",
+   "kstatesports.com (Tang bio, 2353)"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Deduplicated: merged duplicate 2022 Kansas State record \u2014 kept the 6-source prose version; removed a repeated source URL; the 4-source duplicate added no new data."
+  "ReviewNote": "Deduplicated: merged duplicate 2022 Kansas State record \u2014 kept the 6-source prose version; removed a repeated source URL; the 4-source duplicate added no new data.",
+  "Playing": [
+   {
+    "Team": "Charter Oak State College",
+    "Position": "\u2014 (not a player)",
+    "Start": "2003",
+    "End": "2007",
+    "Points": "\u2014 (not a player; BA '07)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Charter Oak State College 2003-07 (BA, not a player); 19 seasons at Baylor (assistant/associate), K-State HC 2022-26, Naismith Coach of the Year 2023",
+     "Sources: kstatesports.com (Tang bio, 2353)"
+    ]
+   }
+  ]
  },
  {
   "School": "LIU",
@@ -44856,9 +44942,27 @@
    "https://ohiostatebuckeyes.com/sports/mens-basketball/roster/coaches/jake-diebler/2426",
    "https://en.wikipedia.org/wiki/Jake_Diebler",
    "https://www.sports-reference.com/cbb/coaches/jake-diebler-1.html",
-   "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ohiostatebuckeyes.com/documents/2024/11/10/MBK_2024-25_Record_Book-sm.pdf"
+   "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ohiostatebuckeyes.com/documents/2024/11/10/MBK_2024-25_Record_Book-sm.pdf",
+   "sports-reference.com/cbb/players/jake-diebler-1.html",
+   "espn.com (Diebler)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Valparaiso",
+    "Position": "Guard",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "4.7 PPG (116 games, 4 seasons); 7.5 PPG (SR)",
+    "Rebounds": "2.0 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Valparaiso 2005-09 (4 seasons, Mid-Cont/Div I), Guard, 4.7 PPG (116 games), 2.0 RPG, 2.1 APG; 7.5 PPG (SR)",
+     "Then coaching (Marquette, Illinois, Ohio State)",
+     "Sources: sports-reference.com/cbb/players/jake-diebler-1.html; espn.com (Diebler)"
+    ]
+   }
+  ]
  },
  {
   "School": "Oklahoma St.",
@@ -48041,9 +48145,27 @@
   "Sources": [
    "http://bryantbulldogs.com/sports/mens-basketball/roster/coaches/jamion-christian/790",
    "https://en.wikipedia.org/wiki/Jamion_Christian",
-   "https://www.sports-reference.com/cbb/coaches/jamion-christian-1.html"
+   "https://www.sports-reference.com/cbb/coaches/jamion-christian-1.html",
+   "sports-reference.com (Christian, MStMarys 2002)",
+   "basketball.realgm.com (Christian)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Mount St. Mary's",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2004",
+    "Points": "6.1 PPG (career); 11.3 PPG (SO)",
+    "Rebounds": "1.9 RPG",
+    "Assists": "1.4 APG",
+    "Honors": [
+     "Mount St. Mary's 2001-04 (4 seasons, MAAC), Guard, 6.1 PPG (career), 1.9 RPG; 11.3 PPG (SO); 2004 undrafted (NBA)",
+     "Then coaching (Siena, George Washington, Bryant)",
+     "Sources: sports-reference.com (Christian, MStMarys 2002); basketball.realgm.com (Christian)"
+    ]
+   }
+  ]
  },
  {
   "School": "Cal St. Bakersfield",
