@@ -9086,7 +9086,44 @@
     "Undergraduate Degree": "B.S."
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "Conference USA",
+    "Result": "Regular-Season Champion",
+    "School": "North Texas"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "Conference USA",
+    "Result": "Tournament Champion",
+    "School": "North Texas"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "NCAA",
+    "Result": "First NCAA win (over Purdue) \u2014 first in UNT history",
+    "School": "North Texas"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "Conference USA",
+    "Result": "Regular-Season Champion",
+    "School": "North Texas"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "NIT",
+    "Result": "Champion",
+    "School": "North Texas"
+   },
+   {
+    "Season": "2012-13",
+    "Tournament": "NIT",
+    "Result": "Championship (as Baylor assistant)",
+    "School": "Baylor"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Grant_Mccasland",
    "https://en.wikibooks.org/wiki/Special:Search/Grant_Mccasland",
@@ -9094,10 +9131,12 @@
    "https://en.wikisource.org/wiki/Special:Search/Grant_Mccasland",
    "https://en.wikiversity.org/wiki/Special:Search/Grant_Mccasland",
    "https://meangreensports.com/news/2017/3/13/Grant_McCasland_Named_Mean_Green_Basketball_Coach",
-   "https://baylorbears.com/documents/download/2009/4/24/_bay_m_baskbl__McCasland.pdf"
+   "https://baylorbears.com/documents/download/2009/4/24/_bay_m_baskbl__McCasland.pdf",
+   "https://www.sports-reference.com/cbb/coaches/grant-mccasland-1.html",
+   "https://texastech.com/sports/mens-basketball/roster/coaches/grant-mccasland/3890"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article is a bare stub (no coaching-career table). Oklahoma asst 2013-17 \u2192 North Texas HC 2017-20 \u2192 Clemson asst 2020-25 \u2192 Georgia Tech HC 2025- present is well-documented; record/specifics not extracted.",
+  "ReviewNote": "Postseason: North Texas C-USA regular-season champ 2019-20 & 2021-22; C-USA tournament champ 2020-21; NCAA 2020-21 (beat Purdue, first in UNT history); NIT Champion 2022-23; as Baylor assistant \u2014 NIT Championship 2012-13 (SR + Texas Tech official).",
   "Playing": [
    {
     "Team": "Baylor",
@@ -9610,21 +9649,31 @@
     "UndergraduateDegree": "B.S. Physical Education"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "CBI",
+    "Result": "Bid / appearance",
+    "School": "Portland State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Barret_Peery",
    "http://goviks.com/news/2017/4/10/portland-state-names-barret-peery-as-new-mens-basketball-coach.aspx",
    "http://sodaho_ftp.sidearmsports.com/custompages/Men's%20Basketball/mediaguides/20142015mbbmediaguide.pdf",
    "http://www.santaclarabroncos.com/sports/m-baskbl/coaches/peery_barret?view=bio",
    "https://web.archive.org/web/20170416044909/http://sodaho_ftp.sidearmsports.com/custompages/Men's%20Basketball/mediaguides/20142015mbbmediaguide.pdf",
-   "https://goviks.com/sports/mens-basketball/roster/coaches/barret-peery/726"
+   "https://goviks.com/sports/mens-basketball/roster/coaches/barret-peery/726",
+   "https://www.sports-reference.com/cbb/coaches/barret-peery-1.html",
+   "https://utahstateaggies.com/sports/mens-basketball/roster/coaches/barret-peery/1146"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$170,004 (Portland State, 2019)",
    "Extras": "5-yr contract + extension through 2023: $170K base + $80K supplemental; + Nike promotional appearances; then Texas Tech assistant: $425K/yr",
    "Sources": "midmajormadness.com (salary database), oregonlive.com (extension details), lubbockonline.com (Texas Tech salary)"
-  }
+  },
+  "ReviewNote": "Postseason: Portland State 63-57 (2017-21), 0 NCAA/Big Sky title; 2017-18 CollegeInsider.com (CBI) bid (Utah State official + SR)."
  },
  {
   "School": "Presbyterian",
@@ -9778,7 +9827,8 @@
    "AnnualSalary": "~$700,000-800,000 (Quinnipiac, 2017-)",
    "Extras": "~$700K-800K/yr (highest paid MAAC coach); prior: Villanova assistant (Jay Wright staff)",
    "Sources": "wtnh.com (salary reports), poughkeepsiejournal.com (salary comparison), theqbsn.com (contract reports)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at Quinnipiac \u2014 86-93 (2017-23), 0 NCAA/NIT/CBI/CIT and 0 MAAC titles (SR + Wikipedia)."
  },
  {
   "School": "Rice",
@@ -9873,13 +9923,34 @@
     "UndergraduateYear": 1989
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2021-22",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "Rice"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "CBI",
+    "Result": "Quarterfinals",
+    "School": "Rice"
+   },
+   {
+    "Season": "2016-17",
+    "Tournament": "CBI",
+    "Result": "Quarterfinals (as Rice assistant)",
+    "School": "Rice"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Scott_Pera_(basketball)",
-   "https://riceowls.com/sports/mens-basketball/roster/coaches/scott-pera/1773"
+   "https://riceowls.com/sports/mens-basketball/roster/coaches/scott-pera/1773",
+   "https://en.wikipedia.org/wiki/Scott%20Pera",
+   "https://sports-reference.com/cbb/coaches/scott-pera-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia infobox lists his career; Rice HC 2017-21 is from CSV + infobox context. College career record/tenure-end not clearly stated \u2014 flagged."
+  "ReviewNote": "Postseason: as HC \u2014 Rice CBI first round 2021-22, CBI quarterfinals 2022-23; as Rice assistant \u2014 CBI quarterfinals 2016-17 (Wikipedia + SR + Rice official). 96-127, no C-USA/AAC title or NCAA."
  },
  {
   "School": "San Diego St.",
@@ -10046,7 +10117,8 @@
    "AnnualSalary": "~$276,000 (San Jose St., 2017-2022)",
    "Extras": "~$276K (SJSU, 2017-22); ~$23K monthly base + ~$10K monthly supplemental; prior: 11 NCAA Division I post-season appearances in 18 seasons as assistant; then SJSU (4 seasons, 2017-21, fired 2021, 20-93 career)",
    "Sources": "247sports.com (salary details), sjsuspartans.com (hiring details)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE as SJSU head coach \u2014 20-93 (2017-21), 0 NCAA, 0 MWC titles (SR + SJSU); over 24 assistant/associate seasons he made 5 NCAA + 5 NIT appearances (Tarleton official)."
  },
  {
   "School": "Seattle",
@@ -10398,21 +10470,48 @@
     "UndergraduateDegree": "B.S. Physical Education"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "SWAC",
+    "Result": "Tournament Semifinals (as interim HC)",
+    "School": "Southern"
+   },
+   {
+    "Season": "2012-13",
+    "Tournament": "NCAA",
+    "Result": "Tournament appearance (as Southern assistant)",
+    "School": "Southern"
+   },
+   {
+    "Season": "2015-16",
+    "Tournament": "NCAA",
+    "Result": "Tournament appearance (as Southern assistant)",
+    "School": "Southern"
+   },
+   {
+    "Season": "2013-14",
+    "Tournament": "SWAC",
+    "Result": "Regular-Season Champion (as Southern assistant)",
+    "School": "Southern"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Morris_Scott_(basketball)",
    "https://cvpirates.com/sports/mbkb/coaches/Morris_Scott",
    "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/334",
    "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/336",
    "https://nsudemons.com/sports/mens-basketball/roster/coaches/morris-scott/1812",
-   "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/333"
+   "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/333",
+   "https://ulmwarhawks.com/sports/mens-basketball/roster/coaches/morris-scott/3884"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$90,000 (Southern, 2017, interim)",
    "Extras": "Interim head coach (2017); 6 seasons as assistant under Roman Banks",
    "Sources": "wwwcfprd.doa.louisiana.gov (salary details), wafb.com (hiring details)"
-  }
+  },
+  "ReviewNote": "Postseason: as interim HC \u2014 Southern 15-18 (2017-18), SWAC tournament semifinals; as Southern assistant \u2014 NCAA 2013 & 2016, SWAC regular-season title 2013-14 (ULM official + CVCC + SWAC)."
  },
  {
   "School": "UC Santa Barbara",
