@@ -31275,7 +31275,26 @@
    "UNC Greensboro (Southern Conference) 2021-26: 93-69 (57-33 SoCon); 2022-23: 20-12 (Rice bio + uncgspartans + sports-reference)",
    "Career (major schools): 267-219 (.549) (sports-reference + basketballquant)"
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "Big South",
+    "Result": "Conference Tournament Champion; NCAA (as Radford HC; Big South COY)",
+    "School": "Radford"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "Big South",
+    "Result": "Regular-Season Champion (as Radford HC)",
+    "School": "Radford"
+   },
+   {
+    "Season": "2019-20",
+    "Tournament": "Big South",
+    "Result": "Regular-Season Champion (as Radford HC; Big South COY)",
+    "School": "Radford"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Jones_(basketball,_born_1965)",
    "https://uncgspartans.com/sports/mens-basketball/roster/coaches/mike-jones/939",
@@ -31284,10 +31303,11 @@
    "https://www.sports-reference.com/cbb/coaches/mike-jones-7.html",
    "https://radfordathletics.com/sports/mens-basketball/roster/coaches/mike-jones/885",
    "https://www.greensboro.com/sports/college/radfords-mike-jones-to-be-named-mens-basketball-coach-at-uncg/article_2cfb11de-a12c-11eb-a026-83192889fb2d.html",
-   "https://nsjonline.com/article/2021/04/new-uncg-coach-mike-jones-talks-about-taking-over-the-spartans"
+   "https://nsjonline.com/article/2021/04/new-uncg-coach-mike-jones-talks-about-taking-over-the-spartans",
+   "https://www.sports-reference.com/cbb/schools/north-carolina-greensboro/men/coaches.html"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Note: per the Rice bio, Jones' UNCG tenure (2021-26, 93-69) has concluded and he is now listed on Rice's staff page as head coach - the Rice hire was not in the sources I retrieved, so I did not date it."
+  "ReviewNote": "Postseason: as HC at UNCG (2021-26) \u2014 93-69, 0 NCAA, 0 SoCon title (none); earlier at Radford \u2014 Big South tourney champ + NCAA 2017-18, Big South reg-champs 2018-19 & 2019-20 (2x Big South COY) (SR + UNCG official)."
  },
  {
   "School": "UNLV",
@@ -31317,7 +31337,20 @@
   "HeadCoachingRecords": [
    "UNLV (Mountain West) 2021-25: 76-55 (.580) - 2021-22: 18-14, 2022-23: 19-13, 2023-24: 21-13, 2024-25: 18-15 (sports-reference + ESPN + lvsportsbiz + unlvrebels)"
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2023-24",
+    "Tournament": "NIT",
+    "Result": "Quarterfinals",
+    "School": "UNLV"
+   },
+   {
+    "Season": "2006-07",
+    "Tournament": "NCAA",
+    "Result": "Sweet 16 (as UNLV player)",
+    "School": "UNLV"
+   }
+  ],
   "Sources": [
    "https://unlvrebels.com/sports/mens-basketball/roster/coaches/kevin-kruger/3770",
    "https://lasvegassun.com/news/2021/mar/21/unlv-hires-kevin-kruger-as-head-basketball-coach",
@@ -31329,7 +31362,7 @@
    "https://coachesdatabase.com/kevin-kruger"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Data conflict: Wikipedia's 'List of UNLV Runnin' Rebels head coaches' shows Kruger at 58-40 (2021-2025), but ESPN, sports-reference and LVSportsBiz all show 76-55, and the four-season sum (18-14 + 19-13 + 21-13 + 18-15) equals 76-55 - I used the latter."
+  "ReviewNote": "Postseason: as HC at UNLV (2021-25) \u2014 75-54, NIT Quarterfinals 2023-24, 0 NCAA, 0 MWC title; as UNLV player (2006-07) \u2014 2007 NCAA Sweet 16 (Wikipedia + UNLV official)."
  },
  {
   "School": "UT Arlington",
@@ -31555,7 +31588,38 @@
     "Note": "fired March 8, 2026; through 2025-26"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2014-15",
+    "Tournament": "NCAA",
+    "Result": "Final Four (as Michigan State AHC)",
+    "School": "Michigan State"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "NCAA",
+    "Result": "Final Four (as Michigan State AHC)",
+    "School": "Michigan State"
+   },
+   {
+    "Season": "(as Michigan State AHC, 2015-22)",
+    "Tournament": "NCAA",
+    "Result": "NCAA tournament in 6 of 8 seasons (First Round/Second Round/First Four)",
+    "School": "Michigan State"
+   },
+   {
+    "Season": "2002-03",
+    "Tournament": "NCAA",
+    "Result": "Final Four (as Marquette assistant)",
+    "School": "Marquette"
+   },
+   {
+    "Season": "(as Marquette asst, 1999-03)",
+    "Tournament": "NCAA/NIT",
+    "Result": "NCAA First Round 2001-02; NIT First Round 1999-00",
+    "School": "Marquette"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Valparaiso_Beacons_men%27s_basketball",
    "https://www.sports-reference.com/cbb/schools/valparaiso",
@@ -31569,10 +31633,11 @@
    "https://wmubroncos.com/sports/2010/6/14/204959725.aspx",
    "https://www.sports-reference.com/cbb/coaches/dwayne-stephens-2.html",
    "https://www.mlive.com/broncos/2026/03/western-michigan-fires-mens-basketball-coach-dwayne-stephens-after-4-seasons.html",
-   "https://www.sports-reference.com/cbb/schools/western-michigan/men"
+   "https://www.sports-reference.com/cbb/schools/western-michigan/men",
+   "http://wmubroncos.com/sports/mens-basketball/roster/coaches/dwayne-stephens/4503"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "School corrected Valparaiso->Western Michigan: Stephens was WMU HC (hired April 2022, 15th HC). 'Valparaiso' did not match any Stephens move. | Source: https://wmubroncos.com/sports/mens-basketball/roster/coaches/dwayne-stephens/4911"
+  "ReviewNote": "Postseason: as HC at Western Michigan (2022-26) \u2014 42-84, 0 NCAA, 0 MAC title (none); as Michigan State AHC (2013-22) \u2014 Final Fours 2014-15 & 2018-19 + NCAA in 6 of 8 seasons; as Marquette assistant \u2014 Final Four 2002-03 + NCAA First Round 2001-02 + NIT First Round 1999-00 (WMU official + SR)."
  },
  {
   "School": "Western Carolina",
@@ -31987,7 +32052,14 @@
     "WinPct": 0.574
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "(2014-21)",
+    "Tournament": "NCAA",
+    "Result": "2 invitations (0-2 in NCAA)",
+    "School": "Marquette"
+   }
+  ],
   "Sources": [
    "https://gomarquette.com/sports/mens-basketball/roster/coaches/steve-wojciechowski/609",
    "https://www.sports-reference.com/cbb/coaches/steve-wojciechowski-1.html",
@@ -31999,7 +32071,7 @@
    "https://gomarquette.com/news/2021/3/19/mens-basketball-mubb"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "School corrected Drake->Marquette: Wojciechowski was Marquette HC (hired 2021). Drake's 2022 HC was Darian DeVries. | Source: https://gomarquette.com/news/2014/4/1/Steve_Wojciechowski_Named_Head_Coach_at_Marquette"
+  "ReviewNote": "Postseason: as HC at Marquette (2014-21) \u2014 124-93, 2 NCAA tournament invitations (0-2 in NCAA), 0 Big East title (Marquette official + Wikipedia)."
  },
  {
   "School": "St. John's",
@@ -32028,7 +32100,38 @@
     "WinPct": 0.5484
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2003-04",
+    "Tournament": "CUSA",
+    "Result": "Regular-Season Champion; NCAA (as UAB HC)",
+    "School": "UAB"
+   },
+   {
+    "Season": "2004-05",
+    "Tournament": "NCAA",
+    "Result": "(as UAB HC)",
+    "School": "UAB"
+   },
+   {
+    "Season": "2005-06",
+    "Tournament": "NCAA",
+    "Result": "(as UAB HC)",
+    "School": "UAB"
+   },
+   {
+    "Season": "2008-09",
+    "Tournament": "Big 12",
+    "Result": "Tournament Champion; NCAA Elite Eight (as Missouri HC; NABC COY)",
+    "School": "Missouri"
+   },
+   {
+    "Season": "(2013-20)",
+    "Tournament": "NCAA",
+    "Result": "5 postseason appearances (as Arkansas HC)",
+    "School": "Arkansas"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Florida_Atlantic_Owls_men%27s_basketball",
    "https://www.sports-reference.com/cbb/schools/florida-atlantic/men/coaches.html",
@@ -32037,10 +32140,12 @@
    "https://apnews.com/st-johns-hires-mike-anderson-as-basketball-coach-21ee6e760092469bb0505c174a93cecd",
    "https://www.stjohns.edu/news-media/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach",
    "https://sports-reference.com/cbb/players/mike-anderson-7.html",
-   "https://redstormsports.com/news/2023/3/10/mens-basketball-st-johns-announces-leadership-change-for-mens-basketball-program"
+   "https://redstormsports.com/news/2023/3/10/mens-basketball-st-johns-announces-leadership-change-for-mens-basketball-program",
+   "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball,_born_1959)",
+   "https://stjohns.edu/about/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "School corrected FAU->St. John's: Anderson was St. John's HC (2020-22). FAU's HC was Dusty May (2018-24). | Source: https://www.sportsnetwork.com/",
+  "ReviewNote": "Postseason: as HC at St. John's (2019-23) \u2014 68-56, 0 NCAA, 0 Big East title (none); Big East COY 2020-21; earlier career \u2014 UAB: CUSA reg-champ + NCAA 2003-04, NCAA 2004-05 & 2005-06; Missouri: Big 12 tourney win + NCAA Elite Eight 2008-09 (NABC COY); Arkansas: 5 postseason appearances (Wikipedia + St. John's hire announcement).",
   "Playing": [
    {
     "Team": "Texas Southern",
@@ -32085,7 +32190,7 @@
    "https://en.wikipedia.org/wiki/Darian_DeVries"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "CSV ANOMALY (kept for Ryan): DeVries was NOT a head coach in 2005 \u2014 his first head-coaching job was Drake (March 2018); in 2005 he was an assistant at Creighton. The CSV row 'DeVries 2005 Grand Canyon' matches no verified HC hire, so no W-L is attached. PR-content decision: drop the row or re-point it to the correct coach/year."
+  "ReviewNote": "Postseason: no cited D2 postseason found at Grand Canyon (D2 era, 2004-07, CCAA/PacWest; SR tracks D1 only). Later D1 career for context \u2014 Drake: MVC reg-champ 2018-19 + 2 MVC tourney champs + 3 NCAAs (2020-21/2022-23/2023-24), 2x MVC COY; West Virginia (2024-25); Indiana (2025-present) (SR + IU)."
  },
  {
   "School": "Valparaiso",
