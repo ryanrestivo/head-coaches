@@ -54069,7 +54069,8 @@
    "AnnualSalary": "$7,500,000 (2026-27, North Carolina)",
    "Extras": "6-yr $50M contract (2026-2032): $7.5M \u2192 $8M \u2192 $8.5M (yrs 3-5) \u2192 $9M (yr 6); up to $1.475M bonuses/yr; buyout $8M (decreasing $1.5M/yr); 2nd-highest paid in college basketball",
    "Sources": "newsobserver.com (contract details), tarheeltribune.com (contract details), cbssports.com (contract details)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at North Carolina \u2014 7-0 (2026-27, early first season), 0 NCAA, 0 ACC title; earlier NBA head coach \u2014 2023 NBA champion (Denver Nuggets, 510 career wins), Sacramento Kings (Wikipedia + Gator Sports)."
  },
  {
   "School": "Northern Illinois",
@@ -54454,14 +54455,30 @@
     "WinPct": 0.6667
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2021-22",
+    "Tournament": "Big South",
+    "Result": "Reg. Season + Tournament Champion; NCAA (0-2) (as Longwood HC)",
+    "School": "Longwood"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "Big South",
+    "Result": "Conference Tournament Champion; NCAA (as Longwood HC)",
+    "School": "Longwood"
+   }
+  ],
   "Sources": [
    "https://pepperdinewaves.com/staff-directory/griff-aldrich/490",
    "https://www.pepperdine.edu/newsroom/articles/griff-aldrich-named-pepperdine-head-mens-basketball-coach-2026.htm",
    "https://en.wikipedia.org/wiki/Griff_Aldrich",
-   "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach"
+   "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach",
+   "https://www.sports-reference.com/cbb/coaches/griff-aldrich-1.html",
+   "https://pepperdinewaves.com/documents/download/2026-12-5/PEPP-FGCU-Program.pdf"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Pepperdine (2026-27, first season) \u2014 6-4, 0 NCAA, 0 WCC title (none yet); earlier at Longwood (2018-25) \u2014 Big South reg+tourney champ + NCAA 2021-22 (0-2), Big South tourney champ + NCAA 2023-24 (SR + Pepperdine official)."
  },
  {
   "School": "Providence",
@@ -54808,14 +54825,22 @@
     "End": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "(as Ithaca assistant, 2006-11)",
+    "Tournament": "NCAA (D3)",
+    "Result": "2 playoff appearances (2009, 2011); 2010 ECAC title",
+    "School": "Ithaca"
+   }
+  ],
   "Sources": [
    "https://sienasaints.com/sports/mens-basketball/roster/coaches/nevada-smith/5064",
    "https://en.wikipedia.org/wiki/Nevada_Smith_(basketball)",
    "https://bustingbrackets.com/from-division-iii-to-the-nba-nevada-smith-s-remarkable-journey-to-siena-basketball",
    "https://sienasaints.com/news/2026/4/1/mens-basketball-nevada-smith-named-siena-university-mens-basketball-head-coach.aspx?print=true"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Siena (2026-27, first season) \u2014 7-3, 0 NCAA, 0 MAAC title (none yet); earlier \u2014 Ithaca assistant (2006-11) with 2 NCAA D3 playoff appearances (2009, 2011) + 2010 ECAC title; Marquette assistant + Texas DPO + NBA G League HC (Wikipedia + Siena official)."
  },
  {
   "School": "South Florida",
@@ -55240,14 +55265,40 @@
     "WinPct": 0.625
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2025",
+    "Tournament": "NCAA",
+    "Result": "NCAA Tournament; Mountain West Championship semifinals; MWC No. 1 seed 2026 (as Utah State associate HC)",
+    "School": "Utah State"
+   },
+   {
+    "Season": "2016-17",
+    "Tournament": "MAC",
+    "Result": "Tournament Championship + NCAA (as Kent State assistant)",
+    "School": "Kent State"
+   },
+   {
+    "Season": "2005-06",
+    "Tournament": "MAC",
+    "Result": "East Division + Tournament Championships (as Kent State assistant)",
+    "School": "Kent State"
+   },
+   {
+    "Season": "(as Kent State player, 2000-04)",
+    "Tournament": "NCAA",
+    "Result": "2002 Elite Eight; 2001 Second Round; 4x MAC East division titles (as a player)",
+    "School": "Kent State"
+   }
+  ],
   "Sources": [
    "https://tarletonsports.com/staff-directory/eric-haut/438",
    "https://en.wikipedia.org/wiki/Eric_Haut",
    "https://tarletonsports.com/news/2026/3/12/mens-basketball-tarleton-state-names-eric-haut-mens-basketball-head-coach.aspx",
    "https://kentstatesports.com/sports/mens-basketball/roster/coaches/eric-haut/457"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Tarleton (2026-27, first season) \u2014 5-3, 0 NCAA, 0 UAC title (none yet); earlier as Utah State associate HC \u2014 NCAA 2025 + MWC semis + MWC No. 1 seed 2026; as Kent State assistant \u2014 MAC tourney champ + NCAA 2016-17, MAC east+tourney champ 2005-06; as Kent State player \u2014 2002 Elite Eight, 2001 Second Round, 4x MAC East titles (Wikipedia + Tarleton official)."
  },
  {
   "School": "Tennessee Tech",
@@ -55685,14 +55736,35 @@
     "End": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2014-15",
+    "Tournament": "CUSA",
+    "Result": "Tournament Championship; NCAA Round of 32 (beat No. 3 Iowa State) (as UAB HC)",
+    "School": "UAB"
+   },
+   {
+    "Season": "2018",
+    "Tournament": "NIT",
+    "Result": "NIT appearance (as Stanford HC)",
+    "School": "Stanford"
+   },
+   {
+    "Season": "(as UNC Tar Heels assistant)",
+    "Tournament": "NCAA",
+    "Result": "2 national championships; 5 Final Fours; 12 NCAA berths",
+    "School": "North Carolina"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jerod_Haase",
    "https://www.sports-reference.com/cbb/coaches/jerod-haase-1.html",
    "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1118",
-   "https://gostanford.com/news/2016/03/25/haase-named-head-coach"
+   "https://gostanford.com/news/2016/03/25/haase-named-head-coach",
+   "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1085"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at UNC Greensboro (2026-27, early first season) \u2014 0-0, 0 NCAA, 0 SoCon title (none yet); earlier \u2014 UAB: CUSA tourney champ + NCAA Round of 32 2014-15 (beat No. 3 Iowa State); Stanford: NIT 2018; UNC assistant: 2 national championships, 5 Final Fours, 12 NCAA berths (Wikipedia + UNCG official)."
  },
  {
   "School": "UT Rio Grande Valley",
@@ -56113,18 +56185,39 @@
     "End": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2022-23",
+    "Tournament": "WAC",
+    "Result": "Reg. Season + Tournament Champion (as UTRGV HC; WAC COY)",
+    "School": "UTRGV"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "WAC",
+    "Result": "Reg. Season + Tournament Champion (as UTRGV HC)",
+    "School": "UTRGV"
+   },
+   {
+    "Season": "2025-26",
+    "Tournament": "WAC",
+    "Result": "Reg. Season + Tournament Champion (as UTRGV HC)",
+    "School": "UTRGV"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Kahil_Fennell",
    "https://wmubroncos.com/news/2026/3/21/mens-basketball-western-michigan-names-ben-jobe-national-coach-of-the-year-finalist-kahil-fennell-head-mens-basketball-coach.aspx",
    "https://wmubroncos.com/news/2026/10/31/new-era-of-mens-basketball-begins-monday-night-at-old-dominion.aspx",
-   "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304"
+   "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304",
+   "https://news.utrgv.edu/news/2026/05/01/fennell-departs-utrgv-in-2026-season-following-hire-by-western-michigan/"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$400,000 (base, 2026-27, Western Michigan)",
    "Extras": "5-yr contract: $400K \u2192 $425K \u2192 $450K \u2192 $475K \u2192 $500K ($25K/yr raises); + bonuses: $5K (MAC winning record), $5K (nonconference winning record), $5K (MAC coach of the year), $2.5K (NIT bid), up to $7.5K (attendance), up to $5K (academic); 75% buyout (both ways)",
    "Sources": "detroitnews.com (contract details), sports.yahoo.com (contract details), hoopcoach.org (salary range)"
-  }
+  },
+  "ReviewNote": "Postseason: as HC at Western Michigan (2026-27, first season) \u2014 6-1, 0 NCAA, 0 MAC title (none yet); earlier at UTRGV (2021-26) \u2014 WAC reg+tourney champion 2022-23 (WAC COY), 2023-24, 2025-26 (UTRGV official)."
  }
 ]
