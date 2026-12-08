@@ -4450,8 +4450,8 @@
    }
   ],
   "Compensation": {
-   "AnnualSalary": "$5.26M (2021-22, first season at Texas)",
-   "Extras": "Max bonus $850K; $21M buyout (2022); prior $4.87M at Texas Tech (2021)"
+   "AnnualSalary": "$4.87M (Texas Tech, 2021, USA Today)",
+   "Extras": "Texas Tech 2016-2021 (4th HC)"
   }
  },
  {
@@ -6521,14 +6521,12 @@
    "http://www.uwbadgers.com/mobile/staff.aspx?staff=247",
    "https://naismithtrophy.com/2024-werner-ladder-naismith-college-coach-of-the-year-finalists/",
    "https://thecourier.com/news/376904/ap-source-findlay-high-graduate-paris-heading-to-south-carolina/",
-   "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday"
+   "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday",
+   "sportsdata.usatoday.com (Paris salary, /3094)",
+   "boydsbets.com (2026-27 salaries)"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$250,000 (Chattanooga, 2017-22)",
-   "Extras": "$250K/yr (Chattanooga); then South Carolina: 5-yr $12M contract: $2.2M (2022) \u2192 $2.6M (2027) + $100K/yr raises; + bonuses: $100K (SEC title), $600K (National Title); buyout: $5M (yr 1) \u2192 $500K (yr 5)",
-   "Sources": "thestate.com (salary details), apnews.com (contract details), thestate.com (contract details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Cleveland St.",
@@ -16584,14 +16582,12 @@
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Rodney_Terry_(basketball)",
-   "https://utepminers.com/sports/mens-basketball/roster/coaches/rodney-terry/1427"
+   "https://utepminers.com/sports/mens-basketball/roster/coaches/rodney-terry/1427",
+   "sports.usatoday.com (Terry salary, /3725)",
+   "usatoday.com (Terry firing, 82564166007)"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$725,000 (base, 2018-2024, UTEP)",
-   "Extras": "5-yr contract; $725K base/yr; buyout $500K; left UTEP 2021 to join Texas staff",
-   "Sources": "kvia.com (contract details), kfoxtv.com (contract details), krod.com (contract details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Utah St.",
@@ -17904,7 +17900,9 @@
    "https://blackbride.com/inspiration/modern-upscale-san-francisco-wedding/",
    "https://ftw.usatoday.com/2017/01/grayson-allen-duke-shove-florida-state-coach-loose-ball-video",
    "https://gophersports.com/sports/mens-basketball/roster/coaches/armon-gates/3782",
-   "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx"
+   "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx",
+   "en.wikipedia.org/wiki/Dennis_Gates",
+   "espn.com (Gates extension, /35831726)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -17927,9 +17925,8 @@
    }
   ],
   "Compensation": {
-   "AnnualSalary": "$280,000 (Cleveland St., 2019-20) \u2192 $300,000 (2023-24)",
-   "Extras": "5-yr contract (Cleveland St., 2019-24): $280K \u2192 $285K \u2192 $290K \u2192 $295K \u2192 $300K; + $25K/yr media obligations + $600/mo vehicle stipend + $20K moving; $50K+ academic incentive + $100K/yr team performance cap ($150K if national title); $400K/yr staff pool; prior: Florida State (8 seasons, 2011-19, 2013 Elite Eight, 2014 Final Four)",
-   "Sources": "crainscleveland.com (contract details), cleveland.com (salary details)"
+   "AnnualSalary": "$550K/yr (Cleveland State, highest-paid in Horizon League)",
+   "Extras": "6-yr deal (2021), est. $3.2M total; prior 5-yr (2019)"
   }
  },
  {
@@ -18502,7 +18499,9 @@
    "http://utsports.com/coaches.aspx?rc=1892",
    "http://www.georgiastatesports.com/ViewArticle.dbml?ATCLID=211798542&amp;DB_OEM_ID=12700",
    "http://www.georgiastatesports.com/ViewArticle.dbml?ATCLID=211798571&amp;DB_OEM_ID=12700",
-   "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299"
+   "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299",
+   "ajc.com (Lanier SMU hire)",
+   "collegefootballbusiness.com (SMU 990)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -18523,11 +18522,7 @@
     ]
    }
   ],
-  "Compensation": {
-   "AnnualSalary": "$575,000 (Georgia State, 2020-21)",
-   "Extras": "~$575K (2020-21); ~$525K (2022)",
-   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1421, openpayrolls.com (salary details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Holy Cross",
@@ -24381,8 +24376,8 @@
    }
   ],
   "Compensation": {
-   "AnnualSalary": "$2.49M (2026, USA Today); 6-yr $20M contract (2023, ~$3.3M/yr)",
-   "Extras": "2nd-highest paid Big East coach; contract amended/raised (2026) per Sporting News"
+   "AnnualSalary": "$612K (Iona, 2023, USA Today)",
+   "Extras": "Iona (D1) 2020-23; then St. John's"
   }
  },
  {
@@ -31459,7 +31454,7 @@
   ],
   "Compensation": {
    "AnnualSalary": "$5.26M (2021-22, first season at Texas)",
-   "Extras": "Max bonus $850K; $21M buyout (2022); prior $4.87M at Texas Tech (2021)"
+   "Extras": "Max bonus $850K; $21M buyout (2022)"
   }
  },
  {
@@ -33629,9 +33624,15 @@
    "https://www.sports-reference.com/cbb/coaches/kenny-payne-1.html",
    "https://en.wikipedia.org/wiki/Kenny_Payne",
    "https://gocards.com/news/2024/3/13/general-louisville-announces-change-in-leadership-in-mens-basketball-program",
-   "https://www.kentucky.com/sports/college/acc/university-of-louisville/article283084553.html"
+   "https://www.kentucky.com/sports/college/acc/university-of-louisville/article283084553.html",
+   "gatorsports.com (Payne firing, 71416542007)",
+   "sportsdata.usatoday.com (Louisville salaries, /1472)"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "$3.35M base (through 2028); ~$3.49M (2023), ~$3.48M (2024) total",
+   "Extras": "4th-highest ACC pay at approval; buyout $8M (started at $10M, -$2M/yr tenure); fired March 2024"
+  }
  },
  {
   "School": "Maine",
@@ -33988,9 +33989,15 @@
    "https://csuvikings.com/news/2022/3/22/3_22_2022_1912",
    "https://en.wikipedia.org/wiki/Dennis_Gates",
    "https://www.sports-reference.com/cbb/coaches/dennis-gates-1.html",
-   "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx"
+   "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx",
+   "en.wikipedia.org/wiki/Dennis_Gates",
+   "espn.com (Gates extension, /35831726)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$4M (2023-24, first year of extension) -> $4.2M (2026-27)",
+   "Extras": "Extended through 2028-29, +$100K/yr; buyout ~$13M (2026)"
+  }
  },
  {
   "School": "Nebraska Omaha",
@@ -34268,9 +34275,15 @@
    "https://en.wikipedia.org/wiki/Rob_Lanier",
    "https://www.sports-reference.com/cbb/coaches/rob-lanier-1.html",
    "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3131",
-   "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299"
+   "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299",
+   "ajc.com (Lanier SMU hire)",
+   "collegefootballbusiness.com (SMU 990)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "5-yr $10M contract (2022, ~$2M/yr)",
+   "Extras": "$4.78M total comp (2024, per SMU 990) + $4.27M separation payment (2024)"
+  }
  },
  {
   "School": "Sacramento St.",
@@ -34445,9 +34458,15 @@
    "https://gamecocksonline.com/news/2022/03/24/paris-named-33rd-head-mens-basketball-coach-at-university-of-south-carolina/",
    "https://en.wikipedia.org/wiki/Lamont_Paris",
    "https://www.sports-reference.com/cbb/coaches/lamont-paris-1.html",
-   "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday"
+   "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday",
+   "sportsdata.usatoday.com (Paris salary, /3094)",
+   "boydsbets.com (2026-27 salaries)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3.75M (2025) -> $4M (2026)",
+   "Extras": "Buyout ~$12M (2026); max bonus $765K"
+  }
  },
  {
   "School": "South Carolina St.",
@@ -34610,9 +34629,15 @@
    "https://texaslonghorns.com/news/2023/3/28/rodney-terry-named-mens-basketball-head-coach",
    "https://en.wikipedia.org/wiki/Rodney_Terry",
    "https://www.sports-reference.com/cbb/coaches/rodney-terry-1.html",
-   "https://utepminers.com/sports/mens-basketball/roster/coaches/rodney-terry/1427"
+   "https://utepminers.com/sports/mens-basketball/roster/coaches/rodney-terry/1427",
+   "sports.usatoday.com (Terry salary, /3725)",
+   "usatoday.com (Terry firing, 82564166007)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "5-yr $15.3M contract (2022, ~$3M/yr); $3.00M (2024-25)",
+   "Extras": "Buyout ~$5.4M (2025); max bonus $450K; fired March 2025 after First Four exit"
+  }
  },
  {
   "School": "The Citadel",
@@ -36186,7 +36211,8 @@
    "https://apnews.com/article/chris-beard-texas-ole-miss-b6b2fa526e721d9c40de49b967625271",
    "https://olemisssports.com/sports/mens-basketball/roster/coaches/chris-beard/1301",
    "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/chris-beard/3057",
-   "sportsdata.usatoday.com (Beard salary, /992)"
+   "sportsdata.usatoday.com (Beard salary, /992)",
+   "boydsbets.com (2026-27 salaries)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -36205,8 +36231,8 @@
    }
   ],
   "Compensation": {
-   "AnnualSalary": "$5.26M (2021-22, first season at Texas)",
-   "Extras": "Max bonus $850K; $21M buyout (2022); prior $4.87M at Texas Tech (2021)"
+   "AnnualSalary": "$5M (Ole Miss, 2025) -> $6M (2026)",
+   "Extras": "Ole Miss 2024-; $875K max bonus; $23.6M buyout (2026)"
   }
  },
  {
@@ -44301,9 +44327,12 @@
   "Sources": [
    "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299",
    "https://en.wikipedia.org/wiki/Rob_Lanier",
-   "https://news.rice.edu/news/2024/were-going-win-rice-welcomes-rob-lanier-new-head-coach-mens-basketball"
+   "https://news.rice.edu/news/2024/were-going-win-rice-welcomes-rob-lanier-new-head-coach-mens-basketball",
+   "ajc.com (Lanier SMU hire)",
+   "collegefootballbusiness.com (SMU 990)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {}
  },
  {
   "School": "SMU",
