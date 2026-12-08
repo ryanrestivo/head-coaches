@@ -8810,14 +8810,18 @@
    "https://msueagles.com/sports/mens-basketball/roster/coaches/preston-spradlin/1039",
    "https://jmusports.com/staff-directory/preston-spradlin/6023",
    "en.wikipedia.org/wiki/Preston_Spradlin",
-   "sports-reference.com/cbb/coaches/preston-spradlin-1.html"
+   "sports-reference.com/cbb/coaches/preston-spradlin-1.html",
+   "jmusports.com (Spradlin hire, 240329); jmusports.com (Spradlin bio, 4720)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "CSV lists 2017 hire; wiki shows Morehead HC 2016-24. Discrepancy noted.",
   "Compensation": {
-   "AnnualSalary": "$260,000 (Morehead State, later)",
+   "AnnualSalary": "Not public (JMU, 6-year deal, hired March 2024)",
    "Extras": "Assistant: $43K (2017); Head coach: $260K (reworked 2023); then JMU: $600K (2024-2030); buyout: $275K (Morehead State)",
-   "Sources": "openpayrolls.com (assistant salary), kentucky.com (head coach salary), jmusportsnews.com (JMU contract details)"
+   "Sources": [
+    "jmusports.com (Spradlin hire, 240329); jmusports.com (Spradlin bio, 4720)"
+   ],
+   "Context": "Hired March 29, 2024, 6-year deal; 2x OVC COY (2021, 2023); 2x OVC tournament champion (2021, 2024); 2x OVC regular season champion (2023, 2024); 5 consecutive 20-win seasons at Morehead State; 94-40 in 4 seasons at MSU; JMU 20 wins in Year 1 (2024-25), Sun Belt regular season title"
   },
   "Playing": [
    {
@@ -21196,7 +21200,8 @@
    "https://presby.edu/directory/quinton-ferrell",
    "https://www.sports-reference.com/cbb/coaches/quinton-ferrell-1.html",
    "espn.com (Ferrell Presbyterian, 33910)",
-   "espn.com.sg (Ferrell career stats)"
+   "espn.com.sg (Ferrell career stats)",
+   "gobluehose.com (Ferrell extension, 260626); midmajormadness.com (Ferrell contract DB)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Postseason: as HC \u2014 Presbyterian 77-140 (2019-27), 0 NCAA/Big South title; CBI first round 2023-24 & 2024-25; as College of Charleston assistant \u2014 1 NCAA Tournament berth (Wikipedia + SR + PC official).",
@@ -21215,7 +21220,14 @@
      "Sources: espn.com (Ferrell Presbyterian, 33910); espn.com.sg (Ferrell career stats)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (Presbyterian, 5-yr extension through 2030-31, June 2026; 8th season, 13th year on staff)",
+   "Context": "5-year extension through 2030-31 (June 2026); 8th season as HC, 13th year on staff; former Presbyterian player 2003-07; then UNC Asheville",
+   "Sources": [
+    "gobluehose.com (Ferrell extension, 260626); midmajormadness.com (Ferrell contract DB)"
+   ]
+  }
  },
  {
   "School": "SIU Edwardsville",
@@ -35253,7 +35265,8 @@
    "https://www.sports-reference.com/cbb/coaches/phillip-shumpert-1.html",
    "https://caasports.com/news/2022/10/29/-caahoops-preview-north-carolina-a-t-mens-basketball.aspx",
    "sports-reference.com (Shumpert coaching)",
-   "barttorvik.com (Shumpert NC A&T)"
+   "barttorvik.com (Shumpert NC A&T)",
+   "ncataggies.com (Shumpert bio, 437); en.wikipedia.org/wiki/Phillip_Shumpert"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -35272,7 +35285,14 @@
      "Sources: sports-reference.com (Shumpert coaching); barttorvik.com (Shumpert NC A&T)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (NC A&T interim HC 2022-23, 13-19, not retained)",
+   "Context": "Interim HC August 2022; 1 season 13-19; not retained; previously assistant under Will Jones (3 years); then Southern Jaguars assistant",
+   "Sources": [
+    "ncataggies.com (Shumpert bio, 437); en.wikipedia.org/wiki/Phillip_Shumpert"
+   ]
+  }
  },
  {
   "School": "Northwestern St.",
@@ -36481,7 +36501,8 @@
    "https://en.wikipedia.org/wiki/Phil_Martelli_Jr.",
    "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315",
    "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html",
-   "sports-reference.com/cbb/players/phil-martelli-2.html"
+   "sports-reference.com/cbb/players/phil-martelli-2.html",
+   "augustafreepress.com (Martelli VCU extension); vcuathletics.com (Martelli extension, 260323)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -36499,7 +36520,14 @@
      "Sources: sports-reference.com/cbb/players/phil-martelli-2.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1.455M (Year 1, 2025-26); $100K annual raises (Years 2-5); extended through 2031-32",
+   "Context": "Hired March 2025 (5-year deal); Year 1 $1.455M, $100K raises Years 2-5; extended through 2031-32 (March 2026); 28-win season Year 1; upset of UNC in NCAA Tournament; A-10 Championship; 71-33 in 3 seasons as HC; before: 2 seasons at Bryant (2025 America East Championship, NCAA Tournament)",
+   "Sources": [
+    "augustafreepress.com (Martelli VCU extension); vcuathletics.com (Martelli extension, 260323)"
+   ]
+  }
  },
  {
   "School": "Buffalo",
@@ -44431,7 +44459,8 @@
    "https://jmusports.com/news/2024/3/29/mens-basketball-james-madison-welcomes-preston-spradlin-as-mens-basketball-head-coach",
    "https://jmusports.com/news/2025/4/25/look-back-at-the-2024-25-jmu-mens-basketball-season",
    "en.wikipedia.org/wiki/Preston_Spradlin",
-   "sports-reference.com/cbb/coaches/preston-spradlin-1.html"
+   "sports-reference.com/cbb/coaches/preston-spradlin-1.html",
+   "jmusports.com (Spradlin hire, 240329); jmusports.com (Spradlin bio, 4720)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -44449,7 +44478,14 @@
      "Sources: en.wikipedia.org/wiki/Preston_Spradlin; sports-reference.com/cbb/coaches/preston-spradlin-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (JMU, 6-year deal, hired March 2024)",
+   "Context": "Hired March 29, 2024, 6-year deal; 2x OVC COY (2021, 2023); 2x OVC tournament champion (2021, 2024); 2x OVC regular season champion (2023, 2024); 5 consecutive 20-win seasons at Morehead State; 94-40 in 4 seasons at MSU; JMU 20 wins in Year 1 (2024-25), Sun Belt regular season title",
+   "Sources": [
+    "jmusports.com (Spradlin hire, 240329); jmusports.com (Spradlin bio, 4720)"
+   ]
+  }
  },
  {
   "School": "Kentucky",
@@ -50783,7 +50819,8 @@
    "https://www.sports-reference.com/cbb/schools/louisiana-lafayette/men/coaches.html",
    "https://ragincajuns.com/documents/download/2026/2/19/2026.02.19.AState.pdf",
    "louisiana.edu (White bio)",
-   "uhcougars.com (White UH bio, 1507)"
+   "uhcougars.com (White UH bio, 1507)",
+   "katc.com (White contract); louisiana.edu (White bio)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at Louisiana (2025-present) \u2014 13-26, 0 NCAA, 0 Sun Belt title (none); earlier as Houston AHC \u2014 2023-24 NCAA Final Four; as Oklahoma player (2001-03) \u2014 2002 NCAA Final Four & 2003 Elite Eight (SR + Louisiana media guide).",
@@ -50803,7 +50840,14 @@
      "Sources: louisiana.edu (White bio); uhcougars.com (White UH bio, 1507)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$500,000 (base salary, March 2025); through March 31, 2030; auto-extend 1 yr for C title/tourney; $400K staff pool",
+   "Context": "Signed March 2025, through 2030; $500K base, $400K staff pool; break fee $1M (2026) \u2192 $750K (2027) \u2192 $500K (2028) \u2192 $250K (2029); auto-extend for C title; previously Houston AHC (2023-25), Houston assistant (2017-23); played at Oklahoma 2001-03; 2002 Final Four",
+   "Sources": [
+    "katc.com (White contract); louisiana.edu (White bio)"
+   ]
+  }
  },
  {
   "School": "Louisiana Monroe",
@@ -53481,7 +53525,8 @@
    "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html",
    "https://bryantbulldogs.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/14",
    "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315",
-   "sports-reference.com/cbb/players/phil-martelli-2.html"
+   "sports-reference.com/cbb/players/phil-martelli-2.html",
+   "augustafreepress.com (Martelli VCU extension); vcuathletics.com (Martelli extension, 260323)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -53499,7 +53544,14 @@
      "Sources: sports-reference.com/cbb/players/phil-martelli-2.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1.455M (Year 1, 2025-26); $100K annual raises (Years 2-5); extended through 2031-32",
+   "Context": "Hired March 2025 (5-year deal); Year 1 $1.455M, $100K raises Years 2-5; extended through 2031-32 (March 2026); 28-win season Year 1; upset of UNC in NCAA Tournament; A-10 Championship; 71-33 in 3 seasons as HC; before: 2 seasons at Bryant (2025 America East Championship, NCAA Tournament)",
+   "Sources": [
+    "augustafreepress.com (Martelli VCU extension); vcuathletics.com (Martelli extension, 260323)"
+   ]
+  }
  },
  {
   "School": "Villanova",
