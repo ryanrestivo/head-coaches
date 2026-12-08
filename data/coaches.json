@@ -49176,7 +49176,8 @@
    "AnnualSalary": "$521,004 (Sacramento State)",
    "Extras": "$300K base + $200K supplemental/talent + $21K retention; 5-yr contract (2025-2030); up to $335K performance/academic bonuses; 50% buyout (coach) / 75% (school)",
    "Sources": "sportico.com (contract details), newsweek.com (contract details), celebritynetworth.com (contract details)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at Sacramento State \u2014 11-27 (2025-present), 0 NCAA, 0 Big Sky/Big West title; the school has 0 NCAA tournaments in program history (SR + Wikipedia)."
  },
  {
   "School": "Saint Francis",
@@ -49234,7 +49235,8 @@
    "https://en.wikipedia.org/wiki/Luke_McConnell_%28basketball%29",
    "https://sfuathletics.com/news/2025/3/27/luke-mcconnell-elevated-to-saint-francis-mens-basketball-head-coach.aspx"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Saint Francis \u2014 7-24 (2025-26), 5-13 NEC (T-9th), 0 NCAA, 0 NEC title (Wikipedia + SR)."
  },
  {
   "School": "Saint Joseph's",
@@ -50043,15 +50045,30 @@
     "WinPct": 0.359
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2023-24",
+    "Tournament": "NCAA (D2)",
+    "Result": "Final Four; CCAA Champion (as Cal State San Bernardino HC)",
+    "School": "Cal State San Bernardino"
+   },
+   {
+    "Season": "2024-25",
+    "Tournament": "NCAA (D2)",
+    "Result": "Second Round (as Cal State San Bernardino HC)",
+    "School": "Cal State San Bernardino"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Gus_Argenal",
    "https://gohighlanders.com/staff-directory/gus-argenal/490",
    "https://www.sports-reference.com/cbb/coaches/gus-argenal-1.html",
    "https://gohighlanders.com/news/2025/5/1/mens-basketball-gus-argenal-named-uc-riverside-head-mens-basketball-coach.aspx",
-   "https://arkansasrazorbacks.com/coache/gus-argenal"
+   "https://arkansasrazorbacks.com/coache/gus-argenal",
+   "https://storage.googleapis.com/san-jose-state-prod/2026-11-11/pDdkJQzNxgvWLx0bJxfAo8LKur4uACObCz3qN4Xu.pdf"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at UC Riverside (2025-26) \u2014 10-22, 0 NCAA, 0 Big West title (none); earlier at Cal State San Bernardino \u2014 NCAA D2 Final Four + CCAA champion 2023-24, NCAA D2 Second Round 2024-25 (Wikipedia + San Jose State media guide)."
  },
  {
   "School": "UC San Diego",
@@ -50284,7 +50301,8 @@
    "https://utahutes.com/documents/download/2026/10/5/EXH_-_at_UNLV.pdf",
    "https://www.sports-reference.com/cbb/coaches/alex-jensen-2.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Utah \u2014 13-22 (2025-26), 0 NCAA, 0 Big 12 title (SR + Wikipedia)."
  },
  {
   "School": "VCU",
@@ -50777,13 +50795,28 @@
     "WinPct": 0.5938
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2025-26",
+    "Tournament": "SoCon",
+    "Result": "No. 2 seed in Southern Conference Tournament",
+    "School": "Wofford"
+   },
+   {
+    "Season": "(as Wofford player, 2008-12)",
+    "Tournament": "SoCon",
+    "Result": "5-time conference champion (as a player)",
+    "School": "Wofford"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Kevin_Giltner",
    "https://woffordterriers.com/sports/mens-basketball/roster/coaches/kevin-giltner/1478",
-   "https://www.sports-reference.com/cbb/coaches/kevin-giltner-1.html"
+   "https://www.sports-reference.com/cbb/coaches/kevin-giltner-1.html",
+   "https://woffordterriers.com/sports/mens-basketball/roster/coaches/kevin-giltner/1438"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Wofford (2025-26) \u2014 19-13, No. 2 seed in SoCon Tournament, 0 NCAA, 0 SoCon title; as Wofford player (2008-12) \u2014 5-time SoCon champion; the program won SoCon titles + NCAA in 2014-15 (#12 seed) & 2018-19 (7-seed, 2nd round) under prior coaches (Wikipedia + Wofford official)."
  },
  {
   "School": "Xavier",
@@ -51486,7 +51519,8 @@
    "https://belmontbruins.com/staff-directory/evan-bradds/463",
    "https://bustingbrackets.com/evan-bradds-coached-in-the-nba-and-at-duke-before-turning-32-and-now-belmont-s-future-is-in-his-hands-basketball"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Belmont \u2014 5-3 (2026-27, first season as HC), 0 NCAA, 0 MVC title; earlier NBA assistant (Boston Celtics, Utah Jazz) + Duke assistant (SR + Wikipedia)."
  },
  {
   "School": "Boston College",
