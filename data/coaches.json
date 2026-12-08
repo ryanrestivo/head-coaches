@@ -11128,11 +11128,7 @@
     ]
    }
   ],
-  "Compensation": {
-   "AnnualSalary": "$200,000 (Youngstown State, 2017-2022)",
-   "Extras": "5-yr $200K/yr contract (2017); ext. through 2025: $300K/yr (2023); prior: Fairmont State D-II champion (5 seasons, 124-36)",
-   "Sources": "tribtoday.com (contract details), hoopdirt.com (salary details), ysu.edu (board of trustees salary data)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Alabama A&M",
@@ -15357,11 +15353,7 @@
     ]
    }
   ],
-  "Compensation": {
-   "AnnualSalary": "~$266,000-300,000 (Saint Peter's, 2018-2022)",
-   "Extras": "~$266-300K/yr (St. Peter's, 2018-22); Elite Eight 15-seed 2021 (first ever); then Seton Hall: $2.4M base (6-yr deal, 2022-); prior: Seton Hall player (2002-06)",
-   "Sources": "espn.com (salary details), frontofficesports.com (Seton Hall salary), wruf.com (hiring details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "San Diego",
@@ -28754,7 +28746,8 @@
      "Sources: sports-reference.com/cbb/players/kyle-neptune-1.html; sports-reference.com/cbb/coaches/kyle-neptune-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {}
  },
  {
   "School": "George Mason",
@@ -34419,9 +34412,15 @@
    "https://shupirates.com/sports/mens-basketball/roster/coaches/shaheen-holloway/3973",
    "https://en.wikipedia.org/wiki/Shaheen_Holloway",
    "https://www.sports-reference.com/cbb/coaches/shaheen-holloway-1.html",
-   "https://www.thesetonian.com/article/2026/07/shaheen-holloway-agrees-to-six-year-contract-extension"
+   "https://www.thesetonian.com/article/2026/07/shaheen-holloway-agrees-to-six-year-contract-extension",
+   "philanthropy.org (Seton Hall 990)",
+   "washingtonpost.com (Holloway 2026 preview)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$2.22M (2024, per Seton Hall 990); 6-yr $24M extension",
+   "Extras": "6-yr $24M extension; Big East Coach of the Year; 60 hrs/wk (990)"
+  }
  },
  {
   "School": "South Carolina",
@@ -34838,7 +34837,9 @@
    "https://www.sports-reference.com/cbb/schools/villanova/men/coaches.html",
    "https://fordhamsports.com/staff-directory/kyle-neptune/1479",
    "sports-reference.com/cbb/players/kyle-neptune-1.html",
-   "sports-reference.com/cbb/coaches/kyle-neptune-1.html"
+   "sports-reference.com/cbb/coaches/kyle-neptune-1.html",
+   "sportsdata.usatoday.com (Neptune salary, /5427)",
+   "philanthropy.org (Villanova 990)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -34856,7 +34857,11 @@
      "Sources: sports-reference.com/cbb/players/kyle-neptune-1.html; sports-reference.com/cbb/coaches/kyle-neptune-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1.1M (2022, first year) -> $1.7M (2023) -> $1.79M (FY2024, 990)",
+   "Extras": "Highest-paid Villanova employee (FY2024); succeeded Jay Wright (retired 2022)"
+  }
  },
  {
   "School": "Wagner",
@@ -35656,9 +35661,15 @@
    "https://guhoyas.com/news/2023/3/20/ed-cooley-named-georgetown-head-mens-basketball-coach.aspx",
    "https://en.wikipedia.org/wiki/Ed_Cooley",
    "https://www.sports-reference.com/cbb/coaches/ed-cooley-1.html",
-   "https://www.hoyabasketball.com/coaches/e_cooley.htm"
+   "https://www.hoyabasketball.com/coaches/e_cooley.htm",
+   "thehoya.com (Cooley $5M)",
+   "georgetownvoice.com (Cooley FY25)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$5.11M (2024, first full year at Georgetown)",
+   "Extras": "$4.95M base + $153K other (per 990); 2nd-highest Big East coach; highest-paid GU employee since ~2000"
+  }
  },
  {
   "School": "Georgia Southern",
@@ -36553,9 +36564,14 @@
    "https://fightingirish.com/staff/micah-shrewsberry",
    "https://www.sports-reference.com/cbb/coaches/micah-shrewsberry-1.html",
    "https://www.on3.com/news/notre-dame-hire-penn-state-basketball-coach-micah-shrewsberry-seven-year-deal-contract-head-coach-mike-brey/",
-   "https://gopsusports.com/staff/micah-shrewsberry"
+   "https://gopsusports.com/staff/micah-shrewsberry",
+   "sportsdata.usatoday.com (Notre Dame salaries, /1549)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3.26M (2026, USA Today)",
+   "Extras": "Notre Dame 2023- (succeeding Mike Brey ~$2.5M)"
+  }
  },
  {
   "School": "Oral Roberts",
@@ -40963,7 +40979,8 @@
    "https://nytimes.com/athletic/2487413/2021/03/30/at-penn-state-micah-shrewsberry-can-personally-relate-to-an-underdog-mens-basketball-team",
    "https://gopsusports.com/staff/micah-shrewsberry"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {}
  },
  {
   "School": "Portland",
@@ -45521,7 +45538,8 @@
    "https://en.wikipedia.org/wiki/Jerrod_Calhoun",
    "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {}
  },
  {
   "School": "Vanderbilt",
@@ -53288,13 +53306,14 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Jerrod_Calhoun",
    "https://gobearcats.com/staff/jerrod-calhoun",
-   "https://foxsports.com/stories/college-basketball/cincinnati-hires-alum-jerrod-calhoun-as-mens-basketball-coach-ncaa"
+   "https://foxsports.com/stories/college-basketball/cincinnati-hires-alum-jerrod-calhoun-as-mens-basketball-coach-ncaa",
+   "nytimes.com (Calhoun Cincinnati hire, 7137133)",
+   "gobearcats.com (Calhoun announcement)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
-   "AnnualSalary": "$3,700,000 (2026-27, Cincinnati)",
-   "Extras": "6-yr contract (2026-2032): $3.7M \u2192 $3.8M \u2192 $3.9M \u2192 $4M \u2192 $4.1M \u2192 $4.2M ($100K/yr raises); + bonuses: $350K (conference championship), $100K (conference tournament/NCAA bid), $150K (R32), $250K (S16), $300K (E8), $500K (F4), $1M (National Title); buyout: 100% (before 3/14/29), 80% (before 3/14/30), 70% (after)",
-   "Sources": "gobearcats.com (contract details), 247sports.com (contract details), apnews.com (contract details)"
+   "AnnualSalary": "$3.7M (first year) -> $4.2M (Year 6); 6-yr contract (2026)",
+   "Extras": "Buyout 70% of remaining salary (~$4M+); annual raise $100K"
   }
  },
  {
