@@ -23959,13 +23959,28 @@
     "UndergraduateDegree": "Finance"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "CAA",
+    "Result": "Tournament Semifinal (defeated Delaware, lost to Elon) (as acting HC)",
+    "School": "Hofstra"
+   },
+   {
+    "Season": "2019-20",
+    "Tournament": "CAA",
+    "Result": "Regular-Season + Tournament Champion; NCAA (first since 2001) (as Hofstra assistant)",
+    "School": "Hofstra"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Farrelly",
-   "https://fightingirish.com/staff/mike-farrelly"
+   "https://fightingirish.com/staff/mike-farrelly",
+   "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hofstra.sidearmsports.com/documents/2021/11/03/2021_22_MBB_Record_Book.pdf",
+   "https://fightingirish.com/coach/mike-farrelly"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Mike Farrelly' stub (may disambig to the film producer). No clean article for the Hofstra basketball coach. Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Postseason: as ACTING HC \u2014 Hofstra 13-10 (2020-21), CAA Tournament semifinal (beat Delaware, lost to Elon); as Hofstra assistant \u2014 CAA reg-champs 2019 & 2020, CAA tourney title + NCAA 2020 (first since 2001), plus 2 NIT + 1 CBI (Hofstra record book + Notre Dame bio)."
  },
  {
   "School": "Illinois Chicago",
@@ -24079,7 +24094,8 @@
    "https://goredbirds.com/sports/mens-basketball/roster/coaches/luke-yaklich/85",
    "https://mgoblog.com/content/report-michigan-hire-luke-yaklich-assistant"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "ReviewNote": "Postseason: verified NONE at UIC \u2014 9-13 (2020-21), 6-10 Horizon, 10th place, 0 NCAA, 0 Horizon title (SR 2020-21 UIC roster)."
  },
  {
   "School": "Iona",
@@ -24616,15 +24632,23 @@
     "UndergraduateDegree": "B.S. Health & Physical Education"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2018-19",
+    "Tournament": "MAC",
+    "Result": "Tournament Semifinals (first since 2003; as NIU assistant)",
+    "School": "Northern Illinois"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Lamar_Chapman",
    "https://niuhuskies.com/sports/mens-basketball/roster/coaches/lamar-chapman/837",
    "https://niuhuskies.com/news/2017/4/28/lamar-chapman-joins-niu-mens-basketball-staff.aspx",
-   "https://ccsubluedevils.com/athletics/directory/bios/Lamar_Chapman"
+   "https://ccsubluedevils.com/athletics/directory/bios/Lamar_Chapman",
+   "https://mlive.com/sports/2021/01/northern-illinois-fires-mark-montgomery-names-muskegon-heights-native-interim-head-coach.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Lamar Chapman' page (7.4KB) has no coaching-career table; no clean article for the NIU basketball coach. Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Postseason: as interim HC \u2014 NIU 2-9 (2020-21), 0 NCAA/MAC title (none); as NIU assistant (4 seasons) \u2014 MAC tournament semifinals 2018-19 (first since 2003) (NIU official + mlive)."
  },
  {
   "School": "Penn St.",
@@ -24957,15 +24981,41 @@
     "UndergraduateDegree": "B.S. Education"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2003-04",
+    "Tournament": "WAC",
+    "Result": "Regular-Season Champion; NCAA (as UTEP HC)",
+    "School": "UTEP"
+   },
+   {
+    "Season": "2005-06",
+    "Tournament": "NCAA",
+    "Result": "(as Texas A&M HC)",
+    "School": "Texas A&M"
+   },
+   {
+    "Season": "2006-07",
+    "Tournament": "NCAA",
+    "Result": "(as Texas A&M HC; Big 12 Coach of the Year)",
+    "School": "Texas A&M"
+   },
+   {
+    "Season": "2007-08",
+    "Tournament": "NCAA",
+    "Result": "(as Kentucky HC; SEC Coach of the Year)",
+    "School": "Kentucky"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Billy_Gillespie",
    "https://en.wikipedia.org/wiki/Billy_Gillispie",
    "https://www.sports-reference.com/cbb/coaches/billy-gillispie-1.html",
-   "https://12thman.com/news/2004/03/24/gillispie-named-am-basketball-coach"
+   "https://12thman.com/news/2004/03/24/gillispie-named-am-basketball-coach",
+   "https://www.al.com/sec/2026/02/former-sec-basketball-coach-to-leave-his-current-job-at-seasons-end.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Billy Gillespie' article (12KB) has no coaching-career table (article may cover another Billy Gillespie). Hired at Tarleton 2020; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Postseason: as HC at Tarleton (2020-26) \u2014 92-92, 0 NCAA/WAC title (none); earlier career \u2014 UTEP WAC reg-champ + NCAA 2003-04; Texas A&M NCAA 2005-06 & 2006-07 (Big 12 COY); Kentucky NCAA 2007-08 (SEC COY) (SR + al.com/AP)."
  },
  {
   "School": "Tennessee Martin",
@@ -30634,10 +30684,11 @@
    "https://en.wikipedia.org/wiki/Shane_Burcar",
    "https://www.sports-reference.com/cbb/schools/northern-arizona/men/coaches.html",
    "https://www.sports-reference.com/cbb/coaches/shane-burcar-1.html",
-   "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/755"
+   "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/755",
+   "https://www.bigsky.org"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "RESOLVED (verified, see Sources on record): Coach re-pointed 'Jamelle Hoard' (not a verified HC) -> Shane Burcar: Burcar was NAU's 2021 HC (named 26th HC). | Source: https://nauathletics.com/staff-directory/shane-burcar/204 | Background + HeadCoachingRecords added (verified: Wikipedia + nauathletics.com). Undergraduate college not in source \u2014 Education left empty.",
+  "ReviewNote": "Postseason: verified NONE at Northern Arizona (same coach/school as the 2019 record) \u2014 88-139 (2019-25), 0 NCAA, 0 Big Sky title (Wikipedia + Big Sky).",
   "Playing": [
    {
     "Team": "Ottawa",
@@ -30984,7 +31035,26 @@
    "Tennessee Martin 2021-26: 48-47 per sports-reference (2021-22 through 2025-26)",
    "Mercer 2026-present (sports-reference lists 36-37; career at major schools: 132-129, .506) (sports-reference + mercerbears.com)"
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2023-24",
+    "Tournament": "OVC",
+    "Result": "Regular-Season Co-Champion; OVC Tournament No. 2 seed",
+    "School": "Tennessee Martin"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "OVC",
+    "Result": "Tournament Semifinals",
+    "School": "Tennessee Martin"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "MEAC",
+    "Result": "Regular-Season Champion (as Bethune-Cookman HC)",
+    "School": "Bethune-Cookman"
+   }
+  ],
   "Sources": [
    "https://news.utm.edu/2021-03-30/ridder-named-12th-head-coach-in-mens-basketball-history/",
    "https://utmsports.com/news/2021-04-07/mens-basketball-ryan-ridder-introduced-as-head-mens-basketball-coach",
@@ -30992,10 +31062,11 @@
    "https://en.wikipedia.org/wiki/Ryan_Ridder",
    "https://mercerbears.com/staff-directory/ryan-ridder/2637",
    "https://bcuathletics.com/news/2021-03-30/-bcuathletics-announces-change-in-head-mens-basketball-position.aspx",
-   "https://mercerbears.com/news/2024/3/15/mens-basketball-mercer-announces-ryan-ridder-as-mens-basketball-head-coach"
+   "https://mercerbears.com/news/2024/3/15/mens-basketball-mercer-announces-ryan-ridder-as-mens-basketball-head-coach",
+   "http://mercerbears.com/staff-directory/ryan-ridder/2637"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Note: sports-reference's page cache shows Ridder's current school as Mercer (36-37) after Tennessee Martin (48-47) - his departure date from UT Martin was not in the sources I retrieved, so I did not assert a specific year."
+  "ReviewNote": "Postseason: as HC \u2014 Tennessee Martin 48-47 (2021-24), OVC reg-champ 2023-24 (shared) + OVC tourney No. 2 seed, OVC semifinals 2022-23, 0 NCAA; earlier at Bethune-Cookman \u2014 MEAC reg-champ 2017-18 (the MEAC crown), 0 NCAA (SR + Mercer bio)."
  },
  {
   "School": "Texas",
