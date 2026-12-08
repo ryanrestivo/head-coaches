@@ -24429,10 +24429,28 @@
    "https://en.wikipedia.org/wiki/Mike_Farrelly",
    "https://fightingirish.com/staff/mike-farrelly",
    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hofstra.sidearmsports.com/documents/2021/11/03/2021_22_MBB_Record_Book.pdf",
-   "https://fightingirish.com/coach/mike-farrelly"
+   "https://fightingirish.com/coach/mike-farrelly",
+   "sports-reference.com/cbb/players/mike-farrelly-1.html",
+   "und.com (Farrelly bio)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: as ACTING HC \u2014 Hofstra 13-10 (2020-21), CAA Tournament semifinal (beat Delaware, lost to Elon); as Hofstra assistant \u2014 CAA reg-champs 2019 & 2020, CAA tourney title + NCAA 2020 (first since 2001), plus 2 NIT + 1 CBI (Hofstra record book + Notre Dame bio)."
+  "ReviewNote": "Postseason: as ACTING HC \u2014 Hofstra 13-10 (2020-21), CAA Tournament semifinal (beat Delaware, lost to Elon); as Hofstra assistant \u2014 CAA reg-champs 2019 & 2020, CAA tourney title + NCAA 2020 (first since 2001), plus 2 NIT + 1 CBI (Hofstra record book + Notre Dame bio).",
+  "Playing": [
+   {
+    "Team": "St. Joseph's",
+    "Position": "\u2014 (bench, 30 games)",
+    "Start": "2000",
+    "End": "2003",
+    "Points": "0.2 PPG (30 games, 3 seasons, bench)",
+    "Rebounds": "0.3 RPG",
+    "Assists": "0.3 APG",
+    "Honors": [
+     "St. Joseph's 2000-03 (3 seasons, A-10), 30 games (bench), 0.2 PPG",
+     "Then coaching (St. Joseph's, Hofstra, Penn State, Notre Dame)",
+     "Sources: sports-reference.com/cbb/players/mike-farrelly-1.html; und.com (Farrelly bio)"
+    ]
+   }
+  ]
  },
  {
   "School": "Illinois Chicago",
@@ -37187,9 +37205,28 @@
    "https://goleopards.com/sports/mens-basketball/roster/coaches/mike-mcgarvey/1352",
    "https://en.wikipedia.org/wiki/Mike_McGarvey",
    "https://www.sports-reference.com/cbb/coaches/mike-mcgarvey-1.html",
-   "https://goleopards.com/news/2023/3/29/mens-basketball-lafayette-names-mcgarvey-as-mens-basketball-coach.aspx"
+   "https://goleopards.com/news/2023/3/29/mens-basketball-lafayette-names-mcgarvey-as-mens-basketball-coach.aspx",
+   "ursinusathletics.com (McGarvey HOF, 179)",
+   "en.wikipedia.org/wiki/Mike_McGarvey"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Ursinus",
+    "Position": "Guard",
+    "Start": "2003",
+    "End": "2006",
+    "Points": "13.2 PPG (111 games, 4 seasons); 1,460 career points (4th in school history)",
+    "Rebounds": "3.3 RPG",
+    "Assists": "6.8 APG",
+    "Honors": [
+     "Ursinus 2003-06 (4 seasons, Centennial/Div III), Guard, 13.2 PPG (111 games), 6.8 APG; 754 asts (CC record); 300 steals (CC record)",
+     "2x CC POY (2005, 2006); 2x D3 All-American; #11 retired; Ursinus HOF 2016; 2008 NCAA D3 Final Four (as coach)",
+     "Then coaching (Ursinus, Colgate, Lycoming, Lafayette)",
+     "Sources: ursinusathletics.com (McGarvey HOF, 179); en.wikipedia.org/wiki/Mike_McGarvey"
+    ]
+   }
+  ]
  },
  {
   "School": "Le Moyne",
@@ -37218,9 +37255,26 @@
    "https://lemoynedolphins.com/staff-directory/nate-champion-14/124",
    "https://en.wikipedia.org/wiki/Nate_Champion_(basketball)",
    "https://en.wikipedia.org/wiki/2026-27_Le_Moyne_Dolphins_men%27s_basketball_team",
-   "https://lemoynedolphins.com/news/2026-11-26/mbbLafayetteClassicPreview.aspx"
+   "https://lemoynedolphins.com/news/2026-11-26/mbbLafayetteClassicPreview.aspx",
+   "lemoynedolphins.com (Champion Le Moyne stats 2012-13, 2013-14)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Le Moyne",
+    "Position": "Guard",
+    "Start": "2012",
+    "End": "2014",
+    "Points": "13.2 PPG (49 games, 2 seasons); 16.3 PPG (JR)",
+    "Rebounds": "4.3 RPG",
+    "Assists": "5.7 APG (conference)",
+    "Honors": [
+     "Le Moyne 2012-14 (at least 2 seasons, NEAC), Guard, 13.2 PPG (49 games), 4.3 RPG; 16.3 PPG (JR)",
+     "Then coaching (Le Moyne)",
+     "Sources: lemoynedolphins.com (Champion Le Moyne stats 2012-13, 2013-14)"
+    ]
+   }
+  ]
  },
  {
   "School": "Manhattan",
@@ -37612,9 +37666,27 @@
    "https://en.wikipedia.org/wiki/Mont%C3%A9_Ross",
    "https://www.sports-reference.com/cbb/coaches/monte-ross-1.html",
    "https://ncataggies.com/news/2023/4/10/ross-named-a-t-mens-basketball-coach.aspx",
-   "https://www.sports-reference.com/cbb/schools/delaware/men/coaches.html"
+   "https://www.sports-reference.com/cbb/schools/delaware/men/coaches.html",
+   "en.wikipedia.org/wiki/Mont%C3%A9_Ross",
+   "ncataggies.com (Ross NC A&T bio, 662)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Winston-Salem State",
+    "Position": "Guard",
+    "Start": "1988",
+    "End": "1992",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Winston-Salem State 1988-92 (4 seasons, CIAA), Guard; played for Clarence 'Big House' Gaines",
+     "Then coaching (Lehigh, Drexel, St. Joseph's, Delaware, Temple, NC A&T)",
+     "Sources: en.wikipedia.org/wiki/Mont%C3%A9_Ross; ncataggies.com (Ross NC A&T bio, 662)"
+    ]
+   }
+  ]
  },
  {
   "School": "North Texas",
@@ -40854,10 +40926,28 @@
    "https://en.wikipedia.org/wiki/Mike_DeGeorge",
    "https://gopoly.com/sports/mens-basketball/roster/coaches/mike-degeorge/1294",
    "https://ucirvinesports.com/documents/download/2025/3/14/UC_Irvine_3.14.pdf",
-   "https://gopoly.com/sports/mens-basketball/roster/coaches/mike-degeorge/1153"
+   "https://gopoly.com/sports/mens-basketball/roster/coaches/mike-degeorge/1153",
+   "sports-reference.com (DeGeorge coaching)",
+   "gopoly.com (DeGeorge Cal Poly bio, 1153)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Cal Poly (2024-present) \u2014 30-38, Big West Tournament semifinals 2024-25 (first in 11 years), 0 NCAA (D1), 0 Big West title; earlier at Colorado Mesa (D2) \u2014 NCAA D2 tournament in 5 of final 6 years, incl. Sweet 16 in 2022 & 2024 (Wikipedia + Cal Poly official)."
+  "ReviewNote": "Postseason: as HC at Cal Poly (2024-present) \u2014 30-38, Big West Tournament semifinals 2024-25 (first in 11 years), 0 NCAA (D1), 0 Big West title; earlier at Colorado Mesa (D2) \u2014 NCAA D2 tournament in 5 of final 6 years, incl. Sweet 16 in 2022 & 2024 (Wikipedia + Cal Poly official).",
+  "Playing": [
+   {
+    "Team": "Monmouth (IL)",
+    "Position": "\u2014 (not confirmed as player)",
+    "Start": "1988",
+    "End": "1992",
+    "Points": "\u2014 (not confirmed as player; alma mater Monmouth (IL) '92)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Monmouth (IL) 1988-92 (alma mater, not confirmed as player); career coach (26 seasons, Colorado Mesa, Cal Poly)",
+     "2x RMAC COY; 3 RMAC regular season titles; Cal Poly 12th HC (2024-)",
+     "Sources: sports-reference.com (DeGeorge coaching); gopoly.com (DeGeorge Cal Poly bio, 1153)"
+    ]
+   }
+  ]
  },
  {
   "School": "Canisius",
