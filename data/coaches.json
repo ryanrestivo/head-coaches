@@ -18909,7 +18909,9 @@
    "https://gocolumbialions.com/news/2018/9/7/mens-basketball-columbia-adds-kenny-blakeney-to-coaching-staff.aspx",
    "https://gocolumbialions.com/staff.aspx?staff=387",
    "https://gocolumbialions.com/sports/mens-basketball/roster/coaches/kenny-blakeney/1184",
-   "sports-reference.com/cbb/players/kenny-blakeney-1.html"
+   "sports-reference.com/cbb/players/kenny-blakeney-1.html",
+   "en.wikipedia.org/wiki/Kenny_Blakeney",
+   "espn.com (Blakeney Howard stake, 2026)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -18927,7 +18929,11 @@
      "Sources: sports-reference.com/cbb/players/kenny-blakeney-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 HBCU, no salary found in search)",
+   "Extras": "Howard HC since 2019 (97-107); MEAC COY 2023; 4 NCAA appearances; proposed $100M buyout (2026)"
+  }
  },
  {
   "School": "IU Indy (IUPUI)",
@@ -29909,7 +29915,9 @@
    "https://www.sports-reference.com/cbb/coaches/jordan-mincy-1.html",
    "https://floridagators.com/sports/mens-basketball/roster/coaches/jordan-mincy/1203",
    "https://en.wikipedia.org/wiki/List_of_Jacksonville_Dolphins_men's_basketball_head_coaches",
-   "sports-reference.com/cbb/players/jordan-mincy-1.html"
+   "sports-reference.com/cbb/players/jordan-mincy-1.html",
+   "propublica.org (Jacksonville 990)",
+   "judolphins.com (Mincy contract, 2022/3/16)"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Flag cleared \u2014 record verified CORRECT: Jordan Mincy was named Jacksonville's 17th head coach (2021); Background + HeadCoachingRecords both show Jacksonville 2021. | Source: https://www.jacksonvillestate.com/",
@@ -29928,7 +29936,11 @@
      "Sources: sports-reference.com/cbb/players/jordan-mincy-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$348K (FY23) -> $354K (FY24) -> $358K (FY25)",
+   "Extras": "10-yr contract (2021, through 2030-31)"
+  }
  },
  {
   "School": "Lamar",
@@ -39077,7 +39089,8 @@
    "https://en.wikipedia.org/wiki/K._T._Turner",
    "https://www.sports-reference.com/cbb/coaches/kt-turner-1.html",
    "themercury.com (Turner UTA, 2023/12/14)",
-   "en.wikipedia.org/wiki/K._T._Turner"
+   "en.wikipedia.org/wiki/K._T._Turner",
+   "texascollegesalaries.com (Turner UTA salary)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -39096,7 +39109,11 @@
      "Sources: themercury.com (Turner UTA, 2023/12/14); en.wikipedia.org/wiki/K._T._Turner"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$325,000 (Texas public records, 2026)",
+   "Extras": "UT Arlington HC 2023-; 51-46 record (3 seasons)"
+  }
  },
  {
   "School": "Utah State",
@@ -44790,7 +44807,9 @@
    "https://goeulions.com/news/2025/5/6/mens-basketball-a-labor-of-love-alumni-spotlight-on-jonathan-mattox.aspx",
    "https://www.sports-reference.com/cbb/coaches/jonathan-mattox-1.html",
    "en.wikipedia.org/wiki/Jonathan_Mattox",
-   "espn.com (Mattox bio)"
+   "espn.com (Mattox bio)",
+   "kentucky.com (Mattox Morehead State contract)",
+   "hoopcoach.org (OVC coach salaries)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at Morehead State (2024-present) \u2014 OVC reg-champ + OVC COY 2025-26, 0 NCAA, 0 OVC tournament title (SR + Wikipedia).",
@@ -44809,7 +44828,11 @@
      "Sources: en.wikipedia.org/wiki/Jonathan_Mattox; espn.com (Mattox bio)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$215K base + $20K media rights + $6K stipend = $241K/yr (3-yr, 2024)",
+   "Extras": "3-yr contract (April 2024-June 2027); buyout: $430K->322K->215K"
+  }
  },
  {
   "School": "Mount St. Mary's",
@@ -52672,7 +52695,9 @@
    "https://en.wikipedia.org/wiki/Josh_Pastner",
    "https://unlvrebels.com/sports/mens-basketball/roster/coaches/josh-pastner/4019",
    "https://stats.ncaa.org/people/36172",
-   "unlvrebels.com (Pastner UNLV bio, 4019)"
+   "unlvrebels.com (Pastner UNLV bio, 4019)",
+   "news3lv.com (Pastner UNLV contract)",
+   "lasvegassun.com (Pastner UNLV salary)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -52690,7 +52715,11 @@
      "Sources: unlvrebels.com (Pastner UNLV bio, 4019)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$500K (Yr1) -> $1M (Yr2-3) -> $1.15M (Yr4-5); avg $960K (5-yr, 2025)",
+   "Extras": "5-yr contract (2025-2030, $4.8M); retention bonuses $50K (2027, 2029); buyout $2-3M (75% of remaining)"
+  }
  },
  {
   "School": "Utah",
