@@ -16585,10 +16585,28 @@
    "https://en.wikipedia.org/wiki/Rodney_Terry_(basketball)",
    "https://utepminers.com/sports/mens-basketball/roster/coaches/rodney-terry/1427",
    "sports.usatoday.com (Terry salary, /3725)",
-   "usatoday.com (Terry firing, 82564166007)"
+   "usatoday.com (Terry firing, 82564166007)",
+   "en.wikipedia.org/wiki/Rodney_Terry"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {},
+  "Playing": [
+   {
+    "Team": "St. Edward's",
+    "Position": "Point Guard",
+    "Start": "1986",
+    "End": "1990",
+    "Points": "St. Edward's all-time leading scorer (record stands as of 2025)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "St. Edward's 1986-90 (4 seasons), Point guard, all-time leading scorer (record still stands as of 2025)",
+     "3-yr starter, 3x Academic All-Big State Conference; team captain JR & SR",
+     "Then coaching (Fresno St., UTEP, Texas, etc.)",
+     "Sources: en.wikipedia.org/wiki/Rodney_Terry"
+    ]
+   }
+  ]
  },
  {
   "School": "Utah St.",
@@ -17277,39 +17295,24 @@
    "http://www.deseretnews.com/article/700136488/BYU-basketball-Dave-Rose-hires-Mark-Pope-to-replace-Dave-Rice.html",
    "https://byucougars.com/staff/m-basketball/80934/Mark-Pope",
    "https://kslsports.com/477336/tiktok-mark-pope-byu-basketball-pushin-p-gunna/",
-   "https://ukathletics.com/roster/coach/mark-pope"
+   "https://ukathletics.com/roster/coach/mark-pope",
+   "sports-reference.com/cbb/players/mark-pope-1.html",
+   "espn.com (Pope)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
-   {
-    "Team": "Washington",
-    "Position": "Center",
-    "Start": "1991",
-    "End": "1993",
-    "Points": "11.2 PPG (56 games, 2-yr)",
-    "Rebounds": "8.1 RPG",
-    "Assists": "2.4 APG",
-    "Honors": [
-     "1991-92 Pac-10 Freshman of the Year (Washington)",
-     "234 rebounds (school + conf freshman record)",
-     "Sources: sports-reference.com/cbb/players/mark-pope-1.html, wildcatworld.com"
-    ]
-   },
    {
     "Team": "Kentucky",
     "Position": "Center",
     "Start": "1994",
     "End": "1996",
-    "Points": "7.9 PPG (69 games, 2-yr)",
-    "Rebounds": "5.7 RPG",
-    "Assists": "1.0 APG",
+    "Points": "9.4 PPG (125 games, 3 seasons total)",
+    "Rebounds": "6.8 RPG",
+    "Assists": "1.1 APG",
     "Honors": [
-     "1996 NCAA Champion (Kentucky 'Untouchables')",
-     "1995 SEC Regular Season + Tournament Champion",
-     "1995 All-SEC Tournament",
-     "Senior captain",
-     "1996 NBA draft (Pacers, 2nd rd)",
-     "Sources: sports-reference.com/cbb/players/mark-pope-1.html, wildcatworld.com"
+     "Kentucky 1994-96 (2 seasons, SEC), Center, 9.4 PPG, 6.8 RPG (125 games, 3 seasons)",
+     "1996 NBA Draft (Pick 52, Indiana); then coaching (Kentucky, Utah, etc.)",
+     "Sources: sports-reference.com/cbb/players/mark-pope-1.html; espn.com (Pope)"
     ]
    }
   ],
@@ -34747,13 +34750,31 @@
    "https://www.sports-reference.com/cbb/coaches/rodney-terry-1.html",
    "https://utepminers.com/sports/mens-basketball/roster/coaches/rodney-terry/1427",
    "sports.usatoday.com (Terry salary, /3725)",
-   "usatoday.com (Terry firing, 82564166007)"
+   "usatoday.com (Terry firing, 82564166007)",
+   "en.wikipedia.org/wiki/Rodney_Terry"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "5-yr $15.3M contract (2022, ~$3M/yr); $3.00M (2024-25)",
    "Extras": "Buyout ~$5.4M (2025); max bonus $450K; fired March 2025 after First Four exit"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "St. Edward's",
+    "Position": "Point Guard",
+    "Start": "1986",
+    "End": "1990",
+    "Points": "St. Edward's all-time leading scorer (record stands as of 2025)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "St. Edward's 1986-90 (4 seasons), Point guard, all-time leading scorer (record still stands as of 2025)",
+     "3-yr starter, 3x Academic All-Big State Conference; team captain JR & SR",
+     "Then coaching (Fresno St., UTEP, Texas, etc.)",
+     "Sources: en.wikipedia.org/wiki/Rodney_Terry"
+    ]
+   }
+  ]
  },
  {
   "School": "The Citadel",
@@ -40673,13 +40694,31 @@
    "https://www.sports-reference.com/cbb/coaches/hubert-davis-1.html",
    "https://goheels.com/sports/mens-basketball/roster/coaches/hubert-davis/4538",
    "nytimes.com (Davis extension, 6159122)",
-   "usatoday.com (Davis buyout, 89237965007)"
+   "usatoday.com (Davis buyout, 89237965007)",
+   "basketball-reference.com/players/d/davishu01.html"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$1.25M base + $1.7-1.8M supplemental (2026); total $3.85M (2026)",
    "Extras": "6-yr extension (through 2030); buyout $5.3M (2026); Nike $200K + Learfield $500K/yr; FIRED March 2026"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "North Carolina",
+    "Position": "Guard",
+    "Start": "1988",
+    "End": "1992",
+    "Points": "UNC star 1988-92 (NBA: 8.2 PPG, 685 games)",
+    "Rebounds": "1.5 RPG (NBA)",
+    "Assists": "1.7 APG (NBA)",
+    "Honors": [
+     "North Carolina 1988-92 (4 seasons, ACC), UNC star guard",
+     "1992 NBA Draft (Knicks, 20th pick); NBA career 685 G, 8.2 PPG (Knicks, Raptors, Mavericks, Wizards, Pistons, Nets)",
+     "Then coaching (North Carolina, 2021+); FIRED March 2026",
+     "Sources: basketball-reference.com/players/d/davishu01.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Northern Illinois",
@@ -42983,14 +43022,32 @@
    "https://ukathletics.com/sports/mbball/roster/coach/mark-pope/",
    "https://en.wikipedia.org/wiki/Mark_Pope",
    "https://www.sports-reference.com/cbb/coaches/mark-pope-1.html",
-   "https://ukathletics.com/roster/coach/mark-pope"
+   "https://ukathletics.com/roster/coach/mark-pope",
+   "sports-reference.com/cbb/players/mark-pope-1.html",
+   "espn.com (Pope)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$5,000,000 (2024-25, Kentucky)",
    "Extras": "5-yr $27.5M contract (2024-2029): $5M \u2192 $5.25M \u2192 $5.5M \u2192 $5.75M \u2192 $6M ($250K/yr raises); + bonuses: $100K (SEC reg season), $50K (SEC tournament), $50K (Sweet 16), $100K (Elite 8), $250K (Final 4), $500K (National Title); 75% buyout; opt-out: 33% (if Barnhart still AD) or 20% (if not)",
    "Sources": "kentucky.com (contract details), on3.com (contract details), cbssports.com (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Kentucky",
+    "Position": "Center",
+    "Start": "1994",
+    "End": "1996",
+    "Points": "9.4 PPG (125 games, 3 seasons total)",
+    "Rebounds": "6.8 RPG",
+    "Assists": "1.1 APG",
+    "Honors": [
+     "Kentucky 1994-96 (2 seasons, SEC), Center, 9.4 PPG, 6.8 RPG (125 games, 3 seasons)",
+     "1996 NBA Draft (Pick 52, Indiana); then coaching (Kentucky, Utah, etc.)",
+     "Sources: sports-reference.com/cbb/players/mark-pope-1.html; espn.com (Pope)"
+    ]
+   }
+  ]
  },
  {
   "School": "Long Beach St.",
