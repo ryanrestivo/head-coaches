@@ -25399,10 +25399,16 @@
    "http://www.espn.com/mens-college-basketball/story/_/id/22409723/andy-kennedy-ole-miss-rebels-part-ways-season",
    "http://www.olemisssports.com/sports/m-baskbl/spec-rel/021818aaa.html",
    "https://www.basketball-reference.com/international/players/andy-kennedy-1.html",
-   "https://uabsports.com/sports/mens-basketball/roster/coaches/andy-kennedy/2339"
+   "https://uabsports.com/sports/mens-basketball/roster/coaches/andy-kennedy/2339",
+   "al.com (Kennedy UAB extension, 2025/08)",
+   "uabblazermedia.com (Kennedy $1.5M)"
   ],
   "ResearchDate": "2026-10-11",
-  "ReviewNote": "Coaching-experience only (playing career omitted per rubric \u2014 his player stats/play are in the Wikipedia source). Record attached: Cincinnati interim 2005-06 = 21-13 (0.6176), a clean stated total. UAB and Ole Miss: the sources give season-by-season W-L (UAB: 22-7, 27-8, 29-10, 23-12, 24-13, 20-12) and tenure stats but NO single stated career W-L total \u2014 per the no-fabrication rule I did not sum seasons into a total, so no Record is attached to those stints. If Ryan wants a per-stop figure for either, say which (and whether 'per-season' entries are acceptable). Education not stated in the verified sources -> left empty."
+  "ReviewNote": "Coaching-experience only (playing career omitted per rubric \u2014 his player stats/play are in the Wikipedia source). Record attached: Cincinnati interim 2005-06 = 21-13 (0.6176), a clean stated total. UAB and Ole Miss: the sources give season-by-season W-L (UAB: 22-7, 27-8, 29-10, 23-12, 24-13, 20-12) and tenure stats but NO single stated career W-L total \u2014 per the no-fabrication rule I did not sum seasons into a total, so no Record is attached to those stints. If Ryan wants a per-stop figure for either, say which (and whether 'per-season' entries are acceptable). Education not stated in the verified sources -> left empty.",
+  "Compensation": {
+   "AnnualSalary": "$1.0M (2023-24, per 2023 extension) -> $1.4M (2025-26, new deal) -> $1.5M (2026-27+)",
+   "Extras": "6-yr extension (through 2030-31); NCAA tourney win bonuses up to $250K (nat'l title) + win/KenPom incentives (up to $100K)"
+  }
  },
  {
   "School": "UC Riverside",
@@ -33853,9 +33859,15 @@
    "https://apnews.com/article/business-sports-charlotte-milwaukee-north-carolina-b52ea460bd739f0c711ca1bf8233ffbf",
    "https://en.wikipedia.org/wiki/Bart_Lundy",
    "https://queensathletics.com/news/2022/3/19/mens-basketball-bart-lundy-accepts-head-coaching-position-at-university-of-wisconsin-milwaukee",
-   "https://www.sports-reference.com/cbb/coaches/bart-lundy-1.html"
+   "https://www.sports-reference.com/cbb/coaches/bart-lundy-1.html",
+   "hoopdirt.com (Lundy 5-yr extension)",
+   "hoopcoach.org (Milwaukee salaries)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$350K (original, March 2022) -> $430K (5-yr extension, April 2025)",
+   "Extras": "Lump-sum incentives for team + individual achievements; first coach since Bruce Pearl to lead Milwaukee to 3 consecutive 20-win seasons"
+  }
  },
  {
   "School": "Mississippi St.",
@@ -47255,9 +47267,15 @@
   "Sources": [
    "https://csurams.com/documents/download/2026/1/30/GM22-Wyoming.pdf",
    "https://en.wikipedia.org/wiki/Ali_Farokhmanesh",
-   "https://www.sports-reference.com/cbb/coaches/ali-farokhmanesh-1.html"
+   "https://www.sports-reference.com/cbb/coaches/ali-farokhmanesh-1.html",
+   "coloradoan.com (Farokhmanesh contract, 82682148007)",
+   "sportsdata.usatoday.com (Farokhmanesh salary)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$800K (Year 1, 2025-26) -> $1M (Year 5)",
+   "Extras": "Bonuses: NCAA tourney wins (up to $100K nat'l title), 20 wins $25K, conf title $75K, retention $100K (May 2028); base +$50K/yr escalation"
+  }
  },
  {
   "School": "Columbia",
