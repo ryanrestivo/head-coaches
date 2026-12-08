@@ -9158,14 +9158,30 @@
    "http://www.bgsufalcons.com/news/2015/4/2/MBB_0402150226.aspx",
    "http://www.toledoblade.com/local/2015/04/03/BGSU-fires-Chris-Jans.html",
    "https://web.archive.org/web/20140416191726/http://toledoblade.typepad.com/falconfodder/mens-basketball/",
-   "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763"
+   "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763",
+   "wikipedia.org/wiki/Chris_Jans"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$4,400,000 (2025-26, Mississippi State)",
    "Extras": "Year-by-year: $250K (2018, NMSU), $429K (2019), $529K (2020), $506K (2021), $644K (2022); now Mississippi State: $2.4M (2023), $3.2M (2024), $4.2M (2025), $4.4M (2026); up to $825K incentives; buyout $12M",
    "Sources": "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/5033, ktsm.com (NMSU contract), espn.com (Mississippi State extension)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Loras",
+    "Position": "\u2014",
+    "Start": "1987",
+    "End": "1991",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Loras 1987-91 (4 seasons, Div II); then coaching (New Mexico State, Mississippi State)",
+     "Sources: wikipedia.org/wiki/Chris_Jans"
+    ]
+   }
+  ]
  },
  {
   "School": "North Texas",
@@ -25170,9 +25186,27 @@
    "https://gosoutheast.com/news/2020/3/24/mens-basketball-korn-introduced-as-redhawks-next-mens-basketball-head-coach.aspx",
    "https://missouristatebears.com/sports/mens-basketball/roster/coaches/brad-korn/92",
    "https://siusalukis.com/sports/mens-basketball/roster/coaches/brad-korn/291",
-   "https://www.kstatesports.com/sports/mens-basketball/roster/coaches/brad-korn/1428"
+   "https://www.kstatesports.com/sports/mens-basketball/roster/coaches/brad-korn/1428",
+   "sports-reference.com/cbb/players/brad-korn-1.html",
+   "semoredhawks.com (Korn hire, 2020/3/23)"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Southern Illinois",
+    "Position": "Forward",
+    "Start": "1999",
+    "End": "2003",
+    "Points": "5.2 PPG (121 games, 4 seasons); 9.7 PPG (SR)",
+    "Rebounds": "2.3 RPG (4.0 RPG SR)",
+    "Assists": "0.9 APG (1.9 APG SR)",
+    "Honors": [
+     "Southern Illinois 1999-2003 (4 seasons, MVC), Forward, 5.2 PPG (121 games), 2.3 RPG; 9.7 PPG (SR)",
+     "3x MVC regular season championship; 3x NCAA Tournament; then coaching (SIU, Missouri St., K-State, Southeast Missouri St.)",
+     "Sources: sports-reference.com/cbb/players/brad-korn-1.html; semoredhawks.com (Korn hire, 2020/3/23)"
+    ]
+   }
+  ]
  },
  {
   "School": "Tarleton St.",
@@ -34229,9 +34263,25 @@
    "https://hailstate.com/staff-directory/chris-jans/1789",
    "https://www.sports-reference.com/cbb/coaches/chris-jans-1.html",
    "https://fanstake.com/coaches/254ed1a8405e/chris-jans",
-   "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763"
+   "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763",
+   "wikipedia.org/wiki/Chris_Jans"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Loras",
+    "Position": "\u2014",
+    "Start": "1987",
+    "End": "1991",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Loras 1987-91 (4 seasons, Div II); then coaching (New Mexico State, Mississippi State)",
+     "Sources: wikipedia.org/wiki/Chris_Jans"
+    ]
+   }
+  ]
  },
  {
   "School": "Mississippi Valley St.",
@@ -47815,9 +47865,27 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Andy_Bronkema",
    "https://ballstatesports.com/documents/download/2026/1/19/260120_mbb19_ball-state_notes.pdf",
-   "https://www.ferrisstatebulldogs.com/sports/mbkb/2024-25/releases/20250414lomuyu"
+   "https://www.ferrisstatebulldogs.com/sports/mbkb/2024-25/releases/20250414lomuyu",
+   "en.wikipedia.org/wiki/Andy_Bronkema",
+   "cmuchippewas.com (Bronkema bio, 1351)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Cornerstone",
+    "Position": "\u2014",
+    "Start": "2002",
+    "End": "2007",
+    "Points": "1,725 career points (5 seasons)",
+    "Rebounds": "982 career",
+    "Assists": "336 career (140 steals)",
+    "Honors": [
+     "Cornerstone 2002-07 (5 seasons, NAIA/WHAC), captain (JR/SR); 3x All-Conference; BCAM Scholar-Athlete",
+     "1,725 pts, 982 reb, 336 ast, 140 stl (career); 2x WHAC champ; NAIA Final Four; then coaching (Ferris State, Central Michigan)",
+     "Sources: en.wikipedia.org/wiki/Andy_Bronkema; cmuchippewas.com (Bronkema bio, 1351)"
+    ]
+   }
+  ]
  },
  {
   "School": "Chicago St.",
@@ -48757,9 +48825,27 @@
   "Sources": [
    "https://iuindyjags.com/news/2025/5/27/mens-basketball-howlett-named-iu-indianapolis-head-mens-basketball-coach.aspx",
    "https://en.wikipedia.org/wiki/Ben_Howlett_(basketball)",
-   "https://www.sports-reference.com/cbb/coaches/ben-howlett-1.html"
+   "https://www.sports-reference.com/cbb/coaches/ben-howlett-1.html",
+   "en.wikipedia.org/wiki/Ben_Howlett_(basketball)",
+   "iuindyjags.com (Howlett bio, 440)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "West Liberty",
+    "Position": "\u2014",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "23 PPG (SR); 1,663 career points (No. 18 all-time)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "West Liberty 2005-09 (4 seasons, Div II/MEC), 23 PPG (SR); nation's #4 scorer (SR); 1,663 career points (No. 18 all-time)",
+     "Then coaching (West Liberty, IUPUI)",
+     "Sources: en.wikipedia.org/wiki/Ben_Howlett_(basketball); iuindyjags.com (Howlett bio, 440)"
+    ]
+   }
+  ]
  },
  {
   "School": "Indiana",
