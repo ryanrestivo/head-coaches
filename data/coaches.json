@@ -778,7 +778,9 @@
    "https://www.philly.com/philly/sports/colleges/20160325_Jensen__Homeboy_Martin_Ingelsby_back_in_Philly_with_his_Notre_Dame_team.html",
    "https://fightingirish.com/news/2016/05/23/ingelsby-accepts-delaware-head-coach-position",
    "sports-reference.com/cbb/players/martin-ingelsby-1.html",
-   "udel.edu (Ingelsby Delaware, 2016/5/25)"
+   "udel.edu (Ingelsby Delaware, 2016/5/25)",
+   "newarkpostonline.com (Ingelsby salary, 2026/5/22)",
+   "bluehens.com (Ingelsby extension, 2022/8/29)"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -804,7 +806,11 @@
      "Sources: sports-reference.com/cbb/players/martin-ingelsby-1.html; udel.edu (Ingelsby Delaware, 2016/5/25)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$662,249 (FY24-25, per 990 filing)",
+   "Extras": "Contract through 2028-29 (extension 2022); 10th season at Delaware"
+  }
  },
  {
   "School": "Denver",
@@ -28825,7 +28831,9 @@
    "https://www.sports-reference.com/cbb/coaches/marty-simmons-1.html",
    "https://www.dailyeasternnews.com/2022/04/20/how-life-basketball-brought-simmons-to-eiu/",
    "sports-reference.com/cbb/players/marty-simmons-1.html",
-   "eiupanthers.com (Simmons EIU bio, 1652)"
+   "eiupanthers.com (Simmons EIU bio, 1652)",
+   "dailyeasternnews.com (Simmons EIU salary, 2026/12/2)",
+   "hoopcoach.org (OVC coach salaries)"
   ],
   "ResearchDate": "2026-11-29",
   "ReviewNote": "FOUR head-coaching stints, each with a source-printed per-stop total from the Wikipedia record table (all seasons sum exactly): Wartburg 10-14 (.417, 1996-97, D3), SIU Edwardsville 88-59 (.599, 2002-07, D2), Evansville 184-175 (.513, 2007-18, D1 MVA), Eastern Illinois 54-110 (.329, 2021-present, D1 OVC); the table's 'Total: 336-358' line corroborates all four (10+88+184+54 wins, 14+59+175+110 losses). UNUSUAL FOR THIS DATASET: I included the D3 (Wartburg) and D2 (SIU Edwardsville) stints in HeadCoachingRecords because complete per-stop W-L is stated in the source - if the dataset is meant to be D1-only, drop the first two entries and I'll re-commit. Named EIU head coach March 31, 2021 per the official EIU PR (verified 200); CSV row 'Previous = Clemson / Special Assistant to HC' - the Wikipedia infobox says Clemson 2018-21 'asst. to the HC' and the 2018 ESPN piece is the Clemson-staff hire story; I used 'Assistant Coach' (flag if 'Special Assistant' is the exact title you want). His 2014-15 CIT championship with Evansville is in PostseasonExperience (per the record table). Postseason otherwise per the table's Postseason column (no D1 postseason for the EIU seasons so far). Education empty: the article's 'graduated in 1983' line is about his HIGH SCHOOL career (2,986 career points, 3rd in Illinois state history) - he then played at Indiana 1983-85 and Evansville 1986-88 (both excluded as playing); no college degree is stated. Stints otherwise per the Wikipedia infobox, cross-checked against the official EIU PR and the 2018 ESPN Clemson hire story (202 redirect, real URL). Sources verified from this IP: Wikipedia (200), official EIU PR (200), ESPN (202, real URL); the Courier-Press hire story is a real URL but 402 (paywall) from this IP; the old Clemson profile (clemsontigers.com/coaches/marty-simmons) 404s - excluded.",
@@ -28845,7 +28853,11 @@
      "Sources: sports-reference.com/cbb/players/marty-simmons-1.html; eiupanthers.com (Simmons EIU bio, 1652)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$167,063/yr (unchanged from 2022)",
+   "Extras": "Contract through March 2029 (2-yr extension April 2026, no pay raise); EIU 2nd-highest paid HC"
+  }
  },
  {
   "School": "Eastern Michigan",
@@ -32792,7 +32804,9 @@
    "https://catamountsports.com/sports/mens-basketball/roster/coaches/mark-prosser/1209",
    "https://en.wikipedia.org/wiki/Western_Carolina_Catamounts_men%27s_basketball",
    "https://everycollegecoach.com/coaches/mark-prosser/",
-   "en.wikipedia.org/wiki/Mark_Prosser"
+   "en.wikipedia.org/wiki/Mark_Prosser",
+   "heraldonline.com (Prosser Winthrop contract, 2021/8/12)",
+   "winthrop.edu (Prosser extension, 2025/5/19)"
   ],
   "ResearchDate": "2026-11-30",
   "Playing": [
@@ -32810,7 +32824,11 @@
      "Sources: en.wikipedia.org/wiki/Mark_Prosser"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$210K base + $500/mo car allowance (5-yr, 2021); extension through 2028-29",
+   "Extras": "5-yr contract (July 2021-June 2026, $210K base); extension through 2028-29 (May 2025); 2nd-highest paid at Winthrop"
+  }
  },
  {
   "School": "Alabama A&M",
@@ -35777,7 +35795,8 @@
    "https://en.wikipedia.org/wiki/Marvin_Menzies",
    "https://www.sports-reference.com/cbb/coaches/marvin-menzies-1.html",
    "ncaa.com (Menzies UNLV, 2016/4/17)",
-   "en.wikipedia.org/wiki/Marvin_Menzies"
+   "en.wikipedia.org/wiki/Marvin_Menzies",
+   "kcroos.com (Menzies UMKC bio, 1135)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -35794,7 +35813,11 @@
      "Sources: ncaa.com (Menzies UNLV, 2016/4/17); en.wikipedia.org/wiki/Marvin_Menzies"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 UMKC, no salary found in search)",
+   "Extras": "UMKC HC 2022-26 (273 career wins); Summit League COY 2024"
+  }
  },
  {
   "School": "VMI",
@@ -37394,7 +37417,9 @@
    "https://msubobcats.com/news/2023/4/17/matt-logie-named-montana-state-head-mens-basketball-coach",
    "https://www.sports-reference.com/cbb/schools/montana-state/men/2024-schedule.html",
    "en.wikipedia.org/wiki/Matt_Logie",
-   "msubobcats.com (Logie MSU, 2023/4/17)"
+   "msubobcats.com (Logie MSU, 2023/4/17)",
+   "montanasports.com (Logie MSU contract)",
+   "msubobcats.com (Logie extension, 2026/8/19)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -37413,7 +37438,11 @@
      "Sources: en.wikipedia.org/wiki/Matt_Logie; msubobcats.com (Logie MSU, 2023/4/17)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$189K (2023) -> $197K (2024 extension)",
+   "Extras": "5-yr (2023-2028, $197K/yr); $50K retention incentive; buyout $500K (Yr1-3); extension through 2029-30 (2026)"
+  }
  },
  {
   "School": "NJIT",
