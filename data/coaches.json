@@ -15703,7 +15703,7 @@
    "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Todd Lee (basketball)' page is a stub; coaching-career table did not render. Hired at South Dakota 2018; prior stints and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: verified NONE at South Dakota \u2014 66-52 (2018-22), 0 NCAA, 0 Summit title; Summit League Coach of the Year 2020-21 (SR + SD official).",
   "Compensation": {
    "AnnualSalary": "$265,000 (South Dakota, 2018-2022)",
    "Extras": "$265K/yr (South Dakota, 2018-22) \u2192 $276K (2022); $2,500 bonus per postseason game; prior: South Dakota State assistant (5 seasons), South Dakota head coach (4 seasons); fired 2022",
@@ -15930,13 +15930,52 @@
     "UndergraduateDegree": "B.A."
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "SWAC",
+    "Result": "Tournament Champion; NCAA",
+    "School": "Texas Southern"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "SWAC",
+    "Result": "Tournament Champion; NCAA",
+    "School": "Texas Southern"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "SWAC",
+    "Result": "Tournament Champion; NCAA",
+    "School": "Texas Southern"
+   },
+   {
+    "Season": "2006-07",
+    "Tournament": "Sun Belt",
+    "Result": "Tournament Champion; NCAA (as North Texas HC)",
+    "School": "North Texas"
+   },
+   {
+    "Season": "2009-10",
+    "Tournament": "Sun Belt",
+    "Result": "Regular-Season + Tournament Champion; NCAA (as North Texas HC)",
+    "School": "North Texas"
+   },
+   {
+    "Season": "2014-15",
+    "Tournament": "NCAA",
+    "Result": "(as LSU HC)",
+    "School": "LSU"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Johnny_Jones",
-   "https://lsusports.net/staff/johnny-jones"
+   "https://lsusports.net/staff/johnny-jones",
+   "https://www.sports-reference.com/cbb/coaches/johnny-jones-2.html",
+   "https://www.winsipedia.com/cbb/coaches/johnny-jones"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Johnny Jones' is a disambig page; no clean article for the TX Southern basketball coach. Prior roles and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 Texas Southern 133-125 (2018-26), SWAC tournament champion + NCAA 2020-21/21-22/22-23; earlier \u2014 North Texas Sun Belt tourney champion + NCAA 2006-07 & 2009-10 (reg+tourney champ), LSU NCAA 2014-15 (SR + Winsipedia).",
   "Compensation": {
    "AnnualSalary": "$50,000 (Texas Southern, 2018-19) \u2192 $250,000 (2019-21) \u2192 $283,000 (2025)",
    "Extras": "$50K (2018-19, LSU buyout offset) \u2192 $250K (2019-21) \u2192 $275K (2023) \u2192 $283K (2025); $200K retention bonus (Aug 2018, back pay); prior: LSU (fired 2017, $400K/yr buyout), Louisville (2014-17, 25-win season 2016-17); then Texas Southern (7 seasons, 2025-26)",
@@ -15971,13 +16010,28 @@
     "UndergraduateDegree": "General Studies"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "CIT",
+    "Result": "Invitation (season ended due to COVID-19)",
+    "School": "UC Riverside"
+   },
+   {
+    "Season": "2019-20",
+    "Tournament": "CBI",
+    "Result": "Invitation (season ended due to COVID-19)",
+    "School": "UC Riverside"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/David_Patrick",
-   "https://hornetsports.com/sports/mens-basketball/roster/coaches/david-patrick/912"
+   "https://hornetsports.com/sports/mens-basketball/roster/coaches/david-patrick/912",
+   "https://en.wikipedia.org/wiki/David_Patrick_(basketball)",
+   "https://soonersports.com/sports/mens-basketball/roster/coaches/david-patrick/626"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "No clean Wikipedia article for the UC Riverside basketball coach. Hired 2018; prior roles and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 UC Riverside 27-38 (2018-20), 0 NCAA/Big West title; 2019-20 CIT + CBI invitations (season cut short by COVID-19) (Wikipedia + Oklahoma official).",
   "Compensation": {
    "AnnualSalary": "$261,000 (UC Riverside, 2018-2023)",
    "Extras": "5-yr $261K/yr contract (UC Riverside, 2018-23) + performance clauses; prior: TCU assistant (2 seasons, Jamie Dixon staff), LSU assistant, Saint Mary's assistant, Nicholls St. assistant; then UC Riverside (5 seasons)",
@@ -17507,13 +17561,34 @@
     "UndergraduateDegree": "B.S. Psychology"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "NCAA",
+    "Result": "Big West tournament winner; NCAA (as Cal State Fullerton assistant)",
+    "School": "Cal State Fullerton"
+   },
+   {
+    "Season": "2016-17",
+    "Tournament": "CIT",
+    "Result": "(as Cal State Fullerton assistant)",
+    "School": "Cal State Fullerton"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "CIT",
+    "Result": "(as Cal State Fullerton assistant)",
+    "School": "Cal State Fullerton"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/John_Smith_(basketball,_born_1968)",
-   "https://gopoly.com/sports/mens-basketball/roster/coaches/john-smith/915"
+   "https://gopoly.com/sports/mens-basketball/roster/coaches/john-smith/915",
+   "https://en.wikipedia.org/wiki/John_Smith_(basketball,_born_1969)",
+   "https://gopoly.com/news/2019/3/28/3_28_2019_3319"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'John Smith (basketball, born 1968)' is a stub; no clean coaching-career table. Hired at Cal Poly 2019; prior stints and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 Cal Poly 30-117 (2019-24), 0 NCAA/Big West title (none); as Cal State Fullerton assistant \u2014 2018 NCAA (Big West tourney winner), CIT 2017 & 2019 (Wikipedia + Cal Poly official).",
   "Compensation": {
    "AnnualSalary": "$350,004 (Cal Poly, 2019-2024) \u2192 $264,799 (2024)",
    "Extras": "$350,004/yr (Cal Poly, 2019-24) \u2192 $264,799 (2024); no First Four bonus; 50% base salary if early termination; prior: no D1 head coaching experience; then Cal Poly (5 seasons, 25-87, fired 2024)",
@@ -17596,13 +17671,52 @@
     "UndergraduateDegree": "Business Management"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "AAC",
+    "Result": "Regular-Season Champion",
+    "School": "Cincinnati"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "AAC",
+    "Result": "Tournament Championship Game (lost to Houston, an eventual Final Four team)",
+    "School": "Cincinnati"
+   },
+   {
+    "Season": "2016-17",
+    "Tournament": "NCAA",
+    "Result": "Round of 64 (as NKU HC)",
+    "School": "NKU"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "Horizon League",
+    "Result": "Regular-Season Champion; NIT First Round (as NKU HC)",
+    "School": "NKU"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "NCAA",
+    "Result": "Round of 64 (as NKU HC)",
+    "School": "NKU"
+   },
+   {
+    "Season": "2014-15",
+    "Tournament": "NIT",
+    "Result": "Second Round (as Alabama interim HC)",
+    "School": "Alabama"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/John_Brannen_(basketball)",
-   "https://gobearcats.com/staff/john-brannen"
+   "https://gobearcats.com/staff/john-brannen",
+   "https://sports-reference.com/cbb/coaches/john-brannen-1.html",
+   "https://gobearcats.com/news/2019/04/14/john-brannen-named-cincinnati-mens-basketball-coach"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'John Brannen (basketball)' is a stub; coaching-career table did not render. Prior roles (Cincinnati 2019-) and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 Cincinnati 32-20 (2019-21), AAC reg-champ 2019-20, AAC tournament final 2020-21 (lost to Houston); earlier \u2014 NKU NCAA 2016-17 & 2018-19, Horizon reg-champ + NIT 2017-18; Alabama (interim) NIT 2nd round 2014-15 (Wikipedia + SR + Cincinnati official).",
   "Playing": [
    {
     "Team": "Morehead State",
@@ -17829,7 +17943,8 @@
    "AnnualSalary": "$335,575 (Elon, 2019) \u2192 $410,005 (2020) \u2192 $421,246 (2021)",
    "Extras": "$336K (Elon, 2019) \u2192 $410K (2020) \u2192 $421K (2021); prior: Ohio State assistant (2017-19, Chris Holtmann staff, 2 NCAA Tournaments), Duke director of basketball operations (2002-08, 2001 national championship, 2 Final Fours), Indiana student assistant (1994-98, Bob Knight staff); then Elon (2 seasons, 2019-21)",
    "Sources": "furp.org (Form 990 data), elonphoenix.com (hiring details)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at Elon per SR + Elon official \u2014 33-52 (2019-22), 0 NCAA, 0 CAA title. (Wikipedia's 'NCAA Tournament Champion' rows for 2019-20/2020-21 are erroneous \u2014 contradict the 33-52 record and the CREG/CTRN/NCAA=0 totals.)"
  },
  {
   "School": "Evansville",
