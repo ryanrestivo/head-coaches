@@ -23438,7 +23438,9 @@
    "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
    "https://wsucougars.com/news/2019/03/27/kyle-smith-named-cougar-basketball-head-coach",
    "en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
-   "sports-reference.com (Kyle Smith coaching)"
+   "sports-reference.com (Kyle Smith coaching)",
+   "sportsdata.usatoday.com (Smith WSU salary, 5903)",
+   "spokesman.com (Smith buyout, 2024/3/27)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "2019 hire at Washington State (well-documented). Prior USF + later Stanford tenures not cleanly extracted (year ranges missing) - flagged.",
@@ -23457,7 +23459,11 @@
      "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball); sports-reference.com (Kyle Smith coaching)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1.2M (2023) -> $1.3M (2024) -> $1.5M (2025-26)",
+   "Extras": "6-yr $1.4M/yr (2019); max bonus $350-385K; buyout $750K (when left for Stanford, 2024)"
+  }
  },
  {
   "School": "William & Mary",
@@ -25051,7 +25057,8 @@
    "https://niuhuskies.com/news/2017/4/28/lamar-chapman-joins-niu-mens-basketball-staff.aspx",
    "https://ccsubluedevils.com/athletics/directory/bios/Lamar_Chapman",
    "https://mlive.com/sports/2021/01/northern-illinois-fires-mark-montgomery-names-muskegon-heights-native-interim-head-coach.html",
-   "niuhuskies.com (Chapman NIU bio, 837)"
+   "niuhuskies.com (Chapman NIU bio, 837)",
+   "niuhuskies.com (Chapman NIU bio, 1096)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Postseason: as interim HC \u2014 NIU 2-9 (2020-21), 0 NCAA/MAC title (none); as NIU assistant (4 seasons) \u2014 MAC tournament semifinals 2018-19 (first since 2003) (NIU official + mlive).",
@@ -25070,7 +25077,11 @@
      "Sources: niuhuskies.com (Chapman NIU bio, 837)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 no salary found in search)",
+   "Extras": "NIU interim HC 2021; previously Stony Brook (9 seasons); Muskegon Heights HS COY"
+  }
  },
  {
   "School": "Penn St.",
@@ -42043,7 +42054,8 @@
    "https://southernmiss.com/news/2012/1/23/Leonard_Perry_Joins_Southern_Miss_as_Assistant_Men_s_Basketball_Coach",
    "https://govandals.com/news/2001/3/20/perry_hired_as_vandals_head_basketball_coach.aspx",
    "sports-reference.com/cbb/players/leonard-perry-1.html",
-   "weberstatesports.com (Perry bio, 999)"
+   "weberstatesports.com (Perry bio, 999)",
+   "pacifictigers.com (Perry Pacific, 2021/7/7)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -42061,7 +42073,11 @@
      "Sources: sports-reference.com/cbb/players/leonard-perry-1.html; weberstatesports.com (Perry bio, 999)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 no salary found in search)",
+   "Extras": "Pacific HC 2021-; previously Idaho (5 yrs), Indiana Pacers, Colorado State, Weber State"
+  }
  },
  {
   "School": "Penn St.",
@@ -46419,7 +46435,9 @@
    "https://www.sports-reference.com/cbb/coaches/kyle-smith-2.html",
    "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420",
    "en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
-   "sports-reference.com (Kyle Smith coaching)"
+   "sports-reference.com (Kyle Smith coaching)",
+   "sportsdata.usatoday.com (Smith Stanford, 5903)",
+   "spokesman.com (Smith Stanford, 2024/3/27)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -46437,7 +46455,11 @@
      "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball); sports-reference.com (Kyle Smith coaching)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Stanford is private)",
+   "Extras": "Stanford HC 2024-; 21-14 (2024-25), 20-13 (2025-26)"
+  }
  },
  {
   "School": "Tennessee Martin",
@@ -51394,7 +51416,8 @@
    "https://everycollegecoach.com/coaches/kory-barnett/",
    "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/oruathletics.com/documents/2026-11-10/2026-27_MBB_Game_Notes_TU.pdf",
    "oruathletics.com (Barnett ORU bio, 638)",
-   "oruathletics.com (Barnett staff, 276)"
+   "oruathletics.com (Barnett staff, 276)",
+   "oruathletics.com (Barnett ORU bio, 764)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at Oral Roberts (2025-26) \u2014 10-23, Summit tournament (beat Kansas City, lost to North Dakota State), 0 NCAA, 0 Summit title; earlier as assistant \u2014 4x NCAA Sweet Sixteen (2012-13 Indiana, 2013-14/2014-15/2016-17 UCLA), 2x First Four (2017-18 UCLA, 2022-23 Nevada), 1x First Round (2023-24 Nevada) (ORU media guide).",
@@ -51413,7 +51436,11 @@
      "Sources: oruathletics.com (Barnett ORU bio, 638); oruathletics.com (Barnett staff, 276)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 no salary found in search)",
+   "Extras": "ORU HC 2025-; previously UCLA, Nevada, West Virginia"
+  }
  },
  {
   "School": "Penn",
@@ -54454,7 +54481,8 @@
    "https://cbulancers.com/documents/download/2026/10/22/1_NF.pdf",
    "https://cbulancers.com/sports/mens-basketball/coaches/overall",
    "https://www.sports-reference.com/cbb/schools/california-baptist/men",
-   "cbulancers.com (Getter CBU bio, 362)"
+   "cbulancers.com (Getter CBU bio, 362)",
+   "cbulancers.com (Getter CBU bio, 755)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -54472,7 +54500,11 @@
      "Sources: cbulancers.com (Getter CBU bio, 362)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 no salary found in search)",
+   "Extras": "CBU HC 2026- (first HC); previously Notre Dame (Assoc HC), Virginia (Assoc HC, 2019 NCAA Champion)"
+  }
  },
  {
   "School": "Cal St. Bakersfield",
