@@ -31350,10 +31350,28 @@
    "https://soonersports.com/news/2021/4/2/porter-moser-to-lead-mens-basketball-program",
    "https://en.wikipedia.org/wiki/Oklahoma_Sooners_men%27s_basketball",
    "https://collegebasketball.nbcsports.com/2022/03/13/tulsa-basketball-coach-frank-haith-resigns-after-8-years",
-   "https://espn.com/mens-college-basketball/story/_/id/14967272/ranking-ncaa-tournament-coaches-players-1-68"
+   "https://espn.com/mens-college-basketball/story/_/id/14967272/ranking-ncaa-tournament-coaches-players-1-68",
+   "tulsahurricane.com (Haith bio, 1798)",
+   "en.wikipedia.org/wiki/Frank_Haith"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "School corrected Oklahoma->Tulsa: Haith was Tulsa HC 2014-22 (named 30th HC April 2014). 'Oklahoma' did not match any Haith move. | Source: https://tulsahurricane.com/news/2022/3/12/mens-basketball-frank-haith-announces-resignation-as-tulsa-basketball-coach"
+  "ReviewNote": "School corrected Oklahoma->Tulsa: Haith was Tulsa HC 2014-22 (named 30th HC April 2014). 'Oklahoma' did not match any Haith move. | Source: https://tulsahurricane.com/news/2022/3/12/mens-basketball-frank-haith-announces-resignation-as-tulsa-basketball-coach",
+  "Playing": [
+   {
+    "Team": "Elon",
+    "Position": "Student Assistant (not a player)",
+    "Start": "1984",
+    "End": "1988",
+    "Points": "\u2014 (paid own way, not a player)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Elon 1984-88 (paid own way, not a player); student assistant 1986",
+     "Then coaching (Wake Forest, UNC Wilmington, Texas A&M, Penn State, Texas, Miami, Missouri, Tulsa)",
+     "Sources: tulsahurricane.com (Haith bio, 1798); en.wikipedia.org/wiki/Frank_Haith"
+    ]
+   }
+  ]
  },
  {
   "School": "Radford",
@@ -32050,9 +32068,26 @@
    "https://www.sports-reference.com/cbb/coaches/greg-young-4.html",
    "https://www.southland.org/staff.aspx?staff=56",
    "https://troytrojans.com/sports/mens-basketball/roster/coaches/greg-young/1888",
-   "https://utamavs.com/sports/mens-basketball/coaches/overall"
+   "https://utamavs.com/sports/mens-basketball/coaches/overall",
+   "en.wikipedia.org/wiki/Greg_Young_(basketball)"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Howard Payne",
+    "Position": "\u2014",
+    "Start": "1983",
+    "End": "1986",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Howard Payne 1983-86 (3 seasons, Div II); 4-year letterman; senior captain",
+     "Then coaching (Lamar CC, Hill College, Jacksonville College, UT Arlington, Troy, Maryland)",
+     "Sources: en.wikipedia.org/wiki/Greg_Young_(basketball)"
+    ]
+   }
+  ]
  },
  {
   "School": "UT Rio Grande Valley",
@@ -34267,9 +34302,26 @@
    "https://umassathletics.com/staff-directory/frank-martin/852",
    "https://en.wikipedia.org/wiki/Frank_Martin_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/frank-martin-1.html",
-   "https://www.wltx.com/article/sports/ncaa/ncaab/martin-umass/101-5ed55843-1db3-43a5-9bb6-63b8835fec5a"
+   "https://www.wltx.com/article/sports/ncaa/ncaab/martin-umass/101-5ed55843-1db3-43a5-9bb6-63b8835fec5a",
+   "sports-reference.com/cbb/players/frank-martin-3.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Hofstra",
+    "Position": "Forward",
+    "Start": "1983",
+    "End": "1987",
+    "Points": "1.9 PPG (58 games, 4 seasons)",
+    "Rebounds": "1.5 RPG",
+    "Assists": "0.6 APG",
+    "Honors": [
+     "Hofstra 1983-87 (4 seasons, ECC), Forward, 1.9 PPG (58 games), 1.5 RPG",
+     "Then coaching (St. Peter's, Duquesne, Long Beach State, Massachusetts, etc.)",
+     "Sources: sports-reference.com/cbb/players/frank-martin-3.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Miami OH",
@@ -34438,9 +34490,26 @@
    "https://mvsusports.com/sports/mens-basketball/roster/coaches/george-ivory/569",
    "https://en.wikipedia.org/wiki/George_Ivory_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/george-ivory-1.html",
-   "https://hoopdirt.com/ivory-out-as-head-basketball-coach-at-mississippi-valley-state/"
+   "https://hoopdirt.com/ivory-out-as-head-basketball-coach-at-mississippi-valley-state/",
+   "sports-reference.com/cbb/players/george-ivory-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Mississippi Valley State",
+    "Position": "Guard",
+    "Start": "1983",
+    "End": "1987",
+    "Points": "14.6 PPG (115 games, 4 seasons); 21.8 PPG (SR)",
+    "Rebounds": "2.3 RPG",
+    "Assists": "4.9 APG",
+    "Honors": [
+     "Mississippi Valley State 1983-87 (4 seasons, SWAC), Guard, 14.6 PPG (115 games), 4.9 APG; 21.8 PPG (SR)",
+     "Then coaching (MVSU)",
+     "Sources: sports-reference.com/cbb/players/george-ivory-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Missouri",
@@ -35852,9 +35921,26 @@
    "https://en.wikipedia.org/wiki/George_Halcovage",
    "https://www.sports-reference.com/cbb/coaches/george-halcovage-1.html",
    "https://en.wikipedia.org/wiki/2023%E2%80%9324_Buffalo_Bulls_men%27s_basketball_team",
-   "https://everycollegecoach.com/coaches/george-halcovage/"
+   "https://everycollegecoach.com/coaches/george-halcovage/",
+   "en.wikipedia.org/wiki/George_Halcovage"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Babson",
+    "Position": "Guard",
+    "Start": "2004",
+    "End": "2008",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Babson 2004-08 (4 seasons, NEIAC), Guard",
+     "Then coaching (Babson, Drexel, Buffalo)",
+     "Sources: en.wikipedia.org/wiki/George_Halcovage"
+    ]
+   }
+  ]
  },
  {
   "School": "Cal St. Northridge",
