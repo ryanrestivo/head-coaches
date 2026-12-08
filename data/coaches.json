@@ -200,9 +200,20 @@
   "Sources": [
    "https://goarmywestpoint.com/sports/mens-basketball/roster/coaches/jimmy-allen/1797",
    "https://averettcougars.com/sports/mens-basketball/roster/coaches/jimmy-allen/77",
-   "https://roanoke.com/sports/new-army-basketball-coach-praises-timesland-influences/article_36177b83-aa87-5b5f-9d90-f58fa0eda7d0.html"
+   "https://roanoke.com/sports/new-army-basketball-coach-praises-timesland-influences/article_36177b83-aa87-5b5f-9d90-f58fa0eda7d0.html",
+   "https://www.sports-reference.com/cbb/coaches/jimmy-allen-1.html",
+   "https://en.wikipedia.org/wiki/Jimmy_Allen_(basketball)"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "CBI",
+    "Result": "Quarterfinal",
+    "School": "Army"
+   }
+  ],
+  "ReviewNote": "Postseason: Army 2020-21 CBI Quarterfinal (Wikipedia + SR). 98-112 in 7 Army seasons, otherwise no NCAA or Patriot title."
  },
  {
   "School": "Canisius",
@@ -303,7 +314,9 @@
   ],
   "Sources": [
    "https://gogriffs.com/sports/mens-basketball/roster/coaches/reggie-witherspoon/673",
-   "https://www.ubbullrun.com/2016/5/28/11772736/canisius-golden-griffins-reggie-witherspoon-hire-head-coach-buffalo-bulls"
+   "https://www.ubbullrun.com/2016/5/28/11772736/canisius-golden-griffins-reggie-witherspoon-hire-head-coach-buffalo-bulls",
+   "https://gogriffs.com/sports/mens-basketball/roster/coaches/reggie-witherspoon/743",
+   "https://en.wikipedia.org/wiki/Reggie_Witherspoon_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -325,7 +338,34 @@
    "AnnualSalary": "$251,756 (Canisius, 2016-2021)",
    "Extras": "$252K (Canisius, 2016-21); prior: UB (13 seasons, 198-228 career, 2x MAC COTY, fired 2013), Chattanooga assistant (2015-16); then Canisius (7 seasons, 2016-23)",
    "Sources": "buffalonews.com (salary details), espn.com (hiring details), maacsports.com (hiring details)"
-  }
+  },
+  "PostseasonExperience": [
+   {
+    "Season": "2016-17",
+    "Tournament": "CIT",
+    "Result": "First Round",
+    "School": "Canisius"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "Canisius"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "MAAC",
+    "Result": "Regular-Season Champion (shared)",
+    "School": "Canisius"
+   },
+   {
+    "Season": "2008-09",
+    "Tournament": "MAC",
+    "Result": "Regular-Season Champion",
+    "School": "Buffalo"
+   }
+  ],
+  "ReviewNote": "Postseason: Canisius CIT 2016-17 + CBI 2017-18 (first rounds), MAAC reg-season champ 2017-18; Buffalo MAC reg-season champ 2008-09 (Canisius official + Wikipedia + SR)."
  },
  {
   "School": "Central Connecticut",
@@ -414,7 +454,8 @@
    "AnnualSalary": "$140,758 (Central Connecticut)",
    "Extras": "Contract runs through 4/14/2021; Receives $37,500 in supplemental compensation. Receives $2,500 for a top 4 finish in the NEC.",
    "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at CCU \u2014 40-104 (2016-21), no NCAA/NIT/CBI/CIT and no NEC title (Wikipedia + ccsubluedevils.com)."
  },
  {
   "School": "Columbia",
@@ -775,7 +816,8 @@
    "http://www.denverpioneers.com/sports/m-baskbl/mtt/billups_rodney00.html",
    "http://www.denverpioneers.com/sports/m-baskbl/mtt/rodney_billups_1008538.html",
    "http://www.denverpost.com/colleges/ci_29636497/rodney-billups-named-denver-pioneers-mens-basketball-coach",
-   "http://www.nba.com/dleague/news/draft_board.html"
+   "http://www.nba.com/dleague/news/draft_board.html",
+   "https://denverpost.com/2021/3/1/rodney-billups-denver-basketball-era-ends"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -789,7 +831,16 @@
    "AnnualSalary": "~$400,000 (Denver, 2016-2020)",
    "Extras": "~$400K/yr (Denver, 2016-20); then Denver Nuggets assistant coach / Director of Player Development (2020-)",
    "Sources": "midmajormadness.com (contract database), basketball.realgm.com (NBA staff details)"
-  }
+  },
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "Summit League",
+    "Result": "Tournament (1 win, over Oral Roberts)",
+    "School": "Denver"
+   }
+  ],
+  "ReviewNote": "Postseason: Denver 48-94 (2016-21), no NCAA/NIT/CBI/CIT and no Summit title; only the 2018 Summit League tournament (1 win over Oral Roberts) (Wikipedia + Denver Post)."
  },
  {
   "School": "Detroit Mercy",
@@ -887,7 +938,9 @@
      "Played for Harlem Globetrotters (2000-01)"
     ]
    }
-  ]
+  ],
+  "PostseasonExperience": [],
+  "ReviewNote": "Postseason: verified NONE at Detroit Mercy \u2014 16-47 (2016-18), 0 NCAA, 0 Horizon titles (SR + Wikipedia)."
  },
  {
   "School": "Drake",
@@ -1690,7 +1743,9 @@
    "AnnualSalary": "$300,000 (base, Little Rock, 2016-17)",
    "Extras": "$300K base + bonuses; now assistant at Georgia Tech",
    "Sources": "nwaonline.com (salary details), en.wikipedia.org (current position)"
-  }
+  },
+  "PostseasonExperience": [],
+  "ReviewNote": "Postseason: verified NONE at Little Rock \u2014 22-42 (2016-18), 0 NCAA, 0 Sun Belt titles (SR + Wikipedia)."
  },
  {
   "School": "Memphis",
