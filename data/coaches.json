@@ -7882,7 +7882,9 @@
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Archie_Miller",
-   "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)"
+   "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)",
+   "cjonline.com (Miller URI hire, 7097919001)",
+   "independentri.com (Miller status)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 \u2192 Indiana 2014-2018 \u2192 Memphis 2018-2021 is well-documented; specific records/titles not extracted \u2014 flagged for Ryan to verify.",
@@ -7903,9 +7905,8 @@
    }
   ],
   "Compensation": {
-   "AnnualSalary": "$1,400,000 (Year 1-2, Indiana)",
-   "Extras": "$550K base; $1.4M (Year 1-2) rising to $1.9M (Year 3-5) + incentives",
-   "Sources": "indystar.com (contract details)"
+   "AnnualSalary": "$1.4M (2022-23, 2023-24) -> $1.9M (2024-25, 2025-26, 2026-27)",
+   "Extras": "5-yr $8.5M contract; base $400K/yr + Ryan Center gate receipts + appearance fees ($200K/$450K) + $500K retention bonuses (Sept 2024, 2025)"
   }
  },
  {
@@ -22030,7 +22031,8 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Aaron_McKie_(basketball)",
    "https://now.temple.edu/news/2018-04-11/fran-dunphy-coach-2018-19-season-aaron-mckie-named-successor",
-   "https://www.basketball-reference.com/players/m/mckieaa01.html"
+   "https://www.basketball-reference.com/players/m/mckieaa01.html",
+   "247sports.com (Temple salary docs, 250435186)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Postseason: verified NONE at Temple \u2014 52-56 (2019-23), 0 NCAA, 0 AAC title (SR + Temple official).",
@@ -22048,7 +22050,11 @@
      "1994 NBA draft 1st rd (17th, Portland Trail Blazers)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$852,087 (2019, Temple disclosure)",
+   "Extras": "Temple salary disclosure (PA Right-to-Know Laws); tenure 2019-2023 (peaked $1.26M in 2022)"
+  }
  },
  {
   "School": "Tennessee Tech",
@@ -30264,10 +30270,16 @@
    "https://www.nytimes.com/athletic/6200356/2025-03-13/minnesota-fires-ben-johnson-mens-basketball",
    "https://www.espn.com/mens-college-basketball/story/_/id/44233217/minnesota-fires-coach-ben-johnson-four-seasons",
    "https://www.startribune.com/ben-johnson-minnesota-gophers-basketball-fired/601235126",
-   "https://en.wikipedia.org/wiki/Ben_Johnson_(basketball)"
+   "https://en.wikipedia.org/wiki/Ben_Johnson_(basketball)",
+   "espn.com (Johnson firing, id/44233217)",
+   "sportsdata.usatoday.com (Ben Johnson salary)"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "CSV row '2021 Minnesota B10, Previous = Xavier / Assistant Coach' matches: named the 18th head coach in program history on March 22, 2021 (gophersports bio + Wikipedia), replacing Richard Pitino (fired March 15, 2021 after eight seasons); first-time head coach (ESPN), coming off three seasons as an assistant at Xavier (ESPN + Star Tribune). NOT CURRENT: fired March 13, 2025 at ~1-2 a.m., hours after the 72-64 first-round loss to Northwestern in the Big Ten tournament (NYT/Athletic + ESPN + CBS + USA Today + Fox9 + Star Tribune); ~$2.92M buyout with two contract years left; 0 NCAA Tournament appearances in four seasons; 22-57 in Big Ten play; never won a Big Ten season; best year 2023-24 (19-15, the only above-.500 season, NIT win). Record per every source (ESPN, NYT, CBS, Star Tribune, USA Today, Fox9, 247sports, Wikipedia, sports-reference, basketballquant - all agree): 13-17 (2021-22, 4-16 Big Ten) + 9-22 (2022-23, 2-17) + 19-15 (2023-24, 9-11) + 15-17 (2024-25, 7-13) = 56-71 (.441). Background: 16 assistant seasons at Dayton, Pan American, Northern Iowa and Nebraska (Fox9 - NO YEARS in any of my sources for these four stops, attached with null Start/End rather than guess, FLAGGED), then Minnesota assistant 2013-18 under Pitino (Star Tribune 'three years... from 2013-18' - the dates; NYT + ESPN say 'five seasons' on Pitino's staff - 2013-14 through 2017-18 is five seasons, consistent; used 2013-18), Xavier assistant 3 seasons 2018-21 (ESPN + Star Tribune), Minnesota HC 2021-25, Orlando Magic (NBA) assistant 2025-present (Wikipedia: 'currently an assistant coach for the Orlando Magic'). Postseason as HC: only the 2023-24 NIT appearance with one win (MPR 'a spot in the NIT'; Fox9 'won a game in the NIT'); 1-4 all-time in the Big Ten tournament (NYT) - no notable result, not attached. Education: played at Northwestern then Minnesota (Wikipedia) - degree type/year not stated in any of my sources, so the Education array is intentionally empty (no-fabrication). Sources: gophersports bio (full text), NYT/Athletic (full text), ESPN (full text), Star Tribune (full text), Wikipedia (full text); CBS + USA Today + Fox9 + MPR + 247sports + sports-reference + basketballquant corroborate (not in top-5)."
+  "ReviewNote": "CSV row '2021 Minnesota B10, Previous = Xavier / Assistant Coach' matches: named the 18th head coach in program history on March 22, 2021 (gophersports bio + Wikipedia), replacing Richard Pitino (fired March 15, 2021 after eight seasons); first-time head coach (ESPN), coming off three seasons as an assistant at Xavier (ESPN + Star Tribune). NOT CURRENT: fired March 13, 2025 at ~1-2 a.m., hours after the 72-64 first-round loss to Northwestern in the Big Ten tournament (NYT/Athletic + ESPN + CBS + USA Today + Fox9 + Star Tribune); ~$2.92M buyout with two contract years left; 0 NCAA Tournament appearances in four seasons; 22-57 in Big Ten play; never won a Big Ten season; best year 2023-24 (19-15, the only above-.500 season, NIT win). Record per every source (ESPN, NYT, CBS, Star Tribune, USA Today, Fox9, 247sports, Wikipedia, sports-reference, basketballquant - all agree): 13-17 (2021-22, 4-16 Big Ten) + 9-22 (2022-23, 2-17) + 19-15 (2023-24, 9-11) + 15-17 (2024-25, 7-13) = 56-71 (.441). Background: 16 assistant seasons at Dayton, Pan American, Northern Iowa and Nebraska (Fox9 - NO YEARS in any of my sources for these four stops, attached with null Start/End rather than guess, FLAGGED), then Minnesota assistant 2013-18 under Pitino (Star Tribune 'three years... from 2013-18' - the dates; NYT + ESPN say 'five seasons' on Pitino's staff - 2013-14 through 2017-18 is five seasons, consistent; used 2013-18), Xavier assistant 3 seasons 2018-21 (ESPN + Star Tribune), Minnesota HC 2021-25, Orlando Magic (NBA) assistant 2025-present (Wikipedia: 'currently an assistant coach for the Orlando Magic'). Postseason as HC: only the 2023-24 NIT appearance with one win (MPR 'a spot in the NIT'; Fox9 'won a game in the NIT'); 1-4 all-time in the Big Ten tournament (NYT) - no notable result, not attached. Education: played at Northwestern then Minnesota (Wikipedia) - degree type/year not stated in any of my sources, so the Education array is intentionally empty (no-fabrication). Sources: gophersports bio (full text), NYT/Athletic (full text), ESPN (full text), Star Tribune (full text), Wikipedia (full text); CBS + USA Today + Fox9 + MPR + 247sports + sports-reference + basketballquant corroborate (not in top-5).",
+  "Compensation": {
+   "AnnualSalary": "$1.95M (2021-22, first season) -> $2.08M (2024-25)",
+   "Extras": "$2.92M buyout (2 seasons remaining at firing); lowest salary in 18-team Big Ten"
+  }
  },
  {
   "School": "Miami (FL)",
@@ -34183,9 +34195,15 @@
    "https://www.uri.edu/news/2022/03/archie-miller-named-mens-basketball-head-coach/",
    "https://gorhody.com/staff-directory/archie-miller/454",
    "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)",
-   "https://www.sports-reference.com/cbb/coaches/archie-miller-1.html"
+   "https://www.sports-reference.com/cbb/coaches/archie-miller-1.html",
+   "cjonline.com (Miller URI hire, 7097919001)",
+   "independentri.com (Miller status)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1.4M (2022-23, 2023-24) -> $1.9M (2024-25, 2025-26, 2026-27)",
+   "Extras": "5-yr $8.5M contract; base $400K/yr + Ryan Center gate receipts + appearance fees ($200K/$450K) + $500K retention bonuses (Sept 2024, 2025)"
+  }
  },
  {
   "School": "SMU",
@@ -37553,9 +37571,14 @@
   "Sources": [
    "https://owlsports.com/sports/mens-basketball/roster/coaches/adam-fisher/5329",
    "https://www.sports-reference.com/cbb/coaches/adam-fisher-1.html",
-   "https://en.wikipedia.org/wiki/Adam_Fisher_(basketball)"
+   "https://en.wikipedia.org/wiki/Adam_Fisher_(basketball)",
+   "247sports.com (Temple salary docs, 250435186)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$820,156 (2023, first 9 months at Temple)",
+   "Extras": "Temple salary disclosure (PA Right-to-Know Laws)"
+  }
  },
  {
   "School": "Texas A&M\u2013Corpus Christi",
@@ -41536,13 +41559,14 @@
    "https://en.wikipedia.org/wiki/Ben_McCollum",
    "https://espn.com/mens-college-basketball/story/_/id/39853932/drake-names-ben-mccollum-next-men-basketball-coach",
    "https://nytimes.com/athletic/5384006/2024/04/01/drake-ben-mccollum-mens-basketball-coach",
-   "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html"
+   "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html",
+   "apnews.com (McCollum 6-yr contract)",
+   "espn.com (McCollum extension, id/48742959)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
-   "AnnualSalary": "~$275,000 (Drake, single season 2024-25)",
-   "Extras": "1 season at Drake (2024-25), won MVC regular-season + tournament titles and an NCAA Tournament win; then hired by Iowa (2025-26) for a 6-year, $22.75M deal ($500,000 base + $2.85M supplemental Y1 = $3.35M total); prior: Northwest Missouri State (D-II, 15 seasons)",
-   "Sources": "madaboutcollegesports.com (Drake salary, approx), thescore.com (Iowa contract), foxsports.com (Drake tenure note)"
+   "AnnualSalary": "$3.35M (2025-26) -> $4.35M (2026-27, after extension)",
+   "Extras": "6-yr $22.75M contract (base $500K + supplemental, through 2030-31); bonus up to $400K (nat'l champ), $75K (Big Ten title), $50K (conf tourney)"
   }
  },
  {
@@ -44339,7 +44363,9 @@
    "https://nytimes.com/athletic/5375398/2024/03/28/andy-enfield-coach-smu",
    "https://www.coachesdatabase.com/andy-enfield/",
    "https://hopkinssports.com/news/2023/6/5/mens-basketball-enfield-inducted-into-mac-hall-of-fame.aspx",
-   "https://hopkinssports.com/honors/hall-of-fame/andy-enfield/19"
+   "https://hopkinssports.com/honors/hall-of-fame/andy-enfield/19",
+   "sportico.com (SMU Enfield contract)",
+   "furp.org (Enfield Form 990)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -44356,7 +44382,11 @@
      "Sweet 16 (1991)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$7.54M total (calendar 2024, first partial year at SMU)",
+   "Extras": "Base $370,139 + bonus/incentive $3.45M + other reportable $3.72M (per SMU Form 990); 4th-highest college basketball coach pay (USA Today)"
+  }
  },
  {
   "School": "Sacramento St.",
@@ -48201,9 +48231,15 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Ben_McCollum",
    "https://storage.googleapis.com/hawkeyesports-prod/2025/11/12/HbX2EHHnhWz2anmxkY9lIaZsN9vW2R4dDX9v3nIw.pdf",
-   "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html"
+   "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html",
+   "apnews.com (McCollum 6-yr contract)",
+   "espn.com (McCollum extension, id/48742959)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3.35M (2025-26) -> $4.35M (2026-27, after extension)",
+   "Extras": "6-yr $22.75M contract (base $500K + supplemental, through 2030-31); bonus up to $400K (nat'l champ), $75K (Big Ten title), $50K (conf tourney)"
+  }
  },
  {
   "School": "La Salle",
@@ -51039,10 +51075,16 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Alex_Jensen",
    "https://utahutes.com/documents/download/2026/10/5/EXH_-_at_UNLV.pdf",
-   "https://www.sports-reference.com/cbb/coaches/alex-jensen-2.html"
+   "https://www.sports-reference.com/cbb/coaches/alex-jensen-2.html",
+   "ksl.com (Jensen contract, 51283010)",
+   "deseret.com (Jensen salary)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: verified NONE at Utah \u2014 13-22 (2025-26), 0 NCAA, 0 Big 12 title (SR + Wikipedia)."
+  "ReviewNote": "Postseason: verified NONE at Utah \u2014 13-22 (2025-26), 0 NCAA, 0 Big 12 title (SR + Wikipedia).",
+  "Compensation": {
+   "AnnualSalary": "$3.6M (2025-26, Year 1) -> $4.1M (2030-31, Year 6)",
+   "Extras": "6-yr $21.6M min / $26.1M max (through 2031); base $300K + appearance/fundraising $2.5M + outfitter $400K + multimedia $400K (8th-highest Big 12)"
+  }
  },
  {
   "School": "VCU",
