@@ -605,7 +605,8 @@
    "http://articles.philly.com/1995-03-29/news/25700441_1_brian-earl-princeton-team-danny-earl",
    "http://articles.philly.com/1996-01-11/sports/25654032_1_coach-carril-brian-earl-princeton",
    "http://cornellsun.com/2016/04/18/princeton-associate-head-coach-brian-earl-named-cornell-mens-basketball-head-coach/",
-   "https://news.cornell.edu/stories/2016/04/princetons-brian-earl-named-big-red-mens-basketball-coach"
+   "https://news.cornell.edu/stories/2016/04/princetons-brian-earl-named-big-red-mens-basketball-coach",
+   "sports-reference.com/cbb/players/brian-earl-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -613,6 +614,22 @@
     "Undergraduate College": "Princeton",
     "UndergraduateYear": 1999,
     "UndergraduateDegree": "Economics"
+   }
+  ],
+  "Playing": [
+   {
+    "Team": "Princeton",
+    "Position": "Guard",
+    "Start": "1995",
+    "End": "1999",
+    "Points": "12.3 PPG (116 games, 4 seasons)",
+    "Rebounds": "2.4 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Princeton 1995-99 (4 seasons, Ivy League), 12.3 PPG, 2.4 RPG, 2.1 APG (116 games)",
+     "Princeton NCAA Tournament 1996 (beat UCLA in Round of 64); then coaching (Coppin St., etc.)",
+     "Sources: sports-reference.com/cbb/players/brian-earl-1.html"
+    ]
    }
   ]
  },
@@ -24945,9 +24962,27 @@
    "http://www.ahsaa.com/Sports/Basketball/Basketball-Past-State-Champions",
    "https://12thman.com/news/2025/4/5/mens-basketball-alberts-tabs-mcmillan-as-mens-basketball-head-coach",
    "https://aggieswire.usatoday.com/story/sports/college/aggies/mens-basketball/2025/06/09/texas-aggies-basketball-bucky-mcmillan-jon-rothstein-ncaa-tournament-sec-standards/84121681007",
-   "https://samfordsports.com/news/2020/4/6/samford-names-bucky-mcmillan-head-mens-basketball-coach.aspx"
+   "https://samfordsports.com/news/2020/4/6/samford-names-bucky-mcmillan-head-mens-basketball-coach.aspx",
+   "sports-reference.com/cbb/players/bucky-mcmillan-1.html",
+   "espn.com (McMillan)"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Birmingham-Southern",
+    "Position": "Guard",
+    "Start": "2003",
+    "End": "2006",
+    "Points": "5.1 PPG (84 games, 3 seasons)",
+    "Rebounds": "1.8 RPG",
+    "Assists": "2.5 APG",
+    "Honors": [
+     "Birmingham-Southern (D2) 2003-06 (3 seasons), 5.1 PPG, 1.8 RPG, 2.5 APG",
+     "Then coaching (Alabama, etc.)",
+     "Sources: sports-reference.com/cbb/players/bucky-mcmillan-1.html; espn.com (McMillan)"
+    ]
+   }
+  ]
  },
  {
   "School": "Southeast Missouri St.",
@@ -34143,9 +34178,27 @@
    "https://letsgopeay.com/sports/mens-basketball/roster/coaches/corey-gipson/4234",
    "https://en.wikipedia.org/wiki/Corey_Gipson",
    "https://www.sports-reference.com/cbb/coaches/corey-gipson-1.html",
-   "https://www.shreveporttimes.com/story/sports/college/2022/03/21/northwestern-state-basketball-hires-corey-gipson-head-coach/9458467002"
+   "https://www.shreveporttimes.com/story/sports/college/2022/03/21/northwestern-state-basketball-hires-corey-gipson-head-coach/9458467002",
+   "sports-reference.com/cbb/players/corey-gipson-1.html",
+   "espn.com (Gipson)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Austin Peay",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2004",
+    "Points": "7.7 PPG (63 games, 2 seasons)",
+    "Rebounds": "2.3 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Austin Peay 2001-04 (2 seasons, 63 games), 7.7 PPG, 2.3 RPG, 2.1 APG",
+     "2003 All-OVC Tournament; then coaching at alma mater",
+     "Sources: sports-reference.com/cbb/players/corey-gipson-1.html; espn.com (Gipson)"
+    ]
+   }
+  ]
  },
  {
   "School": "Queens",
@@ -35136,9 +35189,27 @@
    "https://letsgopeay.com/staff-directory/corey-gipson/86",
    "https://en.wikipedia.org/wiki/Corey_Gipson",
    "https://www.sports-reference.com/cbb/coaches/corey-gipson-1.html",
-   "https://letsgopeay.com/news/2023/3/12/mens-basketball-alumnus-corey-gipson-named-14th-head-coach-in-austin-peay-mens-basketball-history.aspx"
+   "https://letsgopeay.com/news/2023/3/12/mens-basketball-alumnus-corey-gipson-named-14th-head-coach-in-austin-peay-mens-basketball-history.aspx",
+   "sports-reference.com/cbb/players/corey-gipson-1.html",
+   "espn.com (Gipson)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Austin Peay",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2004",
+    "Points": "7.7 PPG (63 games, 2 seasons)",
+    "Rebounds": "2.3 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Austin Peay 2001-04 (2 seasons, 63 games), 7.7 PPG, 2.3 RPG, 2.1 APG",
+     "2003 All-OVC Tournament; then coaching at alma mater",
+     "Sources: sports-reference.com/cbb/players/corey-gipson-1.html; espn.com (Gipson)"
+    ]
+   }
+  ]
  },
  {
   "School": "Bowling Green",
@@ -46292,9 +46363,26 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Brian_Earl",
    "https://tribeathletics.com/sports/mens-basketball/roster/coaches/brian-earl/3742",
-   "https://sports-reference.com/cbb/coaches/brian-earl-1.html"
+   "https://sports-reference.com/cbb/coaches/brian-earl-1.html",
+   "sports-reference.com/cbb/players/brian-earl-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Princeton",
+    "Position": "Guard",
+    "Start": "1995",
+    "End": "1999",
+    "Points": "12.3 PPG (116 games, 4 seasons)",
+    "Rebounds": "2.4 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Princeton 1995-99 (4 seasons, Ivy League), 12.3 PPG, 2.4 RPG, 2.1 APG (116 games)",
+     "Princeton NCAA Tournament 1996 (beat UCLA in Round of 64); then coaching (Coppin St., etc.)",
+     "Sources: sports-reference.com/cbb/players/brian-earl-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Wright St.",
@@ -50906,9 +50994,27 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Bucky_McMillan",
    "https://12thman.com/news/2025/04/05/alberts-tabs-mcmillan-as-mens-basketball-head-coach",
-   "https://www.sports-reference.com/cbb/coaches/bucky-mcmillan-1.html"
+   "https://www.sports-reference.com/cbb/coaches/bucky-mcmillan-1.html",
+   "sports-reference.com/cbb/players/bucky-mcmillan-1.html",
+   "espn.com (McMillan)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Birmingham-Southern",
+    "Position": "Guard",
+    "Start": "2003",
+    "End": "2006",
+    "Points": "5.1 PPG (84 games, 3 seasons)",
+    "Rebounds": "1.8 RPG",
+    "Assists": "2.5 APG",
+    "Honors": [
+     "Birmingham-Southern (D2) 2003-06 (3 seasons), 5.1 PPG, 1.8 RPG, 2.5 APG",
+     "Then coaching (Alabama, etc.)",
+     "Sources: sports-reference.com/cbb/players/bucky-mcmillan-1.html; espn.com (McMillan)"
+    ]
+   }
+  ]
  },
  {
   "School": "UC Riverside",
