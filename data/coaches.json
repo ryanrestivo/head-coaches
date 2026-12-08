@@ -9376,11 +9376,7 @@
    "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$3,000,000 (Ohio State, 2017-2025)",
-   "Extras": "8-yr contract: $850K base + $1.315M media + $825K apparel + $10K Coca-Cola; + bonuses: $20K (Big Ten title), $40K (NCAA bid), $100K (National Title), $50K-150K (GPA); Ohio State paid $2M Butler buyout",
-   "Sources": "247sports.com (contract details), ohiostatebuckeyes.com (hiring details), apnews.com (contract details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Oklahoma St.",
@@ -11626,11 +11622,7 @@
    "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/ron-sanchez/973"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$650,000 (Charlotte, 2018-2023)",
-   "Extras": "5-yr $650K/yr contract: $450K university + $200K supplemental; prior: Virginia assistant $284K (2018); then Virginia head: $1.35M/yr (2025)",
-   "Sources": "charlotteobserver.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4083 (Virginia salary)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Chicago St.",
@@ -30019,7 +30011,8 @@
    "https://en.wikipedia.org/wiki/Shaka_Smart",
    "https://www.sports-reference.com/cbb/coaches/shaka-smart-1.html",
    "gomarquette.com (Smart bio)",
-   "texaslonghorns.com (Smart bio)"
+   "texaslonghorns.com (Smart bio)",
+   "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/2711"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "CSV row '2021 Marquette BE, Previous = Texas / Head Coach' matches: named the 18th head coach at Marquette on March 26, 2021 (gomarquette bio + Wikipedia), replacing Steve Wojciechowski (fired March 19, 2021 after seven seasons); left after six seasons at Texas (2015-21). CURRENT: 'sixth-year head coach' for 2026-27 (gomarquette bio + 2026-27 prospectus + Marquette Wikipedia page). Attached Marquette 114-65 = live sports-reference total INCLUDING 2026-27 (4-4 through mid-season); the clean five-season total through 2025-26 is 110-61 - confirmed by Marquette's own 2026-27 prospectus ('382-203 entering the 2026-27 campaign' = 163+109+110 wins, 56+86+61 losses); NOTE the Marquette Wikipedia page's '110-60' total is a one-loss summation error vs its own season-by-season table (13+7+10+11+20=61). Season-by-season (all stated, consistent across gomarquette + Wikipedia + sports-reference + prospectus): VCU 27-9, 28-12, 29-7, 27-9, 26-9, 26-10 = 163-56; Texas 20-13, 11-22, 19-15, 21-16, 19-12, 19-8 = 109-86; Marquette 19-13, 29-7, 27-10, 23-11, 12-20 = 110-61. Career 386-207 per the live sports-reference page (= 382-203 + 4-4 in 2026-27) checks out. Postseason as HC per the prospectus table + Wikipedia + sports-reference + gomarquette bio: VCU CBI champ 2009-10, 2011 NCAA Final Four (from the First Four), 2012/2013 R32, 2014/2015 R64 (five NCAA trips per gomarquette); Texas NCAA R64 2016, 2018 (OT loss to Nevada), NIT champion 2019, 2020-21 Big 12 tournament champion + NCAA R64; Marquette 2021-22 NCAA R64 (loss to UNC), 2022-23 first-ever Big East regular-season + tournament titles (team-record 29 wins; national COY from NABC/USBWA/AP + unanimous Big East COY), NCAA R32, 2023-24 Big East final (loss to UConn) + first Sweet 16 since 2012-13, 2024-25 NCAA R64 (loss to New Mexico), 2025-26 = 12-20 with no postseason (incl. Senior Day win over #4 UConn). Background per the VCU 'Shaka Smart File' (coaching-experience list with per-season team W-Ls, which I did not attach as they are team records): California (PA) asst 1999-2001, Dayton asst 2001-2003, Akron asst 2003-2006, Clemson asst 2006-2008, Florida asst 2008-2009, VCU HC 2009-15, Texas HC 2015-21, Marquette HC 2021-present. Education per the VCU file: Kenyon 1999 magna cum laude bachelor's in history; California (PA) 2001 master's in social science. Sources: gomarquette bio (full text), gomarquette 2026-27 prospectus (full text), VCU 'Shaka Smart File' (full text), Wikipedia (full text), sports-reference live (full table); texaslonghorns bio + VCU record book + out-coached corroborate (not in top-5).",
@@ -30040,7 +30033,11 @@
      "Sources: gomarquette.com (Smart bio); texaslonghorns.com (Smart bio)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2,217,259 (2024, partial yr) -> $3,040,784 (2025) -> $4,087,320 (2026)",
+   "Extras": "Hired 3/26/2021; private school (federal tax records)"
+  }
  },
  {
   "School": "Maryland",
@@ -30528,7 +30525,9 @@
    "https://www.sports-reference.com/cbb/coaches/jim-larranaga-1.html",
    "https://en.wikipedia.org/wiki/Jim_Larra%C3%B1aga",
    "https://miamihurricanes.com/news/2011/04/22/205542032-2",
-   "https://friars.com/honors/hall-of-fame/jim-larranaga/66"
+   "https://friars.com/honors/hall-of-fame/jim-larranaga/66",
+   "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/2643",
+   "nytimes.com (Larranaga steps down, 6019715)"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Flag cleared \u2014 record verified CORRECT: Larranaga was Miami's 12th HC (hired April 22, 2011, through 2024). Year already corrected 2021->2011. | Source: https://miamihurricanes.com/news/2011/04/22/205542032-2",
@@ -30547,7 +30546,11 @@
      "1971 NBA draft 6th rd (96th, Detroit Pistons)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2,263,751 (2021) -> $2,904,041 (2025)",
+   "Extras": "Contract through 2026-27; stepped down Dec 2024 (cited business side)"
+  }
  },
  {
   "School": "Missouri St.",
@@ -33898,11 +33901,7 @@
    "en.wikipedia.org/wiki/Kevin_Willard"
   ],
   "ResearchDate": "2026-11-30",
-  "Compensation": {
-   "AnnualSalary": "$4,100,000 (2024-25, Maryland)",
-   "Extras": "7-year contract (2022-2029) worth $29M; $500K base + $3.4M-4M supplemental; up to $695K performance incentives; buyout $15.66M (2025)",
-   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4264, capitalgazette.com (contract details)"
-  },
+  "Compensation": {},
   "Playing": [
    {
     "Team": "Western Kentucky + Pittsburgh",
@@ -41798,10 +41797,16 @@
    "https://depaulbluedemons.com/documents/download/2022-04-05/CoachingHistory_2022.pdf",
    "https://en.wikipedia.org/wiki/DePaul_Blue_Demons_men%27s_basketball",
    "https://en.wikipedia.org/wiki/Chris_Holtmann",
-   "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723"
+   "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723",
+   "depaulbluedemons.com (Holtmann extension through 2031)",
+   "on3.com (Holtmann lower salary for NIL)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "YEAR RE-POINTED (PR-content change, for Ryan to approve/revert): original row was 2022 (Holtmann was at Ohio State then); re-pointed to 2024 = his verified DePaul hire year (named HC Mar 14, 2024). Source: https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html"
+  "ReviewNote": "YEAR RE-POINTED (PR-content change, for Ryan to approve/revert): original row was 2022 (Holtmann was at Ohio State then); re-pointed to 2024 = his verified DePaul hire year (named HC Mar 14, 2024). Source: https://www.sports-reference.com/cbb/coaches/chris-holtmann-1.html",
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 DePaul is private; Holtmann took lower salary to fund roster NIL)",
+   "Extras": "Extension through 2031 (Sept 2026); took lower salary to fund NIL efforts"
+  }
  },
  {
   "School": "Detroit Mercy",
@@ -46104,9 +46109,14 @@
   "Sources": [
    "https://www.sports-reference.com/cbb/coaches/ron-sanchez-1.html",
    "https://virginiasports.com/staff/ron-sanchez-2",
-   "https://www.sports-reference.com/cbb/schools/virginia/men/coaches.html"
+   "https://www.sports-reference.com/cbb/schools/virginia/men/coaches.html",
+   "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4083"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1,350,000 (2025, interim HC, partial yr); annualized $2,250,000 as interim HC",
+   "Extras": "Interim HC (Oct 29, 2024 - March 12, 2025); NOT retained; 6 mo asst ($450K/yr) + 6 mo interim HC ($2.25M/yr)"
+  }
  },
  {
   "School": "Washington",
@@ -51819,7 +51829,8 @@
    "https://villanova.com/sports/mens-basketball/roster/coaches/kevin-willard/4566",
    "https://www.sports-reference.com/cbb/coaches/kevin-willard-1.html",
    "sports-reference.com/cbb/players/kevin-willard-1.html",
-   "en.wikipedia.org/wiki/Kevin_Willard"
+   "en.wikipedia.org/wiki/Kevin_Willard",
+   "thecoachingledger.com (Willard)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -51837,7 +51848,11 @@
      "Sources: sports-reference.com/cbb/players/kevin-willard-1.html; en.wikipedia.org/wiki/Kevin_Willard"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,000,000 (current)",
+   "Extras": "7-yr extension (March 2022, through 2029); buyout $19,350,000; max bonus $695,000"
+  }
  },
  {
   "School": "Virginia",
