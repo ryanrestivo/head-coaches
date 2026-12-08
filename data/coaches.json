@@ -22916,13 +22916,28 @@
     "Undergraduate Degree": "None"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2021-22",
+    "Tournament": "NIT",
+    "Result": "Quarterfinals (2 SEC tournament wins)",
+    "School": "Vanderbilt"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "NIT",
+    "Result": "Quarterfinals (SEC tournament semifinal; SEC co-Coach of the Year)",
+    "School": "Vanderbilt"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jerry_Stackhouse",
-   "https://goheels.com/news/1999/8/3/205464626"
+   "https://goheels.com/news/1999/8/3/205464626",
+   "https://vucommodores.com/news/2024/03/14/stackhouse-vanderbilt-mutually-agree-to-part-ways",
+   "https://sports-reference.com/cbb/coaches/jerry-stackhouse-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Vanderbilt HC 2019-24 (per infobox). Prior NBA/NBDL roles listed.",
+  "ReviewNote": "Postseason: as HC \u2014 Vanderbilt 70-92 (2019-24), 0 NCAA (D1); NIT quarterfinals 2021-22 & 2022-23; SEC co-Coach of the Year 2022-23 (Vandy official + SR + NCAA stats).",
   "Playing": [
    {
     "Team": "North Carolina",
@@ -23288,13 +23303,27 @@
     "UndergraduateDegree": "History"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2003-04",
+    "Tournament": "MWC",
+    "Result": "Regular-Season Champion (Mountain West Coach of the Year); NCAA (as Air Force HC, first stint)",
+    "School": "Air Force"
+   },
+   {
+    "Season": "2012-13",
+    "Tournament": "WAC",
+    "Result": "Regular-Season Champion (shared); NIT (as Denver HC)",
+    "School": "Denver"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Joe_Scott_(basketball)",
-   "https://goairforcefalcons.com/sports/mens-basketball/roster/coaches/joe-scott/2394"
+   "https://goairforcefalcons.com/sports/mens-basketball/roster/coaches/joe-scott/2394",
+   "https://en.wikipedia.org/wiki/Joe_Scott_(basketball_coach)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "No clean Wikipedia article for the Air Force basketball coach (Joe Scott). Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Postseason: as HC \u2014 Air Force (2nd stint, 2020-26) 97-183, 0 NCAA/MWC title (none); first Air Force stint \u2014 MWC reg-champ + NCAA at-large 2003-04 (MWC COY); earlier at Denver \u2014 WAC reg-champ (shared) + NIT 2013 (first postseason win) (Wikipedia + Air Force official + SR)."
  },
  {
   "School": "Alabama St.",
@@ -23572,7 +23601,7 @@
    "https://ucasports.com/sports/mens-basketball/roster/coaches/anthony-boone/672"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Anthony Boone' stub; no coaching-career table. Hired at Central Arkansas 2020; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Postseason: verified NONE at Central Arkansas \u2014 43-96 (2020-24), 0 NCAA, 0 Southland title (SR + Wikipedia)."
  },
  {
   "School": "East Tennessee St.",
@@ -23646,21 +23675,48 @@
     "UndergraduateDegree": "Health Promotion"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "(as ETSU assistant, 2015-20)",
+    "Tournament": "SoCon",
+    "Result": "2 regular-season titles + 2 tournament titles (as ETSU assistant)",
+    "School": "East Tennessee State"
+   },
+   {
+    "Season": "(as ETSU assistant, 2015-20)",
+    "Tournament": "NCAA",
+    "Result": "2 appearances (as ETSU assistant)",
+    "School": "East Tennessee State"
+   },
+   {
+    "Season": "2009-10",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight (as Tennessee assistant)",
+    "School": "Tennessee"
+   },
+   {
+    "Season": "2004-05",
+    "Tournament": "NCAA",
+    "Result": "Sweet 16 (as Wisconsin-Milwaukee assistant)",
+    "School": "Wisconsin-Milwaukee"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jason_Shay_(basketball)",
    "http://www.etsubucs.com/mbasketball/coaches/",
    "https://web.archive.org/web/20150702111427/http://www.etsubucs.com/mbasketball/coaches/",
    "https://web.archive.org/web/20200508201724/https://www.thehawkeye.com/news/20200507/jason-shay-takes-reins-at-east-tennessee-state",
    "https://www.cbssports.com/college-basketball/news/college-basketball-coaching-changes-tracker-east-tennessee-state-stays-in-house-for-steve-forbes-replacement/",
-   "https://etsubucs.com/sports/mens-basketball/roster/coaches/jason-shay/842"
+   "https://etsubucs.com/sports/mens-basketball/roster/coaches/jason-shay/842",
+   "https://en.wikipedia.org/wiki/Jason_Shay"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$250,000 (East Tennessee St., 2020)",
    "Extras": "base salary $250,000, contract runs through 2023; hired 2019 after 5 seasons as assistant; went 13-12 in 2019-20; resigned after the 2020-21 season following the kneeling controversy; successor Desmond Oliver (hired 2021) started at a similar base; successor Brooks Savage signed a new deal at $300,000 (2026)",
    "Sources": "markybillson.medium.com (contract details, 2020), openpayrolls.com (2021 base $250,000), wjhl.com (successor context)"
-  }
+  },
+  "ReviewNote": "Postseason: as HC \u2014 ETSU 13-12 (2020-21), 0 NCAA/SoCon title (none); as ETSU assistant \u2014 2 SoCon reg-champs + 2 SoCon tourney + 2 NCAA; as Tennessee assistant \u2014 Elite Eight 2010; as Wisconsin-Milwaukee assistant \u2014 Sweet 16 2005 (ETSU official + Wikipedia)."
  },
  {
   "School": "Georgia Southern",
@@ -23740,16 +23796,37 @@
     "Undergraduate Degree": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "Sun Belt",
+    "Result": "Tournament First Round (lost to Arkansas State)",
+    "School": "Georgia Southern"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "Sun Belt",
+    "Result": "Tournament Quarterfinals (defeated Coastal Carolina, lost to Appalachian State)",
+    "School": "Georgia Southern"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "NCAA",
+    "Result": "National Championship (as Texas Tech assistant)",
+    "School": "Texas Tech"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Brian_Burg_(basketball)",
    "https://texastech.com/sports/mens-basketball/roster/coaches/brian-burg/2377",
    "https://twitter.com/brianburg1?lang=en",
    "https://www.espn.com/mens-college-basketball/story/_/id/28968449/georgia-southern-hires-texas-tech-assistant-brian-burg",
-   "https://www.kcbd.com/2020/03/29/ttu-assistant-basketball-coach-brian-burg-heading-georgia-southern/"
+   "https://www.kcbd.com/2020/03/29/ttu-assistant-basketball-coach-brian-burg-heading-georgia-southern/",
+   "https://en.wikipedia.org/wiki/Brian_Burg",
+   "https://en.wikipedia.org/wiki/2021%E2%80%9322_Georgia_Southern_Eagles_men%27s_basketball_team"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Undergraduate college not listed in article (HS: Katy HS, TX)."
+  "ReviewNote": "Postseason: as HC \u2014 Georgia Southern 42-44 (2020-23), 0 NCAA/Sun Belt title; Sun Belt tournament first round 2020-21, quarterfinals 2021-22; as Texas Tech assistant \u2014 2019 NCAA National Championship (Wikipedia + kcbd.com)."
  },
  {
   "School": "Grand Canyon",
@@ -23852,7 +23929,7 @@
    "https://wucardinals.com/sports/mens-basketball/roster/coaches/will-ryan/603"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Will Ryan' page exists but no coaching-career table for the Green Bay basketball coach. Hired 2020; prior roles and record not extracted - flagged for Ryan to verify."
+  "ReviewNote": "Postseason: verified NONE at Green Bay \u2014 15-61 (2020-23), 0 NCAA, 0 Horizon title (SR + Green Bay official)."
  },
  {
   "School": "Hofstra",
