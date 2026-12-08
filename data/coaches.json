@@ -5442,6 +5442,14 @@
     "End": "2024",
     "Record": "167-92",
     "WinPct": 0.644
+   },
+   {
+    "Organization": "Southern Illinois",
+    "Role": "Head Coach",
+    "Start": "2024",
+    "End": null,
+    "Record": "30-35",
+    "WinPct": 0.4615
    }
   ],
   "Education": [
@@ -5476,7 +5484,11 @@
    "https://openprairie.sdstate.edu/cgi/viewcontent.cgi?article=1007&amp;context=basketball-guides",
    "https://siusalukis.com/news/2024/3/28/mens-basketball-news-scott-nagy-named-southern-illinois-mens-basketball-coach",
    "https://siusalukis.com/news/2024/3/8/mens-basketball-news-southern-illinois-parts-ways-with-mens-basketball-head-coach-bryan-mullins",
-   "https://wsuraiders.com/news/2016/4/4/210860904"
+   "https://wsuraiders.com/news/2016/4/4/210860904",
+   "https://en.wikipedia.org/wiki/Scott_Nagy",
+   "https://www.sports-reference.com/cbb/coaches/scott-nagy-1.html",
+   "https://siusalukis.com/staff-directory/scott-nagy/745",
+   "https://gojacks.com/news/2016/4/4/nagy-resigns-as-mens-basketball-coach"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -5498,7 +5510,8 @@
    "AnnualSalary": "$500,000 (base, Wright State, 2016-2021)",
    "Extras": "5-yr contract: $500K base; + bonuses: $41,667 (NCAA bid), $10K (NCAA win), $20,833 (NIT); prior: South Dakota State (21 seasons)",
    "Sources": "daytondailynews.com (contract details)"
-  }
+  },
+  "ReviewNote": "Deduplicated: merged with a second 2016 Wright State record from an earlier batch \u2014 kept the 6-source version; added the Southern Illinois 2024- record (30-35) and remaining sources."
  },
  {
   "School": "Wyoming",
@@ -31706,9 +31719,12 @@
    "https://goxavier.com/sports/mens-basketball/roster/coaches/jonas-hayes/3560",
    "https://sports.yahoo.com/articles/georgia-state-moving-head-coach-124424104.html",
    "https://www.sports-reference.com/cbb/coaches/jonas-hayes-1.html",
-   "https://georgiadogs.com/sports/mens-basketball/roster/coaches/jonas-hayes/3778"
+   "https://georgiadogs.com/sports/mens-basketball/roster/coaches/jonas-hayes/3778",
+   "https://en.wikipedia.org/wiki/Jonas_Hayes",
+   "https://georgiastatesports.com/news/2022/4/6/jonas-hayes-named-to-lead-panther-mens-basketball-program.aspx"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "ReviewNote": "Deduplicated: merged duplicate 2022 Georgia State record \u2014 kept the 6-source prose version (GSU 48-79 four-season total); dropped the 4-source OBJECT duplicate (listed 48-78)."
  },
  {
   "School": "High Point",
@@ -31793,7 +31809,8 @@
    "https://en.wikipedia.org/wiki/List_of_Illinois_State_Redbirds_men%27s_basketball_head_coaches",
    "https://goredbirds.com/staff-directory/ryan-pedon/3616"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "ReviewNote": "Deduplicated: merged duplicate 2022 Illinois State record \u2014 kept the 6-source prose version; the 3-source duplicate added no new data."
  },
  {
   "School": "Jackson State",
@@ -31828,14 +31845,17 @@
    "https://gojsutigers.com/sports/mens-basketball/roster/coaches/mo-williams/645",
    "https://en.wikipedia.org/wiki/Mo_Williams",
    "https://www.sports-reference.com/cbb/coaches/mo-williams-1.html",
-   "https://hbcusports.com/2025/07/06/mo-williams-to-be-honored-with-hall-of-fame-nod/"
+   "https://hbcusports.com/2025/07/06/mo-williams-to-be-honored-with-hall-of-fame-nod/",
+   "https://gojsutigers.com/sports/mens-basketball/roster/coaches/mo-williams/237",
+   "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
    "AnnualSalary": "$500,000 (2026-27, 2027-28, Kentucky)",
    "Extras": "2-yr contract (2026-2028); + postseason bonuses: $20K (Sweet 16), $30K (Elite 8), $50K (Final 4), $100K (National Title); prior: Jackson State head coach",
    "Sources": "kentucky.com (contract details), hbcusports.com (contract details)"
-  }
+  },
+  "ReviewNote": "Deduplicated: merged duplicate 2022 Jackson State record \u2014 kept the version with Compensation; added the swac.org hire PR and gojsutigers bio URL."
  },
  {
   "School": "Kansas State",
@@ -31869,10 +31889,11 @@
    "https://www.sports-reference.com/cbb/coaches/jerome-tang-1.html",
    "https://en.wikipedia.org/wiki/Jerome_Tang",
    "https://www.cjonline.com/story/sports/college/cat-zone/2026/02/16/jerome-tang-kansas-state-basketball-career-fired-record-review/88398311007/",
-   "https://www.cjonline.com/story/sports/college/cat-zone/2026/02/16/jerome-tang-kansas-state-basketball-career-fired-record-review/88398311007/",
-   "https://baylorbears.com/sports/mens-basketball/roster/coaches/jerome-tang/3003"
+   "https://baylorbears.com/sports/mens-basketball/roster/coaches/jerome-tang/3003",
+   "https://kstatesports.com/sports/mens-basketball/roster/coaches/jerome-tang/2820"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "ReviewNote": "Deduplicated: merged duplicate 2022 Kansas State record \u2014 kept the 6-source prose version; removed a repeated source URL; the 4-source duplicate added no new data."
  },
  {
   "School": "LIU",
@@ -36470,6 +36491,14 @@
     "End": "2024",
     "Record": "28-7",
     "WinPct": 0.8
+   },
+   {
+    "Organization": "Washington",
+    "Role": "Head Coach",
+    "Start": "2024",
+    "End": null,
+    "Record": "34-37",
+    "WinPct": 0.4789
    }
   ],
   "PostseasonExperience": [
@@ -36516,9 +36545,11 @@
    "https://en.wikipedia.org/wiki/Danny_Sprinkle",
    "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html",
    "https://msubobcats.com/news/2023/4/7/mens-basketball-danny-sprinkle-departs-montana-state-after-an-amazing-four-year-tenure",
-   "https://utahstateaggies.com/news/2024/3/19/mens-basketball-utah-states-danny-sprinkle-named-jim-phelan-national-coach-of-year-award-finalist"
+   "https://utahstateaggies.com/news/2024/3/19/mens-basketball-utah-states-danny-sprinkle-named-jim-phelan-national-coach-of-year-award-finalist",
+   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Deduplicated: merged duplicate 2023 Utah State record \u2014 kept the 6-source version; added the Washington 2024- record (34-37) and the msubobcats bio URL."
  },
  {
   "School": "Utah Valley",
@@ -38503,145 +38534,6 @@
   "ResearchDate": "2026-12-01"
  },
  {
-  "School": "Wright St.",
-  "Conference": "Horz",
-  "Coach Name": "Scott Nagy",
-  "Year": 2016,
-  "Background": [
-   {
-    "Organization": "Illinois",
-    "Role": "Assistant Coach",
-    "Start": "1988",
-    "End": "1990"
-   },
-   {
-    "Organization": "South Dakota State",
-    "Role": "Assistant Coach",
-    "Start": "1990",
-    "End": "1993"
-   },
-   {
-    "Organization": "SIU Edwardsville",
-    "Role": "Assistant Coach",
-    "Start": "1993",
-    "End": "1995"
-   },
-   {
-    "Organization": "South Dakota State",
-    "Role": "Head Coach",
-    "Start": "1995",
-    "End": "2016"
-   },
-   {
-    "Organization": "Wright St.",
-    "Role": "Head Coach",
-    "Start": "2016",
-    "End": "2024"
-   },
-   {
-    "Organization": "Southern Illinois",
-    "Role": "Head Coach",
-    "Start": "2024",
-    "End": null
-   }
-  ],
-  "Education": [
-   {
-    "Undergraduate College": "Delta State",
-    "UndergraduateYear": 1988,
-    "UndergraduateDegree": null
-   }
-  ],
-  "HeadCoachingRecords": [
-   {
-    "Organization": "South Dakota State",
-    "Role": "Head Coach",
-    "Start": "1995",
-    "End": "2016",
-    "Record": "410-240",
-    "WinPct": 0.6308
-   },
-   {
-    "Organization": "Wright St.",
-    "Role": "Head Coach",
-    "Start": "2016",
-    "End": "2024",
-    "Record": "167-92",
-    "WinPct": 0.6448
-   },
-   {
-    "Organization": "Southern Illinois",
-    "Role": "Head Coach",
-    "Start": "2024",
-    "End": null,
-    "Record": "30-35",
-    "WinPct": 0.4615
-   }
-  ],
-  "PostseasonExperience": [
-   {
-    "Season": "1996-97",
-    "Tournament": "NCAA",
-    "Result": "Division II Elite Eight",
-    "School": "South Dakota State"
-   },
-   {
-    "Season": "2011-12",
-    "Tournament": "NCAA",
-    "Result": "Tournament",
-    "School": "South Dakota State"
-   },
-   {
-    "Season": "2012-13",
-    "Tournament": "NCAA",
-    "Result": "Tournament",
-    "School": "South Dakota State"
-   },
-   {
-    "Season": "2015-16",
-    "Tournament": "NCAA",
-    "Result": "Tournament",
-    "School": "South Dakota State"
-   },
-   {
-    "Season": "2017-18",
-    "Tournament": "NCAA",
-    "Result": "Round of 64",
-    "School": "Wright St."
-   },
-   {
-    "Season": "2018-19",
-    "Tournament": "Horizon",
-    "Result": "Regular-Season Champion + COY",
-    "School": "Wright St."
-   },
-   {
-    "Season": "2021-22",
-    "Tournament": "Horizon",
-    "Result": "Tournament Champion",
-    "School": "Wright St."
-   },
-   {
-    "Season": "2021-22",
-    "Tournament": "NCAA",
-    "Result": "First Four Win",
-    "School": "Wright St."
-   }
-  ],
-  "Sources": [
-   "https://en.wikipedia.org/wiki/Scott_Nagy",
-   "https://www.sports-reference.com/cbb/coaches/scott-nagy-1.html",
-   "https://siusalukis.com/staff-directory/scott-nagy/745",
-   "https://gojacks.com/news/2016/4/4/nagy-resigns-as-mens-basketball-coach"
-  ],
-  "ResearchDate": "2026-12-01",
-  "Compensation": {
-   "AnnualSalary": "$500,000 (Wright St.)",
-   "Extras": "Contract runs through 4/30/2021",
-   "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
-  }
- },
- {
   "School": "New Mexico",
   "Conference": "MWC",
   "Coach Name": "Richard Pitino",
@@ -39463,348 +39355,6 @@
   "ResearchDate": "2026-12-01"
  },
  {
-  "School": "Georgia St.",
-  "Conference": "SB",
-  "Coach Name": "Jonas Hayes",
-  "Year": 2022,
-  "Background": [
-   {
-    "Organization": "Morehouse",
-    "Role": "Assistant Coach",
-    "Start": "2005",
-    "End": "2006"
-   },
-   {
-    "Organization": "South Carolina State",
-    "Role": "Assistant Coach",
-    "Start": "2006",
-    "End": "2007"
-   },
-   {
-    "Organization": "Belmont Abbey",
-    "Role": "Assistant Coach",
-    "Start": "2007",
-    "End": "2012"
-   },
-   {
-    "Organization": "Georgia",
-    "Role": "Operations Coordinator",
-    "Start": "2012",
-    "End": "2013"
-   },
-   {
-    "Organization": "Georgia",
-    "Role": "Assistant Coach",
-    "Start": "2013",
-    "End": "2018"
-   },
-   {
-    "Organization": "Xavier",
-    "Role": "Assistant Coach",
-    "Start": "2018",
-    "End": "2021"
-   },
-   {
-    "Organization": "Xavier",
-    "Role": "Associate Head Coach",
-    "Start": "2021",
-    "End": "2022"
-   },
-   {
-    "Organization": "Xavier",
-    "Role": "Interim Head Coach",
-    "Start": "2022",
-    "End": "2022"
-   },
-   {
-    "Organization": "Georgia St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": "2026"
-   },
-   {
-    "Organization": "Georgia",
-    "Role": "Assistant Coach",
-    "Start": "2026",
-    "End": null
-   }
-  ],
-  "Education": [
-   {
-    "Undergraduate College": "Georgia",
-    "UndergraduateYear": 2004,
-    "UndergraduateDegree": "B.S. Child and Family Development"
-   }
-  ],
-  "HeadCoachingRecords": [
-   {
-    "Organization": "Xavier",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": "2022",
-    "Record": "4-0",
-    "WinPct": 1.0
-   },
-   {
-    "Organization": "Georgia St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": "2026",
-    "Record": "48-78",
-    "WinPct": 0.381
-   }
-  ],
-  "PostseasonExperience": [
-   {
-    "Season": "2021-22",
-    "Tournament": "NIT",
-    "Result": "Champion",
-    "School": "Xavier"
-   }
-  ],
-  "Sources": [
-   "https://en.wikipedia.org/wiki/Jonas_Hayes",
-   "https://georgiastatesports.com/news/2022/4/6/jonas-hayes-named-to-lead-panther-mens-basketball-program.aspx",
-   "https://goxavier.com/sports/mens-basketball/roster/coaches/jonas-hayes/3560",
-   "https://georgiadogs.com/sports/mens-basketball/roster/coaches/jonas-hayes/3778"
-  ],
-  "ResearchDate": "2026-12-01"
- },
- {
-  "School": "Illinois St.",
-  "Conference": "MVC",
-  "Coach Name": "Ryan Pedon",
-  "Year": 2022,
-  "Background": [
-   {
-    "Organization": "Miami (Ohio)",
-    "Role": "Graduate Assistant",
-    "Start": "2000",
-    "End": "2002"
-   },
-   {
-    "Organization": "Kent State",
-    "Role": "Director of Basketball Operations",
-    "Start": "2002",
-    "End": "2005"
-   },
-   {
-    "Organization": "Miami (Ohio)",
-    "Role": "Assistant Coach",
-    "Start": "2005",
-    "End": "2010"
-   },
-   {
-    "Organization": "Toledo",
-    "Role": "Assistant Coach",
-    "Start": "2010",
-    "End": "2013"
-   },
-   {
-    "Organization": "Illinois",
-    "Role": "Assistant Coach",
-    "Start": "2013",
-    "End": "2015"
-   },
-   {
-    "Organization": "Butler",
-    "Role": "Assistant Coach",
-    "Start": "2015",
-    "End": "2017"
-   },
-   {
-    "Organization": "Ohio State",
-    "Role": "Assistant Coach",
-    "Start": "2017",
-    "End": "2022"
-   },
-   {
-    "Organization": "Illinois St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": null
-   }
-  ],
-  "Education": [
-   {
-    "Undergraduate College": "Wooster",
-    "UndergraduateYear": 2000,
-    "UndergraduateDegree": "B.S. Communications"
-   }
-  ],
-  "HeadCoachingRecords": [
-   {
-    "Organization": "Illinois St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": null
-   }
-  ],
-  "PostseasonExperience": [
-   {
-    "Season": "2021-22",
-    "Tournament": "NCAA",
-    "Result": "Second Round (as Ohio State assistant)",
-    "School": "Ohio State"
-   }
-  ],
-  "Sources": [
-   "https://en.wikipedia.org/wiki/Ryan_Pedon",
-   "https://news.illinoisstate.edu/2022/03/ryan-pedon-named-head-coach-of-illinois-state-mens-basketball",
-   "https://goredbirds.com/staff-directory/ryan-pedon/3616"
-  ],
-  "ResearchDate": "2026-12-01"
- },
- {
-  "School": "Jackson St.",
-  "Conference": "SWAC",
-  "Coach Name": "Mo Williams",
-  "Year": 2022,
-  "Background": [
-   {
-    "Organization": "Cal State Northridge",
-    "Role": "Assistant Coach",
-    "Start": "2018",
-    "End": "2020"
-   },
-   {
-    "Organization": "Alabama State",
-    "Role": "Head Coach",
-    "Start": "2020",
-    "End": "2022"
-   },
-   {
-    "Organization": "Jackson St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": null
-   }
-  ],
-  "Education": [
-   {
-    "Undergraduate College": "Alabama",
-    "UndergraduateYear": 2003
-   }
-  ],
-  "HeadCoachingRecords": [
-   {
-    "Organization": "Alabama State",
-    "Role": "Head Coach",
-    "Start": "2020",
-    "End": "2022",
-    "Record": "13-35",
-    "WinPct": 0.2708
-   },
-   {
-    "Organization": "Jackson St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": null,
-    "Record": "57-75",
-    "WinPct": 0.4318
-   }
-  ],
-  "PostseasonExperience": [
-   {
-    "Season": "2024-25",
-    "Tournament": "SWAC",
-    "Result": "Tournament Championship Game",
-    "School": "Jackson St."
-   }
-  ],
-  "Sources": [
-   "https://gojsutigers.com/sports/mens-basketball/roster/coaches/mo-williams/237",
-   "https://www.sports-reference.com/cbb/coaches/mo-williams-1.html",
-   "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx",
-   "https://en.wikipedia.org/wiki/Mo_Williams"
-  ],
-  "ResearchDate": "2026-12-01"
- },
- {
-  "School": "Kansas St.",
-  "Conference": "B12",
-  "Coach Name": "Jerome Tang",
-  "Year": 2022,
-  "Background": [
-   {
-    "Organization": "Baylor",
-    "Role": "Assistant Coach",
-    "Start": "2003",
-    "End": "2017"
-   },
-   {
-    "Organization": "Baylor",
-    "Role": "Associate Head Coach",
-    "Start": "2017",
-    "End": "2022"
-   },
-   {
-    "Organization": "Kansas St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": "2026"
-   },
-   {
-    "Organization": "Baylor",
-    "Role": "Assistant Coach",
-    "Start": "2026",
-    "End": null
-   }
-  ],
-  "Education": [
-   {
-    "Undergraduate College": "Charter Oak State College",
-    "UndergraduateYear": 2007,
-    "UndergraduateDegree": "B.S. General/Individualized Studies"
-   }
-  ],
-  "HeadCoachingRecords": [
-   {
-    "Organization": "Baylor",
-    "Role": "Head Coach",
-    "Start": "2012",
-    "End": "2013",
-    "Record": "2-0",
-    "WinPct": 1.0
-   },
-   {
-    "Organization": "Kansas St.",
-    "Role": "Head Coach",
-    "Start": "2022",
-    "End": "2026",
-    "Record": "71-57",
-    "WinPct": 0.5547
-   }
-  ],
-  "PostseasonExperience": [
-   {
-    "Season": "2022-23",
-    "Tournament": "Naismith",
-    "Result": "Coach of the Year",
-    "School": "Kansas St."
-   },
-   {
-    "Season": "2022-23",
-    "Tournament": "NCAA",
-    "Result": "Elite Eight",
-    "School": "Kansas St."
-   },
-   {
-    "Season": "2023-24",
-    "Tournament": "NIT",
-    "Result": "First Round",
-    "School": "Kansas St."
-   }
-  ],
-  "Sources": [
-   "https://en.wikipedia.org/wiki/Jerome_Tang",
-   "https://kstatesports.com/sports/mens-basketball/roster/coaches/jerome-tang/2820",
-   "https://www.sports-reference.com/cbb/coaches/jerome-tang-1.html",
-   "https://baylorbears.com/sports/mens-basketball/roster/coaches/jerome-tang/3003"
-  ],
-  "ResearchDate": "2026-12-01"
- },
- {
   "School": "San Francisco",
   "Conference": "WCC",
   "Coach Name": "Chris Gerlufsen",
@@ -39906,86 +39456,6 @@
    "https://usfdons.com/sports/mens-basketball/roster/coaches/chris-gerlufsen/875",
    "https://usfdons.com/sports/mens-basketball/roster/coaches/chris-gerlufsen/1069",
    "https://usfdons.com/sports/mens-basketball/roster/coaches/chris-gerlufsen/1200"
-  ],
-  "ResearchDate": "2026-12-01"
- },
- {
-  "School": "Utah St.",
-  "Conference": "MWC",
-  "Coach Name": "Danny Sprinkle",
-  "Year": 2023,
-  "Background": [
-   {
-    "Organization": "Montana State",
-    "Role": "Head Coach",
-    "Start": "2019",
-    "End": "2023"
-   },
-   {
-    "Organization": "Utah St.",
-    "Role": "Head Coach",
-    "Start": "2023",
-    "End": "2024"
-   },
-   {
-    "Organization": "Washington",
-    "Role": "Head Coach",
-    "Start": "2024",
-    "End": null
-   }
-  ],
-  "Education": [
-   {
-    "Undergraduate College": "Montana State",
-    "UndergraduateYear": 2000,
-    "Undergraduate Degree": "B.S. (Health and Human Development)"
-   }
-  ],
-  "HeadCoachingRecords": [
-   {
-    "Organization": "Montana State",
-    "Role": "Head Coach",
-    "Start": "2019",
-    "End": "2023",
-    "Record": "81-43",
-    "WinPct": 0.6532
-   },
-   {
-    "Organization": "Utah St.",
-    "Role": "Head Coach",
-    "Start": "2023",
-    "End": "2024",
-    "Record": "28-7",
-    "WinPct": 0.8
-   },
-   {
-    "Organization": "Washington",
-    "Role": "Head Coach",
-    "Start": "2024",
-    "End": null,
-    "Record": "34-37",
-    "WinPct": 0.4789
-   }
-  ],
-  "PostseasonExperience": [
-   {
-    "Season": "2021-22",
-    "Tournament": "NCAA",
-    "Result": "Tournament",
-    "School": "Montana State"
-   },
-   {
-    "Season": "2023-24",
-    "Tournament": "NCAA",
-    "Result": "Round of 32",
-    "School": "Utah St."
-   }
-  ],
-  "Sources": [
-   "https://en.wikipedia.org/wiki/Danny_Sprinkle",
-   "https://utahstateaggies.com/sports/mens-basketball/roster/coaches/danny-sprinkle/785",
-   "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html",
-   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
   ],
   "ResearchDate": "2026-12-01"
  },
