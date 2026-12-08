@@ -45250,14 +45250,23 @@
     "WinPct": 0.65
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2024-25",
+    "Tournament": "Big 12",
+    "Result": "Tournament Second Round",
+    "School": "West Virginia"
+   }
+  ],
   "Sources": [
    "https://wvusports.com/news/2024/3/24/mens-basketball-devries-named-west-virginia-head-mens-basketball-coach",
    "https://en.wikipedia.org/wiki/Darian_DeVries",
    "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html",
-   "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
+   "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx",
+   "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/darian-devries/4360"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at West Virginia (2024-25) \u2014 19-13 (10-10 Big 12), Big 12 tournament Second Round, 0 NCAA, 0 Big 12 title (SR + IU)."
  },
  {
   "School": "Western Carolina",
@@ -45615,7 +45624,20 @@
     "End": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2025-26",
+    "Tournament": "NIT",
+    "Result": "First Round",
+    "School": "Wyoming"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "NCAA",
+    "Result": "(as Wyoming assistant; 25-9, first at-large since 2002)",
+    "School": "Wyoming"
+   }
+  ],
   "Sources": [
    "https://phearthephoenix.com/2024/05/13/sundance-wicks-leaving-gb-to-become-head-coach-at-wyoming/",
    "https://abcnews.com/Sports/wyoming-hiring-sundance-wicks-new-basketball-coach/story?id=110151020",
@@ -45623,9 +45645,11 @@
    "https://greenbayphoenix.com/sports/mens-basketball/roster/coaches/sundance-wicks/524",
    "https://en.wikipedia.org/wiki/Sundance_Wicks",
    "https://www.sports-reference.com/cbb/coaches/sundance-wicks-1.html",
-   "https://greenbayphoenix.com/news/2024/4/11/mens-basketball-sundance-wicks-signs-contract-extension--.aspx"
+   "https://greenbayphoenix.com/news/2024/4/11/mens-basketball-sundance-wicks-signs-contract-extension--.aspx",
+   "https://gowyo.com/staff-directory/sundance-wicks/1455"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Wyoming (2024-present) \u2014 30-35, NIT First Round 2025-26, 0 NCAA, 0 MWC title; as Wyoming assistant (2020-23) \u2014 2022 NCAA (25-9, first at-large since 2002); earlier at Green Bay \u2014 Horizon COY + Joe B. Hall National COY 2023-24 (Wikipedia + Wyoming official)."
  },
  {
   "School": "Youngstown St.",
@@ -45829,7 +45853,14 @@
     "WinPct": 0.2812
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "(at Jacksonville State, as assistant)",
+    "Tournament": "NCAA",
+    "Result": "1 appearance (as JSU assistant; also a conference title)",
+    "School": "Jacksonville State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jake_Morton",
    "https://alcornsports.com/staff-directory/jake-morton/387",
@@ -45838,7 +45869,8 @@
    "https://jmusports.com/sports/mens-basketball/roster/coaches/jake-morton/210",
    "https://www.si.com/college/hbcu/basketball/alcorn-state-officially-introduces-jake-morton-basketball-coach"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Alcorn State (2025-present) \u2014 9-32, 0 NCAA, 0 SWAC title (none); earlier as Jacksonville State assistant \u2014 conference title + 1 NCAA appearance (SR + Wikipedia)."
  },
  {
   "School": "Arkansas St.",
@@ -45882,7 +45914,8 @@
    "https://en.wikipedia.org/wiki/Ryan_Pannone",
    "https://fanstake.com/schools/arkansas-state/college-mens-basketball/2025/coaches"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Arkansas State \u2014 28-14 (2025-present), 0 NCAA, 0 Sun Belt title (SR + Wikipedia)."
  },
  {
   "School": "Auburn",
@@ -46000,7 +46033,8 @@
    "https://en.wikipedia.org/wiki/Doug_Davenport",
    "https://sports-reference.com/cbb/coaches/doug-davenport-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Bellarmine \u2014 18-25 (2025-present), 0 NCAA, 0 ASun title (SR + Bellarmine official)."
  },
  {
   "School": "Bryant",
@@ -46169,7 +46203,8 @@
    "https://bamastatesports.com/sports/mens-basketball/roster/coaches/mike-scott/1568",
    "https://recruit.prephero.com/colleges/california-state-university-bakersfield/mens-basketball"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Cal State Bakersfield \u2014 8-24 (2025-26, acting HC), 2-18 Big West (11th), 0 NCAA, 0 Big West title (Wikipedia + SR)."
  },
  {
   "School": "Campbell",
