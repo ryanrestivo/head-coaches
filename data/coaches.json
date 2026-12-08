@@ -11771,10 +11771,28 @@
    "http://wsucougars.com/sports/2013/4/18/208185435.aspx",
    "http://www.charlotteobserver.com/sports/college/article205850739.html",
    "http://www.oneontaathletics.com/hof.aspx?hof=79",
-   "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/ron-sanchez/973"
+   "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/ron-sanchez/973",
+   "charlotte49ers.com (Sanchez bio, 973)"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {},
+  "Playing": [
+   {
+    "Team": "SUNY Oneonta",
+    "Position": "\u2014 (not specified)",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "621 pts (SR); 1,264 career pts",
+    "Rebounds": "518 career reb",
+    "Assists": "\u2014",
+    "Honors": [
+     "SUNY Oneonta 1993-97 (4 seasons, ECAC), 621 pts (SR), 1,264 career pts, 518 career reb",
+     "ECAC POY; ECAC Championship MVP; 2x All-Conference; ECAC Upstate NY title (SR); 2007 SUNY Oneonta HOF",
+     "Then coaching (Charlotte)",
+     "Sources: charlotte49ers.com (Sanchez bio, 973)"
+    ]
+   }
+  ]
  },
  {
   "School": "Chicago St.",
@@ -40195,9 +40213,28 @@
    "https://en.wikipedia.org/wiki/Roger_Powell_(basketball)",
    "https://en.wikipedia.org/wiki/List_of_Valparaiso_Beacons_men%27s_basketball_seasons",
    "https://basketball.realgm.com/staff/Roger-Powell-Jr/Summary/3875",
-   "https://in.nhsbca.org/blog/2026-ibca-clinic-speakers-and-itinerary/"
+   "https://in.nhsbca.org/blog/2026-ibca-clinic-speakers-and-itinerary/",
+   "valpoathletics.com (Powell bio, 686)",
+   "en.wikipedia.org/wiki/Roger_Powell_(basketball)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Illinois",
+    "Position": "\u2014 (not specified)",
+    "Start": "2001",
+    "End": "2005",
+    "Points": "2.9 PPG (FR); 8.7 PPG (SO); 1,178 career pts",
+    "Rebounds": "1.8 RPG (FR); 531 career reb",
+    "Assists": "\u2014",
+    "Honors": [
+     "Illinois 2001-05 (4 seasons, Big Ten), 2.9 PPG (FR), 8.7 PPG (SO); 1,178 career pts, 531 career reb",
+     "3x Big Ten regular season champion; 2x Big Ten Tournament champion; 3x Sweet 16; 37-2 senior year, 29 straight wins, national title game",
+     "Then coaching (Valpo, Vanderbilt, Gonzaga)",
+     "Sources: valpoathletics.com (Powell bio, 686); en.wikipedia.org/wiki/Roger_Powell_(basketball)"
+    ]
+   }
+  ]
  },
  {
   "School": "West Virginia",
@@ -47681,13 +47718,31 @@
    "https://www.sports-reference.com/cbb/coaches/ron-sanchez-1.html",
    "https://virginiasports.com/staff/ron-sanchez-2",
    "https://www.sports-reference.com/cbb/schools/virginia/men/coaches.html",
-   "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4083"
+   "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4083",
+   "charlotte49ers.com (Sanchez bio, 973)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$1,350,000 (2025, interim HC, partial yr); annualized $2,250,000 as interim HC",
    "Extras": "Interim HC (Oct 29, 2024 - March 12, 2025); NOT retained; 6 mo asst ($450K/yr) + 6 mo interim HC ($2.25M/yr)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "SUNY Oneonta",
+    "Position": "\u2014 (not specified)",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "621 pts (SR); 1,264 career pts",
+    "Rebounds": "518 career reb",
+    "Assists": "\u2014",
+    "Honors": [
+     "SUNY Oneonta 1993-97 (4 seasons, ECAC), 621 pts (SR), 1,264 career pts, 518 career reb",
+     "ECAC POY; ECAC Championship MVP; 2x All-Conference; ECAC Upstate NY title (SR); 2007 SUNY Oneonta HOF",
+     "Then coaching (Charlotte)",
+     "Sources: charlotte49ers.com (Sanchez bio, 973)"
+    ]
+   }
+  ]
  },
  {
   "School": "Washington",
@@ -49358,10 +49413,28 @@
    "http://csuvikings.com/sports/mens-basketball/roster/coaches/rob-summers/507",
    "https://www.csuohio.edu/news/rob-summers-named-cleveland-state-head-mens-basketball-coach",
    "https://en.wikipedia.org/wiki/Rob_Summers_(basketball)",
-   "https://mutigers.com/sports/mens-basketball/roster/coaches/rob-summers/2692"
+   "https://mutigers.com/sports/mens-basketball/roster/coaches/rob-summers/2692",
+   "wvustats.com (Summers WVU, 60449)",
+   "espn.com (Summers WVU, 11127)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: verified NONE at Cleveland State \u2014 11-22 (2025-26), 6-14 Horizon (10th), 0 NCAA, 0 Horizon title (SR + Wikipedia)."
+  "ReviewNote": "Postseason: verified NONE at Cleveland State \u2014 11-22 (2025-26), 6-14 Horizon (10th), 0 NCAA, 0 Horizon title (SR + Wikipedia).",
+  "Playing": [
+   {
+    "Team": "West Virginia",
+    "Position": "Center",
+    "Start": "2003",
+    "End": "2008",
+    "Points": "3.1 PPG (4 seasons); 4.4 PPG (SR)",
+    "Rebounds": "3.3 RPG",
+    "Assists": "0.5 APG",
+    "Honors": [
+     "West Virginia 2003-08 (4 seasons, Big East), Center, 3.1 PPG (4 seasons), 4.4 PPG (SR), 3.3 RPG, 50.5 FG%",
+     "Then coaching (Cleveland State)",
+     "Sources: wvustats.com (Summers WVU, 60449); espn.com (Summers WVU, 11127)"
+    ]
+   }
+  ]
  },
  {
   "School": "Colorado St.",
@@ -50727,10 +50800,28 @@
    "https://en.wikipedia.org/wiki/Ronnie_Thomas_(basketball)",
    "https://bigsouthsports.com/news/2025/3/24/longwood-announces-ronnie-thomas-as-new-mens-basketball-head-coach.aspx",
    "https://longwoodlancers.com/sports/mens-basketball/roster/coaches/ronnie-thomas/1338",
-   "https://bridgewatereagles.com/news/2025/4/3/ronnie-thomas-14-named-longwood-mens-basketball-head-coach.aspx"
+   "https://bridgewatereagles.com/news/2025/4/3/ronnie-thomas-14-named-longwood-mens-basketball-head-coach.aspx",
+   "sport-reference.com/cbb/players/ronnie-thomas-2.html",
+   "espn.com (Thomas, 27236)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Longwood (2025-26) \u2014 16-16, 0 NCAA, 0 Big South title (none); earlier at Guilford (associate HC) \u2014 ODAC championships 2017 & 2019 + 2 NCAA D3 tournament appearances (Longwood official + Wikipedia)."
+  "ReviewNote": "Postseason: as HC at Longwood (2025-26) \u2014 16-16, 0 NCAA, 0 Big South title (none); earlier at Guilford (associate HC) \u2014 ODAC championships 2017 & 2019 + 2 NCAA D3 tournament appearances (Longwood official + Wikipedia).",
+  "Playing": [
+   {
+    "Team": "Duquesne / Wright State",
+    "Position": "Forward",
+    "Start": "2005",
+    "End": "2010",
+    "Points": "4.0 PPG (FR, Duquesne); 5.3 PPG (SR, Wright St.); 3.5 PPG (4 seasons)",
+    "Rebounds": "2.1 RPG",
+    "Assists": "0.4 APG",
+    "Honors": [
+     "Duquesne 2005-06 (FR, A-10), F, 4.0 PPG (24 games); Wright State 2007-10 (3 seasons, Horizon), F, 5.3 PPG (SR)",
+     "Then coaching (Longwood)",
+     "Sources: sport-reference.com/cbb/players/ronnie-thomas-2.html; espn.com (Thomas, 27236)"
+    ]
+   }
+  ]
  },
  {
   "School": "Louisiana",
@@ -54997,10 +55088,29 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Ronald_Nored",
    "https://butlersports.com/sports/mens-basketball/roster/coaches/ronald-nored-12/3887",
-   "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html"
+   "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html",
+   "sports-reference.com/cbb/players/ronald-nored-1.html",
+   "espn.com (Nored Butler, 42250)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: verified NONE at Butler \u2014 6-3 (2026-27, early first season), 0 NCAA, 0 Big East title; as a Butler player \u2014 2x Horizon League Defensive Player of the Year (2010, 2012) (SR + Wikipedia)."
+  "ReviewNote": "Postseason: verified NONE at Butler \u2014 6-3 (2026-27, early first season), 0 NCAA, 0 Big East title; as a Butler player \u2014 2x Horizon League Defensive Player of the Year (2010, 2012) (SR + Wikipedia).",
+  "Playing": [
+   {
+    "Team": "Butler",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "5.8 PPG (143 games, 4 seasons); 7.8 PPG (SR)",
+    "Rebounds": "3.4 RPG",
+    "Assists": "3.5 APG",
+    "Honors": [
+     "Butler 2008-12 (4 seasons, Horizon), Guard, 5.8 PPG (143 games), 7.8 PPG (SR), 3.4 RPG, 3.5 APG",
+     "2011-12 All-Horizon; 2010 Horizon Tournament; 3x Horizon All-Defense; 2x Horizon DPOY",
+     "Then coaching (Butler)",
+     "Sources: sports-reference.com/cbb/players/ronald-nored-1.html; espn.com (Nored Butler, 42250)"
+    ]
+   }
+  ]
  },
  {
   "School": "Cal Baptist",
