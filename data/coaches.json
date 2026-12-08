@@ -11181,21 +11181,23 @@
    "http://www.msnsportsnet.com/page.cfm?section=13040",
    "https://gobearcats.com/news/2026/3/24/jerrod-calhoun-named-cincinnati-mens-basketball-head-coach",
    "https://www.ncnewsonline.com/sports/local_sports/youngstown-state-names-calhoun-its-new-coach/article_cb30e158-ad8b-59c9-a0e5-42201a7f6f51.html",
-   "https://ysusports.com/sports/mens-basketball/roster/coaches/jerrod-calhoun/1142"
+   "https://ysusports.com/sports/mens-basketball/roster/coaches/jerrod-calhoun/1142",
+   "sports-reference.com/cbb/players/jerrod-calhoun-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
    {
     "Team": "Cleveland State",
-    "Position": "Guard",
-    "Start": "2001",
-    "End": "2003",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
+    "Position": "\u2014",
+    "Start": "2000",
+    "End": "2002",
+    "Points": "3.0 PPG (40 games, 2 seasons); 9.0 PPG (2001-02)",
+    "Rebounds": "\u2014",
+    "Assists": "0.4 APG",
     "Honors": [
-     "2 seasons at Cleveland State (under Rollie Massimino)",
-     "Sources: en.wikipedia.org/wiki/Jerrod_Calhoun"
+     "Cleveland State 2000-02 (2 seasons, ECAC/Horizon), 3.0 PPG (40 games), 9.0 PPG (2001-02)",
+     "Then coaching (UC Santa Barbara, UConn, Youngstown St., Utah St., Cincinnati)",
+     "Sources: sports-reference.com/cbb/players/jerrod-calhoun-1.html"
     ]
    }
   ],
@@ -15389,7 +15391,9 @@
    "http://basket.co.il/player.asp?PlayerId=8464&amp;lang=en",
    "http://bigtimetournament.net/media/RECORDS_INDIVID_BT95-06.pdf",
    "http://news.bbc.co.uk/sport2/hi/other_sports/2147357.stm",
-   "http://www.britball.com/profiles/shaheen_holloway.html"
+   "http://www.britball.com/profiles/shaheen_holloway.html",
+   "sports-reference.com/cbb/players/shaheen-holloway-1.html",
+   "en.wikipedia.org/wiki/Shaheen_Holloway"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -15398,17 +15402,14 @@
     "Position": "Point Guard",
     "Start": "1996",
     "End": "2000",
-    "Points": "13.7 PPG (116 games)",
+    "Points": "13.7 PPG (116 games, 4 seasons); 17.3 PPG (FR)",
     "Rebounds": "3.9 RPG",
-    "Assists": "5.9 APG",
+    "Assists": "5.9 APG (all-time leader, 681)",
     "Honors": [
-     "3x All-Big East (Seton Hall)",
-     "1996-97 Big East All-Freshman",
-     "1999-00 Big East MIP",
-     "McDonald's All-American MVP (1996, over Kobe Bryant)",
-     "2x Parade All-American (HS)",
-     "Played pro 7 seasons (USBL, Europe, ABA)",
-     "Sources: en.wikipedia.org/wiki/Shaheen_Holloway, sports-reference.com/cbb/players/shaheen-holloway-1.html"
+     "Seton Hall 1996-2000 (4 seasons, Big East), Point Guard, 13.7 PPG (116 games), 3.9 RPG, 5.9 APG",
+     "3x All-Big East; 1999-00 Big East MIP; all-time assist leader (681); Seton Hall Hall of Fame (2012)",
+     "1996 McDonald's All-American MVP (over Kobe Bryant); then coaching (Saint Peter's, Seton Hall)",
+     "Sources: sports-reference.com/cbb/players/shaheen-holloway-1.html; en.wikipedia.org/wiki/Shaheen_Holloway"
     ]
    }
   ],
@@ -21285,7 +21286,9 @@
    "http://smcgaels.cstv.com/sports/m-baskbl/mtt/golden_todd00.html",
    "https://247sports.com/college/auburn/Article/Auburns-Todd-Golden-wont-quit-and-wont-lose-37710524/",
    "https://247sports.com/college/auburn/Article/Bruce-Pearl-adds-Todd-Golden-to-Auburn-staff-186293/",
-   "https://www.sports-reference.com/cbb/coaches/todd-golden-1.html"
+   "https://www.sports-reference.com/cbb/coaches/todd-golden-1.html",
+   "sports-reference.com/cbb/players/todd-golden-1.html",
+   "espn.com (Golden)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -21294,12 +21297,13 @@
     "Position": "Guard",
     "Start": "2004",
     "End": "2008",
-    "Points": "5.5 PPG (109 games)",
+    "Points": "5.5 PPG (109 games, 4 seasons); 7.0 PPG (SR)",
     "Rebounds": "2.4 RPG",
     "Assists": "2.5 APG",
     "Honors": [
-     "4-year player at Saint Mary's (2004-08)",
-     "Sources: sports-reference.com/cbb/players/todd-golden-1.html, espn.com"
+     "Saint Mary's 2004-08 (4 seasons, WCC), Guard, 5.5 PPG (109 games), 2.4 RPG, 2.5 APG",
+     "Then coaching (Saint Mary's, San Francisco, Florida)",
+     "Sources: sports-reference.com/cbb/players/todd-golden-1.html; espn.com (Golden)"
     ]
    }
   ],
@@ -23179,14 +23183,31 @@
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Young_(basketball)",
-   "https://en.wikipedia.org/wiki/Mike_Young"
+   "https://en.wikipedia.org/wiki/Mike_Young",
+   "sports-reference.com/cbb/players/mike-young-3.html"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$3,000,000 (2026-27, Virginia Tech)",
    "Extras": "$600K base + $2.4M supplemental; buyout $4M; 1-yr extension (2026-27, 2027-28)",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2604, augustafreepress.com (buyout details), sports.yahoo.com (extension details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Arkansas",
+    "Position": "\u2014",
+    "Start": "1977",
+    "End": "1981",
+    "Points": "4.6 PPG (100 games, 4 seasons); 6.4 PPG (SR)",
+    "Rebounds": "1.3 RPG",
+    "Assists": "0.8 APG",
+    "Honors": [
+     "Arkansas 1977-81 (4 seasons, SWC), 4.6 PPG (100 games), 1.3 RPG",
+     "Then coaching (VCU, Virginia Tech, etc.)",
+     "Sources: sports-reference.com/cbb/players/mike-young-3.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Washington St.",
@@ -33133,14 +33154,32 @@
    "https://apnews.com/article/march-madness-business-sports-florida-basketball-77e046a3a3fa7719fb3896892b4b698b",
    "https://www.sports-reference.com/cbb/coaches/todd-golden-1.html",
    "https://everycollegecoach.com/coaches/todd-golden/",
-   "https://www.kron4.com/sports/usf-coach-takes-job-at-florida-hours-after-ncaa-tournament-loss/"
+   "https://www.kron4.com/sports/usf-coach-takes-job-at-florida-hours-after-ncaa-tournament-loss/",
+   "sports-reference.com/cbb/players/todd-golden-1.html",
+   "espn.com (Golden)"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
    "AnnualSalary": "$6,000,000 (2025-26, Florida)",
    "Extras": "6-yr $49.5M deal (2026-2032): avg $8.25M/yr, $7.5M (2026-27) +$300K/yr to $9M (final); up to $650K incentives; buyout $34M; highest-paid coach in UF history",
    "Sources": "apnews.com (extension details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/6522, orlandosentinel.com (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Saint Mary's",
+    "Position": "Guard",
+    "Start": "2004",
+    "End": "2008",
+    "Points": "5.5 PPG (109 games, 4 seasons); 7.0 PPG (SR)",
+    "Rebounds": "2.4 RPG",
+    "Assists": "2.5 APG",
+    "Honors": [
+     "Saint Mary's 2004-08 (4 seasons, WCC), Guard, 5.5 PPG (109 games), 2.4 RPG, 2.5 APG",
+     "Then coaching (Saint Mary's, San Francisco, Florida)",
+     "Sources: sports-reference.com/cbb/players/todd-golden-1.html; espn.com (Golden)"
+    ]
+   }
+  ]
  },
  {
   "School": "Florida Gulf Coast",
@@ -33815,13 +33854,31 @@
    "https://gocards.com/news/2024/3/13/general-louisville-announces-change-in-leadership-in-mens-basketball-program",
    "https://www.kentucky.com/sports/college/acc/university-of-louisville/article283084553.html",
    "gatorsports.com (Payne firing, 71416542007)",
-   "sportsdata.usatoday.com (Louisville salaries, /1472)"
+   "sportsdata.usatoday.com (Louisville salaries, /1472)",
+   "sports-reference.com/cbb/players/kenny-payne-1.html",
+   "basketball-reference.com (Payne)"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
    "AnnualSalary": "$3.35M base (through 2028); ~$3.49M (2023), ~$3.48M (2024) total",
    "Extras": "4th-highest ACC pay at approval; buyout $8M (started at $10M, -$2M/yr tenure); fired March 2024"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Louisville",
+    "Position": "Forward",
+    "Start": "1985",
+    "End": "1989",
+    "Points": "8.5 PPG (128 games, 4 seasons); 14.5 PPG (SR)",
+    "Rebounds": "3.7 RPG",
+    "Assists": "1.1 APG",
+    "Honors": [
+     "Louisville 1985-89 (4 seasons, Metro), Forward, 8.5 PPG (128 games), 3.7 RPG, 1.1 APG",
+     "1985-86 NCAA Champion; 1989 NBA 1st round (76ers); then coaching (Cleveland, Louisville)",
+     "Sources: sports-reference.com/cbb/players/kenny-payne-1.html; basketball-reference.com (Payne)"
+    ]
+   }
+  ]
  },
  {
   "School": "Maine",
@@ -34643,13 +34700,32 @@
    "https://www.sports-reference.com/cbb/coaches/shaheen-holloway-1.html",
    "https://www.thesetonian.com/article/2026/07/shaheen-holloway-agrees-to-six-year-contract-extension",
    "philanthropy.org (Seton Hall 990)",
-   "washingtonpost.com (Holloway 2026 preview)"
+   "washingtonpost.com (Holloway 2026 preview)",
+   "sports-reference.com/cbb/players/shaheen-holloway-1.html",
+   "en.wikipedia.org/wiki/Shaheen_Holloway"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$2.22M (2024, per Seton Hall 990); 6-yr $24M extension",
    "Extras": "6-yr $24M extension; Big East Coach of the Year; 60 hrs/wk (990)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Seton Hall",
+    "Position": "Point Guard",
+    "Start": "1996",
+    "End": "2000",
+    "Points": "13.7 PPG (116 games, 4 seasons); 17.3 PPG (FR)",
+    "Rebounds": "3.9 RPG",
+    "Assists": "5.9 APG (all-time leader, 681)",
+    "Honors": [
+     "Seton Hall 1996-2000 (4 seasons, Big East), Point Guard, 13.7 PPG (116 games), 3.9 RPG, 5.9 APG",
+     "3x All-Big East; 1999-00 Big East MIP; all-time assist leader (681); Seton Hall Hall of Fame (2012)",
+     "1996 McDonald's All-American MVP (over Kobe Bryant); then coaching (Saint Peter's, Seton Hall)",
+     "Sources: sports-reference.com/cbb/players/shaheen-holloway-1.html; en.wikipedia.org/wiki/Shaheen_Holloway"
+    ]
+   }
+  ]
  },
  {
   "School": "South Carolina",
@@ -46005,10 +46081,27 @@
   "Sources": [
    "https://utahstateaggies.com/news/2024/3/30/mens-basketball-jerrod-calhoun-named-head-mens-basketball-coach-at-utah-state-university.aspx",
    "https://en.wikipedia.org/wiki/Jerrod_Calhoun",
-   "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html"
+   "https://www.sports-reference.com/cbb/coaches/jerrod-calhoun-1.html",
+   "sports-reference.com/cbb/players/jerrod-calhoun-1.html"
   ],
   "ResearchDate": "2026-12-01",
-  "Compensation": {}
+  "Compensation": {},
+  "Playing": [
+   {
+    "Team": "Cleveland State",
+    "Position": "\u2014",
+    "Start": "2000",
+    "End": "2002",
+    "Points": "3.0 PPG (40 games, 2 seasons); 9.0 PPG (2001-02)",
+    "Rebounds": "\u2014",
+    "Assists": "0.4 APG",
+    "Honors": [
+     "Cleveland State 2000-02 (2 seasons, ECAC/Horizon), 3.0 PPG (40 games), 9.0 PPG (2001-02)",
+     "Then coaching (UC Santa Barbara, UConn, Youngstown St., Utah St., Cincinnati)",
+     "Sources: sports-reference.com/cbb/players/jerrod-calhoun-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Vanderbilt",
@@ -53875,13 +53968,30 @@
    "https://gobearcats.com/staff/jerrod-calhoun",
    "https://foxsports.com/stories/college-basketball/cincinnati-hires-alum-jerrod-calhoun-as-mens-basketball-coach-ncaa",
    "nytimes.com (Calhoun Cincinnati hire, 7137133)",
-   "gobearcats.com (Calhoun announcement)"
+   "gobearcats.com (Calhoun announcement)",
+   "sports-reference.com/cbb/players/jerrod-calhoun-1.html"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$3.7M (first year) -> $4.2M (Year 6); 6-yr contract (2026)",
    "Extras": "Buyout 70% of remaining salary (~$4M+); annual raise $100K"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Cleveland State",
+    "Position": "\u2014",
+    "Start": "2000",
+    "End": "2002",
+    "Points": "3.0 PPG (40 games, 2 seasons); 9.0 PPG (2001-02)",
+    "Rebounds": "\u2014",
+    "Assists": "0.4 APG",
+    "Honors": [
+     "Cleveland State 2000-02 (2 seasons, ECAC/Horizon), 3.0 PPG (40 games), 9.0 PPG (2001-02)",
+     "Then coaching (UC Santa Barbara, UConn, Youngstown St., Utah St., Cincinnati)",
+     "Sources: sports-reference.com/cbb/players/jerrod-calhoun-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Creighton",
