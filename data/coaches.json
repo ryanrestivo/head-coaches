@@ -3710,11 +3710,7 @@
     "UndergraduateDegree": "B.A. Business Administration"
    }
   ],
-  "Compensation": {
-   "AnnualSalary": "$400,000 (2019, South Dakota State)",
-   "Extras": "$300K (2017) \u2192 $325K (2018) \u2192 $350K (2019) \u2192 $400K (2020); extension through 2023; now at Iowa State",
-   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/5330, argusleader.com (salary details), sports.usatoday.com/ncaa/salaries/mens-basketball/coach/245"
-  }
+  "Compensation": {}
  },
  {
   "School": "Southern Utah",
@@ -4925,11 +4921,7 @@
     ]
    }
   ],
-  "Compensation": {
-   "AnnualSalary": "$425,000 (UMBC, 2018-2023)",
-   "Extras": "7-yr contract (2016): $225K-230K (2016-18) \u2192 $425K (2018-23); buyout: $168.75K (2020) \u2192 $225K (rest of contract)",
-   "Sources": "washingtonpost.com (original contract), baltimoresun.com (new contract), espn.com (contract details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "UNLV",
@@ -22810,11 +22802,7 @@
    "https://unlvrebels.com/sports/mens-basketball/roster/coaches/tj-otzelberger/3303"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$6,000,000 (2026-27, Iowa State)",
-   "Extras": "10-yr extension through 2036; $6M/yr; one of the highest paid basketball coaches in the country",
-   "Sources": "cyclones.com (contract details), apnews.com (contract details), reuters.com (contract details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Utah Valley",
@@ -29385,10 +29373,16 @@
    "https://lasvegassun.com/news/2021/mar/16/otzelberger-out-unlv-coach-among-favorites-to-land",
    "https://unlvrebels.com/news/2021/3/18/mens-basketball-t-j-otzelberger-returns-to-iowa-state-to-lead-the-cyclones.aspx",
    "https://usatoday.com/story/sports/ncaab/big12/2021-03-18/tj-otzelberger-hired-iowa-state-cyclones-basketball/4750790001",
-   "https://www.espn.com/mens-college-basketball/story/_/id/48628452/iowa-state-otzelberger-agrees-10-year-extension-raise"
+   "https://www.espn.com/mens-college-basketball/story/_/id/48628452/iowa-state-otzelberger-agrees-10-year-extension-raise",
+   "si.com (Otzelberger Iowa St. extension)",
+   "en.wikipedia.org/wiki/T._J._Otzelberger"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "CSV row '2021 Iowa St. B12, Previous = UNLV / Head Coach' matches: named the 21st ISU head coach March 18, 2021 (cyclones staff page: 'returned home as the 21st head men's basketball coach in Iowa State history on March 18, 2021') replacing Steve Prohm (fired after the 2-22 season); resigned from UNLV same day (official UNLV PR). Iowa St. current as of research date: cyclones staff page says 'in his sixth season', 'In just five years at the helm... a 124-53 record and five trips to the NCAA Tournament', best overall (.701) and conference (.587) winning percentages in school history; ESPN (2026): 10-year extension + 2025-26 29-8 with a Sweet 16. Attached 124-53 (the stated five-season figure through 2025-26) with End null; NOTE the 2024-25 season W-L is not individually stated in my sources (124-53 minus the stated 22-13, 19-14, 29-2023-24 and 29-8-2025-26 implies 25-10, but that's a subtraction I did - not attached anywhere). UNLV 29-30 attached (cyclones staff table: 17-15, 12-15; Las Vegas Sun: '29-30 overall and 20-16 in the Mountain West'; the Mountain West figure there is a typo for 20-16 vs 12-6+8-10=20-16, fine). South Dakota State 70-33 attached (cyclones staff table: 18-17, 28-7, 24-9 = 70-33; USA Today: 'helmed South Dakota State for three seasons... two NCAA tournaments while winning the Summit League regular-season championship all three seasons'). Background per Las Vegas Sun + UNLV PR: ISU assistant 2006-10 (McDermott) + 2010-13 (Hoiberg) collapsed to 2006-13, Washington assistant 2013-15, ISU assistant 2015-16 (under Prohm; the 23-12 Sweet 16 season was his as an assistant - team result, excluded). Postseason as HC per the cyclones staff table + staff page: SDSU 2016-17/2017-18 NCAA First Round + 2018-19 NIT First Round; ISU 2021-22 Sweet 16, 2022-23 First Round, 2023-24 Sweet 16, 2025-26 Sweet 16 ('multiple Sweet 16s (2022, 2024, 2026)'); 2024-25 = one of the 'five trips to the NCAA Tournament' but the specific result is not in my sources - entry included with that caveat. Education: no degree stated in any source I have -> empty (no-fabrication). Sources: cyclones staff directory (full text), Las Vegas Sun 2021-03-16 (full text), UNLV 2021-03-18 PR (full text), USA Today 2021-03-18 (full text), ESPN 2026 extension (full text); sports-reference corroborates (not in top-5)."
+  "ReviewNote": "CSV row '2021 Iowa St. B12, Previous = UNLV / Head Coach' matches: named the 21st ISU head coach March 18, 2021 (cyclones staff page: 'returned home as the 21st head men's basketball coach in Iowa State history on March 18, 2021') replacing Steve Prohm (fired after the 2-22 season); resigned from UNLV same day (official UNLV PR). Iowa St. current as of research date: cyclones staff page says 'in his sixth season', 'In just five years at the helm... a 124-53 record and five trips to the NCAA Tournament', best overall (.701) and conference (.587) winning percentages in school history; ESPN (2026): 10-year extension + 2025-26 29-8 with a Sweet 16. Attached 124-53 (the stated five-season figure through 2025-26) with End null; NOTE the 2024-25 season W-L is not individually stated in my sources (124-53 minus the stated 22-13, 19-14, 29-2023-24 and 29-8-2025-26 implies 25-10, but that's a subtraction I did - not attached anywhere). UNLV 29-30 attached (cyclones staff table: 17-15, 12-15; Las Vegas Sun: '29-30 overall and 20-16 in the Mountain West'; the Mountain West figure there is a typo for 20-16 vs 12-6+8-10=20-16, fine). South Dakota State 70-33 attached (cyclones staff table: 18-17, 28-7, 24-9 = 70-33; USA Today: 'helmed South Dakota State for three seasons... two NCAA tournaments while winning the Summit League regular-season championship all three seasons'). Background per Las Vegas Sun + UNLV PR: ISU assistant 2006-10 (McDermott) + 2010-13 (Hoiberg) collapsed to 2006-13, Washington assistant 2013-15, ISU assistant 2015-16 (under Prohm; the 23-12 Sweet 16 season was his as an assistant - team result, excluded). Postseason as HC per the cyclones staff table + staff page: SDSU 2016-17/2017-18 NCAA First Round + 2018-19 NIT First Round; ISU 2021-22 Sweet 16, 2022-23 First Round, 2023-24 Sweet 16, 2025-26 Sweet 16 ('multiple Sweet 16s (2022, 2024, 2026)'); 2024-25 = one of the 'five trips to the NCAA Tournament' but the specific result is not in my sources - entry included with that caveat. Education: no degree stated in any source I have -> empty (no-fabrication). Sources: cyclones staff directory (full text), Las Vegas Sun 2021-03-16 (full text), UNLV 2021-03-18 PR (full text), USA Today 2021-03-18 (full text), ESPN 2026 extension (full text); sports-reference corroborates (not in top-5).",
+  "Compensation": {
+   "AnnualSalary": "$4.3M (2026, before extension) -> $6M (10-yr extension, through 2036)",
+   "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard"
+  }
  },
  {
   "School": "Jacksonville",
@@ -31888,7 +31882,8 @@
    "https://www.ksl.com/article/sports/utah-state-aggies/utah-state-names-umbcs-ryan-odom-as-new-mens-basketball-coach/50140411",
    "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {}
  },
  {
   "School": "Western Michigan",
@@ -35375,7 +35370,8 @@
    "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/aaron-fearne/2121",
    "https://www.sports-reference.com/cbb/coaches/aaron-fearne-1.html",
    "https://aussiehoopla.com/aaron-fearne/",
-   "http://cofcsports.com/sports/mens-basketball/roster/coaches/aaron-fearne/1353"
+   "http://cofcsports.com/sports/mens-basketball/roster/coaches/aaron-fearne/1353",
+   "openpayrolls.com (Fearne 2025)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -35403,7 +35399,11 @@
      "2 Australian national championships (player)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$515K (2025, UNC Charlotte, public records)",
+   "Extras": "Hired 7/25/2018; UNC Charlotte public payroll"
+  }
  },
  {
   "School": "Coastal Carolina",
@@ -38555,7 +38555,8 @@
    "https://www.hoopshq.com/conferences/ryan-odom-virginia",
    "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {}
  },
  {
   "School": "Valparaiso",
@@ -40511,9 +40512,15 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Hubert_Davis",
    "https://www.sports-reference.com/cbb/coaches/hubert-davis-1.html",
-   "https://goheels.com/sports/mens-basketball/roster/coaches/hubert-davis/4538"
+   "https://goheels.com/sports/mens-basketball/roster/coaches/hubert-davis/4538",
+   "nytimes.com (Davis extension, 6159122)",
+   "usatoday.com (Davis buyout, 89237965007)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1.25M base + $1.7-1.8M supplemental (2026); total $3.85M (2026)",
+   "Extras": "6-yr extension (through 2030); buyout $5.3M (2026); Nike $200K + Learfield $500K/yr; FIRED March 2026"
+  }
  },
  {
   "School": "Northern Illinois",
@@ -44098,9 +44105,15 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Jones_(basketball,_born_1973)",
    "https://odusports.com/staff/mike-jones-1",
-   "https://apnews.com/article/old-dominion-mike-jones-basketball-coach-6b389f7ef858f817401ea2450985efbb"
+   "https://apnews.com/article/old-dominion-mike-jones-basketball-coach-6b389f7ef858f817401ea2450985efbb",
+   "openpayrolls.com (Jones 2026)",
+   "bourbonstreet.sportswar.com (ODU preview)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$525K (per bourbonstreet) / $538,689 (2026, ODU public records)",
+   "Extras": "Hired 3/5/2024; ODU public payroll"
+  }
  },
  {
   "School": "Pacific",
@@ -51555,9 +51568,15 @@
    "https://en.wikipedia.org/wiki/Ryan_Odom",
    "https://virginiasports.com/sports/mbball/roster/season/2026-27/staff/ryan-odom",
    "https://sports-reference.com/cbb/coaches/ryan-odom-1.html",
-   "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
+   "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach",
+   "augustafreepress.com (Odom MOU PDF)",
+   "cavalierdaily.com (Odom extension)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3.25M (2025-26, first year) -> $4.15M (2026-27, extension)",
+   "Extras": "Contract through 2032; $500K base + $2.25M supplemental + $1.4M licensing; +$100K/yr; Win R64 $25K; buyout scales $15M-> $2M"
+  }
  },
  {
   "School": "West Virginia",
