@@ -16789,14 +16789,33 @@
    "http://dac10.org:80/mbb.htm",
    "http://www.csurams.com/sports/m-baskbl/mtt/smith_craig00.html",
    "http://www.gobison.com:80/mens/basketball/coaches/index.cgi?id=4",
-   "https://utahutes.com/sports/mens-basketball/roster/coaches/craig-smith/3841"
+   "https://utahutes.com/sports/mens-basketball/roster/coaches/craig-smith/3841",
+   "sports-reference.com/cbb/players/craig-smith-1.html",
+   "bceagles.com (Smith roster, 636)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$1,850,000 (2021-22, Utah)",
    "Extras": "6-yr $12.6M contract (2021-2027): $1.85M (2021-22) \u2192 $2.05M (2023-24) \u2192 $2.3M (2025-26); $300K base + $550K TV/radio + $550K appearance + $400K outfitter; up to $675K incentives",
    "Sources": "ksl.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1670, usustats.com (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Boston College",
+    "Position": "Forward",
+    "Start": "2002",
+    "End": "2006",
+    "Points": "18.1 PPG (130 games, 4 seasons); 19.9 PPG (FR); 2,349 career pts (2nd all-time)",
+    "Rebounds": "8.6 RPG (1,114 total; 1st all-time)",
+    "Assists": "1.9 APG",
+    "Honors": [
+     "Boston College 2002-06 (4 seasons, Big East/ACC), Forward, 18.1 PPG (130 games), 8.6 RPG",
+     "2,349 pts (2nd all-time), 1,114 reb (1st all-time); 3x All-Big East; 2005-06 All-ACC; 2002-03 Big East All-Freshman",
+     "Team USA gold medal 2005 World University Games; 2006 NBA 2nd round (T-Wolves); then coaching (Utah St., Utah)",
+     "Sources: sports-reference.com/cbb/players/craig-smith-1.html; bceagles.com (Smith roster, 636)"
+    ]
+   }
+  ]
  },
  {
   "School": "Western Carolina",
@@ -20023,14 +20042,33 @@
    "http://www.fullertontitans.com/sports/m-baskbl/coaches/Sprinkle_Danny?view=bio",
    "https://msubobcats.com/coaches.aspx?rc=582",
    "https://msubobcats.com/news/2019/4/4/danny-sprinkle-selected-to-lead-montana-state-mens-basketball-program.aspx",
-   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
+   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903",
+   "sports-reference.com/cbb/players/danny-sprinkle-1.html",
+   "fullertontitans.com (Sprinkle bio, 95)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$167,280 (Montana St., 2019) \u2192 $185,711 (2022-23)",
    "Extras": "$167K (MSU, 2019) \u2192 $186K (2022-23); $25K retention incentive Year 1, $30K Year 2, $35K Year 3, $40K Year 4; $50K for radio/TV appearances; $250K buyout; prior: Utah State assistant (2014-19, Larry Krystkowiak staff), then MSU (4 seasons, 2019-23, 2020-21 Big Sky tournament champ), then Utah State (2023-, $900K base + $25K annual increase)",
    "Sources": "montanasports.com (salary details), missoulian.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Montana State",
+    "Position": "Guard",
+    "Start": "1995",
+    "End": "1999",
+    "Points": "13.4 PPG (112 games, 4 seasons); 16.6 PPG (SR); 1,497 career pts (6th all-time)",
+    "Rebounds": "1.9 RPG",
+    "Assists": "2.0 APG (233 total)",
+    "Honors": [
+     "Montana State 1995-99 (4 seasons, Big Sky), Guard, 13.4 PPG (112 games), 2.0 APG",
+     "1995-96 Big Sky ROY; 1995-96 Big Sky Tourney MVP; 3x All-Big Sky; career 3PG leader (263)",
+     "1996 team Hall of Fame (2006); then coaching (Montana State, Cal State Northridge, Fullerton, Utah St., Washington)",
+     "Sources: sports-reference.com/cbb/players/danny-sprinkle-1.html; fullertontitans.com (Sprinkle bio, 95)"
+    ]
+   }
+  ]
  },
  {
   "School": "Morgan St.",
@@ -32119,9 +32157,28 @@
    "https://abc4.com/sports/university-of-utah-snags-new-head-basketball-coach-welcomes-craig-smith-to-team",
    "https://espn.com/mens-college-basketball/story/_/id/43998940/sources-utah-firing-men-basketball-coach-craig-smith",
    "https://utahstateaggies.com/news/2021-02-22/usu-athletics-officially-announces-contract-extension-for-head-mens-basketball-coach-craig-smith",
-   "https://theathletic.com/2481091/2021-03-27/craig-smith-will-be-tasked-to-reinvigorate-utah-basketball-just-like-he-successfully-did-utah-state"
+   "https://theathletic.com/2481091/2021-03-27/craig-smith-will-be-tasked-to-reinvigorate-utah-basketball-just-like-he-successfully-did-utah-state",
+   "sports-reference.com/cbb/players/craig-smith-1.html",
+   "bceagles.com (Smith roster, 636)"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Boston College",
+    "Position": "Forward",
+    "Start": "2002",
+    "End": "2006",
+    "Points": "18.1 PPG (130 games, 4 seasons); 19.9 PPG (FR); 2,349 career pts (2nd all-time)",
+    "Rebounds": "8.6 RPG (1,114 total; 1st all-time)",
+    "Assists": "1.9 APG",
+    "Honors": [
+     "Boston College 2002-06 (4 seasons, Big East/ACC), Forward, 18.1 PPG (130 games), 8.6 RPG",
+     "2,349 pts (2nd all-time), 1,114 reb (1st all-time); 3x All-Big East; 2005-06 All-ACC; 2002-03 Big East All-Freshman",
+     "Team USA gold medal 2005 World University Games; 2006 NBA 2nd round (T-Wolves); then coaching (Utah St., Utah)",
+     "Sources: sports-reference.com/cbb/players/craig-smith-1.html; bceagles.com (Smith roster, 636)"
+    ]
+   }
+  ]
  },
  {
   "School": "Utah St.",
@@ -32685,9 +32742,27 @@
    "https://meangreensports.com/news/2025-03-30/mens-basketball-daniyal-robinson-named-unt-basketball-head-coach",
    "https://meangreensports.com/sports/mens-basketball/roster/coaches/daniyal-robinson/1036",
    "https://meangreensports.com/news/2025-09-23/mens-basketball-d-rob-quick-facts",
-   "https://sports-reference.com/cbb/coaches/daniyal-robinson-1.html"
+   "https://sports-reference.com/cbb/coaches/daniyal-robinson-1.html",
+   "en.wikipedia.org/wiki/Daniyal_Robinson",
+   "lrtrojans.com (Robinson bio, 170)"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Indian Hills CC; Arkansas-Little Rock",
+    "Position": "Forward",
+    "Start": "1995",
+    "End": "1998",
+    "Points": "4.2 PPG (2 seasons at UALR); 5.6 PPG (SR); 11 PPG at Indian Hills CC (NJCAA)",
+    "Rebounds": "3.8 RPG (4.4 RPG SR)",
+    "Assists": "\u2014",
+    "Honors": [
+     "Indian Hills CC 1995-96 (NJCAA, 11 PPG, 6 RPG); Arkansas-Little Rock 1996-98 (2 seasons, Sun Belt), Forward, 4.2 PPG, 3.8 RPG",
+     "Then coaching (UALR, Illinois State, Cleveland St., North Texas)",
+     "Sources: en.wikipedia.org/wiki/Daniyal_Robinson; lrtrojans.com (Robinson bio, 170)"
+    ]
+   }
+  ]
  },
  {
   "School": "Marquette",
@@ -36404,9 +36479,27 @@
    "https://goholycross.com/sports/mens-basketball/roster/coaches/dave-paulsen/1859",
    "https://en.wikipedia.org/wiki/Dave_Paulsen",
    "https://www.sports-reference.com/cbb/coaches/david-paulsen-1.html",
-   "https://fordhamsports.com/news/2023/3/29/mens-basketball-dave-paulsen-named-head-coach-at-holy-cross.aspx"
+   "https://fordhamsports.com/news/2023/3/29/mens-basketball-dave-paulsen-named-head-coach-at-holy-cross.aspx",
+   "en.wikipedia.org/wiki/Dave_Paulsen",
+   "goholycross.com (Paulsen bio, 486)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Williams",
+    "Position": "\u2014",
+    "Start": "1983",
+    "End": "1987",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Williams 1983-87 (4 seasons, Div III/ECAC); ECAC New England Div III championship (SR)",
+     "Then coaching (Williams, St. Lawrence, Le Moyne, Bucknell, George Mason, Holy Cross)",
+     "Sources: en.wikipedia.org/wiki/Dave_Paulsen; goholycross.com (Paulsen bio, 486)"
+    ]
+   }
+  ]
  },
  {
   "School": "Idaho",
@@ -38769,10 +38862,29 @@
    "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html",
    "https://msubobcats.com/news/2023/4/7/mens-basketball-danny-sprinkle-departs-montana-state-after-an-amazing-four-year-tenure",
    "https://utahstateaggies.com/news/2024/3/19/mens-basketball-utah-states-danny-sprinkle-named-jim-phelan-national-coach-of-year-award-finalist",
-   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
+   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903",
+   "sports-reference.com/cbb/players/danny-sprinkle-1.html",
+   "fullertontitans.com (Sprinkle bio, 95)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Deduplicated: merged duplicate 2023 Utah State record \u2014 kept the 6-source version; added the Washington 2024- record (34-37) and the msubobcats bio URL."
+  "ReviewNote": "Deduplicated: merged duplicate 2023 Utah State record \u2014 kept the 6-source version; added the Washington 2024- record (34-37) and the msubobcats bio URL.",
+  "Playing": [
+   {
+    "Team": "Montana State",
+    "Position": "Guard",
+    "Start": "1995",
+    "End": "1999",
+    "Points": "13.4 PPG (112 games, 4 seasons); 16.6 PPG (SR); 1,497 career pts (6th all-time)",
+    "Rebounds": "1.9 RPG",
+    "Assists": "2.0 APG (233 total)",
+    "Honors": [
+     "Montana State 1995-99 (4 seasons, Big Sky), Guard, 13.4 PPG (112 games), 2.0 APG",
+     "1995-96 Big Sky ROY; 1995-96 Big Sky Tourney MVP; 3x All-Big Sky; career 3PG leader (263)",
+     "1996 team Hall of Fame (2006); then coaching (Montana State, Cal State Northridge, Fullerton, Utah St., Washington)",
+     "Sources: sports-reference.com/cbb/players/danny-sprinkle-1.html; fullertontitans.com (Sprinkle bio, 95)"
+    ]
+   }
+  ]
  },
  {
   "School": "Utah Valley",
@@ -44857,9 +44969,27 @@
    "https://pacifictigers.com/sports/mens-basketball/roster/coaches/dave-smart/1237",
    "https://pacific.edu/pacific-newsroom/pacific-names-dave-smart-mens-basketball-head-coach",
    "https://coachesdatabase.com/dave-smart",
-   "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/11/24/G7_Jacksonville.pdf"
+   "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/11/24/G7_Jacksonville.pdf",
+   "en.wikipedia.org/wiki/Dave_Smart",
+   "everycollegecoach.com (Smart)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Queen's",
+    "Position": "\u2014",
+    "Start": "1991",
+    "End": "1994",
+    "Points": "26.6 PPG (career record); 29.4 PPG (1992-93, led Canada); 43 (single-game record)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Queen's 1991-94 (3 seasons, OUA/Canadian), 26.6 PPG (career record); 29.4 PPG (1992-93, led Canada); 43 (single-game record)",
+     "3x first-team OUA All-Star; then coaching (Carleton 13x national champ, Texas Tech asst, Pacific)",
+     "Sources: en.wikipedia.org/wiki/Dave_Smart; everycollegecoach.com (Smart)"
+    ]
+   }
+  ]
  },
  {
   "School": "Pepperdine",
@@ -46515,9 +46645,28 @@
    "https://www.sports-reference.com/cbb/coaches/danny-sprinkle-1.html",
    "https://gohuskies.com/sports/mens-basketball/roster/coaches/danny-sprinkle/6793",
    "https://en.wikipedia.org/wiki/Danny_Sprinkle",
-   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903"
+   "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903",
+   "sports-reference.com/cbb/players/danny-sprinkle-1.html",
+   "fullertontitans.com (Sprinkle bio, 95)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Montana State",
+    "Position": "Guard",
+    "Start": "1995",
+    "End": "1999",
+    "Points": "13.4 PPG (112 games, 4 seasons); 16.6 PPG (SR); 1,497 career pts (6th all-time)",
+    "Rebounds": "1.9 RPG",
+    "Assists": "2.0 APG (233 total)",
+    "Honors": [
+     "Montana State 1995-99 (4 seasons, Big Sky), Guard, 13.4 PPG (112 games), 2.0 APG",
+     "1995-96 Big Sky ROY; 1995-96 Big Sky Tourney MVP; 3x All-Big Sky; career 3PG leader (263)",
+     "1996 team Hall of Fame (2006); then coaching (Montana State, Cal State Northridge, Fullerton, Utah St., Washington)",
+     "Sources: sports-reference.com/cbb/players/danny-sprinkle-1.html; fullertontitans.com (Sprinkle bio, 95)"
+    ]
+   }
+  ]
  },
  {
   "School": "Washington St.",
@@ -50489,9 +50638,27 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Daniyal_Robinson",
    "https://meangreensports.com/staff-directory/daniyal-robinson/657",
-   "https://sports-reference.com/cbb/coaches/daniyal-robinson-1.html"
+   "https://sports-reference.com/cbb/coaches/daniyal-robinson-1.html",
+   "en.wikipedia.org/wiki/Daniyal_Robinson",
+   "lrtrojans.com (Robinson bio, 170)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Indian Hills CC; Arkansas-Little Rock",
+    "Position": "Forward",
+    "Start": "1995",
+    "End": "1998",
+    "Points": "4.2 PPG (2 seasons at UALR); 5.6 PPG (SR); 11 PPG at Indian Hills CC (NJCAA)",
+    "Rebounds": "3.8 RPG (4.4 RPG SR)",
+    "Assists": "\u2014",
+    "Honors": [
+     "Indian Hills CC 1995-96 (NJCAA, 11 PPG, 6 RPG); Arkansas-Little Rock 1996-98 (2 seasons, Sun Belt), Forward, 4.2 PPG, 3.8 RPG",
+     "Then coaching (UALR, Illinois State, Cleveland St., North Texas)",
+     "Sources: en.wikipedia.org/wiki/Daniyal_Robinson; lrtrojans.com (Robinson bio, 170)"
+    ]
+   }
+  ]
  },
  {
   "School": "Oral Roberts",
