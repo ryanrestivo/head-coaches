@@ -32220,7 +32220,20 @@
     "WinPct": 0.48
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2016-17",
+    "Tournament": "Horizon",
+    "Result": "Regular-Season Co-Champion; NIT First Round",
+    "School": "Valparaiso"
+   },
+   {
+    "Season": "2019-20",
+    "Tournament": "MVC",
+    "Result": "Championship Game (Arch Madness; first in Valley history)",
+    "School": "Valparaiso"
+   }
+  ],
   "Sources": [
    "https://www.sports-reference.com/cbb/schools/iupui/men/coaches.html",
    "https://www.sports-reference.com/cbb/coaches/matt-lottich-1.html",
@@ -32231,10 +32244,11 @@
    "http://www.cbssports.com/collegebasketball/eye-on-college-basketball/25545894/valparaiso-to-name-assistant-matt-lottich-as-cursaders-new-coach",
    "http://www.fiba.com/pages/eng/fc/gamecent/p/pid/6026425/playerview.html",
    "http://www.valpoathletics.com/athletics/staff/6755/matt-lottich/#.Vwa4CvkrKUk",
-   "https://brownbears.com/sports/mens-basketball/roster/coaches/matt-lottich/7650"
+   "https://brownbears.com/sports/mens-basketball/roster/coaches/matt-lottich/7650",
+   "https://en.wikipedia.org/wiki/List_of_Valparaiso_Beacons_men's_basketball_seasons"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "School corrected IUPUI->Valparaiso: Lottich was Valparaiso HC 2016-23. 'IUPUI' did not match any Lottich move. | Source: https://gocupay.com/"
+  "ReviewNote": "Postseason: as HC at Valparaiso (2016-23) \u2014 108-117, Horizon reg-champ + NIT First Round 2016-17, MVC Championship game 2019-20 (first in Valley history), 0 NCAA, 0 MVC title (Missouri official + Wikipedia)."
  },
  {
   "School": "Davidson",
@@ -38875,16 +38889,31 @@
     "End": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2024-25",
+    "Tournament": "Big West",
+    "Result": "Tournament Semifinals (first in 11 years)",
+    "School": "Cal Poly"
+   },
+   {
+    "Season": "(at Colorado Mesa, D2)",
+    "Tournament": "NCAA (D2)",
+    "Result": "Tournament in 5 of his final 6 years; Sweet 16 in 2022 & 2024",
+    "School": "Colorado Mesa"
+   }
+  ],
   "Sources": [
    "https://rhodeslynx.com/news/2018/5/8/mens-basketball-mike-degeorge-resigns-to-take-over-dii-colorado-mesa.aspx",
    "https://hoopdirt.com/daily-dirt-3-25-24/",
    "https://www.yahoo.com/news/bidding-farewell-coach-mike-degeorge-045323683.html",
    "https://en.wikipedia.org/wiki/Mike_DeGeorge",
    "https://gopoly.com/sports/mens-basketball/roster/coaches/mike-degeorge/1294",
-   "https://ucirvinesports.com/documents/download/2025/3/14/UC_Irvine_3.14.pdf"
+   "https://ucirvinesports.com/documents/download/2025/3/14/UC_Irvine_3.14.pdf",
+   "https://gopoly.com/sports/mens-basketball/roster/coaches/mike-degeorge/1153"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Cal Poly (2024-present) \u2014 30-38, Big West Tournament semifinals 2024-25 (first in 11 years), 0 NCAA (D1), 0 Big West title; earlier at Colorado Mesa (D2) \u2014 NCAA D2 tournament in 5 of final 6 years, incl. Sweet 16 in 2022 & 2024 (Wikipedia + Cal Poly official)."
  },
  {
   "School": "Canisius",
@@ -39462,7 +39491,8 @@
    "https://www.sports-reference.com/cbb/schools/chicago-state/men/coaches.html",
    "https://www.gocsucougars.com/sports/2013/11/25/GEN_1125135116.aspx"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Chicago State \u2014 5-31 (2024, brief tenure), 0 NCAA, 0 NEC title (Wikipedia)."
  },
  {
   "School": "Coastal Carolina",
@@ -41159,7 +41189,8 @@
    "https://famuathletics.com/sports/mens-basketball/roster/coaches/patrick-crarey-ii/636",
    "https://gsutigers.com/staff-directory/patrick-crarey/413"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Florida A&M \u2014 14-17 (2024-25), 0 NCAA, 0 SWAC title (SR)."
  },
  {
   "School": "Florida Atlantic",
@@ -41346,7 +41377,8 @@
    "https://gobulldogs.com/sports/mens-basketball/roster/coaches/vance-walberg/4851",
    "https://gobulldogs.com/documents/download/2025/10/22/2025-26_MBB_Note.pdf"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Fresno State \u2014 19-45 (2024-present), 0 NCAA, 0 MWC title; earlier at Pepperdine (2006-08) 14-35, also no postseason (SR + Fresno State official)."
  },
  {
   "School": "Gardner Webb",
@@ -41612,14 +41644,35 @@
     "End": null
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "(at Rock Valley, NJCAA)",
+    "Tournament": "NJCAA",
+    "Result": "2 National Championships",
+    "School": "Rock Valley"
+   },
+   {
+    "Season": "(NAIA career)",
+    "Tournament": "NAIA",
+    "Result": "1 National Championship",
+    "School": "(NAIA)"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "NCAA (D2)",
+    "Result": "Regional (at Emporia State; best season in program history)",
+    "School": "Emporia State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Craig_Doty",
    "https://hcuhuskies.com/sports/mens-basketball/roster/coaches/craig-doty/1327",
    "https://hoopdirt.com/official-doty-named-head-basketball-coach-at-houston-christian/",
-   "https://www.sports-reference.com/cbb/coaches/craig-doty-1.html"
+   "https://www.sports-reference.com/cbb/coaches/craig-doty-1.html",
+   "https://hcuhuskies.com/staff-directory/craig-doty/391"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Houston Christian (2024-present) \u2014 24-40, 0 NCAA, 0 Southland title (none); earlier career \u2014 2 NJCAA national titles (Rock Valley), 1 NAIA national championship, 1 NCAA D2 regional (Emporia State 2022-23) (Wikipedia + HCU official)."
  },
  {
   "School": "IU Indy (IUPUI)",
