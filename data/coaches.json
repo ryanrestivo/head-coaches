@@ -1628,7 +1628,9 @@
    "AnnualSalary": "$260,000 (James Madison, 2016-2021)",
    "Extras": "5-yr fully guaranteed contract: $260K/yr; staff: Mike Deane $107K, Byron Taylor $95K, David Kontaxis $70K",
    "Sources": "breezejmu.org (contract details), dnronline.com (salary details)"
-  }
+  },
+  "PostseasonExperience": [],
+  "ReviewNote": "Postseason: verified NONE at James Madison \u2014 43-85 (2016-20), 0 NCAA, 0 CAA titles (Wikipedia + SR + Fanstake)."
  },
  {
   "School": "Little Rock",
@@ -6711,15 +6713,24 @@
     "Undergraduate Degree": "B.A."
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "MEAC",
+    "Result": "North Division Regular-Season Champion",
+    "School": "Coppin State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Juan_Dixon",
    "http://network.nationalpost.com/np/blogs/postedsports/archive/2008/02/21/nba-raptors-deal-juan-dixon.aspx",
    "http://pittsburghpanthers.cstv.com/sports/m-baskbl/mtt/dixon_jermaine00.html",
    "http://play.hbogo.com/feature/urn:hbo:feature:GWIjITwqLHqmywwEAAAIn",
-   "http://washingtontimes.com/metro/20070117-101644-9729r.htm"
+   "http://washingtontimes.com/metro/20070117-101644-9729r.htm",
+   "https://sports-reference.com/cbb/coaches/juan-dixon-1.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "ReviewNote": "Postseason: Coppin State 51-131 (2017-23), no NCAA/MEAC-tourney title; MEAC North division regular-season champion 2020-21 (Wikipedia + SR)."
  },
  {
   "School": "Dayton",
@@ -7577,13 +7588,40 @@
     "UndergraduateYear": 2003
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "SWAC",
+    "Result": "Regular-Season Champion",
+    "School": "Grambling"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "SWAC",
+    "Result": "Regular-Season Champion",
+    "School": "Grambling"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "SWAC",
+    "Result": "Regular-Season + Tournament Champion",
+    "School": "Grambling"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "NCAA",
+    "Result": "First Four win (over Montana State)",
+    "School": "Grambling"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Donte_Jackson",
-   "https://aamusports.com/sports/mens-basketball/roster/coaches/donte-jackson/949"
+   "https://aamusports.com/sports/mens-basketball/roster/coaches/donte-jackson/949",
+   "https://www.sports-reference.com/cbb/coaches/donte-jackson-1.html",
+   "https://www.rustonleader.com/sports/donte-jackson-leaves-gsu-alabama-am"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article doesn't render a dedicated coaching-career table; prior roles (Grambling asst, UConn asst) not extracted \u2014 flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: Grambling SWAC regular-season champ 2017-18 / 2022-23 / 2023-24; SWAC tournament champ 2023-24; NCAA 2023-24 First Four win over Montana State (first in school history) (SR + Ruston Leader).",
   "Compensation": {
    "AnnualSalary": "$120,000 (Grambling St., 2017) \u2192 $130,000 (2021-23)",
    "Extras": "$120K (Grambling St., 2017) \u2192 $127.6K (2019) \u2192 $130K (2021-23); prior: Houston assistant (2013-17, Kelvin Sampson staff, 2016 Sweet 16), then Grambling St. (4 seasons, 2017-21, SWAC championship 2017-18, beat Georgia Tech 2017-18, 11-game winning streak)",
@@ -8160,13 +8198,27 @@
     "Undergraduate Degree": "B.A."
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "NIT",
+    "Result": "Quarterfinals (as interim HC)",
+    "School": "Louisville"
+   },
+   {
+    "Season": "2014-15",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight (as Louisville assistant/DBO)",
+    "School": "Louisville"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/David_Padgett",
-   "https://www.sports-reference.com/cbb/coaches/david-padgett-1.html"
+   "https://www.sports-reference.com/cbb/coaches/david-padgett-1.html",
+   "https://news.louisville.edu/news/university-louisville-names-david-padgett-acting-mens-basketball-coach"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia page has a 'Coaching career 5' section I couldn't parse cleanly. Duke 2000-2016 \u2192 Providence 2016-17 \u2192 Louisville 2017-18 is well-documented; specific record/season-year ranges may be off by one \u2014 flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as interim HC \u2014 Louisville 2017-18 NIT quarterfinals (22-14); as Louisville assistant/DBO \u2014 NCAA Elite Eight 2014-15 (Wikipedia + Louisville official).",
   "Compensation": {
    "AnnualSalary": "$800,000 (Louisville, 2017-18)",
    "Extras": "1-yr contract: $400K base + $400K media appearances; + bonuses: $25K (top 20), $25K (S16), $50K (F4), $50K (National Title), $25K-50K (GPA); potential earnings $1M+",
@@ -8250,13 +8302,22 @@
     "UndergraduateYear": 1999
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "Miami (OH)"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jack_Owens",
-   "https://miamiredhawks.com/sports/mens-basketball/roster/coaches/jack-owens/315"
+   "https://miamiredhawks.com/sports/mens-basketball/roster/coaches/jack-owens/315",
+   "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/jack-owens/669",
+   "https://www.sports-reference.com/cbb/coaches/jack-owens-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Thin Wikipedia article; minimal coaching-table detail. Flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: Miami (OH) 70-83 (2017-22), no MAC title; 2017-18 CBI First Round (first postseason in 7 years) (DePaul official + SR).",
   "Compensation": {
    "AnnualSalary": "$350,000 (Miami OH, 2017-2022)",
    "Extras": "5-yr contract: $350K/yr; up to $326K max bonus; buyout $700K",
@@ -8324,7 +8385,7 @@
    "https://www.sports-reference.com/cbb/coaches/pat-baldwin-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Well-known coach. Marquette HC 1982-2003 (486-247) is the documented record. Milwaukee 2017-19 is from CSV + hire news; tenure-end needs verification.",
+  "ReviewNote": "Postseason: verified NONE at Milwaukee \u2014 57-92 (2017-22), 0 NCAA, 0 MAC titles (SR + Wikipedia).",
   "Compensation": {
    "AnnualSalary": "~$350,000 (Milwaukee, 2017-22)",
    "Extras": "5-yr contract (expected); prior: Northwestern assistant; similar to LaVall Jordan's $350K/yr deal",
