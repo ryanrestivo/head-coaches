@@ -4516,7 +4516,9 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Dunleavy_Jr.",
    "https://www.sports-reference.com/cbb/coaches/mike-dunleavy-1.html",
-   "sports-reference.com/cbb/players/mike-dunleavy-1.html"
+   "sports-reference.com/cbb/players/mike-dunleavy-1.html",
+   "sportsdata.usatoday.com (Dunleavy Tulane, $0 = not public)",
+   "en.wikipedia.org/wiki/Mike_Dunleavy_Sr."
   ],
   "ReviewNote": "Postseason: verified NONE at Tulane \u2014 24-69 (2016-19), 0 NCAA, 0 AAC titles (NCAA stats + SR). Confirms Mike Dunleavy Sr. as the 2016 Tulane hire (CSV row is correct; Sr./Jr. confusion cleared).",
   "ResearchDate": "2026-09-05",
@@ -4535,7 +4537,11 @@
      "Sources: sports-reference.com/cbb/players/mike-dunleavy-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Tulane is private)",
+   "Extras": "2016-19 (3 seasons); first college coaching job; father of Mike Dunleavy Jr."
+  }
  },
  {
   "School": "UAB",
@@ -26005,10 +26011,15 @@
    "http://www.etsubucs.com/mbasketball/news/2014-15/11566/steve-forbes-named-to-lead-etsu-mens-basketball/",
    "https://www.cbssports.com/collegebasketball/eye-on-college-basketball/25267435/candid-coaches-the-best-college-basketball-coaching-hire-of-the-2015-offseason/",
    "https://soconsports.com/news/2020/3/4/all-socons-mens-basketball-teams-announced.aspx",
-   "https://en.wikipedia.org/wiki/Steve_Forbes_(basketball)"
+   "https://en.wikipedia.org/wiki/Steve_Forbes_(basketball)",
+   "sportsdata.usatoday.com (Forbes Wake Forest salary)"
   ],
   "ResearchDate": "2026-11-29",
-  "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Barton County CC 68-28, Northwest Florida State 62-6, East Tennessee State 130-43, Wake Forest 116-84). Southwestern CC HC stint (1991-93) has NO stated W-L total in the verified source -> no Record attached (no-fabrication rule). 'Wichita State' (2013-15) is an ASSISTANT stint (listed in the article's coaching-career TOC between Northwest Florida State and East Tennessee State), not a head-coaching stop. Education: Southern Arkansas 1988 stated; degree not specified -> null (not fabricated). Wake Forest 116-84 is his cumulative record through the 2025-26 season (he is the incumbent HC on this 2020 appointment row)."
+  "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Barton County CC 68-28, Northwest Florida State 62-6, East Tennessee State 130-43, Wake Forest 116-84). Southwestern CC HC stint (1991-93) has NO stated W-L total in the verified source -> no Record attached (no-fabrication rule). 'Wichita State' (2013-15) is an ASSISTANT stint (listed in the article's coaching-career TOC between Northwest Florida State and East Tennessee State), not a head-coaching stop. Education: Southern Arkansas 1988 stated; degree not specified -> null (not fabricated). Wake Forest 116-84 is his cumulative record through the 2025-26 season (he is the incumbent HC on this 2020 appointment row).",
+  "Compensation": {
+   "AnnualSalary": "$1.11M (2023, partial); $1.65M (2024); $3.11M (2025); $2.34M (2026)",
+   "Extras": "Hired April 30, 2020; Wake Forest is private (990 filings)"
+  }
  },
  {
   "School": "Western Illinois",
@@ -27240,7 +27251,9 @@
    "http://www.clemsontigers.com/ViewArticle.dbml?ATCLID=205528957",
    "https://bc.edu/content/bc-web/bcnews/athletics-recreation/sports/earl-grant-named-men-s-basketball-coach.html",
    "en.wikipedia.org/wiki/Earl_Grant_(basketball)",
-   "utsports.com (Grant bio)"
+   "utsports.com (Grant bio)",
+   "sportsdata.usatoday.com (Grant BC salary)",
+   "bceagles.com (Grant extension, 2023-03-21)"
   ],
   "ResearchDate": "2026-11-29",
   "ReviewNote": "Two D1 head-coaching stops, both with source-printed per-stop totals from the Wikipedia record table: College of Charleston 127-89 (.588, 2014-21; seasons sum exactly) and Boston College 72-92 (.439, 2021-26; seasons sum exactly; the record-table header is 'Boston College (2021-2026)' and the AP article 'Boston College fires basketball coach Earl Grant' confirms the end). Assistant stints (The Citadel 2002-04, Winthrop 2004-07, Wichita State 2007-10, Clemson 2010-14) are per the Wikipedia infobox 'Coaching career (HC unless noted)' list; the Post & Courier Charleston-hire piece (archived copy) independently names The Citadel, Winthrop, and Clemson as his former stops, so the infobox years are corroborated for at least three of them. No record attaches to any assistant stint (role rule). Tennessee assistant 2026-present per the same infobox list. CSV row 'Previous = Charleston / Head Coach' matches. Education: Georgia College 1999-2000 is his PLAYING career (per the infobox playing line) -> excluded; no degree stated in verified sources -> Education empty. Postseason per the record tables: CofC NIT first round 2016-17, NCAA round of 64 2017-18, BC NIT second round 2023-24. Sources verified from this IP: Wikipedia (200) and the Wayback-archived Post & Courier hire piece (200); the AP firing article is a real URL but 403 from this IP (bot block); the clemsontigers.com bio is a Wikipedia reference that now 404s (listed for completeness, likely retrievable via archive).",
@@ -27260,7 +27273,11 @@
      "Sources: en.wikipedia.org/wiki/Earl_Grant_(basketball); utsports.com (Grant bio)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1.88M (2024); $2.17M (2025); $2.48M (2026)",
+   "Extras": "2-yr extension through 2028-29 (BC release, March 2023); 72-92 at BC (199-181 career)"
+  }
  },
  {
   "School": "Central Connecticut",
@@ -48312,7 +48329,9 @@
    "https://en.wikipedia.org/wiki/Luke_Loucks",
    "https://sports-reference.com/cbb/coaches/luke-loucks-1.html",
    "sports-reference.com/cbb/players/luke-loucks-1.html",
-   "espn.com (Loucks)"
+   "espn.com (Loucks)",
+   "on3.com (Loucks FSU contract, 2025-03-11)",
+   "si.com (Loucks salary terms)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -48330,7 +48349,11 @@
      "Sources: sports-reference.com/cbb/players/luke-loucks-1.html; espn.com (Loucks)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2.0M (2025-26) -> $2.175M -> $2.35M -> $2.55M -> $2.75M (2029-30)",
+   "Extras": "5-yr (through April 30, 2030); $1.7M staff pool; retention $50K (2027) + $100K (2029); buyout: 85% remaining salary (leaving before 2026-04-01: $2.5M, 2027-04-01: $1.75M); bonuses: ACC title $100K, NCAA appearance $150K, S16 $175K, E8 $200K, F4 $275K"
+  }
  },
  {
   "School": "Fordham",
