@@ -17157,7 +17157,8 @@
    "http://collegebasketballtalk.nbcsports.com/2013/05/06/eric-musselman-promoted-to-associate-head-coach-at-arizona-state/",
    "http://emuss.blogspot.com/",
    "http://emuss.blogspot.com/2008/07/finding-right-schemes-for-your-team.html",
-   "https://en.wikipedia.org/wiki/Eric_Musselman"
+   "https://en.wikipedia.org/wiki/Eric_Musselman",
+   "sportsdata.usatoday.com (Musselman salary, /3698)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -17179,9 +17180,8 @@
    }
   ],
   "Compensation": {
-   "AnnualSalary": "$4,100,000 (2022-23, Arkansas)",
-   "Extras": "$4,000,000 (2021-22, Arkansas)",
-   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/assistant/3698, openpayrolls.com (2019 pay)"
+   "AnnualSalary": "$4M (2022) -> $4.25M (2024, Arkansas)",
+   "Extras": "Max bonus $800K; $11.4-12M buyout (2022-24)"
   }
  },
  {
@@ -24501,7 +24501,8 @@
      "Sources: sports-reference.com/cbb/coaches/mark-byington-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {}
  },
  {
   "School": "Loyola Marymount",
@@ -28837,11 +28838,7 @@
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "CSV row '2021 George Mason A10, Previous = Tennessee / Assistant Coach' matches: named the 11th GMU head coach March 23, 2021 (official GMU PR, full text verified) coming from Tennessee, where he was an assistant under Rick Barnes (hired April 2019). GMU record 34-29 (.540) attached: stated by the AP wire ('34-29 in two seasons at George Mason'), the Providence Journal ('He finished 34-29 with the Patriots, including 20-13 in 2022-23'), NBC Sports, the Wikipedia record table, and stats.ncaa.org; season split 14-16 (2021-22) + 20-13 (2022-23) per the Wikipedia table and stats.ncaa.org (14+20=34, 16+13=29 sums exactly). Left for Providence (16th head coach, March 23, 2023, friars.com bio verified live 200). Providence 2023-26 record 48-52 (.480) attached: stated in the stats.ncaa.org coaching summary ('Providence | 3 | 48-52 (.480)'); tenure end 2026 per the Wikipedia career history ('2023-2026: Providence'). Current-status FLAG: Wikipedia prose says that in April 2026 he was hired as an assistant at North Carolina under Michael Malone and 'later that month, he informed UNC that he no longer wished to pursue the position' - so as of this research date his current employer is UNKNOWN; no current Background entry added. Postseason: 2023-24 NIT berth at Providence (friars.com bio: 'the Friars earned six quad one victories and advanced to the NIT', 21-14 first season); no NCAA/NIT/CBI appearance is stated for his GMU seasons or Providence 2024-25/2025-26 in my sources - conference-tournament results (A-10 second round 2021-22, quarterfinal 2022-23) omitted per the national-postseason-only convention. Background per the Tennessee 'English File' + GMU/Providence bios: Tulsa 2015-16 director of player development (the 2016 NCAA Tournament bid was as assistant staff - team result, excluded), Tulsa assistant 2016-17, Colorado assistant 2017-19 (NIT quarterfinal 2019 was as an assistant - excluded), Tennessee assistant 2019-21 (NCAA No. 5 seed 2021 was as an assistant - excluded). Education: 'degree in general studies from Missouri in 2012' (all official bios; B.A./B.S. type not stated - not fabricated). Playing career (Missouri 2008-12, 2012 NBA Draft 44th overall, Detroit Pistons 2012-13, two years overseas, brief Chicago Bulls stint 2014) is a playing career - excluded per the coaching-only rubric. Sources verified live 200: GMU roster bio, Providence roster bio; the GMU PR, Wikipedia, stats.ncaa.org and the AP/NBC/ProJ articles verified via full-text search results.",
-  "Compensation": {
-   "AnnualSalary": "$925,000 (George Mason)",
-   "Extras": "$450K base + $475K supplemental; 5-yr contract (2021-2026); up to $425K bonuses (NCAA tournament, academic, retention)",
-   "Sources": "washingtonpost.com (contract details), gmufourthestate.com (contract details), theresourcenexus.com (salary ranking)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Hofstra",
@@ -31490,7 +31487,8 @@
    "https://wkusports.com/sports/mens-basketball/roster/coaches/steve-lutz/1071",
    "https://sports-reference.com/cbb/coaches/steve-lutz-1.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {}
  },
  {
   "School": "Texas Tech",
@@ -36686,9 +36684,15 @@
    "https://www.sports-reference.com/cbb/coaches/kim-english-1.html",
    "https://friars.com/sports/mens-basketball/roster/coaches/kim-english/1235",
    "https://gomason.com/sports/mens-basketball/roster/coaches/kim-english/956",
-   "https://apnews.com/article/kim-english-hired-providence-george-mason-88110dae5ea54569b9e3105575679da9"
+   "https://apnews.com/article/kim-english-hired-providence-george-mason-88110dae5ea54569b9e3105575679da9",
+   "sportingnews.com (English buyout)",
+   "golocalprov.com (English 990)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1.93M (2023-24); $3.02M (2024, per PC 990)",
+   "Extras": "6-yr extension (2024, through 2029-30); buyout $8-9M (fired after 3 seasons, March 2026)"
+  }
  },
  {
   "School": "Quinnipiac",
@@ -39000,7 +39004,8 @@
    "https://apnews.com/article/oklahoma-state-basketball-coach-steve-lutz-hired-09d23433f3d7313460ac22ffc1c5fa57",
    "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {}
  },
  {
   "School": "Bucknell",
@@ -42092,10 +42097,16 @@
   "Sources": [
    "https://www.sports-reference.com/cbb/coaches/vance-walberg-1.html",
    "https://gobulldogs.com/sports/mens-basketball/roster/coaches/vance-walberg/4851",
-   "https://gobulldogs.com/documents/download/2025/10/22/2025-26_MBB_Note.pdf"
+   "https://gobulldogs.com/documents/download/2025/10/22/2025-26_MBB_Note.pdf",
+   "fresnobee.com (Walberg contract, 317499617)",
+   "fscollegian.com (Walberg salary)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: verified NONE at Fresno State \u2014 19-45 (2024-present), 0 NCAA, 0 MWC title; earlier at Pepperdine (2006-08) 14-35, also no postseason (SR + Fresno State official)."
+  "ReviewNote": "Postseason: verified NONE at Fresno State \u2014 19-45 (2024-present), 0 NCAA, 0 MWC title; earlier at Pepperdine (2006-08) 14-35, also no postseason (SR + Fresno State official).",
+  "Compensation": {
+   "AnnualSalary": "$595K (2024-25) -> $608K (2026-27, 2027-28)",
+   "Extras": "3-yr contract + 2 opt-in seasons (campus president's discretion); dual-employer structure (CSU Fresno + Athletic Corp)"
+  }
  },
  {
   "School": "Gardner Webb",
@@ -44004,9 +44015,15 @@
    "https://okstate.com/sports/mens-basketball/roster/coaches/steve-lutz/3745",
    "https://okstate.com/news/2024/4/1/lutz-selected-to-lead-cowboy-basketball-program",
    "https://okstate.com/staff-directory/steve-lutz/3860",
-   "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387"
+   "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387",
+   "sportsdata.usatoday.com (Lutz salary, /3741)",
+   "oklahoman.com (Lutz ranking, 89520329007)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$2.4M (2025) -> $2.55M (2026)",
+   "Extras": "Max bonus $600K; buyout ~$6.4M (2026); one of the lowest Big 12 salaries"
+  }
  },
  {
   "School": "Old Dominion",
@@ -45189,9 +45206,15 @@
    "https://wikipedia.org/wiki/Eric_Musselman",
    "https://usctrojans.com/news/2024/4/4/musselman-named-usc-mens-basketball-head-coach",
    "https://sports-reference.com/cbb/coaches/eric-musselman-1.html",
-   "https://en.wikipedia.org/wiki/Eric_Musselman"
+   "https://en.wikipedia.org/wiki/Eric_Musselman",
+   "latimes.com (Musselman USC, 2026-06-09)",
+   "sportsdata.usatoday.com (Musselman salary, /3698)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$5.1M (2024, USC, per LA Times/tax records)",
+   "Extras": "USC paid $6.1M total to hire (incl. $1M buyout to Arkansas); among highest-paid Big Ten for 2024-25"
+  }
  },
  {
   "School": "USC Upstate",
@@ -45626,9 +45649,14 @@
    "https://news.vanderbilt.edu/2024/03/27/vanderbilt-names-mark-byington-as-head-coach-for-mens-basketball",
    "https://en.wikipedia.org/wiki/Mark_Byington",
    "https://vucommodores.com/staff/mbb-coach",
-   "https://jmusports.com/sports/mens-basketball/roster/coaches/mark-byington/3392"
+   "https://jmusports.com/sports/mens-basketball/roster/coaches/mark-byington/3392",
+   "sports.yahoo.com (Byington pay, 100324458)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$2.71M (2024, partial year, per PC 990)",
+   "Extras": "$2.48M base + $100K bonuses (2024); private school (full contract not public); signed extension after 2026 season"
+  }
  },
  {
   "School": "Virginia",
