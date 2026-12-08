@@ -21215,13 +21215,28 @@
     "UndergraduateDegree": "Marketing and Management"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "MAAC",
+    "Result": "Regular-Season + Tournament Champion (tourney title + NCAA auto-bid awarded after COVID cancellation)",
+    "School": "Siena"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "MAAC",
+    "Result": "Regular-Season Co-Champion",
+    "School": "Siena"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Carmen_Marciariello_(basketball)",
-   "https://sienasaints.com/news/2019/3/25/carmen-maciariello-01-named-siena-mens-basketball-head-coach.aspx"
+   "https://sienasaints.com/news/2019/3/25/carmen-maciariello-01-named-siena-mens-basketball-head-coach.aspx",
+   "https://sienasaints.com/sports/mens-basketball/roster/coaches/carmen-maciariello/4463",
+   "https://en.wikipedia.org/wiki/Carmen_Maciariello"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "No clean Wikipedia article for the Siena basketball coach (Carmen Marciariello). Hired 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 Siena 68-72 (2019-24), 0 NCAA (actual appearances); MAAC reg-champ 2019-20 (outright, 15-5) + MAAC tourney champ (awarded after COVID cancellation, NCAA auto-bid also awarded); MAAC reg co-champ 2020-21 (Siena official + Wikipedia + SR).",
   "Compensation": {
    "AnnualSalary": "$362,450 (Siena, 2019-2024)",
    "Extras": "$362K (Siena, 2019-24); prior: Siena assistant (2017-19, Jamion Christian staff), then Siena (5 seasons, 2019-24, 2020 MAAC regular season championship, 2021 MAAC regular season championship, fired 2024 after 4-28 season)",
@@ -21318,13 +21333,39 @@
     "UndergraduateDegree": "Elementary Education"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "Summit",
+    "Result": "Regular-Season Champion (Summit Coach of the Year)",
+    "School": "South Dakota State"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "Summit",
+    "Result": "Regular-Season Champion",
+    "School": "South Dakota State"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "Summit",
+    "Result": "Regular-Season + Tournament Champion; NCAA (Round of 64)",
+    "School": "South Dakota State"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "Summit",
+    "Result": "Regular-Season + Tournament Champion; NCAA (Round of 64)",
+    "School": "South Dakota State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Eric_Henderson_(basketball)",
-   "https://gobison.com/sports/mens-basketball/roster/coaches/eric-henderson/795"
+   "https://gobison.com/sports/mens-basketball/roster/coaches/eric-henderson/795",
+   "https://www.sports-reference.com/cbb/coaches/eric-henderson-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "CSV says 2019 South Dakota St. but Wikipedia infobox shows Drake 2019-25. Possible CSV error or Henderson was at SDSU for one year not listed in infobox. Flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 SDSU 129-60 (2019-25); 4 Summit League regular-season titles (2020, 2021, 2022, 2024), 2 conference tournament championships (2022, 2024) leading to 2 NCAA Tournament appearances (2022, 2024); 2x Summit League Coach of the Year (SR + Wikipedia).",
   "Compensation": {
    "AnnualSalary": "$275,000 (South Dakota St., 2019-2023) \u2192 $300,000 (2023-24)",
    "Extras": "$275K/yr (South Dakota St., 2019-23) \u2192 $300K (2023-24); $10K for 20-win season; $5K for Power 5/AAC/Big East regular season win; prior: South Dakota St. assistant (2012-19, T.J. Otzelberger staff); then South Dakota St. (2 seasons, 2020-21 26-9 14-1 in Summit League, Summit League co-champ 2021, NCAA Tournament 2020-21)",
@@ -21472,7 +21513,7 @@
    "https://siusalukis.com/news/2019/3/20/mens-basketball-bryan-mullins-named-saluki-basketball-head-coach"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Bryan Mullins (basketball)' stub; no coaching-career table. Hired at Southern Illinois 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: verified NONE at Southern Illinois \u2014 86-68 (2019-24), 0 NCAA, 0 MVC title; MVC Coach of the Year runner-up 2019-20 (Wikipedia + SR + SIU official).",
   "Compensation": {
    "AnnualSalary": "$475,000 (Southern Illinois, 2019-2024)",
    "Extras": "5-yr contract: $475K/yr; actual pay: $477,627 (2020)",
@@ -21614,14 +21655,34 @@
     "UndergraduateDegree": "B.A."
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2008-09",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight (as Missouri HC; Big 12 tournament champion)",
+    "School": "Missouri"
+   },
+   {
+    "Season": "2003-04",
+    "Tournament": "C-USA",
+    "Result": "Regular-Season Champion; NCAA (as UAB HC)",
+    "School": "UAB"
+   },
+   {
+    "Season": "2005-06",
+    "Tournament": "NCAA",
+    "Result": "(as UAB HC)",
+    "School": "UAB"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html",
-   "https://sports-reference.com/cbb/players/mike-anderson-7.html"
+   "https://sports-reference.com/cbb/players/mike-anderson-7.html",
+   "https://apnews.com/article/st-johns-mike-anderson-fired-7b44ee86b03c943c955337ec1403d3e1"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Mike Anderson (basketball)' stub/disambig; no clean article for the St. John's basketball coach. Hired 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 St. John's 68-56 (2019-23), 0 NCAA/Big East title; Big East Coach of the Year 2020-21. Earlier HC: Missouri Elite Eight 2008-09 (Big 12 tourney champ), UAB C-USA reg-champ 2003-04 + NCAA, Arkansas 5 NCAA (SR + AP).",
   "Playing": [
    {
     "Team": "Texas Southern",
@@ -21900,7 +21961,7 @@
    "https://www.basketball-reference.com/players/m/mckieaa01.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Aaron McKie (basketball)' stub; no coaching-career table. Hired at Temple 2019; prior roles and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: verified NONE at Temple \u2014 52-56 (2019-23), 0 NCAA, 0 AAC title (SR + Temple official).",
   "Playing": [
    {
     "Team": "Temple",
@@ -22748,13 +22809,34 @@
     "UndergraduateDegree": "Economics"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "WAC",
+    "Result": "Regular-Season Champion",
+    "School": "Utah Valley"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "WAC",
+    "Result": "Regular-Season Champion (WAC Coach of the Year)",
+    "School": "Utah Valley"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "NIT",
+    "Result": "Semifinals",
+    "School": "Utah Valley"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mark_Madsen_(basketball)",
-   "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140"
+   "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140",
+   "https://www.sports-reference.com/cbb/coaches/mark-madsen-1.html",
+   "https://calbears.com/staff-directory/mark-madsen/5345"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Utah Valley HC 2019-23 (per TOC). College career record not cleanly extracted (player/NBA-biased article) - flagged.",
+  "ReviewNote": "Postseason: as HC \u2014 Utah Valley 70-51 (2019-23), 0 NCAA; WAC regular-season champion 2020-21 & 2022-23, NIT semifinals 2022-23; WAC + NABC + USBWA District Coach of the Year 2022-23, Hugh Durham national COY finalist (SR + Cal official + UVU).",
   "Playing": [
    {
     "Team": "Stanford",
