@@ -22358,11 +22358,7 @@
    "http://www.espn.com/mens-college-basketball/story/_/id/26429544/virginia-tech-williams-taking-texas-job"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$4,600,000 (2024-25, Texas A&M)",
-   "Extras": "up to $850K incentives; buyout $14.4M (2025); now at Maryland: $4.875M (2026-27)",
-   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1652, boydsbets.com (2026-27 salary)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Troy",
@@ -36160,7 +36156,8 @@
      "B.S.B.A. MIS (2002)"
     ]
    }
-  ]
+  ],
+  "Compensation": {}
  },
  {
   "School": "Holy Cross",
@@ -49422,9 +49419,15 @@
   "Sources": [
    "https://umterps.com/sports/mens-basketball/roster/coaches/buzz-williams/2906",
    "https://www.sports-reference.com/cbb/coaches/buzz-williams-1.html",
-   "https://umterps.com/news/2025/4/1/mens-basketball-coach-announcement"
+   "https://umterps.com/news/2025/4/1/mens-basketball-coach-announcement",
+   "baltimoresun.com (Williams contract, 2025/04/28)",
+   "thebanner.com (Williams contract)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$500K base + $4.3M supplemental (2025-26) -> $4.8M supplemental (2030-31); 6-yr $30.3M deal",
+   "Extras": "6-yr (through 2031); base $500K + supplemental $4.3M (+$100K/yr); incentives up to $950K/yr; retention bonus $1M (2031); NO buyout clause"
+  }
  },
  {
   "School": "McNeese St.",
@@ -53939,7 +53942,9 @@
    "https://highpointpanthers.com/sports/mens-basketball/roster/coaches/alan-huss/1670",
    "https://gocreighton.com/sports/mens-basketball/roster/coaches/alan-huss/4492",
    "https://www.sports-reference.com/cbb/coaches/alan-huss-1.html",
-   "https://gocreighton.com/news/2026/3/25/alan-huss-introduced-as-mens-basketball-head-coach"
+   "https://gocreighton.com/news/2026/3/25/alan-huss-introduced-as-mens-basketball-head-coach",
+   "boydsbets.com (highest-paid coaches, Alan Huss 'Not public')",
+   "gocreighton.com (Huss bio, 4492)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -53959,7 +53964,11 @@
      "B.S.B.A. MIS (2002)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Creighton is private; first season)",
+   "Extras": "Hired 2026 (first season; took over after Greg McDermott's retirement)"
+  }
  },
  {
   "School": "Dartmouth",
@@ -56717,9 +56726,15 @@
   "Sources": [
    "https://www.sports-reference.com/cbb/coaches/mike-macdonald-1.html",
    "https://gobonnies.com/news/2026/3/31/bonnies-welcome-mike-macdonald-as-head-mens-basketball-coach.aspx",
-   "https://en.wikipedia.org/wiki/Mike_MacDonald_(basketball)"
+   "https://en.wikipedia.org/wiki/Mike_MacDonald_(basketball)",
+   "nytimes.com (Woj St. Bonaventure, 7199618)",
+   "espn.com (MacDonald hire, 48347727)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "(not public; significantly less than predecessor Schmidt's $1.6M \u2014 'more than half' per ESPN)",
+   "Extras": "Hired 2025 (replaced Mark Schmidt, $1.6M); plan to slash coaching salaries, reallocate to player comp + revenue share"
+  }
  },
  {
   "School": "Syracuse",
