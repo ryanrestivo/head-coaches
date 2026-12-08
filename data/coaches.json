@@ -51715,7 +51715,8 @@
    "https://butlersports.com/sports/mens-basketball/roster/coaches/ronald-nored-12/3887",
    "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Butler \u2014 6-3 (2026-27, early first season), 0 NCAA, 0 Big East title; as a Butler player \u2014 2x Horizon League Defensive Player of the Year (2010, 2012) (SR + Wikipedia)."
  },
  {
   "School": "Cal Baptist",
@@ -51953,13 +51954,29 @@
     "WinPct": 0.25
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2025-26",
+    "Tournament": "NCAA (D2)",
+    "Result": "First Round (#1 seed); SAC Champions (as Anderson HC; SAC COY)",
+    "School": "Anderson"
+   },
+   {
+    "Season": "(at Anderson, D2)",
+    "Tournament": "SAC",
+    "Result": "Quarterfinals 2024-25, 2023-24",
+    "School": "Anderson"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jimmie_Williams",
    "https://gocamels.com/sports/mens-basketball/roster/coaches/jimmie-williams/1436",
-   "https://www.sports-reference.com/cbb/coaches/jimmie-williams-2.html"
+   "https://www.sports-reference.com/cbb/coaches/jimmie-williams-2.html",
+   "https://www.sports-reference.com/cbb/schools/campbell/men/coaches.html",
+   "https://news.campbell.edu/articles/campbell-mens-basketball-names-jimmie-williams-head-coach"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Campbell (2026-27, first season) \u2014 16-18, 0 NCAA, 0 CAA title (none); earlier at Anderson (D2) \u2014 SAC champions + NCAA D2 First Round 2025-26 (#1 seed, SAC COY), SAC Quarterfinals 2024-25 & 2023-24 (SR + Campbell official)."
  },
  {
   "School": "Charleston",
@@ -52793,7 +52810,14 @@
     "WinPct": 0.375
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "(as Vanderbilt assistant, 2024-26)",
+    "Tournament": "NCAA",
+    "Result": "2 appearances (under Mark Byington)",
+    "School": "Vanderbilt"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jon_Cremins",
    "https://georgiastatesports.com/staff-directory/jon-cremins/787",
@@ -52801,7 +52825,8 @@
    "https://georgiastatesports.com/sports/mens-basketball/roster/coaches/jon-cremins/1914",
    "https://georgiastatesports.com/news/2026/4/3/georgia-state-announces-as-mens-basketball-head-coach.aspx?print=true"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Georgia State (2026-27, first season) \u2014 3-6 early, 0 NCAA, 0 Sun Belt title (none yet); earlier as Vanderbilt assistant (2024-26) \u2014 2 NCAA Tournament appearances under Mark Byington (Georgia State official + Wikipedia)."
  },
  {
   "School": "Georgia Tech",
@@ -52970,7 +52995,8 @@
    "https://gojsutigers.com/staff-directory/trey-johnson/161",
    "https://en.wikipedia.org/wiki/Trey_Johnson"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Jackson State \u2014 2-6 (2026-27, early first season), 0 NCAA, 0 SWAC title (SR)."
  },
  {
   "School": "Kansas St.",
@@ -53030,19 +53056,53 @@
     "WinPct": 0.4286
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "A-Sun",
+    "Result": "Conference Tournament Champion; NCAA (0-1) (as Lipscomb HC; A-Sun COY; Prosser Award)",
+    "School": "Lipscomb"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "A-Sun",
+    "Result": "Regular-Season Champion (as Lipscomb HC)",
+    "School": "Lipscomb"
+   },
+   {
+    "Season": "2019-20",
+    "Tournament": "OVC",
+    "Result": "Regular-Season + Tournament Champion (as Belmont HC)",
+    "School": "Belmont"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "OVC",
+    "Result": "Regular-Season Champion (as Belmont HC)",
+    "School": "Belmont"
+   },
+   {
+    "Season": "2025-26",
+    "Tournament": "MVC",
+    "Result": "Regular-Season Champion (as Belmont HC; MVC COY)",
+    "School": "Belmont"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Casey_Alexander",
    "https://www.kstatesports.com/staff-directory/casey-alexander/1874",
    "https://www.kansas.com/sports/college/big-12/kansas-state/article317819148.html",
-   "https://www.kstatesports.com/news/2026/3/13/mens-basketball-k-state-announces-casey-alexander-as-mens-basketball-coach"
+   "https://www.kstatesports.com/news/2026/3/13/mens-basketball-k-state-announces-casey-alexander-as-mens-basketball-coach",
+   "https://www.sports-reference.com/cbb/coaches/casey-alexander-1.html",
+   "http://www.kstatesports.com/sports/mens-basketball/roster/coaches/casey-alexander/2819"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$3,300,000 (2026-27, Kansas State)",
    "Extras": "5-yr $17M contract (2026-2031): $3.3M \u2192 $3.35M \u2192 $3.4M \u2192 $3.45M \u2192 $3.5M ($50K/yr raises); + bonuses",
    "Sources": "kansascity.com (contract details), kstatesports.com (contract details), usatoday.com (contract details)"
-  }
+  },
+  "ReviewNote": "Postseason: as HC at Kansas State (2026-27, first season) \u2014 3-5 early, 0 NCAA, 0 Big 12 title (none yet); earlier career \u2014 Lipscomb: A-Sun tourney champ + NCAA 2017-18 (0-1 in NCAA, A-Sun COY, Prosser Award), A-Sun reg-champ 2018-19; Belmont: OVC reg+tourney champ 2019-20, OVC reg-champ 2020-21, MVC reg-champ 2025-26 (MVC COY) (SR + Kansas State official)."
  },
  {
   "School": "LSU",
@@ -53533,7 +53593,8 @@
    "https://crescentcitysports.com/ryan-cross-named-ulm-head-coach-of-mens-basketball/",
    "https://uabsports.com/sports/mens-basketball/roster/coaches/ryan-cross/2178"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Louisiana-Monroe \u2014 3-8 (2026-27, early first season), 0 NCAA, 0 Sun Belt title; earlier 80-42 at a D2 Panhandle Conference school (Wikipedia + ULM official)."
  },
  {
   "School": "Michigan",
