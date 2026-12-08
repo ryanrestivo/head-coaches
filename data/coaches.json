@@ -25416,14 +25416,33 @@
    "https://www.basketball-reference.com/international/players/andy-kennedy-1.html",
    "https://uabsports.com/sports/mens-basketball/roster/coaches/andy-kennedy/2339",
    "al.com (Kennedy UAB extension, 2025/08)",
-   "uabblazermedia.com (Kennedy $1.5M)"
+   "uabblazermedia.com (Kennedy $1.5M)",
+   "sports-reference.com/cbb/players/andy-kennedy-1.html",
+   "sports-reference.com/cbb/schools/alabama-birmingham/men/leaders-and-records-career.html"
   ],
   "ResearchDate": "2026-10-11",
   "ReviewNote": "Coaching-experience only (playing career omitted per rubric \u2014 his player stats/play are in the Wikipedia source). Record attached: Cincinnati interim 2005-06 = 21-13 (0.6176), a clean stated total. UAB and Ole Miss: the sources give season-by-season W-L (UAB: 22-7, 27-8, 29-10, 23-12, 24-13, 20-12) and tenure stats but NO single stated career W-L total \u2014 per the no-fabrication rule I did not sum seasons into a total, so no Record is attached to those stints. If Ryan wants a per-stop figure for either, say which (and whether 'per-season' entries are acceptable). Education not stated in the verified sources -> left empty.",
   "Compensation": {
    "AnnualSalary": "$1.0M (2023-24, per 2023 extension) -> $1.4M (2025-26, new deal) -> $1.5M (2026-27+)",
    "Extras": "6-yr extension (through 2030-31); NCAA tourney win bonuses up to $250K (nat'l title) + win/KenPom incentives (up to $100K)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "UAB",
+    "Position": "Forward",
+    "Start": "1988",
+    "End": "1991",
+    "Points": "15.4 PPG (120 games, 4 seasons); 18.8 PPG at UAB (1787 pts, 2nd all-time)",
+    "Rebounds": "3.0 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "UAB 1988-91 (3 seasons, Sun Belt) + NC State 1986-87 (1 season), Forward, 15.4 PPG (120 games)",
+     "UAB 2nd all-time scorer (1787 pts), 4th all-time PPG (18.8); 2x All-Sun Belt",
+     "Then coaching (UAB, etc.)",
+     "Sources: sports-reference.com/cbb/players/andy-kennedy-1.html; sports-reference.com/cbb/schools/alabama-birmingham/men/leaders-and-records-career.html"
+    ]
+   }
+  ]
  },
  {
   "School": "UC Riverside",
@@ -31551,10 +31570,27 @@
    "https://okstate.com/staff-directory/steve-lutz/3860",
    "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387",
    "https://wkusports.com/sports/mens-basketball/roster/coaches/steve-lutz/1071",
-   "https://sports-reference.com/cbb/coaches/steve-lutz-1.html"
+   "https://sports-reference.com/cbb/coaches/steve-lutz-1.html",
+   "okstate.com (Lutz bio, 3745)"
   ],
   "ResearchDate": "2026-11-30",
-  "Compensation": {}
+  "Compensation": {},
+  "Playing": [
+   {
+    "Team": "Texas Lutheran",
+    "Position": "\u2014",
+    "Start": "1992",
+    "End": "1995",
+    "Points": "Texas Lutheran (D3), 3 seasons, team captain (senior year)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Texas Lutheran (D3) 1992-95 (3 seasons), team captain (senior year)",
+     "Ranger Junior College (1 season); then coaching (SMU, Creighton, Purdue, TAC, WKU, Oklahoma St.)",
+     "Sources: okstate.com (Lutz bio, 3745)"
+    ]
+   }
+  ]
  },
  {
   "School": "Texas Tech",
@@ -39183,10 +39219,27 @@
    "https://en.wikipedia.org/wiki/Steve_Lutz",
    "https://www.sports-reference.com/cbb/coaches/steve-lutz-1.html",
    "https://apnews.com/article/oklahoma-state-basketball-coach-steve-lutz-hired-09d23433f3d7313460ac22ffc1c5fa57",
-   "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387"
+   "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387",
+   "okstate.com (Lutz bio, 3745)"
   ],
   "ResearchDate": "2026-12-01",
-  "Compensation": {}
+  "Compensation": {},
+  "Playing": [
+   {
+    "Team": "Texas Lutheran",
+    "Position": "\u2014",
+    "Start": "1992",
+    "End": "1995",
+    "Points": "Texas Lutheran (D3), 3 seasons, team captain (senior year)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Texas Lutheran (D3) 1992-95 (3 seasons), team captain (senior year)",
+     "Ranger Junior College (1 season); then coaching (SMU, Creighton, Purdue, TAC, WKU, Oklahoma St.)",
+     "Sources: okstate.com (Lutz bio, 3745)"
+    ]
+   }
+  ]
  },
  {
   "School": "Bucknell",
@@ -40951,13 +41004,31 @@
    "https://loyolaramblers.com/news/2021/4/3/mens-basketball-porter-moser-named-head-mens-basketball-coach-at-oklahoma.aspx",
    "https://soonersports.com/sports/mens-basketball/roster/coaches/porter-moser/1241",
    "sportsdata.usatoday.com (Moser salary, /6316)",
-   "sportingnews.com (Moser buyout)"
+   "sportingnews.com (Moser buyout)",
+   "sports-reference.com/cbb/players/porter-moser-2.html",
+   "en.wikipedia.org/wiki/Porter_Moser"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$3.2M (2021-22, first season at Oklahoma) -> $3.3M (2026)",
    "Extras": "Max bonus $270K; deal through 2028 (remaining guaranteed $6.9M); ~$5.2M buyout (2026)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Creighton",
+    "Position": "Guard",
+    "Start": "1986",
+    "End": "1990",
+    "Points": "4.6 PPG (102 games, 4 seasons)",
+    "Rebounds": "1.3 RPG",
+    "Assists": "1.7 APG",
+    "Honors": [
+     "Creighton 1986-90 (4 seasons, MVC), Guard, 4.6 PPG (102 games), 1.3 RPG, 1.7 APG",
+     "1989 MVC Championship + NCAA Tournament; then coaching (Creighton, Oklahoma, etc.)",
+     "Sources: sports-reference.com/cbb/players/porter-moser-2.html; en.wikipedia.org/wiki/Porter_Moser"
+    ]
+   }
+  ]
  },
  {
   "School": "Pacific",
@@ -44240,13 +44311,30 @@
    "https://okstate.com/staff-directory/steve-lutz/3860",
    "https://goislanders.com/sports/mens-basketball/roster/coaches/steve-lutz/387",
    "sportsdata.usatoday.com (Lutz salary, /3741)",
-   "oklahoman.com (Lutz ranking, 89520329007)"
+   "oklahoman.com (Lutz ranking, 89520329007)",
+   "okstate.com (Lutz bio, 3745)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$2.4M (2025) -> $2.55M (2026)",
    "Extras": "Max bonus $600K; buyout ~$6.4M (2026); one of the lowest Big 12 salaries"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Texas Lutheran",
+    "Position": "\u2014",
+    "Start": "1992",
+    "End": "1995",
+    "Points": "Texas Lutheran (D3), 3 seasons, team captain (senior year)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Texas Lutheran (D3) 1992-95 (3 seasons), team captain (senior year)",
+     "Ranger Junior College (1 season); then coaching (SMU, Creighton, Purdue, TAC, WKU, Oklahoma St.)",
+     "Sources: okstate.com (Lutz bio, 3745)"
+    ]
+   }
+  ]
  },
  {
   "School": "Old Dominion",
