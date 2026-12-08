@@ -17903,25 +17903,25 @@
    "https://gophersports.com/sports/mens-basketball/roster/coaches/armon-gates/3782",
    "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx",
    "en.wikipedia.org/wiki/Dennis_Gates",
-   "espn.com (Gates extension, /35831726)"
+   "espn.com (Gates extension, /35831726)",
+   "sports-reference.com/cbb/players/dennis-gates-1.html",
+   "calbears.com (Gates bio, 208187367)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
    {
     "Team": "California",
     "Position": "Guard",
-    "Start": "1998",
+    "Start": "1999",
     "End": "2002",
-    "Points": "3.8 PPG (114 games)",
-    "Rebounds": "n/a",
-    "Assists": "148 career (1.3/game)",
+    "Points": "3.8 PPG (114 games, 4 seasons)",
+    "Rebounds": "1.2 RPG",
+    "Assists": "1.3 APG",
     "Honors": [
-     "4-year player at Cal (1998-02)",
-     "1999 NIT Championship (Cal)",
-     "NCAA Tournament teams (Cal): 2001, 2002",
-     "2x All-Academic (Pac-10)",
-     "34 starts in 114 career games",
-     "Sources: calbears.com, en.wikipedia.org/wiki/Dennis_Gates"
+     "California 1999-2002 (4 seasons, Pac-10), 3.8 PPG (114 games), 1.2 RPG, 1.3 APG",
+     "1999 NIT championship (Cal); NCAA Tournament 2001, 2002; Pete Newell Award (best defensive player, 2002); Pac-10 Medal (2002); Most Inspirational Player (2001)",
+     "Then coaching (Marquette, Florida St., Missouri, etc.)",
+     "Sources: sports-reference.com/cbb/players/dennis-gates-1.html; calbears.com (Gates bio, 208187367)"
     ]
    }
   ],
@@ -28857,11 +28857,28 @@
    "https://gomason.com/news/2021/3/23/mens-basketball-george-mason-names-kim-english-mens-basketball-head-coach.aspx",
    "https://friars.com/sports/mens-basketball/roster/coaches/kim-english/1235",
    "https://en.wikipedia.org/wiki/Kim_English_(basketball)",
-   "https://stats.ncaa.org/people/2567878"
+   "https://stats.ncaa.org/people/2567878",
+   "sports-reference.com/cbb/players/kim-english-1.html"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "CSV row '2021 George Mason A10, Previous = Tennessee / Assistant Coach' matches: named the 11th GMU head coach March 23, 2021 (official GMU PR, full text verified) coming from Tennessee, where he was an assistant under Rick Barnes (hired April 2019). GMU record 34-29 (.540) attached: stated by the AP wire ('34-29 in two seasons at George Mason'), the Providence Journal ('He finished 34-29 with the Patriots, including 20-13 in 2022-23'), NBC Sports, the Wikipedia record table, and stats.ncaa.org; season split 14-16 (2021-22) + 20-13 (2022-23) per the Wikipedia table and stats.ncaa.org (14+20=34, 16+13=29 sums exactly). Left for Providence (16th head coach, March 23, 2023, friars.com bio verified live 200). Providence 2023-26 record 48-52 (.480) attached: stated in the stats.ncaa.org coaching summary ('Providence | 3 | 48-52 (.480)'); tenure end 2026 per the Wikipedia career history ('2023-2026: Providence'). Current-status FLAG: Wikipedia prose says that in April 2026 he was hired as an assistant at North Carolina under Michael Malone and 'later that month, he informed UNC that he no longer wished to pursue the position' - so as of this research date his current employer is UNKNOWN; no current Background entry added. Postseason: 2023-24 NIT berth at Providence (friars.com bio: 'the Friars earned six quad one victories and advanced to the NIT', 21-14 first season); no NCAA/NIT/CBI appearance is stated for his GMU seasons or Providence 2024-25/2025-26 in my sources - conference-tournament results (A-10 second round 2021-22, quarterfinal 2022-23) omitted per the national-postseason-only convention. Background per the Tennessee 'English File' + GMU/Providence bios: Tulsa 2015-16 director of player development (the 2016 NCAA Tournament bid was as assistant staff - team result, excluded), Tulsa assistant 2016-17, Colorado assistant 2017-19 (NIT quarterfinal 2019 was as an assistant - excluded), Tennessee assistant 2019-21 (NCAA No. 5 seed 2021 was as an assistant - excluded). Education: 'degree in general studies from Missouri in 2012' (all official bios; B.A./B.S. type not stated - not fabricated). Playing career (Missouri 2008-12, 2012 NBA Draft 44th overall, Detroit Pistons 2012-13, two years overseas, brief Chicago Bulls stint 2014) is a playing career - excluded per the coaching-only rubric. Sources verified live 200: GMU roster bio, Providence roster bio; the GMU PR, Wikipedia, stats.ncaa.org and the AP/NBC/ProJ articles verified via full-text search results.",
-  "Compensation": {}
+  "Compensation": {},
+  "Playing": [
+   {
+    "Team": "Missouri",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "11.1 PPG (141 games, 4 seasons)",
+    "Rebounds": "3.0 RPG",
+    "Assists": "1.8 APG",
+    "Honors": [
+     "Missouri 2008-12 (4 seasons, Big 12), 11.1 PPG (141 games), 3.0 RPG, 1.8 APG",
+     "Then coaching (George Mason, etc.)",
+     "Sources: sports-reference.com/cbb/players/kim-english-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Hofstra",
@@ -30293,14 +30310,31 @@
    "https://www.startribune.com/ben-johnson-minnesota-gophers-basketball-fired/601235126",
    "https://en.wikipedia.org/wiki/Ben_Johnson_(basketball)",
    "espn.com (Johnson firing, id/44233217)",
-   "sportsdata.usatoday.com (Ben Johnson salary)"
+   "sportsdata.usatoday.com (Ben Johnson salary)",
+   "sports-reference.com/cbb/players/ben-johnson-3.html"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "CSV row '2021 Minnesota B10, Previous = Xavier / Assistant Coach' matches: named the 18th head coach in program history on March 22, 2021 (gophersports bio + Wikipedia), replacing Richard Pitino (fired March 15, 2021 after eight seasons); first-time head coach (ESPN), coming off three seasons as an assistant at Xavier (ESPN + Star Tribune). NOT CURRENT: fired March 13, 2025 at ~1-2 a.m., hours after the 72-64 first-round loss to Northwestern in the Big Ten tournament (NYT/Athletic + ESPN + CBS + USA Today + Fox9 + Star Tribune); ~$2.92M buyout with two contract years left; 0 NCAA Tournament appearances in four seasons; 22-57 in Big Ten play; never won a Big Ten season; best year 2023-24 (19-15, the only above-.500 season, NIT win). Record per every source (ESPN, NYT, CBS, Star Tribune, USA Today, Fox9, 247sports, Wikipedia, sports-reference, basketballquant - all agree): 13-17 (2021-22, 4-16 Big Ten) + 9-22 (2022-23, 2-17) + 19-15 (2023-24, 9-11) + 15-17 (2024-25, 7-13) = 56-71 (.441). Background: 16 assistant seasons at Dayton, Pan American, Northern Iowa and Nebraska (Fox9 - NO YEARS in any of my sources for these four stops, attached with null Start/End rather than guess, FLAGGED), then Minnesota assistant 2013-18 under Pitino (Star Tribune 'three years... from 2013-18' - the dates; NYT + ESPN say 'five seasons' on Pitino's staff - 2013-14 through 2017-18 is five seasons, consistent; used 2013-18), Xavier assistant 3 seasons 2018-21 (ESPN + Star Tribune), Minnesota HC 2021-25, Orlando Magic (NBA) assistant 2025-present (Wikipedia: 'currently an assistant coach for the Orlando Magic'). Postseason as HC: only the 2023-24 NIT appearance with one win (MPR 'a spot in the NIT'; Fox9 'won a game in the NIT'); 1-4 all-time in the Big Ten tournament (NYT) - no notable result, not attached. Education: played at Northwestern then Minnesota (Wikipedia) - degree type/year not stated in any of my sources, so the Education array is intentionally empty (no-fabrication). Sources: gophersports bio (full text), NYT/Athletic (full text), ESPN (full text), Star Tribune (full text), Wikipedia (full text); CBS + USA Today + Fox9 + MPR + 247sports + sports-reference + basketballquant corroborate (not in top-5).",
   "Compensation": {
    "AnnualSalary": "$1.95M (2021-22, first season) -> $2.08M (2024-25)",
    "Extras": "$2.92M buyout (2 seasons remaining at firing); lowest salary in 18-team Big Ten"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Iowa",
+    "Position": "Forward",
+    "Start": "2009",
+    "End": "2013",
+    "Points": "5.1 PPG (119 games, 4 seasons)",
+    "Rebounds": "4.6 RPG",
+    "Assists": "2.2 APG",
+    "Honors": [
+     "Iowa 2009-13 (4 seasons), 5.1 PPG (119 games), 4.6 RPG, 2.2 APG",
+     "Then coaching (Minnesota, etc.)",
+     "Sources: sports-reference.com/cbb/players/ben-johnson-3.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Miami (FL)",
@@ -33442,14 +33476,32 @@
    "https://www.sports-reference.com/cbb/coaches/matt-mcmahon-1.html",
    "https://www.wholehogsports.com/news/2022/mar/21/lsu-plans-to-hire-murray-states-mcmahon-to-replace-wade",
    "https://www.wkms.org/sports/2022-03-21/lsu-hiring-murray-state-mens-basketball-coach-matt-mcmahon",
-   "https://www.on3.com/rivals/coach/matt-mcmahon-133525/"
+   "https://www.on3.com/rivals/coach/matt-mcmahon-133525/",
+   "sports-reference.com/cbb/players/matt-mcmahon-1.html",
+   "sports-reference.com/cbb/coaches/matt-mcmahon-1.html"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
    "AnnualSalary": "$2,905,000 (2025-26, LSU)",
    "Extras": "$400K base + $2.2M-2.9M supplemental (rising $100K/yr); $400K signing bonus; up to $625K incentives (post-season + coaching + academic); 7-yr contract through 2029 (6/30/2029)",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3858, lsu.edu (employment agreement), si.com (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Appalachian State",
+    "Position": "Guard",
+    "Start": "1996",
+    "End": "2000",
+    "Points": "5.8 PPG (117 games, 4 seasons)",
+    "Rebounds": "1.2 RPG",
+    "Assists": "1.4 APG",
+    "Honors": [
+     "Appalachian State 1996-2000 (4 seasons, Southern Conf), 5.8 PPG (117 games), 1.2 RPG, 1.4 APG",
+     "1999 All-Southern Tournament; then coaching (Murray State, LSU, etc.)",
+     "Sources: sports-reference.com/cbb/players/matt-mcmahon-1.html; sports-reference.com/cbb/coaches/matt-mcmahon-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "La Salle",
@@ -34012,13 +34064,32 @@
    "https://www.sports-reference.com/cbb/coaches/dennis-gates-1.html",
    "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx",
    "en.wikipedia.org/wiki/Dennis_Gates",
-   "espn.com (Gates extension, /35831726)"
+   "espn.com (Gates extension, /35831726)",
+   "sports-reference.com/cbb/players/dennis-gates-1.html",
+   "calbears.com (Gates bio, 208187367)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$4M (2023-24, first year of extension) -> $4.2M (2026-27)",
    "Extras": "Extended through 2028-29, +$100K/yr; buyout ~$13M (2026)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "California",
+    "Position": "Guard",
+    "Start": "1999",
+    "End": "2002",
+    "Points": "3.8 PPG (114 games, 4 seasons)",
+    "Rebounds": "1.2 RPG",
+    "Assists": "1.3 APG",
+    "Honors": [
+     "California 1999-2002 (4 seasons, Pac-10), 3.8 PPG (114 games), 1.2 RPG, 1.3 APG",
+     "1999 NIT championship (Cal); NCAA Tournament 2001, 2002; Pete Newell Award (best defensive player, 2002); Pac-10 Medal (2002); Most Inspirational Player (2001)",
+     "Then coaching (Marquette, Florida St., Missouri, etc.)",
+     "Sources: sports-reference.com/cbb/players/dennis-gates-1.html; calbears.com (Gates bio, 208187367)"
+    ]
+   }
+  ]
  },
  {
   "School": "Nebraska Omaha",
@@ -36757,13 +36828,30 @@
    "https://gomason.com/sports/mens-basketball/roster/coaches/kim-english/956",
    "https://apnews.com/article/kim-english-hired-providence-george-mason-88110dae5ea54569b9e3105575679da9",
    "sportingnews.com (English buyout)",
-   "golocalprov.com (English 990)"
+   "golocalprov.com (English 990)",
+   "sports-reference.com/cbb/players/kim-english-1.html"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$1.93M (2023-24); $3.02M (2024, per PC 990)",
    "Extras": "6-yr extension (2024, through 2029-30); buyout $8-9M (fired after 3 seasons, March 2026)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Missouri",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "11.1 PPG (141 games, 4 seasons)",
+    "Rebounds": "3.0 RPG",
+    "Assists": "1.8 APG",
+    "Honors": [
+     "Missouri 2008-12 (4 seasons, Big 12), 11.1 PPG (141 games), 3.0 RPG, 1.8 APG",
+     "Then coaching (George Mason, etc.)",
+     "Sources: sports-reference.com/cbb/players/kim-english-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Quinnipiac",
