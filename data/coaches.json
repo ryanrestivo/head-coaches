@@ -19535,14 +19535,41 @@
     "UndergraduateDegree": "B.S. Business"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "NEC",
+    "Result": "Regular-Season Champion (NEC Coach of the Year)",
+    "School": "Merrimack"
+   },
+   {
+    "Season": "2022-23",
+    "Tournament": "NEC",
+    "Result": "Regular-Season + Tournament Champion",
+    "School": "Merrimack"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "NEC",
+    "Result": "Regular-Season Champion",
+    "School": "Merrimack"
+   },
+   {
+    "Season": "2025-26",
+    "Tournament": "MAAC",
+    "Result": "Regular-Season Champion (MAAC Coach of the Year)",
+    "School": "Merrimack"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Joe_Gallo_(basketball)",
    "https://merrimackathletics.com/news/2016/5/9/5_9_2016_1697.aspx?path=mbball",
-   "https://en.wikipedia.org/wiki/Joe_Gallo_%28basketball%29"
+   "https://en.wikipedia.org/wiki/Joe_Gallo_%28basketball%29",
+   "https://www.sports-reference.com/cbb/coaches/joe-gallo-2.html",
+   "https://www.sports-reference.com/cbb/schools/merrimack/men/coaches.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "2019 hire at Merrimack (2nd stint). Prior HC at Robert Morris (2012-16). 2019- record/seasons not cleanly extracted - flagged.",
+  "ReviewNote": "Postseason: as HC \u2014 Merrimack 123-90 (2019-27), 0 NCAA; NEC reg-champ 2019-20 (NEC COY), NEC reg+tourney champ 2022-23, NEC reg-champ 2023-24, MAAC reg-champ 2025-26 (MAAC COY) (SR + Merrimack official).",
   "Playing": [
    {
     "Team": "Merrimack",
@@ -20203,13 +20230,21 @@
     "UndergraduateDegree": "Political Science"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2023-24",
+    "Tournament": "MAAC",
+    "Result": "Tournament First Round (defeated Siena)",
+    "School": "Niagara"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Greg_Paulus_(basketball)",
-   "https://purpleeagles.com/sports/mens-basketball/roster/coaches/greg-paulus/1163"
+   "https://purpleeagles.com/sports/mens-basketball/roster/coaches/greg-paulus/1163",
+   "https://en.wikipedia.org/wiki/Greg_Paulus"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Greg Paulus (basketball)' is a stub; no coaching-career table. Hired at Niagara 2019; prior stints and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 Niagara 87-126 (2019-27), 0 NCAA/MAAC reg-champ; 2023-24 MAAC tournament first round (defeated Siena) (Wikipedia + Purple Eagles official).",
   "Playing": [
    {
     "Team": "Duke",
@@ -20261,13 +20296,21 @@
     "UndergraduateDegree": "B.S. Sports Communications"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "MEAC",
+    "Result": "Tournament First-Round win (over Howard); season canceled by COVID-19",
+    "School": "North Carolina A&T"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Will_Jones_(basketball)",
-   "https://ncataggies.com/sports/mens-basketball/roster/coaches/will-jones/245"
+   "https://ncataggies.com/sports/mens-basketball/roster/coaches/will-jones/245",
+   "https://ncataggies.com/news/2020/6/18/mens-basketball-a-t-names-will-jones-as-head-coach.aspx"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Will Jones (basketball)' disambig/stub; no clean article for the NC A&T basketball coach. Prior roles and record not extracted - flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 NCA&T 37-35 (2019-22), 0 NCAA/MEAC title; 2019-20 MEAC tournament first-round win over Howard (season then canceled); 14-5 / 12-4 MEAC, MEAC + BoxToRow Coach of the Year, Ben Jobe finalist (NCA&T official + SR).",
   "Compensation": {
    "AnnualSalary": "$125,000 (N.C. A&T, 2019)",
    "Extras": "$125K (N.C. A&T, 2019); prior: N.C. A&T assistant (2016-19, Jay Joyner staff), then N.C. A&T (4 seasons, 2019-23, 2022 MEAC regular season championship, raised $250K for men's basketball)",
@@ -20462,7 +20505,7 @@
    "https://nauathletics.com/sports/mens-basketball/roster/coaches/shane-burcar/755"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Coach re-pointed from 'Jamelle Hoard' (not a verified HC) to Shane Burcar \u2014 NAU's 26th HC (named permanent March 25, 2020; interim 2019-20); was the 2021 HC. Career + sources added. (Undergraduate college not in source \u2014 Education left empty.)",
+  "ReviewNote": "Postseason: verified NONE at Northern Arizona \u2014 88-139 (2019-27), 0 NCAA, 0 Big Sky title (SR + N. Arizona official).",
   "Playing": [
    {
     "Team": "Ottawa",
@@ -20752,16 +20795,37 @@
     "UndergraduateDegree": "B.S. Accounting"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2023-24",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "Presbyterian"
+   },
+   {
+    "Season": "2024-25",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "Presbyterian"
+   },
+   {
+    "Season": "(2014-19, as College of Charleston assistant)",
+    "Tournament": "NCAA",
+    "Result": "Tournament berth (as College of Charleston assistant)",
+    "School": "College of Charleston"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Quinton_Ferrell",
    "http://www.gobluehose.com/ViewArticle.dbml?ATCLID=211799326&amp;DB_OEM_ID=18100",
    "https://cofcsports.com/coaches.aspx?rc=544",
    "https://issuu.com/armyathletics/docs/2013_14_armymbbmediaguide",
    "https://web.archive.org/web/20190411213301/https://issuu.com/armyathletics/docs/2013_14_armymbbmediaguide",
-   "https://presby.edu/directory/quinton-ferrell"
+   "https://presby.edu/directory/quinton-ferrell",
+   "https://www.sports-reference.com/cbb/coaches/quinton-ferrell-1.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "ReviewNote": "Postseason: as HC \u2014 Presbyterian 77-140 (2019-27), 0 NCAA/Big South title; CBI first round 2023-24 & 2024-25; as College of Charleston assistant \u2014 1 NCAA Tournament berth (Wikipedia + SR + PC official)."
  },
  {
   "School": "SIU Edwardsville",
@@ -20982,13 +21046,33 @@
     "Undergraduate Degree": "B.S."
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "A-10",
+    "Result": "Tournament First Round (lost to George Mason)",
+    "School": "Saint Joseph's"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "NIT",
+    "Result": "First Round",
+    "School": "Saint Joseph's"
+   },
+   {
+    "Season": "2024-25",
+    "Tournament": "NIT",
+    "Result": "First Round",
+    "School": "Saint Joseph's"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Billy_Lange",
-   "https://www.sports-reference.com/cbb/coaches/billy-lange-1.html"
+   "https://www.sports-reference.com/cbb/coaches/billy-lange-1.html",
+   "https://cbbcoachdb.com/coach/351/billy-lange/splits/conference-tournament"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "College head coaching records (La Salle/USMMA/Villanova/Navy/St. Joseph's) not cleanly extracted (article is mostly D-III/NBA). St. Joseph's 2019-25 is well-documented via infobox.",
+  "ReviewNote": "Postseason: as HC \u2014 Saint Joseph's 81-104 (2019-25), 0 NCAA (D1)/A-10 title; A-10 tournament first round 2019-20 (lost to George Mason), NIT first round 2023-24 & 2024-25 (Wikipedia + CBB Coach DB).",
   "Playing": [
    {
     "Team": "Rowan",
