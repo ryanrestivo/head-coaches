@@ -2034,7 +2034,8 @@
    "http://www.horizonleague.org/blog/milwaukee-hires-lavall-jordan-as-mens-basketball-head-coach",
    "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html",
    "https://milwaukeecourieronline.com/index.php/2016/10/28/family-provides-focus-for-new-uwm-basketball-coach/",
-   "http://mkepanthers.com/sports/mens-basketball/roster/coaches/lavall-jordan/180"
+   "http://mkepanthers.com/sports/mens-basketball/roster/coaches/lavall-jordan/180",
+   "sports-reference.com/cbb/coaches/lavall-jordan-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -2048,7 +2049,23 @@
    "AnnualSalary": "$350,000 (Milwaukee, 2016-)",
    "Extras": "$350K/yr + incentives; prior: Michigan assistant ($230K, 2015-16)",
    "Sources": "onmilwaukee.com (salary details), wrn.com (salary details), hoopdirt.com (Michigan salary)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Butler",
+    "Position": "\u2014",
+    "Start": "1997",
+    "End": "2001",
+    "Points": "7.8 PPG (125 games, 4 seasons)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Butler 1997-2001 (4 seasons), 7.8 PPG (125 games)",
+     "Then coaching (Milwaukee, Butler, etc.)",
+     "Sources: sports-reference.com/cbb/coaches/lavall-jordan-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "NJIT",
@@ -7513,7 +7530,8 @@
    "http://butlersports.com/news/2017/6/12/mens-basketball-butlermbb-tabs-lavall-jordan-as-head-coach.aspx",
    "http://collegebasketball.ap.org/article/milwaukee-hires-michigan-assistant-lavall-jordan-coach",
    "http://mkepanthers.com/coaches.aspx?rc=180&amp;path=mbball",
-   "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html"
+   "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html",
+   "sports-reference.com/cbb/coaches/lavall-jordan-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "94-98 (.490) is Jordan's COMBINED head-coaching career at Milwaukee (2016-17) + Butler (2017-22); per-stint split not given by source.",
@@ -7521,7 +7539,23 @@
    "AnnualSalary": "$350,000 (Milwaukee, 2016-17)",
    "Extras": "$350K/yr (Milwaukee, 1 season) + buyout clause (activated when left for Butler); now at Butler (2017-)",
    "Sources": "onmilwaukee.com (salary details), stories.butler.edu (hiring details), butlersports.com (hiring details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Butler",
+    "Position": "\u2014",
+    "Start": "1997",
+    "End": "2001",
+    "Points": "7.8 PPG (125 games, 4 seasons)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Butler 1997-2001 (4 seasons), 7.8 PPG (125 games)",
+     "Then coaching (Milwaukee, Butler, etc.)",
+     "Sources: sports-reference.com/cbb/coaches/lavall-jordan-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Georgetown",
@@ -21767,21 +21801,24 @@
    "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html",
    "https://sports-reference.com/cbb/players/mike-anderson-7.html",
-   "https://apnews.com/article/st-johns-mike-anderson-fired-7b44ee86b03c943c955337ec1403d3e1"
+   "https://apnews.com/article/st-johns-mike-anderson-fired-7b44ee86b03c943c955337ec1403d3e1",
+   "sports-reference.com/cbb/players/mike-anderson-7.html"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Postseason: as HC \u2014 St. John's 68-56 (2019-23), 0 NCAA/Big East title; Big East Coach of the Year 2020-21. Earlier HC: Missouri Elite Eight 2008-09 (Big 12 tourney champ), UAB C-USA reg-champ 2003-04 + NCAA, Arkansas 5 NCAA (SR + AP).",
   "Playing": [
    {
     "Team": "Texas Southern",
-    "Position": "C",
-    "Start": "1978",
+    "Position": "Center",
+    "Start": "1979",
     "End": "1982",
-    "Points": "7.1 PPG (senior)",
-    "Rebounds": "3.4 RPG (senior)",
-    "Assists": "1.0 APG (senior)",
+    "Points": "8.3 PPG (101 games, 4 seasons)",
+    "Rebounds": "3.1 RPG",
+    "Assists": "1.0 APG",
     "Honors": [
-     "4-year letterman (SWAC)"
+     "Texas Southern 1979-82 (4 seasons, SWAC), Center, 8.3 PPG (101 games), 3.1 RPG",
+     "Then coaching (UTEP, Arkansas, St. John's, etc.)",
+     "Sources: sports-reference.com/cbb/players/mike-anderson-7.html"
     ]
    }
   ]
@@ -22492,9 +22529,26 @@
    "https://georgiastatesports.com/news/2017/11/20/211686556.aspx",
    "https://georgiastatesports.com/sports/2017/10/28/211675545.aspx",
    "https://iupuijags.com/documents/2014/12/3/2014_15_MBB_Record_Book.pdf",
-   "https://tulanegreenwave.com/sports/mens-basketball/roster/coaches/ron-hunter/8152"
+   "https://tulanegreenwave.com/sports/mens-basketball/roster/coaches/ron-hunter/8152",
+   "sports-reference.com/cbb/players/ron-hunter-1.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Miami (OH)",
+    "Position": "Forward",
+    "Start": "1982",
+    "End": "1986",
+    "Points": "6.3 PPG (97 games, 4 seasons); 9.5 PPG (SR)",
+    "Rebounds": "2.0 RPG",
+    "Assists": "1.0 APG",
+    "Honors": [
+     "Miami (OH) 1982-86 (4 seasons, MAC), Forward, 6.3 PPG (97 games), 2.0 RPG",
+     "3x NCAA Tournament (1984, 1985, 1986); then coaching (Miami OH, Louisiana, Tulane, etc.)",
+     "Sources: sports-reference.com/cbb/players/ron-hunter-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "UCLA",
@@ -32649,21 +32703,24 @@
    "https://sports-reference.com/cbb/players/mike-anderson-7.html",
    "https://redstormsports.com/news/2023/3/10/mens-basketball-st-johns-announces-leadership-change-for-mens-basketball-program",
    "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball,_born_1959)",
-   "https://stjohns.edu/about/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach"
+   "https://stjohns.edu/about/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach",
+   "sports-reference.com/cbb/players/mike-anderson-7.html"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Postseason: as HC at St. John's (2019-23) \u2014 68-56, 0 NCAA, 0 Big East title (none); Big East COY 2020-21; earlier career \u2014 UAB: CUSA reg-champ + NCAA 2003-04, NCAA 2004-05 & 2005-06; Missouri: Big 12 tourney win + NCAA Elite Eight 2008-09 (NABC COY); Arkansas: 5 postseason appearances (Wikipedia + St. John's hire announcement).",
   "Playing": [
    {
     "Team": "Texas Southern",
-    "Position": "C",
-    "Start": "1978",
+    "Position": "Center",
+    "Start": "1979",
     "End": "1982",
-    "Points": "7.1 PPG (senior)",
-    "Rebounds": "3.4 RPG (senior)",
-    "Assists": "1.0 APG (senior)",
+    "Points": "8.3 PPG (101 games, 4 seasons)",
+    "Rebounds": "3.1 RPG",
+    "Assists": "1.0 APG",
     "Honors": [
-     "4-year letterman (SWAC)"
+     "Texas Southern 1979-82 (4 seasons, SWAC), Center, 8.3 PPG (101 games), 3.1 RPG",
+     "Then coaching (UTEP, Arkansas, St. John's, etc.)",
+     "Sources: sports-reference.com/cbb/players/mike-anderson-7.html"
     ]
    }
   ]
@@ -48163,9 +48220,27 @@
   "Sources": [
    "https://seminoles.com/sports/mens-basketball/roster/coaches/luke-loucks/975",
    "https://en.wikipedia.org/wiki/Luke_Loucks",
-   "https://sports-reference.com/cbb/coaches/luke-loucks-1.html"
+   "https://sports-reference.com/cbb/coaches/luke-loucks-1.html",
+   "sports-reference.com/cbb/players/luke-loucks-1.html",
+   "espn.com (Loucks)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Florida State",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "4.4 PPG (136 games, 4 seasons); 7.1 PPG (SR)",
+    "Rebounds": "2.2 RPG",
+    "Assists": "2.9 APG",
+    "Honors": [
+     "Florida State 2008-12 (4 seasons, ACC), Guard, 4.4 PPG (136 games), 2.2 RPG, 2.9 APG",
+     "2012 All-ACC Tournament; then coaching (Coppin St., Florida St., etc.)",
+     "Sources: sports-reference.com/cbb/players/luke-loucks-1.html; espn.com (Loucks)"
+    ]
+   }
+  ]
  },
  {
   "School": "Fordham",
