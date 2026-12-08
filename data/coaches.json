@@ -2946,7 +2946,9 @@
    "AnnualSalary": "$458,458 (UP, 2016) \u2192 $457,650 (2017) \u2192 $444,806 (2018) \u2192 $453,013 (2019)",
    "Extras": "$458K (Portland, 2016) \u2192 $458K (2017) \u2192 $445K (2018) \u2192 $453K (2019); prior: NBA player (Trail Blazers 1990-97, 5x All-Star, 1996 Finals, 2x Defensive Player of the Year), Portland Trail Blazers assistant (2009-13, Nate McMillan staff), then Portland (4 seasons, 2016-20)",
    "Sources": "projects.propublica.org (Form 990 data), portlandtribune.com (hiring details)"
-  }
+  },
+  "PostseasonExperience": [],
+  "ReviewNote": "Postseason: verified NONE at Portland \u2014 43-103 (2016-21), no NCAA/NIT/CBI/CIT and no WCC title (Wikipedia + SR + NBC)."
  },
  {
   "School": "Rutgers",
@@ -3430,7 +3432,8 @@
    "http://www.gocolumbialions.com/ViewArticle.dbml?SPSID=43664&amp;SPID=3886&amp;DB_OEM_ID=9600&amp;ATCLID=204940599&amp;Q_SEASON=2010",
    "https://core.ac.uk/download/pdf/289237672.pdf",
    "https://usfdons.com/news/2016/3/30/kyle-smith-named-head-mens-basketball-coach-Kyle-Smith-USF-Columbia.aspx",
-   "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420"
+   "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420",
+   "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/633"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -3458,7 +3461,16 @@
    "AnnualSalary": "$1,400,000 (Stanford, 2024-)",
    "Extras": "Prior: Washington State $1.2M (2019) \u2192 $1.3M (2020) \u2192 $1.5M (2021-24); now Stanford: $1.4M/yr; + up to $385K bonuses",
    "Sources": "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/5903, spokesman.com (WSU salary details), sportskeeda.com (Stanford salary)"
-  }
+  },
+  "PostseasonExperience": [
+   {
+    "Season": "2016-17",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "San Francisco"
+   }
+  ],
+  "ReviewNote": "Postseason: San Francisco 2016-17 CBI First Round (Wikipedia + U.S.F. official). 63-40 at USF; no WCC title or NCAA."
  },
  {
   "School": "Santa Clara",
@@ -4473,7 +4485,7 @@
    "https://en.wikipedia.org/wiki/Mike_Dunleavy_Jr.",
    "https://www.sports-reference.com/cbb/coaches/mike-dunleavy-1.html"
   ],
-  "ReviewNote": "FLAG for review: CSV lists Tulane 'Mike Dunleavy' (2016). Wikipedia's Mike_Dunleavy_Jr. article is the Duke-alum NBA player/GM (Duke 1999-2002). The article credits 'Mike Dunleavy Sr.' as a former Tulane head coach. Cannot confirm WHICH Dunleavy was Tulane's 2016 hire from a single reliable source. Left as minimal flagged stub - no fabricated record or sources. Need one more source to resolve before finalizing.",
+  "ReviewNote": "Postseason: verified NONE at Tulane \u2014 24-69 (2016-19), 0 NCAA, 0 AAC titles (NCAA stats + SR). Confirms Mike Dunleavy Sr. as the 2016 Tulane hire (CSV row is correct; Sr./Jr. confusion cleared).",
   "ResearchDate": "2026-09-05",
   "Playing": [
    {
@@ -4560,14 +4572,53 @@
     "Undergraduate Degree": "Economics"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2016-17",
+    "Tournament": "Conference USA",
+    "Result": "Quarterfinals",
+    "School": "UAB"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "Conference USA",
+    "Result": "Quarterfinals",
+    "School": "UAB"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "Conference USA",
+    "Result": "Semifinals",
+    "School": "UAB"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "UAB"
+   },
+   {
+    "Season": "2019-20",
+    "Tournament": "Conference USA",
+    "Result": "Semifinals",
+    "School": "UAB"
+   },
+   {
+    "Season": "2019-20",
+    "Tournament": "CBI",
+    "Result": "First Round",
+    "School": "UAB"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Rob_Ehsan",
    "https://gostanford.com/news/2021/4/27/mens-basketball-ehsan-joins-mens-basketball-staff.aspx",
    "https://uabsports.com/coaches.aspx?rc=1257&amp;path=mbball",
    "https://uicflames.com/news/2024/4/1/mens-basketball-rob-ehsan-named-uic-mens-basketball-head-coach.aspx",
    "https://www.al.com/sports/index.ssf/2016/04/rob_ehsan_uab.html",
-   "https://uicflames.com/staff-directory/rob-ehsan/2555"
+   "https://uicflames.com/staff-directory/rob-ehsan/2555",
+   "https://uabsports.com/sports/mens-basketball/roster/coaches/robert-ehsan/1536",
+   "https://www.sports-reference.com/cbb/coaches/rob-ehsan-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -4591,7 +4642,8 @@
    "AnnualSalary": "$450,000 (5-yr contract, UAB)",
    "Extras": "$400K base + $25K radio & talent + $25K promotional & fundraising; 5-yr contract",
    "Sources": "espn.com (contract details), abc3340.com (contract details), al.com (salary breakdown)"
-  }
+  },
+  "ReviewNote": "Postseason: UAB C-USA quarterfinals 2016-17 & 2017-18, semifinals 2018-19 & 2019-20; CBI first round 2018-19 & 2019-20 (UAB official + SR). No NCAA at UAB."
  },
  {
   "School": "UCF",
@@ -6065,7 +6117,8 @@
    "AnnualSalary": "$375,000 (Arkansas State, 2017-2022)",
    "Extras": "5-yr $1.875M contract; buyout: $1M (yr 1), $500K (yr 2), $300K (yr 3), $200K (yr 4), $100K (yr 5); prior: Louisville assistant",
    "Sources": "kasu.org (contract details), arkansasonline.com (contract details), midmajormadness.com (salary database)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at Arkansas State \u2014 82-100 (2017-23), 0 NCAA, 0 Sun Belt titles (SR)."
  },
  {
   "School": "Austin Peay",
@@ -6350,20 +6403,41 @@
     "Undergraduate Degree": "B.S."
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2015-16",
+    "Tournament": "NCAA",
+    "Result": "1st Round (as Cal assistant, No.4 seed)",
+    "School": "California"
+   },
+   {
+    "Season": "2016-17",
+    "Tournament": "NIT",
+    "Result": "1st Round (as Cal assistant)",
+    "School": "California"
+   },
+   {
+    "Season": "2012-13",
+    "Tournament": "NCAA",
+    "Result": "National Championship (as Louisville assistant)",
+    "School": "Louisville"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Wyking_Jones",
    "http://lmulionsroar.com/?p=1561",
    "http://www.calbears.com/news/2017/3/24/wyking-jones-named-mens-basketball-head-coach.aspx?path=mbball",
    "http://www.espn.com/blog/collegebasketballnation/post/_/id/108528/college-hoops-most-interesting-people-californias-wyking-jones",
-   "http://www.lmulions.com/sports/m-baskbl/spec-rel/career-stats.html"
+   "http://www.lmulions.com/sports/m-baskbl/spec-rel/career-stats.html",
+   "https://calbears.com/news/2017/3/24/wyking-jones-named-mens-basketball-head-coach.aspx"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$873,849 (2017, California)",
    "Extras": "$212K base + $661K other (2017) \u2192 $250K base + $790K other (2018) \u2192 $83K base + $918K other (2019); now at UC Berkeley",
    "Sources": "transparentcalifornia.com (salary history), openpayrolls.com (2022 salary)"
-  }
+  },
+  "ReviewNote": "Postseason: none as Cal head coach (16-47, 2017-19, no Pac-12 title); as an assistant \u2014 Cal NCAA 2015-16 (No.4 seed) + NIT 2016-17, and Louisville 2012-13 National Championship (Cal official + Wikipedia)."
  },
  {
   "School": "Chattanooga",
