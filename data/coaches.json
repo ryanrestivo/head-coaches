@@ -6532,10 +6532,29 @@
    "https://thecourier.com/news/376904/ap-source-findlay-high-graduate-paris-heading-to-south-carolina/",
    "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday",
    "sportsdata.usatoday.com (Paris salary, /3094)",
-   "boydsbets.com (2026-27 salaries)"
+   "boydsbets.com (2026-27 salaries)",
+   "woosterathletics.com (Paris '96, 10_28_2024_127)",
+   "sports-reference.com/cbb/coaches/lamont-paris-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {},
+  "Playing": [
+   {
+    "Team": "College of Wooster",
+    "Position": "Guard",
+    "Start": "1992",
+    "End": "1996",
+    "Points": "10.4 PPG (senior year, ranked 3rd on team)",
+    "Rebounds": "3.9 RPG (senior year)",
+    "Assists": "3.7 APG (senior year)",
+    "Honors": [
+     "College of Wooster (D3) 1992-96 (4 seasons), Guard, 10.4 PPG (senior yr), 3.9 RPG, 3.7 APG",
+     "3x NCAA D3 Tournaments, 2x North Coast Athletic Conference titles; College's 2024 commencement speaker",
+     "Then coaching (Wisconsin, Chattanooga, South Carolina, etc.)",
+     "Sources: woosterathletics.com (Paris '96, 10_28_2024_127); sports-reference.com/cbb/coaches/lamont-paris-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Cleveland St.",
@@ -8259,7 +8278,9 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/David_Padgett",
    "https://www.sports-reference.com/cbb/coaches/david-padgett-1.html",
-   "https://news.louisville.edu/news/university-louisville-names-david-padgett-acting-mens-basketball-coach"
+   "https://news.louisville.edu/news/university-louisville-names-david-padgett-acting-mens-basketball-coach",
+   "sports-reference.com/cbb/players/david-padgett-1.html",
+   "basketball.realgm.com (Padgett)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Postseason: as interim HC \u2014 Louisville 2017-18 NIT quarterfinals (22-14); as Louisville assistant/DBO \u2014 NCAA Elite Eight 2014-15 (Wikipedia + Louisville official).",
@@ -8267,7 +8288,23 @@
    "AnnualSalary": "$800,000 (Louisville, 2017-18)",
    "Extras": "1-yr contract: $400K base + $400K media appearances; + bonuses: $25K (top 20), $25K (S16), $50K (F4), $50K (National Title), $25K-50K (GPA); potential earnings $1M+",
    "Sources": "hoopdirt.com (contract details), louisvillecardinal.com (contract details), apnews.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Louisville",
+    "Position": "Center",
+    "Start": "2005",
+    "End": "2008",
+    "Points": "9.6 PPG (114 games, 4 seasons); 11.8 PPG at Louisville SO",
+    "Rebounds": "5.2 RPG",
+    "Assists": "1.6 APG",
+    "Honors": [
+     "Louisville 2005-08 (3 seasons, Big East) + Kansas 2003-04 (1 season), Center, 9.6 PPG (114 games), 5.2 RPG",
+     "Then coaching (Louisville, etc.)",
+     "Sources: sports-reference.com/cbb/players/david-padgett-1.html; basketball.realgm.com (Padgett)"
+    ]
+   }
+  ]
  },
  {
   "School": "Massachusetts",
@@ -34615,13 +34652,32 @@
    "https://www.sports-reference.com/cbb/coaches/lamont-paris-1.html",
    "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday",
    "sportsdata.usatoday.com (Paris salary, /3094)",
-   "boydsbets.com (2026-27 salaries)"
+   "boydsbets.com (2026-27 salaries)",
+   "woosterathletics.com (Paris '96, 10_28_2024_127)",
+   "sports-reference.com/cbb/coaches/lamont-paris-1.html"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$3.75M (2025) -> $4M (2026)",
    "Extras": "Buyout ~$12M (2026); max bonus $765K"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "College of Wooster",
+    "Position": "Guard",
+    "Start": "1992",
+    "End": "1996",
+    "Points": "10.4 PPG (senior year, ranked 3rd on team)",
+    "Rebounds": "3.9 RPG (senior year)",
+    "Assists": "3.7 APG (senior year)",
+    "Honors": [
+     "College of Wooster (D3) 1992-96 (4 seasons), Guard, 10.4 PPG (senior yr), 3.9 RPG, 3.7 APG",
+     "3x NCAA D3 Tournaments, 2x North Coast Athletic Conference titles; College's 2024 commencement speaker",
+     "Then coaching (Wisconsin, Chattanooga, South Carolina, etc.)",
+     "Sources: woosterathletics.com (Paris '96, 10_28_2024_127); sports-reference.com/cbb/coaches/lamont-paris-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "South Carolina St.",
