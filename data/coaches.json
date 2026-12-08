@@ -24431,7 +24431,9 @@
    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/hofstra.sidearmsports.com/documents/2021/11/03/2021_22_MBB_Record_Book.pdf",
    "https://fightingirish.com/coach/mike-farrelly",
    "sports-reference.com/cbb/players/mike-farrelly-1.html",
-   "und.com (Farrelly bio)"
+   "und.com (Farrelly bio)",
+   "gohofstra.com (Farrelly Hofstra bio, 71)",
+   "newsday.com (Hofstra coach pay)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Postseason: as ACTING HC \u2014 Hofstra 13-10 (2020-21), CAA Tournament semifinal (beat Delaware, lost to Elon); as Hofstra assistant \u2014 CAA reg-champs 2019 & 2020, CAA tourney title + NCAA 2020 (first since 2001), plus 2 NIT + 1 CBI (Hofstra record book + Notre Dame bio).",
@@ -24450,7 +24452,11 @@
      "Sources: sports-reference.com/cbb/players/mike-farrelly-1.html; und.com (Farrelly bio)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Hofstra; acting HC 2020-21, no salary found)",
+   "Extras": "Hofstra assistant 2013-20, acting HC 2020-21; then Penn State, Notre Dame (Assoc HC)"
+  }
  },
  {
   "School": "Illinois Chicago",
@@ -37207,7 +37213,9 @@
    "https://www.sports-reference.com/cbb/coaches/mike-mcgarvey-1.html",
    "https://goleopards.com/news/2023/3/29/mens-basketball-lafayette-names-mcgarvey-as-mens-basketball-coach.aspx",
    "ursinusathletics.com (McGarvey HOF, 179)",
-   "en.wikipedia.org/wiki/Mike_McGarvey"
+   "en.wikipedia.org/wiki/Mike_McGarvey",
+   "grokipedia.com (McGarvey Lafayette)",
+   "lafayettestudentnews.com (Jordan lawsuit, 2023/12/1)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -37226,7 +37234,11 @@
      "Sources: ursinusathletics.com (McGarvey HOF, 179); en.wikipedia.org/wiki/Mike_McGarvey"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Lafayette; no contract details disclosed at 2023 hire)",
+   "Extras": "Lafayette 20th HC (2023-); successor to Mike Jordan (who had ~$1M salary in 5-yr contract)"
+  }
  },
  {
   "School": "Le Moyne",
@@ -37256,7 +37268,9 @@
    "https://en.wikipedia.org/wiki/Nate_Champion_(basketball)",
    "https://en.wikipedia.org/wiki/2026-27_Le_Moyne_Dolphins_men%27s_basketball_team",
    "https://lemoynedolphins.com/news/2026-11-26/mbbLafayetteClassicPreview.aspx",
-   "lemoynedolphins.com (Champion Le Moyne stats 2012-13, 2013-14)"
+   "lemoynedolphins.com (Champion Le Moyne stats 2012-13, 2013-14)",
+   "en.wikipedia.org/wiki/2026-27_Le_Moyne_Dolphins_men%27s_basketball_team",
+   "lemoynedolphins.com (Champion Le Moyne roster)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -37274,7 +37288,11 @@
      "Sources: lemoynedolphins.com (Champion Le Moyne stats 2012-13, 2013-14)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Le Moyne; no salary found in search)",
+   "Extras": "Le Moyne HC (7th season by 2026-27); Le Moyne player 2012-14 (16.3 PPG JR)"
+  }
  },
  {
   "School": "Manhattan",
@@ -37668,7 +37686,9 @@
    "https://ncataggies.com/news/2023/4/10/ross-named-a-t-mens-basketball-coach.aspx",
    "https://www.sports-reference.com/cbb/schools/delaware/men/coaches.html",
    "en.wikipedia.org/wiki/Mont%C3%A9_Ross",
-   "ncataggies.com (Ross NC A&T bio, 662)"
+   "ncataggies.com (Ross NC A&T bio, 662)",
+   "sports.yahoo.com (CAA coach salaries, 2024/11/7)",
+   "ncataggies.com (Ross NC A&T staff)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -37686,7 +37706,11 @@
      "Sources: en.wikipedia.org/wiki/Mont%C3%A9_Ross; ncataggies.com (Ross NC A&T bio, 662)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$340,000 (2023, per 990 / CAA comparison)",
+   "Extras": "NC A&T 14th HC (2023-); previously Delaware (10 yrs, 2006-16), Temple (3 yrs)"
+  }
  },
  {
   "School": "North Texas",
@@ -40928,7 +40952,8 @@
    "https://ucirvinesports.com/documents/download/2025/3/14/UC_Irvine_3.14.pdf",
    "https://gopoly.com/sports/mens-basketball/roster/coaches/mike-degeorge/1153",
    "sports-reference.com (DeGeorge coaching)",
-   "gopoly.com (DeGeorge Cal Poly bio, 1153)"
+   "gopoly.com (DeGeorge Cal Poly bio, 1153)",
+   "gjsentinel.com (DeGeorge Cal Poly hire, 2024/3)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at Cal Poly (2024-present) \u2014 30-38, Big West Tournament semifinals 2024-25 (first in 11 years), 0 NCAA (D1), 0 Big West title; earlier at Colorado Mesa (D2) \u2014 NCAA D2 tournament in 5 of final 6 years, incl. Sweet 16 in 2022 & 2024 (Wikipedia + Cal Poly official).",
@@ -40947,7 +40972,11 @@
      "Sources: sports-reference.com (DeGeorge coaching); gopoly.com (DeGeorge Cal Poly bio, 1153)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Cal Poly); predecessor John Smith was hired at $350K (2019)",
+   "Extras": "5-yr contract (2024, terms not disclosed); previously $88,001 at Colorado Mesa (Div II); Cal Poly 12th HC (2024-)"
+  }
  },
  {
   "School": "Canisius",
