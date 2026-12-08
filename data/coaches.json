@@ -8808,7 +8808,9 @@
    "http://www.msueagles.com/coaches.aspx?rc=494",
    "http://www.msueagles.com/news/2017/3/28/preston-spradlin-formally-introduced-as-mens-basketball-head-coach.aspx",
    "https://msueagles.com/sports/mens-basketball/roster/coaches/preston-spradlin/1039",
-   "https://jmusports.com/staff-directory/preston-spradlin/6023"
+   "https://jmusports.com/staff-directory/preston-spradlin/6023",
+   "en.wikipedia.org/wiki/Preston_Spradlin",
+   "sports-reference.com/cbb/coaches/preston-spradlin-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "CSV lists 2017 hire; wiki shows Morehead HC 2016-24. Discrepancy noted.",
@@ -8816,7 +8818,23 @@
    "AnnualSalary": "$260,000 (Morehead State, later)",
    "Extras": "Assistant: $43K (2017); Head coach: $260K (reworked 2023); then JMU: $600K (2024-2030); buyout: $275K (Morehead State)",
    "Sources": "openpayrolls.com (assistant salary), kentucky.com (head coach salary), jmusportsnews.com (JMU contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Alice Lloyd College",
+    "Position": "\u2014 (NAIA)",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "\u2014 (NAIA, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Alice Lloyd College 2005-09 (NAIA, 4 seasons); then coaching (Kentucky GA, Morehead State, James Madison)",
+     "2x OVC COY (2021, 2023); 2x OVC tournament champion (2021, 2024); 2x OVC regular season champion (2023, 2024); Sun Belt regular season champion (2025)",
+     "Sources: en.wikipedia.org/wiki/Preston_Spradlin; sports-reference.com/cbb/coaches/preston-spradlin-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "N.C. State",
@@ -21176,10 +21194,28 @@
    "https://issuu.com/armyathletics/docs/2013_14_armymbbmediaguide",
    "https://web.archive.org/web/20190411213301/https://issuu.com/armyathletics/docs/2013_14_armymbbmediaguide",
    "https://presby.edu/directory/quinton-ferrell",
-   "https://www.sports-reference.com/cbb/coaches/quinton-ferrell-1.html"
+   "https://www.sports-reference.com/cbb/coaches/quinton-ferrell-1.html",
+   "espn.com (Ferrell Presbyterian, 33910)",
+   "espn.com.sg (Ferrell career stats)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: as HC \u2014 Presbyterian 77-140 (2019-27), 0 NCAA/Big South title; CBI first round 2023-24 & 2024-25; as College of Charleston assistant \u2014 1 NCAA Tournament berth (Wikipedia + SR + PC official)."
+  "ReviewNote": "Postseason: as HC \u2014 Presbyterian 77-140 (2019-27), 0 NCAA/Big South title; CBI first round 2023-24 & 2024-25; as College of Charleston assistant \u2014 1 NCAA Tournament berth (Wikipedia + SR + PC official).",
+  "Playing": [
+   {
+    "Team": "Presbyterian",
+    "Position": "Guard",
+    "Start": "2006",
+    "End": "2007",
+    "Points": "2.0 PPG (1 game)",
+    "Rebounds": "0.0 RPG",
+    "Assists": "1.0 APG",
+    "Honors": [
+     "Presbyterian 2006-07 (1 season, SAAC), Guard, 1 game, 2.0 PPG, 1.0 APG",
+     "Then coaching (Presbyterian, UNC Asheville)",
+     "Sources: espn.com (Ferrell Presbyterian, 33910); espn.com.sg (Ferrell career stats)"
+    ]
+   }
+  ]
  },
  {
   "School": "SIU Edwardsville",
@@ -35215,9 +35251,28 @@
    "https://en.wikipedia.org/wiki/Phillip_Shumpert",
    "https://en.wikipedia.org/wiki/2022%E2%80%9323_North_Carolina_A&T_Aggies_men%27s_basketball_team",
    "https://www.sports-reference.com/cbb/coaches/phillip-shumpert-1.html",
-   "https://caasports.com/news/2022/10/29/-caahoops-preview-north-carolina-a-t-mens-basketball.aspx"
+   "https://caasports.com/news/2022/10/29/-caahoops-preview-north-carolina-a-t-mens-basketball.aspx",
+   "sports-reference.com (Shumpert coaching)",
+   "barttorvik.com (Shumpert NC A&T)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "\u2014 (no college player career found)",
+    "Position": "\u2014",
+    "Start": "\u2014",
+    "End": "\u2014",
+    "Points": "\u2014 (no college player career found)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "No college player career found; coaching career only",
+     "NC A&T 2022-26 (4 seasons, CAA), 13-19, 22-14, 19-16, 11-22",
+     "Then coaching (UNC Greensboro)",
+     "Sources: sports-reference.com (Shumpert coaching); barttorvik.com (Shumpert NC A&T)"
+    ]
+   }
+  ]
  },
  {
   "School": "Northwestern St.",
@@ -36425,9 +36480,26 @@
    "https://bryantbulldogs.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/14",
    "https://en.wikipedia.org/wiki/Phil_Martelli_Jr.",
    "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315",
-   "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html"
+   "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html",
+   "sports-reference.com/cbb/players/phil-martelli-2.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Saint Joseph's",
+    "Position": "Guard",
+    "Start": "1999",
+    "End": "2003",
+    "Points": "0.2 PPG (34 games, 4 seasons)",
+    "Rebounds": "0.1 RPG",
+    "Assists": "0.1 APG",
+    "Honors": [
+     "Saint Joseph's 1999-2003 (4 seasons, A-10), Guard, 34 games, 0.2 PPG, 0.1 APG, 0.1 RPG",
+     "Then coaching (Bryant, VCU)",
+     "Sources: sports-reference.com/cbb/players/phil-martelli-2.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Buffalo",
@@ -44357,9 +44429,27 @@
   "Sources": [
    "https://jmusports.com/sports/mens-basketball/roster/coaches/preston-spradlin/5089",
    "https://jmusports.com/news/2024/3/29/mens-basketball-james-madison-welcomes-preston-spradlin-as-mens-basketball-head-coach",
-   "https://jmusports.com/news/2025/4/25/look-back-at-the-2024-25-jmu-mens-basketball-season"
+   "https://jmusports.com/news/2025/4/25/look-back-at-the-2024-25-jmu-mens-basketball-season",
+   "en.wikipedia.org/wiki/Preston_Spradlin",
+   "sports-reference.com/cbb/coaches/preston-spradlin-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Alice Lloyd College",
+    "Position": "\u2014 (NAIA)",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "\u2014 (NAIA, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Alice Lloyd College 2005-09 (NAIA, 4 seasons); then coaching (Kentucky GA, Morehead State, James Madison)",
+     "2x OVC COY (2021, 2023); 2x OVC tournament champion (2021, 2024); 2x OVC regular season champion (2023, 2024); Sun Belt regular season champion (2025)",
+     "Sources: en.wikipedia.org/wiki/Preston_Spradlin; sports-reference.com/cbb/coaches/preston-spradlin-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Kentucky",
@@ -50691,10 +50781,29 @@
    "https://www.sports-reference.com/cbb/coaches/quannas-white-1.html",
    "https://everycollegecoach.com/coaches/quannas-white/",
    "https://www.sports-reference.com/cbb/schools/louisiana-lafayette/men/coaches.html",
-   "https://ragincajuns.com/documents/download/2026/2/19/2026.02.19.AState.pdf"
+   "https://ragincajuns.com/documents/download/2026/2/19/2026.02.19.AState.pdf",
+   "louisiana.edu (White bio)",
+   "uhcougars.com (White UH bio, 1507)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Louisiana (2025-present) \u2014 13-26, 0 NCAA, 0 Sun Belt title (none); earlier as Houston AHC \u2014 2023-24 NCAA Final Four; as Oklahoma player (2001-03) \u2014 2002 NCAA Final Four & 2003 Elite Eight (SR + Louisiana media guide)."
+  "ReviewNote": "Postseason: as HC at Louisiana (2025-present) \u2014 13-26, 0 NCAA, 0 Sun Belt title (none); earlier as Houston AHC \u2014 2023-24 NCAA Final Four; as Oklahoma player (2001-03) \u2014 2002 NCAA Final Four & 2003 Elite Eight (SR + Louisiana media guide).",
+  "Playing": [
+   {
+    "Team": "Oklahoma",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2003",
+    "Points": "7.6 PPG (2002); 8.6 PPG (2003)",
+    "Rebounds": "\u2014 (not listed)",
+    "Assists": "4.7 APG (2002); 4.1 APG (2003)",
+    "Honors": [
+     "Oklahoma 2001-03 (2 seasons, Big 12), Guard, 7.6 PPG (2002), 8.6 PPG (2003); 4.7 APG (2002), 4.1 APG (2003)",
+     "2002 All-Big 12 Newcomer Team; 2002 NCAA Final Four; 2003 NCAA Elite Eight; NCAA Tournament All-West Regional Team; Big 12 All-Star team (2002)",
+     "Then coaching (Oklahoma GA, Houston, Louisiana)",
+     "Sources: louisiana.edu (White bio); uhcougars.com (White UH bio, 1507)"
+    ]
+   }
+  ]
  },
  {
   "School": "Louisiana Monroe",
@@ -53371,9 +53480,26 @@
    "https://vcuathletics.com/staff-directory/phil-martelli-jr-/783",
    "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html",
    "https://bryantbulldogs.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/14",
-   "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315"
+   "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315",
+   "sports-reference.com/cbb/players/phil-martelli-2.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Saint Joseph's",
+    "Position": "Guard",
+    "Start": "1999",
+    "End": "2003",
+    "Points": "0.2 PPG (34 games, 4 seasons)",
+    "Rebounds": "0.1 RPG",
+    "Assists": "0.1 APG",
+    "Honors": [
+     "Saint Joseph's 1999-2003 (4 seasons, A-10), Guard, 34 games, 0.2 PPG, 0.1 APG, 0.1 RPG",
+     "Then coaching (Bryant, VCU)",
+     "Sources: sports-reference.com/cbb/players/phil-martelli-2.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Villanova",
