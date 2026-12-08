@@ -4498,25 +4498,24 @@
   "PostseasonExperience": [],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Dunleavy_Jr.",
-   "https://www.sports-reference.com/cbb/coaches/mike-dunleavy-1.html"
+   "https://www.sports-reference.com/cbb/coaches/mike-dunleavy-1.html",
+   "sports-reference.com/cbb/players/mike-dunleavy-1.html"
   ],
   "ReviewNote": "Postseason: verified NONE at Tulane \u2014 24-69 (2016-19), 0 NCAA, 0 AAC titles (NCAA stats + SR). Confirms Mike Dunleavy Sr. as the 2016 Tulane hire (CSV row is correct; Sr./Jr. confusion cleared).",
   "ResearchDate": "2026-09-05",
   "Playing": [
    {
     "Team": "South Carolina",
-    "Position": "Guard (PG/SG)",
-    "Start": "1972",
+    "Position": "Guard",
+    "Start": "1973",
     "End": "1976",
-    "Points": "n/a (1,586 career pts)",
-    "Rebounds": "n/a",
-    "Assists": "led team in assists as freshman",
+    "Points": "16.3 PPG (1974-75 JR); 14.7 PPG (1975-76 SR)",
+    "Rebounds": "3.9 RPG (JR)",
+    "Assists": "3.0 APG (SR)",
     "Honors": [
-     "1976 NBA draft (76ers, 99th overall)",
-     "NBA Finals as rookie (76ers, 1976-77)",
-     "3rd all-time in SC scoring (1,586 pts)",
-     "111 consecutive games, 105 starts",
-     "Sources: tulanegreenwave.com, basketball-reference.com"
+     "South Carolina 1973-76 (4 seasons), Guard, 16.3 PPG (JR), 14.7 PPG (SR)",
+     "1973 NCAA Tournament (Round of 32, beat Texas Tech 78-70); then coaching (South Carolina, Tulane, etc.)",
+     "Sources: sports-reference.com/cbb/players/mike-dunleavy-1.html"
     ]
    }
   ]
@@ -27968,34 +27967,25 @@
    "https://goducks.com/sports/mens-basketball/roster/coaches/tony-stubblefield/5570",
    "https://www.sports-reference.com/cbb/coaches/tony-stubblefield-1.html",
    "https://www.alumni.depaul.edu/?sid=1906&gid=2&pgid=2855&cid=6813",
-   "https://b100quadcities.com/clinton-native-hired-as-mens-head-basketball-coach-at-depaul/"
+   "https://b100quadcities.com/clinton-native-hired-as-mens-head-basketball-coach-at-depaul/",
+   "en.wikipedia.org/wiki/Tony_Stubblefield",
+   "depaulbluedemons.com (Stubblefield bio, 416)"
   ],
   "ResearchDate": "2026-11-29",
   "ReviewNote": "Two completed head-coaching stints, both with source-printed totals from the Wikipedia record table: New Mexico State interim 2005, 2-12 (.143, the single 2004-05 season line), and DePaul 28-54 (.341, 15-16/10-23/3-15 sum exactly - the 2023-24 season is cut short because he was fired Jan 22, 2024 per the Sun-Times, confirmed by the official DePaul firing coverage cycle); the table's 'Total: 33-68' line corroborates both (2+28+3). Named DePaul head coach April 6, 2021 per the official DePaul PR (verified 200); CSV row 'Previous = Oregon / Associate Head Coach' - the Wikipedia infobox lists Oregon 2010-21 as plain assistant (the Chicago Tribune hire story says 'an Oregon assistant'); I used 'Assistant Coach' to match the infobox - flag if the CSV's 'Associate' is right. Current status: returned to Oregon as assistant 2024-26 (NBC16, 200), then interim head coach 2026-present (Wikipedia infobox + his live Oregon staff bio, 200) - the in-progress interim Oregon stint (3-2) is Background-only with no record, consistent with how in-progress stints are handled elsewhere in the dataset. Stints per the Wikipedia infobox (all 11 in order, incl. the brief interim HC sandwich inside his long NMSU assistant run). Education empty: the infobox lists only his playing career (Laramie County CC 1989-91, Nebraska-Omaha 1991-93) and no degree is stated in the article. Postseason: no postseason tournament entries in the record table for any stint -> empty array. Sources verified from this IP: Wikipedia (200), official DePaul hire PR (200), Sun-Times firing (200), NBC16 Oregon return (200), live Oregon staff bio (200, note: the URL from Wikipedia 301-redirects to the new bio id /5570, which is what I listed).",
   "Playing": [
    {
-    "Team": "Laramie County CC",
-    "Position": "n/a",
-    "Start": "1989",
-    "End": "1991",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "JUCO (2 seasons)"
-    ]
-   },
-   {
     "Team": "Nebraska-Omaha",
-    "Position": "n/a",
+    "Position": "Guard",
     "Start": "1991",
     "End": "1993",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
+    "Points": "Nebraska-Omaha (D2), 2 seasons, team captain (senior yr)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
     "Honors": [
-     "D1; team captain (senior year)",
-     "Sources: Wikipedia, sports-reference"
+     "Nebraska-Omaha (D2) 1991-93 (2 seasons), Guard, team captain (senior yr)",
+     "Laramie CC (2 seasons, 1989-91); then coaching (UT Arlington, Cincinnati, New Mexico St., Oregon, DePaul, etc.)",
+     "Sources: en.wikipedia.org/wiki/Tony_Stubblefield; depaulbluedemons.com (Stubblefield bio, 416)"
     ]
    }
   ]
@@ -32575,24 +32565,24 @@
    "https://sports-reference.com/cbb/schools/drake",
    "https://en.wikipedia.org/wiki/Steve_Wojciechowski",
    "https://gomarquette.com/news/2021/3/19/mens-basketball-mubb",
-   "sports-reference.com/cbb/players/steve-wojciechowski-1.html"
+   "sports-reference.com/cbb/players/steve-wojciechowski-1.html",
+   "dukeupdate.com (Wojciechowski)"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Postseason: as HC at Marquette (2014-21) \u2014 124-93, 2 NCAA tournament invitations (0-2 in NCAA), 0 Big East title (Marquette official + Wikipedia).",
   "Playing": [
    {
     "Team": "Duke",
-    "Position": "Guard",
+    "Position": "Point Guard",
     "Start": "1994",
     "End": "1998",
-    "Points": "5.4 PPG (128 games)",
+    "Points": "5.4 PPG (128 games, 4 seasons)",
     "Rebounds": "2.3 RPG",
     "Assists": "3.9 APG",
     "Honors": [
-     "Duke 1994-98 (4 seasons), 5.4 PPG, 3.9 APG",
-     "1997-98 NABC Defensive Player of the Year; 2x All-ACC",
+     "Duke 1994-98 (4 seasons, ACC), Point Guard, 5.4 PPG (128 games), 2.3 RPG, 3.9 APG",
      "Then coaching (Marquette, etc.)",
-     "Sources: sports-reference.com/cbb/players/steve-wojciechowski-1.html"
+     "Sources: sports-reference.com/cbb/players/steve-wojciechowski-1.html; dukeupdate.com (Wojciechowski)"
     ]
    }
   ]
@@ -35915,13 +35905,31 @@
    "https://www.sports-reference.com/cbb/coaches/ed-cooley-1.html",
    "https://www.hoyabasketball.com/coaches/e_cooley.htm",
    "thehoya.com (Cooley $5M)",
-   "georgetownvoice.com (Cooley FY25)"
+   "georgetownvoice.com (Cooley FY25)",
+   "stonehillskyhawks.com (Cooley Hall of Fame, 27)",
+   "enterprisenews.com (Cooley at Stonehill, 9429876002)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$5.11M (2024, first full year at Georgetown)",
    "Extras": "$4.95M base + $153K other (per 990); 2nd-highest Big East coach; highest-paid GU employee since ~2000"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Stonehill",
+    "Position": "\u2014",
+    "Start": "1989",
+    "End": "1994",
+    "Points": "795 career points (107 games)",
+    "Rebounds": "594 career rebounds; 7.0 RPG (senior yr)",
+    "Assists": "100+ career assists",
+    "Honors": [
+     "Stonehill (D2) 1989-94 (5 seasons), 3-yr captain, 795 pts, 594 reb, 100+ ast (107 games)",
+     "7.0 RPG (senior yr, 7th in NE10); then coaching (Rhode Island, Boston College, Fairfield, Providence, Georgetown, etc.)",
+     "Sources: stonehillskyhawks.com (Cooley Hall of Fame, 27); enterprisenews.com (Cooley at Stonehill, 9429876002)"
+    ]
+   }
+  ]
  },
  {
   "School": "Georgia Southern",
