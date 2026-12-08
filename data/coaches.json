@@ -18211,7 +18211,7 @@
    "https://www.sports-reference.com/cbb/coaches/jay-young-2.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Combined D-I + D-II career record 128-139; prior D-II head coaching stints not cleanly extracted. 2019 role at Fairfield is well-documented (2019-2023).",
+  "ReviewNote": "Postseason: verified NONE at Fairfield \u2014 50-73 (2019-23), 0 NCAA, 0 MAAC title (Wikipedia + SR).",
   "Compensation": {
    "AnnualSalary": "$230,000 (Rutgers, 2019-20) \u2192 Fairfield (2019-)",
    "Extras": "$230K (Rutgers, 2019-20, bottom of assistant pool); prior: Rutgers assistant (3 seasons, 2016-19, Steve Pikiell staff); then Fairfield (5 seasons, 2019-24)",
@@ -18581,7 +18581,8 @@
      "Sources: floridagators.com, sports-reference.com/cbb/players/brett-nelson-1.html"
     ]
    }
-  ]
+  ],
+  "ReviewNote": "Postseason: verified NONE at Holy Cross \u2014 27-84 (2019-23), 0 NCAA, 0 Patriot title (SR + Holy Cross official)."
  },
  {
   "School": "Howard",
@@ -18806,16 +18807,38 @@
     "UndergraduateDegree": "B.A. Liberal Studies"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2018-19",
+    "Tournament": "CIT",
+    "Result": "(as IUPUI associate HC; program's 3rd D1 postseason)",
+    "School": "IUPUI"
+   },
+   {
+    "Season": "2012-13",
+    "Tournament": "SWAC",
+    "Result": "Tournament Championship Game (as Prairie View A&M HC)",
+    "School": "Prairie View A&M"
+   },
+   {
+    "Season": "2013-14",
+    "Tournament": "SWAC",
+    "Result": "Tournament Championship Game (as Prairie View A&M HC)",
+    "School": "Prairie View A&M"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Byron_Rimm_(basketball)",
    "http://goislanders.com/news/2016/10/12/mens-basketball-wilson-adds-byron-rimm-to-staff.aspx",
    "http://naia.org/basketball/wdi/championship/2002/qualplan.html",
    "http://web1.ncaa.org/app_data/statsPDFArchive/MBB2/A/Men's%20Basketball_Men's_Division%20II_1997_100_California%20State%20University,%20Los%20Angeles.pdf",
    "http://www.chron.com/sports/college/article/Byron-Rimm-resigns-as-Prairie-View-A-M-basketball-6787759.php",
-   "https://iupuijags.com/news/2019/8/28/rimm-promoted-to-interim-head-mens-basketball-coach.aspx"
+   "https://iupuijags.com/news/2019/8/28/rimm-promoted-to-interim-head-mens-basketball-coach.aspx",
+   "https://iuindyjags.com/sports/mens-basketball/roster/coaches/byron-rimm-ii/864",
+   "https://en.wikipedia.org/wiki/Byron_Rimm_II"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "ReviewNote": "Postseason: as HC \u2014 IUPUI 15-35 (2019-21), 0 NCAA/Horizon title (none); as IUPUI associate \u2014 2019 CIT (program's 3rd D1 postseason); earlier HC at Prairie View A&M \u2014 SWAC tournament championship game 2013 & 2014 (IUPUI official + Wikipedia)."
  },
  {
   "School": "Idaho",
@@ -18895,21 +18918,37 @@
     "UndergraduateDegree": "B.A. Communications"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "(2005-15, as Nevada assistant)",
+    "Tournament": "WAC",
+    "Result": "3 consecutive regular-season titles",
+    "School": "Nevada"
+   },
+   {
+    "Season": "(2005-15, as Nevada assistant)",
+    "Tournament": "NCAA",
+    "Result": "3 appearances",
+    "School": "Nevada"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Zac_Claus_(basketball)",
    "http://nevadasportsnet.com/news/reporters/ex-nevada-assistant-zac-claus-gets-idahos-full-time-head-coaching-job",
    "https://govandals.com/news/2020/2/25/zac-claus-named-head-coach-of-vandal-mens-basketball.aspx",
    "https://govandals.com/news/2023/2/27/mens-basketball-idaho-athletics-announces-leadership-change-for-vandal-mens-basketball.aspx",
    "https://govandals.com/staff-directory/zac-claus/63",
-   "https://govandals.com/sports/mens-basketball/roster/coaches/zac-claus/10"
+   "https://govandals.com/sports/mens-basketball/roster/coaches/zac-claus/10",
+   "https://www.sports-reference.com/cbb/coaches/zac-claus-1.html",
+   "http://en.wikipedia.org/wiki/Zac_Claus"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$130,000 (Idaho, 2019)",
    "Extras": "$130K (Idaho, 2019); $20K for media programs and public appearances; prior: Idaho assistant (2015-19, Don Verlin staff, 2 NITs), Nevada assistant + director of operations (2005-15, 4 WAC regular season championships, 4 postseason appearances), then Idaho (1 season, 2019-20, fired 2020)",
    "Sources": "content-hub.uidaho.edu (contract details), bigskyconf.com (hiring details)"
-  }
+  },
+  "ReviewNote": "Postseason: as HC \u2014 Idaho 28-88 (2019-23), 0 NCAA/Big Sky title (none); as Nevada assistant \u2014 3-straight WAC reg-champs and 3 NCAA appearances (SR + Wikipedia)."
  },
  {
   "School": "Idaho St.",
@@ -19277,21 +19316,38 @@
     "UndergraduateDegree": "B.S. Communications"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2019-20",
+    "Tournament": "MEAC",
+    "Result": "First Round (lost to Delaware State)",
+    "School": "Maryland Eastern Shore"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "TBC",
+    "Result": "First Round",
+    "School": "Maryland Eastern Shore"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jason_Crafton_(basketball)",
    "http://navysports.com/news/2005/5/19/Matt_Sladky_and_Jason_Crafton_Join_Navy_Men_s_Basketball_Staff.aspx",
    "https://athletics.nyack.edu/sports/mbkb/2018-19/releases/20180906yclfl0",
    "https://bluecoats.gleague.nba.com/news/blue-coats-announce-basketball-operations-staff/",
    "https://easternshorehawks.com/news/2019/4/24/mens-basketball-hawks-hire-jason-crafton-as-new-steward-of-basketball-program.aspx?path=mbball",
-   "https://umeshawksports.com/news/2019/4/24/mens-basketball-hawks-hire-jason-crafton-as-new-steward-of-basketball-program.aspx"
+   "https://umeshawksports.com/news/2019/4/24/mens-basketball-hawks-hire-jason-crafton-as-new-steward-of-basketball-program.aspx",
+   "https://www.sports-reference.com/cbb/coaches/jason-crafton-1.html",
+   "https://en.wikipedia.org/wiki/Jason_Crafton",
+   "https://umeshawksports.com/news/2021/11/8/mens-basketball-hawks-get-set-for-the-2021-22-season-beginning-tuesday-at-saint-joseph-s.aspx"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$156,000 (UMES, 2019)",
    "Extras": "$156K (UMES, 2019) + $35K in incentives; prior: Delaware Blue Coats (NBA G League) assistant (2018-19), Nyack College head coach (2012-18), then UMES (2019-)",
    "Sources": "bourbonstreet.sportswar.com (salary details), umeshawksports.com (hiring details)"
-  }
+  },
+  "ReviewNote": "Postseason: as HC \u2014 UMES 43-76 (2019-24), 0 NCAA/MEAC title; MEAC tournament first round 2019-20 (lost to Delaware State), TBC first round 2021-22; Ben Jobe COY finalist 2022-23 (SR + Wikipedia + UMES official)."
  },
  {
   "School": "Mercer",
@@ -19396,12 +19452,21 @@
     "UndergraduateDegree": "B.S. Sport Management"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "SoCon",
+    "Result": "Championship Game (first since Mercer joined SoCon)",
+    "School": "Mercer"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Greg_Gary_(basketball)",
-   "https://mercerbears.com/sports/mens-basketball/roster/coaches/greg-gary/2835"
+   "https://mercerbears.com/sports/mens-basketball/roster/coaches/greg-gary/2835",
+   "https://mercerbears.com/documents/download/2023/11/21/Men_s_Basketball_2023-24_Media_Guide.pdf"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "ReviewNote": "Postseason: as HC \u2014 Mercer 81-79 (2019-24), 0 NCAA/SoCon reg-champ; 2020-21 SoCon championship game (first since Mercer joined SoCon in 2014-15) (Wikipedia + Mercer official media guide)."
  },
  {
   "School": "Merrimack",
