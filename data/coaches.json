@@ -3486,7 +3486,9 @@
    "https://core.ac.uk/download/pdf/289237672.pdf",
    "https://usfdons.com/news/2016/3/30/kyle-smith-named-head-mens-basketball-coach-Kyle-Smith-USF-Columbia.aspx",
    "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420",
-   "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/633"
+   "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/633",
+   "en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
+   "sports-reference.com (Kyle Smith coaching)"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -3497,16 +3499,17 @@
   ],
   "Playing": [
    {
-    "Team": "Hamilton",
-    "Position": "n/a",
+    "Team": "Hamilton (Div III)",
+    "Position": "\u2014 (not specified)",
     "Start": "1987",
     "End": "1991",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
+    "Points": "\u2014 (51.3% 3P single-season record, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
     "Honors": [
-     "4-year player at Hamilton College",
-     "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball)"
+     "Hamilton (Div III) 1987-91 (4 seasons); 26-1 junior season (national #1); 51.3% 3P (single-season record)",
+     "Then coaching (San Diego, Air Force, Saint Mary's, Columbia, San Francisco, Washington State, Stanford)",
+     "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball); sports-reference.com (Kyle Smith coaching)"
     ]
    }
   ],
@@ -23433,10 +23436,28 @@
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
-   "https://wsucougars.com/news/2019/03/27/kyle-smith-named-cougar-basketball-head-coach"
+   "https://wsucougars.com/news/2019/03/27/kyle-smith-named-cougar-basketball-head-coach",
+   "en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
+   "sports-reference.com (Kyle Smith coaching)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "2019 hire at Washington State (well-documented). Prior USF + later Stanford tenures not cleanly extracted (year ranges missing) - flagged."
+  "ReviewNote": "2019 hire at Washington State (well-documented). Prior USF + later Stanford tenures not cleanly extracted (year ranges missing) - flagged.",
+  "Playing": [
+   {
+    "Team": "Hamilton (Div III)",
+    "Position": "\u2014 (not specified)",
+    "Start": "1987",
+    "End": "1991",
+    "Points": "\u2014 (51.3% 3P single-season record, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Hamilton (Div III) 1987-91 (4 seasons); 26-1 junior season (national #1); 51.3% 3P (single-season record)",
+     "Then coaching (San Diego, Air Force, Saint Mary's, Columbia, San Francisco, Washington State, Stanford)",
+     "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball); sports-reference.com (Kyle Smith coaching)"
+    ]
+   }
+  ]
  },
  {
   "School": "William & Mary",
@@ -25029,10 +25050,27 @@
    "https://niuhuskies.com/sports/mens-basketball/roster/coaches/lamar-chapman/837",
    "https://niuhuskies.com/news/2017/4/28/lamar-chapman-joins-niu-mens-basketball-staff.aspx",
    "https://ccsubluedevils.com/athletics/directory/bios/Lamar_Chapman",
-   "https://mlive.com/sports/2021/01/northern-illinois-fires-mark-montgomery-names-muskegon-heights-native-interim-head-coach.html"
+   "https://mlive.com/sports/2021/01/northern-illinois-fires-mark-montgomery-names-muskegon-heights-native-interim-head-coach.html",
+   "niuhuskies.com (Chapman NIU bio, 837)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: as interim HC \u2014 NIU 2-9 (2020-21), 0 NCAA/MAC title (none); as NIU assistant (4 seasons) \u2014 MAC tournament semifinals 2018-19 (first since 2003) (NIU official + mlive)."
+  "ReviewNote": "Postseason: as interim HC \u2014 NIU 2-9 (2020-21), 0 NCAA/MAC title (none); as NIU assistant (4 seasons) \u2014 MAC tournament semifinals 2018-19 (first since 2003) (NIU official + mlive).",
+  "Playing": [
+   {
+    "Team": "Lane College",
+    "Position": "\u2014 (not specified)",
+    "Start": "1989",
+    "End": "1993",
+    "Points": "\u2014 (Athlete of the Year 1991, 1992; no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Lane College (NAIA) 1989-93 (4 seasons); Athlete of the Year 1991, 1992; BA health & PE 1993",
+     "Then coaching (Stony Brook, Northern Illinois)",
+     "Sources: niuhuskies.com (Chapman NIU bio, 837)"
+    ]
+   }
+  ]
  },
  {
   "School": "Penn St.",
@@ -42003,9 +42041,27 @@
    "https://en.wikipedia.org/wiki/Leonard_Perry",
    "https://weberstatesports.com/sports/mens-basketball/roster/coaches/leonard-perry/999",
    "https://southernmiss.com/news/2012/1/23/Leonard_Perry_Joins_Southern_Miss_as_Assistant_Men_s_Basketball_Coach",
-   "https://govandals.com/news/2001/3/20/perry_hired_as_vandals_head_basketball_coach.aspx"
+   "https://govandals.com/news/2001/3/20/perry_hired_as_vandals_head_basketball_coach.aspx",
+   "sports-reference.com/cbb/players/leonard-perry-1.html",
+   "weberstatesports.com (Perry bio, 999)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Idaho",
+    "Position": "Guard",
+    "Start": "1989",
+    "End": "1991",
+    "Points": "5.1 PPG (57 games, 2 seasons); 7.0 PPG (SR)",
+    "Rebounds": "2.2 RPG",
+    "Assists": "2.2 APG",
+    "Honors": [
+     "Idaho 1989-91 (2 seasons, Big Sky), Guard, 5.1 PPG (57 games), 2.2 RPG, 2.2 APG; 7.0 PPG (SR); 1991 Big Sky Tournament champion, NCAA Tournament",
+     "Then coaching (Idaho, Utah State, Iowa State, Indiana Pacers, Southern Miss, Colorado State, Pacific, Weber State)",
+     "Sources: sports-reference.com/cbb/players/leonard-perry-1.html; weberstatesports.com (Perry bio, 999)"
+    ]
+   }
+  ]
  },
  {
   "School": "Penn St.",
@@ -46361,9 +46417,27 @@
    "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
    "https://gostanford.com/staff/kyle-smith",
    "https://www.sports-reference.com/cbb/coaches/kyle-smith-2.html",
-   "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420"
+   "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420",
+   "en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
+   "sports-reference.com (Kyle Smith coaching)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Hamilton (Div III)",
+    "Position": "\u2014 (not specified)",
+    "Start": "1987",
+    "End": "1991",
+    "Points": "\u2014 (51.3% 3P single-season record, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Hamilton (Div III) 1987-91 (4 seasons); 26-1 junior season (national #1); 51.3% 3P (single-season record)",
+     "Then coaching (San Diego, Air Force, Saint Mary's, Columbia, San Francisco, Washington State, Stanford)",
+     "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball); sports-reference.com (Kyle Smith coaching)"
+    ]
+   }
+  ]
  },
  {
   "School": "Tennessee Martin",
@@ -51318,10 +51392,28 @@
    "https://en.wikipedia.org/wiki/Kory_Barnett",
    "https://www.sports-reference.com/cbb/coaches/kory-barnett-1.html",
    "https://everycollegecoach.com/coaches/kory-barnett/",
-   "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/oruathletics.com/documents/2026-11-10/2026-27_MBB_Game_Notes_TU.pdf"
+   "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/oruathletics.com/documents/2026-11-10/2026-27_MBB_Game_Notes_TU.pdf",
+   "oruathletics.com (Barnett ORU bio, 638)",
+   "oruathletics.com (Barnett staff, 276)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Oral Roberts (2025-26) \u2014 10-23, Summit tournament (beat Kansas City, lost to North Dakota State), 0 NCAA, 0 Summit title; earlier as assistant \u2014 4x NCAA Sweet Sixteen (2012-13 Indiana, 2013-14/2014-15/2016-17 UCLA), 2x First Four (2017-18 UCLA, 2022-23 Nevada), 1x First Round (2023-24 Nevada) (ORU media guide)."
+  "ReviewNote": "Postseason: as HC at Oral Roberts (2025-26) \u2014 10-23, Summit tournament (beat Kansas City, lost to North Dakota State), 0 NCAA, 0 Summit title; earlier as assistant \u2014 4x NCAA Sweet Sixteen (2012-13 Indiana, 2013-14/2014-15/2016-17 UCLA), 2x First Four (2017-18 UCLA, 2022-23 Nevada), 1x First Round (2023-24 Nevada) (ORU media guide).",
+  "Playing": [
+   {
+    "Team": "Indiana",
+    "Position": "\u2014 (not specified)",
+    "Start": "2009",
+    "End": "2012",
+    "Points": "\u2014 (Sweet 16 in senior year, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Indiana 2009-12 (4 seasons, Big Ten); Sweet 16 (2012); 3x Academic All-Big Ten; Big Ten Sportsmanship Award nominee",
+     "Then coaching (Indiana GA, UCLA, Nevada, West Virginia, Oral Roberts)",
+     "Sources: oruathletics.com (Barnett ORU bio, 638); oruathletics.com (Barnett staff, 276)"
+    ]
+   }
+  ]
  },
  {
   "School": "Penn",
@@ -54361,9 +54453,26 @@
   "Sources": [
    "https://cbulancers.com/documents/download/2026/10/22/1_NF.pdf",
    "https://cbulancers.com/sports/mens-basketball/coaches/overall",
-   "https://www.sports-reference.com/cbb/schools/california-baptist/men"
+   "https://www.sports-reference.com/cbb/schools/california-baptist/men",
+   "cbulancers.com (Getter CBU bio, 362)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "\u2014 (career staff, not a player)",
+    "Position": "\u2014 (not a player)",
+    "Start": "2013",
+    "End": "2026",
+    "Points": "\u2014 (not a player; career staff: Liberty, Virginia, Notre Dame)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Not a player (career staff: Liberty 2013-16/2017-20, Virginia 2018-23 (2019 NCAA Champion), Notre Dame 2023-26)",
+     "2026-27 first HC (Cal Baptist)",
+     "Sources: cbulancers.com (Getter CBU bio, 362)"
+    ]
+   }
+  ]
  },
  {
   "School": "Cal St. Bakersfield",
