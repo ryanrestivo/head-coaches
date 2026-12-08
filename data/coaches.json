@@ -32334,7 +32334,9 @@
    "https://www.sports-reference.com/cbb/schools/western-michigan/men",
    "http://wmubroncos.com/sports/mens-basketball/roster/coaches/dwayne-stephens/4503",
    "sports-reference.com/cbb/players/dwayne-stephens-2.html",
-   "en.wikipedia.org/wiki/Dwayne_Stephens"
+   "en.wikipedia.org/wiki/Dwayne_Stephens",
+   "mmajunkie.usatoday.com (Stephens WMU hire, 2022/4/4)",
+   "mlive.com (Stephens firing, 2026/3)"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Postseason: as HC at Western Michigan (2022-26) \u2014 42-84, 0 NCAA, 0 MAC title (none); as Michigan State AHC (2013-22) \u2014 Final Fours 2014-15 & 2018-19 + NCAA in 6 of 8 seasons; as Marquette assistant \u2014 Final Four 2002-03 + NCAA First Round 2001-02 + NIT First Round 1999-00 (WMU official + SR).",
@@ -32354,7 +32356,11 @@
      "Sources: sports-reference.com/cbb/players/dwayne-stephens-2.html; en.wikipedia.org/wiki/Dwayne_Stephens"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$420,000 (6-yr contract, per Detroit News)",
+   "Extras": "6-yr contract (April 2022); fired after 4 seasons (42-84); previously $350K+ at Michigan State"
+  }
  },
  {
   "School": "Western Carolina",
@@ -44520,7 +44526,9 @@
    "https://en.wikipedia.org/wiki/Donny_Lind",
    "https://mountathletics.com/news/2024/4/20/mens-basketball-mount-st-marys-names-donny-lind-as-mens-basketball-head-coach.aspx",
    "https://www.sports-reference.com/cbb/coaches/donny-lind-1.html",
-   "radfordathletics.com (Lind hire, 2016/6/23)"
+   "radfordathletics.com (Lind hire, 2016/6/23)",
+   "mountathletics.com (Lind extension, 2025/4/2)",
+   "wmbdradio.com (Lind extension, 2025/4/2)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -44537,7 +44545,11 @@
      "Sources: radfordathletics.com (Lind hire, 2016/6/23)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 extension through 2030-31, terms not disclosed)",
+   "Extras": "Long-term extension through 2030-31 (April 2025); first year 23-13 + NCAA First Four win; Joe B. Hall Award finalist"
+  }
  },
  {
   "School": "New Orleans",
@@ -45171,7 +45183,9 @@
    "https://pepperdinewaves.com/sports/mens-basketball/roster/coaches/ed-schilling/910",
    "https://www.sports-reference.com/cbb/coaches/ed-schilling-1.html",
    "pepperdinewaves.com (Schilling bio, 910)",
-   "pepperdine.edu (Schilling hire, 2024/4/3)"
+   "pepperdine.edu (Schilling hire, 2024/4/3)",
+   "furp.org (Pepperdine 990, Schilling)",
+   "pepperdinewaves.com (Schilling departure, 2026/3/9)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -45190,7 +45204,11 @@
      "Sources: pepperdinewaves.com (Schilling bio, 910); pepperdine.edu (Schilling hire, 2024/4/3)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$558,269 (base, from Pepperdine 990 filing)",
+   "Extras": "Base $474,464 + bonus $25,000 + other $58,805 + nontaxable $21,022 = $579,291 total (990); not returning 2026-27 (22-45 in 2 yrs)"
+  }
  },
  {
   "School": "Rice",
@@ -53167,7 +53185,9 @@
    "https://en.wikipedia.org/wiki/Dustin_Ford",
    "https://gozips.com/sports/mens-basketball/roster/coaches/dustin-ford/1242",
    "https://ydr.com/story/sports/college/zips/2026/03/30/dustin-ford-hired-akron-zips-basketball-coach/89374506007",
-   "rgj.com (Ford Akron hire, 2026/3/30)"
+   "rgj.com (Ford Akron hire, 2026/3/30)",
+   "sports.yahoo.com (Ford Akron contract, Pluto)",
+   "hoopcoach.org (MAC salaries, Ford range)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -53185,7 +53205,11 @@
      "Sources: rgj.com (Ford Akron hire, 2026/3/30)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$500,000 (base, 5-yr contract); range $400,000-$500,000 (unconfirmed)",
+   "Extras": "5-yr contract (March 2026); predecessor Groce earned ~$850K base; plenty of incentives"
+  }
  },
  {
   "School": "Arizona St.",
