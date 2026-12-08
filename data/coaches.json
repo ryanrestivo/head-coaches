@@ -1382,14 +1382,31 @@
    "http://grfx.cstv.com/photos/schools/mem/sports/m-baskbl/auto_pdf/CoachPastnerBio.pdf",
    "http://gotigersgo.cstv.com/sports/m-baskbl/mtt/pastner_josh00.html",
    "https://www.espn.com/mens-college-basketball/story/_/id/4527261",
-   "https://unlvrebels.com/sports/mens-basketball/roster/coaches/josh-pastner/"
+   "https://unlvrebels.com/sports/mens-basketball/roster/coaches/josh-pastner/",
+   "unlvrebels.com (Pastner UNLV bio, 4019)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$2,602,000 (2023-24, Georgia Tech)",
    "Extras": "$1.9M (2022-23); now at UNLV: $250K base + media/appearance money",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1422, si.com (UNLV contract)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Arizona",
+    "Position": "\u2014 (not specified)",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "\u2014 (1997 NCAA National Champion, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Arizona 1993-97 (4 seasons, Pac-10/Pac-12); 1997 NCAA National Champion (Lute Olson)",
+     "Then coaching (Arizona, Memphis, Georgia Tech, UNLV)",
+     "Sources: unlvrebels.com (Pastner UNLV bio, 4019)"
+    ]
+   }
+  ]
  },
  {
   "School": "Jacksonville St.",
@@ -18891,9 +18908,26 @@
    "http://www1.udel.edu/PR/UDaily/01-02/blakeney070202.html",
    "https://gocolumbialions.com/news/2018/9/7/mens-basketball-columbia-adds-kenny-blakeney-to-coaching-staff.aspx",
    "https://gocolumbialions.com/staff.aspx?staff=387",
-   "https://gocolumbialions.com/sports/mens-basketball/roster/coaches/kenny-blakeney/1184"
+   "https://gocolumbialions.com/sports/mens-basketball/roster/coaches/kenny-blakeney/1184",
+   "sports-reference.com/cbb/players/kenny-blakeney-1.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "Guard",
+    "Start": "1991",
+    "End": "1995",
+    "Points": "3.2 PPG (93 games, 4 seasons)",
+    "Rebounds": "1.3 RPG",
+    "Assists": "1.2 APG",
+    "Honors": [
+     "Duke 1991-95 (4 seasons, ACC), Guard, 3.2 PPG (93 games), 1.3 RPG, 1.2 APG; 1992 NCAA National Champion",
+     "Then coaching (Howard)",
+     "Sources: sports-reference.com/cbb/players/kenny-blakeney-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "IU Indy (IUPUI)",
@@ -29874,10 +29908,27 @@
    "https://en.wikipedia.org/wiki/Jordan_Mincy",
    "https://www.sports-reference.com/cbb/coaches/jordan-mincy-1.html",
    "https://floridagators.com/sports/mens-basketball/roster/coaches/jordan-mincy/1203",
-   "https://en.wikipedia.org/wiki/List_of_Jacksonville_Dolphins_men's_basketball_head_coaches"
+   "https://en.wikipedia.org/wiki/List_of_Jacksonville_Dolphins_men's_basketball_head_coaches",
+   "sports-reference.com/cbb/players/jordan-mincy-1.html"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Flag cleared \u2014 record verified CORRECT: Jordan Mincy was named Jacksonville's 17th head coach (2021); Background + HeadCoachingRecords both show Jacksonville 2021. | Source: https://www.jacksonvillestate.com/"
+  "ReviewNote": "Flag cleared \u2014 record verified CORRECT: Jordan Mincy was named Jacksonville's 17th head coach (2021); Background + HeadCoachingRecords both show Jacksonville 2021. | Source: https://www.jacksonvillestate.com/",
+  "Playing": [
+   {
+    "Team": "Kent State",
+    "Position": "Guard",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "3.1 PPG (103 games, 4 seasons); 5.4 PPG (SR)",
+    "Rebounds": "1.3 RPG",
+    "Assists": "1.8 APG",
+    "Honors": [
+     "Kent State 2005-09 (4 seasons, MAC), Guard, 3.1 PPG (103 games), 1.3 RPG, 1.8 APG; 5.4 PPG (SR)",
+     "Then coaching (Jacksonville)",
+     "Sources: sports-reference.com/cbb/players/jordan-mincy-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Lamar",
@@ -39024,9 +39075,28 @@
   "Sources": [
    "https://utamavs.com/staff-directory/kt-turner/3454",
    "https://en.wikipedia.org/wiki/K._T._Turner",
-   "https://www.sports-reference.com/cbb/coaches/kt-turner-1.html"
+   "https://www.sports-reference.com/cbb/coaches/kt-turner-1.html",
+   "themercury.com (Turner UTA, 2023/12/14)",
+   "en.wikipedia.org/wiki/K._T._Turner"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Manhattan HS / Hutchinson CC / UT-Arlington / Oklahoma City",
+    "Position": "\u2014 (not specified)",
+    "Start": "1994",
+    "End": "2004",
+    "Points": "16.7 PPG (43 games at Manhattan HS, 2 seasons); 5th-best in school history",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Manhattan HS 1994-96 (2 seasons); 716 pts (11th all-time), 16.7 PPG; All-I-70 League twice",
+     "Hutchinson CC 1996-98; UT-Arlington 2000-01 (missed season, ankle); Oklahoma City (NAIA); Italy (brief pro)",
+     "Then coaching (UT-Arlington)",
+     "Sources: themercury.com (Turner UTA, 2023/12/14); en.wikipedia.org/wiki/K._T._Turner"
+    ]
+   }
+  ]
  },
  {
   "School": "Utah State",
@@ -44718,10 +44788,28 @@
    "https://www.kentucky.com/sports/article287420945.html",
    "https://msueagles.com/staff-directory/jonathan-mattox/181",
    "https://goeulions.com/news/2025/5/6/mens-basketball-a-labor-of-love-alumni-spotlight-on-jonathan-mattox.aspx",
-   "https://www.sports-reference.com/cbb/coaches/jonathan-mattox-1.html"
+   "https://www.sports-reference.com/cbb/coaches/jonathan-mattox-1.html",
+   "en.wikipedia.org/wiki/Jonathan_Mattox",
+   "espn.com (Mattox bio)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Morehead State (2024-present) \u2014 OVC reg-champ + OVC COY 2025-26, 0 NCAA, 0 OVC tournament title (SR + Wikipedia)."
+  "ReviewNote": "Postseason: as HC at Morehead State (2024-present) \u2014 OVC reg-champ + OVC COY 2025-26, 0 NCAA, 0 OVC tournament title (SR + Wikipedia).",
+  "Playing": [
+   {
+    "Team": "Anderson (SC) / Emmanuel (GA)",
+    "Position": "Guard",
+    "Start": "2007",
+    "End": "2011",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Anderson (SC) 2007-09 (2 seasons, NAIA), Guard; Emmanuel (GA) 2009-11 (2 seasons, SSAC), Guard; SSAC title (2011)",
+     "Then coaching (Emmanuel, Murray State, Morehead State)",
+     "Sources: en.wikipedia.org/wiki/Jonathan_Mattox; espn.com (Mattox bio)"
+    ]
+   }
+  ]
  },
  {
   "School": "Mount St. Mary's",
@@ -52583,9 +52671,26 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Josh_Pastner",
    "https://unlvrebels.com/sports/mens-basketball/roster/coaches/josh-pastner/4019",
-   "https://stats.ncaa.org/people/36172"
+   "https://stats.ncaa.org/people/36172",
+   "unlvrebels.com (Pastner UNLV bio, 4019)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Arizona",
+    "Position": "\u2014 (not specified)",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "\u2014 (1997 NCAA National Champion, no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Arizona 1993-97 (4 seasons, Pac-10/Pac-12); 1997 NCAA National Champion (Lute Olson)",
+     "Then coaching (Arizona, Memphis, Georgia Tech, UNLV)",
+     "Sources: unlvrebels.com (Pastner UNLV bio, 4019)"
+    ]
+   }
+  ]
  },
  {
   "School": "Utah",
