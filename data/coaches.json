@@ -8150,14 +8150,31 @@
    "http://www.espn.com/mens-college-basketball/story/_/id/26192669",
    "http://www.richmond.com/sports/college/basketball/will-wade-hired-as-new-vcu-coach-replacing-shaka-smart/article_6e8a0c25-1f5c-5f59-843a-af8180848a9c.html",
    "http://www.wrcbtv.com/story/22235138/will-wade-named-utc-mens-basketball-coach",
-   "https://lsusports.net/roster/coach/will-wade"
+   "https://lsusports.net/roster/coach/will-wade",
+   "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$4,000,000 (2026-27, LSU \u2014 7-yr contract)",
    "Extras": "$400K base + $3.6M-4.1M supplemental (escalating); up to $900K post-season incentives + $150K coaching recognition; 7-yr contract through 2033",
    "Sources": "ath-ems.lsu.edu (employment agreement), wbrz.com (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Clemson",
+    "Position": "n/a",
+    "Start": null,
+    "End": "2005",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Clemson (2005, alma mater per LSU bio)",
+     "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
+     "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
+    ]
+   }
+  ]
  },
  {
   "School": "Louisville",
@@ -28559,10 +28576,28 @@
    "https://fordhamsports.com/news/2022/4/20/mens-basketball-kyle-neptune-steps-down-as-fordham-head-mens-basketball-coach.aspx",
    "https://villanova.com/sports/mens-basketball/roster/coaches/kyle-neptune/4075",
    "https://villanova.com/news/2025/3/15/villanova-announces-leadership-change-in-mens-basketball-program.aspx",
-   "https://en.wikipedia.org/wiki/Kyle_Neptune"
+   "https://en.wikipedia.org/wiki/Kyle_Neptune",
+   "sports-reference.com/cbb/players/kyle-neptune-1.html",
+   "sports-reference.com/cbb/coaches/kyle-neptune-1.html"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "CSV row '2021 Fordham A10, Previous = Villanova / Assistant Coach' matches: named Fordham head coach March 30, 2021 (Fordham staff bio, verified 200 live) after eight seasons as a Villanova assistant (2013-21). Fordham record 16-16 (8-10 A10, 8th) attached - stated in the Fordham departure PR (2022-04-20, verified full text), the Villanova roster bio, and the Wikipedia record table; Joe B. Hall Award finalist that season. Villanova HC 2022-25: 54-47 (.535) attached - stated in the official Villanova 2025-03-15 announcement ('In three seasons, Neptune posted a 54-47 record (.535), including a 19-14 mark in 2024-25'); season split 17-17 (2022-23), 18-16 (2023-24), 19-14 (2024-25) per the Wikipedia table and sports-reference (which agree). DISCREPANCY FLAG: the Wikipedia prose says '51-47' once in one sentence - treated as a typo (the Wikipedia table, the official Villanova PR, and sports-reference all say 54-47). sports-reference carries an asterisk note 'Overall W-L adjusted to 0-16' on the 2021-22 Fordham season (possible forfeit/vacate adjustment) - every official source still says 16-16, so 16-16 is attached; flag if you want that looked into. Background per Fordham bio + Wikipedia + Villanova announcements: Villanova video coordinator 2008-10 (2009 Final Four staff), Niagara assistant 2010-13 (2012-13: 19-14, NIT bid - team result as assistant, excluded), Hofstra assistant summer 2013 for a few months (stated in the Fordham and Villanova bios, omitted by Wikipedia - included, flag), Villanova assistant 2013-21 (part of the 2016 + 2018 national-championship staffs - team results, excluded), Fordham HC 2021-22, Villanova HC 2022-25 (fired 2025-03-15), Charlotte Hornets NBA assistant 2025-present (agreed 2025-08-29 per Wikipedia + The Villanovan; End null). Education per the Fordham magazine profile: Lehigh 2007, degree in journalism (B.A./B.S. type not stated - not fabricated). Postseason as HC (national events only, per batch convention): 2023 Battle 4 Atlantis championship + NIT first round (2022-23, Villanova roster bio + Wikipedia table) and NIT first round (2023-24, 'trips to the National Invitation Tournament' in the Villanova bio, plural). 2021-22 A10 Tournament quarterfinals (first since 2007) is a conference-tournament result - omitted for consistency with the national-postseason-only convention; say the word if you want it. Sources verified live 200: Fordham staff bio, Villanova 2025-03-15 PR; the other three (Fordham departure PR, Villanova roster bio, Wikipedia) verified via full-text search results."
+  "ReviewNote": "CSV row '2021 Fordham A10, Previous = Villanova / Assistant Coach' matches: named Fordham head coach March 30, 2021 (Fordham staff bio, verified 200 live) after eight seasons as a Villanova assistant (2013-21). Fordham record 16-16 (8-10 A10, 8th) attached - stated in the Fordham departure PR (2022-04-20, verified full text), the Villanova roster bio, and the Wikipedia record table; Joe B. Hall Award finalist that season. Villanova HC 2022-25: 54-47 (.535) attached - stated in the official Villanova 2025-03-15 announcement ('In three seasons, Neptune posted a 54-47 record (.535), including a 19-14 mark in 2024-25'); season split 17-17 (2022-23), 18-16 (2023-24), 19-14 (2024-25) per the Wikipedia table and sports-reference (which agree). DISCREPANCY FLAG: the Wikipedia prose says '51-47' once in one sentence - treated as a typo (the Wikipedia table, the official Villanova PR, and sports-reference all say 54-47). sports-reference carries an asterisk note 'Overall W-L adjusted to 0-16' on the 2021-22 Fordham season (possible forfeit/vacate adjustment) - every official source still says 16-16, so 16-16 is attached; flag if you want that looked into. Background per Fordham bio + Wikipedia + Villanova announcements: Villanova video coordinator 2008-10 (2009 Final Four staff), Niagara assistant 2010-13 (2012-13: 19-14, NIT bid - team result as assistant, excluded), Hofstra assistant summer 2013 for a few months (stated in the Fordham and Villanova bios, omitted by Wikipedia - included, flag), Villanova assistant 2013-21 (part of the 2016 + 2018 national-championship staffs - team results, excluded), Fordham HC 2021-22, Villanova HC 2022-25 (fired 2025-03-15), Charlotte Hornets NBA assistant 2025-present (agreed 2025-08-29 per Wikipedia + The Villanovan; End null). Education per the Fordham magazine profile: Lehigh 2007, degree in journalism (B.A./B.S. type not stated - not fabricated). Postseason as HC (national events only, per batch convention): 2023 Battle 4 Atlantis championship + NIT first round (2022-23, Villanova roster bio + Wikipedia table) and NIT first round (2023-24, 'trips to the National Invitation Tournament' in the Villanova bio, plural). 2021-22 A10 Tournament quarterfinals (first since 2007) is a conference-tournament result - omitted for consistency with the national-postseason-only convention; say the word if you want it. Sources verified live 200: Fordham staff bio, Villanova 2025-03-15 PR; the other three (Fordham departure PR, Villanova roster bio, Wikipedia) verified via full-text search results.",
+  "Playing": [
+   {
+    "Team": "Lehigh",
+    "Position": "Guard",
+    "Start": null,
+    "End": null,
+    "Points": "7.6 PPG (118 games)",
+    "Rebounds": "3.9 RPG",
+    "Assists": "1.2 APG",
+    "Honors": [
+     "Lehigh (118 games), 7.6 PPG, 3.9 RPG",
+     "Then coaching (Fordham, Villanova)",
+     "Sources: sports-reference.com/cbb/players/kyle-neptune-1.html; sports-reference.com/cbb/coaches/kyle-neptune-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "George Mason",
@@ -32398,14 +32433,32 @@
    "https://www.sports-reference.com/cbb/coaches/jon-scheyer-1.html",
    "https://en.wikipedia.org/wiki/Jon_Scheyer",
    "https://www.cbssports.com/college-basketball/news/jon-scheyer-duke-grade-four-years-march-struggles/",
-   "https://100.duke.edu/story/jon-scheyer/"
+   "https://100.duke.edu/story/jon-scheyer/",
+   "sports-reference.com/cbb/players/jon-scheyer-1.html",
+   "duke.statsgeek.com (Scheyer LORE)"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
    "AnnualSalary": "$2,383,769 (2025-26, Duke)",
    "Extras": "$1.15M bonus (2025, ACC Championship + Final Four); contract extension through 2031 (Oct 2025)",
    "Sources": "dukechronicle.com (FY2025 Form 990), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4807"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "Guard",
+    "Start": "2006",
+    "End": "2010",
+    "Points": "14.4 PPG (144 games)",
+    "Rebounds": "3.6 RPG",
+    "Assists": "3.1 APG",
+    "Honors": [
+     "2010 NCAA champion (Duke) + tournament MOP + Consensus AA",
+     "2008-09 ACC Tourney MVP; 2x All-ACC Tourney; 2009-10 All-ACC",
+     "Sources: sports-reference.com/cbb/players/jon-scheyer-1.html; duke.statsgeek.com (Scheyer LORE)"
+    ]
+   }
+  ]
  },
  {
   "School": "East Carolina",
@@ -33142,9 +33195,26 @@
    "https://en.wikipedia.org/wiki/Fran_Dunphy",
    "https://www.sports-reference.com/cbb/coaches/fran-dunphy-1.html",
    "https://apnews.com/article/march-madness-sports-business-tom-gola-college-basketball-25a9c19fd422c0387b36a80fd3a4b257",
-   "https://apnews.com/article/philadelphia-dunphy-600-basketball-6b8868d0d6f70fe466f2a66a9d54b88c"
+   "https://apnews.com/article/philadelphia-dunphy-600-basketball-6b8868d0d6f70fe466f2a66a9d54b88c",
+   "sports-reference.com/cbb/players/fran-dunphy-1.html"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "La Salle",
+    "Position": "Guard",
+    "Start": "1967",
+    "End": "1970",
+    "Points": "8.5 PPG (72 games)",
+    "Rebounds": "2.8 RPG",
+    "Assists": "2.4 APG",
+    "Honors": [
+     "La Salle 1967-70 (3 seasons), 8.5 PPG; senior year 18.7 PPG",
+     "Then coaching (La Salle, etc.) \u2014 alma mater",
+     "Sources: sports-reference.com/cbb/players/fran-dunphy-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Lafayette",
@@ -34405,9 +34475,27 @@
    "https://en.wikipedia.org/wiki/Kyle_Neptune",
    "https://www.sports-reference.com/cbb/coaches/kyle-neptune-1.html",
    "https://www.sports-reference.com/cbb/schools/villanova/men/coaches.html",
-   "https://fordhamsports.com/staff-directory/kyle-neptune/1479"
+   "https://fordhamsports.com/staff-directory/kyle-neptune/1479",
+   "sports-reference.com/cbb/players/kyle-neptune-1.html",
+   "sports-reference.com/cbb/coaches/kyle-neptune-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Lehigh",
+    "Position": "Guard",
+    "Start": null,
+    "End": null,
+    "Points": "7.6 PPG (118 games)",
+    "Rebounds": "3.9 RPG",
+    "Assists": "1.2 APG",
+    "Honors": [
+     "Lehigh (118 games), 7.6 PPG, 3.9 RPG",
+     "Then coaching (Fordham, Villanova)",
+     "Sources: sports-reference.com/cbb/players/kyle-neptune-1.html; sports-reference.com/cbb/coaches/kyle-neptune-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Wagner",
@@ -34536,14 +34624,33 @@
    "https://en.wikipedia.org/wiki/Sean_Miller",
    "https://www.sports-reference.com/cbb/coaches/sean-miller-1.html",
    "https://www.sportingnews.com/us/ncaa-basketball/news/sean-miller-coaching-timeline-xavier-arizona-texas-record/bcf9906219a9cce70e6c2f29",
-   "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/sean-miller/3775"
+   "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/sean-miller/3775",
+   "sports-reference.com/cbb/players/sean-miller-1.html",
+   "goxavier.com (2005-06 media guide)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$1,900,000 (2025, Texas)",
    "Extras": "Prior: Arizona $4.05M (2018) \u2192 $2.7M (2019) \u2192 $3.25M (2020) \u2192 $2.77M (2021); now Texas: $1.9M (2025) \u2192 $5.055M (2026); up to $850K incentives; buyout $22.95M",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2451, texascollegesalaries.com (2025 salary)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Pittsburgh",
+    "Position": "Guard (PG)",
+    "Start": "1987",
+    "End": "1992",
+    "Points": "10.0 PPG (128 games)",
+    "Rebounds": "2.0 RPG",
+    "Assists": "5.8 APG",
+    "Honors": [
+     "Pittsburgh 1987-92, 4-year PG starter, all-time assist leader + FT% record holder",
+     "1991-92 All-Big East; 1987-88 Big East ROY + All-Freshman",
+     "3 NCAA Tournament appearances + 1 NIT (as player); 1991 World University Games gold (Team USA)",
+     "Sources: sports-reference.com/cbb/players/sean-miller-1.html; goxavier.com (2005-06 media guide)"
+    ]
+   }
+  ]
  },
  {
   "School": "American",
@@ -35657,14 +35764,31 @@
    "https://en.wikipedia.org/wiki/Will_Wade",
    "https://www.sports-reference.com/cbb/coaches/will-wade-1.html",
    "https://lsusports.net/sports/mb/roster/season/2026-27/staff/will-wade",
-   "https://lsusports.net/roster/coach/will-wade"
+   "https://lsusports.net/roster/coach/will-wade",
+   "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$700,000 (2025-26, McNeese St.)",
    "Extras": "$200K-250K (2023-25) \u2192 $700K (2026); now at NC State: $2.5M (2026) \u2192 $3.25M (2032), 6-yr contract; buyout $1.25M (McNeese)",
    "Sources": "espn.com (extension details), on3.com (NC State contract), packinsider.com (McNeese contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Clemson",
+    "Position": "n/a",
+    "Start": null,
+    "End": "2005",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Clemson (2005, alma mater per LSU bio)",
+     "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
+     "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
+    ]
+   }
+  ]
  },
  {
   "School": "Mississippi",
@@ -40036,9 +40160,26 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Rashon_Burno",
    "https://niuhuskies.com/news/2021/3/6/rashon-burno-named-niu-mens-basketball-head-coach.aspx",
-   "https://thesundevils.com/sports/mens-basketball/roster/coaches/rashon-burno/3219"
+   "https://thesundevils.com/sports/mens-basketball/roster/coaches/rashon-burno/3219",
+   "sports-reference.com/cbb/players/rashon-burno-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "DePaul",
+    "Position": "Guard",
+    "Start": null,
+    "End": null,
+    "Points": "5.2 PPG (120 games)",
+    "Rebounds": "2.7 RPG",
+    "Assists": "3.7 APG",
+    "Honors": [
+     "DePaul (120 games), 5.2 PPG, 3.7 APG",
+     "Then coaching (Northern Illinois 2021+)",
+     "Sources: sports-reference.com/cbb/players/rashon-burno-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Oklahoma",
@@ -48596,9 +48737,26 @@
    "https://www.sports-reference.com/cbb/coaches/will-wade-1.html",
    "https://en.wikipedia.org/wiki/Will_Wade",
    "https://www.si.com/college/ncstate/looking-at-will-wade-s-record-in-the-ncaa-tournament",
-   "https://lsusports.net/roster/coach/will-wade"
+   "https://lsusports.net/roster/coach/will-wade",
+   "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Clemson",
+    "Position": "n/a",
+    "Start": null,
+    "End": "2005",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Clemson (2005, alma mater per LSU bio)",
+     "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
+     "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
+    ]
+   }
+  ]
  },
  {
   "School": "Navy",
@@ -50059,14 +50217,33 @@
    "https://goxavier.com/sports/mens-basketball/roster/coaches/sean-miller/4902",
    "https://www.sports-reference.com/cbb/coaches/sean-miller-1.html",
    "https://www.sportingnews.com/us/ncaa-basketball/news/sean-miller-coaching-timeline-xavier-arizona-texas-record/bcf9906219a9cce70e6c2f29",
-   "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/sean-miller/3775"
+   "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/sean-miller/3775",
+   "sports-reference.com/cbb/players/sean-miller-1.html",
+   "goxavier.com (2005-06 media guide)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$5,055,000 (2025-26, Texas)",
    "Extras": "$1.9M (2025) \u2192 $5.055M (2026); up to $850K incentives; buyout $22.95M",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2451, texascollegesalaries.com (2025 salary), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1651"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Pittsburgh",
+    "Position": "Guard (PG)",
+    "Start": "1987",
+    "End": "1992",
+    "Points": "10.0 PPG (128 games)",
+    "Rebounds": "2.0 RPG",
+    "Assists": "5.8 APG",
+    "Honors": [
+     "Pittsburgh 1987-92, 4-year PG starter, all-time assist leader + FT% record holder",
+     "1991-92 All-Big East; 1987-88 Big East ROY + All-Freshman",
+     "3 NCAA Tournament appearances + 1 NIT (as player); 1991 World University Games gold (Team USA)",
+     "Sources: sports-reference.com/cbb/players/sean-miller-1.html; goxavier.com (2005-06 media guide)"
+    ]
+   }
+  ]
  },
  {
   "School": "Texas A&M",
@@ -53427,14 +53604,31 @@
    "https://en.wikipedia.org/wiki/Will_Wade",
    "https://lsusports.net/sports/mb/roster/season/2026-27/staff/will-wade",
    "https://apnews.com/article/lsu-will-wade-coach-e2d346efb0d0f3b01b7151cc9b22ac8a",
-   "https://lsusports.net/roster/coach/will-wade"
+   "https://lsusports.net/roster/coach/will-wade",
+   "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$4,000,000 (2026-27, LSU)",
    "Extras": "7-yr contract (2026-2033): $400K base + $3.6M supplemental (2026-27), escalating to $4.5M (2032-33); + bonuses: $50K (SEC), $50K (SEC tournament), $50K (NCAA bid), $100K (R32), $150K (S16), $200K (E8), $300K (F4), $500K (Finals), $800K (National Title); buyout $5M (decreasing $1M/yr)",
    "Sources": "louisianasports.net (contract details), boydsbets.com (2026-27 salary)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Clemson",
+    "Position": "n/a",
+    "Start": null,
+    "End": "2005",
+    "Points": "n/a",
+    "Rebounds": "n/a",
+    "Assists": "n/a",
+    "Honors": [
+     "Clemson (2005, alma mater per LSU bio)",
+     "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
+     "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
+    ]
+   }
+  ]
  },
  {
   "School": "Lamar",
