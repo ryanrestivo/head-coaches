@@ -7001,11 +7001,7 @@
    "http://www.twincities.com/sports/ci_23079049/shooter-now-ex-gophers-assistant-niko-medved-savors"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "~$425,000 (Drake, 2017-18)",
-   "Extras": "Drake: ~$425K (5-yr contract, 2017-18); then Colorado State: $700K (2018) + $25K/yr raises \u2192 $800K (2023); then Minnesota: $3M (2025) \u2192 $3.2M (2026)",
-   "Sources": "coloradoan.com (contract details), denverpost.com (contract details), source.colostate.edu (hiring details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Duquesne",
@@ -11820,11 +11816,7 @@
    "https://csurams.com/sports/mens-basketball/roster/coaches/niko-medved/3446"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$3,200,000 (2026-27, Minnesota)",
-   "Extras": "$3M (2025-26) \u2192 $3.2M (2026-27); $400K base + $2.8M supplemental; extension through 2032; 17th out of 18 Big Ten head coaches",
-   "Sources": "on3.com (extension details), mprnews.org (extension details), bringmethesports.com (extension details)"
-  }
+  "Compensation": {}
  },
  {
   "School": "Connecticut",
@@ -12213,11 +12205,7 @@
    "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$3,000,000 avg (5-yr contract, Drake)",
-   "Extras": "Now at Indiana: $27M over 6 years (avg $4.5M/yr); prior: $2.8M (West Virginia, 2024-25)",
-   "Sources": "nbcsports.com (Indiana contract), hailwv.com (West Virginia contract), timesdelphic.com (Drake contract)"
-  }
+  "Compensation": {}
  },
  {
   "School": "East Carolina",
@@ -32386,9 +32374,14 @@
    "https://www.sports-reference.com/cbb/coaches/thad-matta-1.html",
    "https://www.ncaa.com/news/basketball-men/article/2024-02-09/thad-matta-20-how-return-butler-helped-revitalize-career-and-program",
    "https://www.espn.com/mens-college-basketball/story/_/id/48223237/butler-basketball-coach-thad-matta-announces-retirement",
-   "https://thebutlercollegian.com/2022/04/thad-matta-returns-to-butler-as-head-coach"
+   "https://thebutlercollegian.com/2022/04/thad-matta-returns-to-butler-as-head-coach",
+   "sportingnews.com (Matta buyout, 306ef8827eddac23649ddd56)"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "~$2.36M annually (2024-25 fiscal yr, base + bonuses)",
+   "Extras": "Multi-yr contract (April 2022); est. buyout ~$2.3M/remaining yr; $9M buyout from Ohio State (2017)"
+  }
  },
  {
   "School": "Cal St. Northridge",
@@ -32704,7 +32697,8 @@
    "https://en.wikipedia.org/wiki/Darian_DeVries"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Postseason: no cited D2 postseason found at Grand Canyon (D2 era, 2004-07, CCAA/PacWest; SR tracks D1 only). Later D1 career for context \u2014 Drake: MVC reg-champ 2018-19 + 2 MVC tourney champs + 3 NCAAs (2020-21/2022-23/2023-24), 2x MVC COY; West Virginia (2024-25); Indiana (2025-present) (SR + IU)."
+  "ReviewNote": "Postseason: no cited D2 postseason found at Grand Canyon (D2 era, 2004-07, CCAA/PacWest; SR tracks D1 only). Later D1 career for context \u2014 Drake: MVC reg-champ 2018-19 + 2 MVC tourney champs + 3 NCAAs (2020-21/2022-23/2023-24), 2x MVC COY; West Virginia (2024-25); Indiana (2025-present) (SR + IU).",
+  "Compensation": {}
  },
  {
   "School": "Valparaiso",
@@ -35852,7 +35846,9 @@
    "https://www.sports-reference.com/cbb/coaches/tony-skinn-1.html",
    "https://atlantic10.com/news/2023/3/30/george-mason-selects-tony-skinn-to-lead-mens-basketball-program.aspx",
    "sports-reference.com/cbb/players/tony-skinn-1.html",
-   "espn.com (Skinn)"
+   "espn.com (Skinn)",
+   "augustafreepress.com (Skinn raise)",
+   "augustafreepress.com (Skinn contract PDF, 2025/04)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -35870,7 +35866,11 @@
      "Sources: sports-reference.com/cbb/players/tony-skinn-1.html; espn.com (Skinn)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1.7M (2025-26) -> $1.8M (2026-27) -> $2.1M (2029-30); actual $1.95M (2026-27)",
+   "Extras": "Extension through 2031-32; $150K raise; buyout $1.5M (now-2028) -> $1M (2030+); retention bonus $25-50K/yr"
+  }
  },
  {
   "School": "Georgetown",
@@ -40718,7 +40718,9 @@
    "https://golobos.com/news/2021/03/16/richard-pitino-named-lobo-mens-basketball-coach",
    "https://golobos.com/news/2021-03-16/richard-pitino-named-lobo-mens-basketball-coach",
    "https://golobos.com/staff/richard-pitino",
-   "https://www.hoophall.com/hall-of-famers/rick-pitino"
+   "https://www.hoophall.com/hall-of-famers/rick-pitino",
+   "sports.yahoo.com (Pitino Xavier, 035900531)",
+   "sports.yahoo.com (Olen contract, 030600066)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "CSV row originally read \"Craig Fagan\" (no such coach); verified hire was Richard Pitino (2021). Sources: golobos.com + sports-reference + Wikipedia.",
@@ -40735,7 +40737,11 @@
      "Accomplished player (St. Dominic HS then UMass)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$1.2M/yr (through 2027-28, per year)",
+   "Extras": "Contract through 2027-28 (effective 2023); buyout $750K (Year 2, at coach's request); +$10K MWC title bonus, +$20K NCAA R2 bonus"
+  }
  },
  {
   "School": "North Carolina",
@@ -46429,7 +46435,8 @@
    "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/darian-devries/4360"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at West Virginia (2024-25) \u2014 19-13 (10-10 Big 12), Big 12 tournament Second Round, 0 NCAA, 0 Big 12 title (SR + IU)."
+  "ReviewNote": "Postseason: as HC at West Virginia (2024-25) \u2014 19-13 (10-10 Big 12), Big 12 tournament Second Round, 0 NCAA, 0 Big 12 title (SR + IU).",
+  "Compensation": {}
  },
  {
   "School": "Western Carolina",
@@ -48550,10 +48557,16 @@
    "https://en.wikipedia.org/wiki/Darian_DeVries",
    "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/darian-devries/4360",
    "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html",
-   "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
+   "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx",
+   "247sports.com (DeVries contract, 248205237)",
+   "indystar.com (DeVries contract, 82735346007)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Indiana (2025-26) \u2014 18-14 (9-11 Big Ten), Big Ten tournament Second Round, 0 NCAA, 0 Big Ten title (SR + IU)."
+  "ReviewNote": "Postseason: as HC at Indiana (2025-26) \u2014 18-14 (9-11 Big Ten), Big Ten tournament Second Round, 0 NCAA, 0 Big Ten title (SR + IU).",
+  "Compensation": {
+   "AnnualSalary": "$550K base + $3.7M supplemental (2025-26) -> $4.1M supplemental (2029-30); 6-yr $27M deal",
+   "Extras": "6-yr $27M (through 2030-31); $550K base + $3.7M supplemental (+$100K/yr); signing bonus $50K + $25K moving; buyout back $10M (decreasing); Indiana paid his $4.6M WVU buyout"
+  }
  },
  {
   "School": "Iona",
@@ -49555,9 +49568,15 @@
   "Sources": [
    "https://gophersports.com/staff-directory/niko-medved/2393",
    "https://en.wikipedia.org/wiki/Niko_Medved",
-   "https://cbssports.com/college-basketball/news/minnesota-hires-niko-medved-colorado-state-coach-returns-home-to-minneapolis-following-mountain-west-success"
+   "https://cbssports.com/college-basketball/news/minnesota-hires-niko-medved-colorado-state-coach-returns-home-to-minneapolis-following-mountain-west-success",
+   "apnews.com (Medved extension, c45c3262)",
+   "regents.umn.edu (Medved contract PDF, docket-bor-apr42025)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$3.0M (2025-26, $400K base + $2.6M supplemental) -> $3.2M (2026-27, after raise)",
+   "Extras": "6-yr deal (through 2031-32); $400K base + $2.6M supplemental (+$100K/yr); 17th highest Big Ten pay; $100K raise (2025 ext)"
+  }
  },
  {
   "School": "Murray St.",
@@ -52327,7 +52346,8 @@
    "https://www.sports-reference.com/cbb/coaches/richard-pitino-1.html",
    "https://goxavier.com/sports/mens-basketball/roster/coaches/richard-pitino/4878",
    "https://goxavier.com/news/2025/4/1/mens-basketball-richard-pitino-introduced-as-sedler-family-mens-basketball-head-coach",
-   "https://www.hoophall.com/hall-of-famers/rick-pitino"
+   "https://www.hoophall.com/hall-of-famers/rick-pitino",
+   "sports.yahoo.com (Pitino Xavier, 035900531)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -52343,7 +52363,11 @@
      "Accomplished player (St. Dominic HS then UMass)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(Xavier contract terms not public; was offered $2M to stay)",
+   "Extras": "Hired 2025 (left New Mexico); Xavier deal not disclosed"
+  }
  },
  {
   "School": "Akron",
