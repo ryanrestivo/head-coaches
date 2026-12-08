@@ -16791,13 +16791,13 @@
    "http://www.gobison.com:80/mens/basketball/coaches/index.cgi?id=4",
    "https://utahutes.com/sports/mens-basketball/roster/coaches/craig-smith/3841",
    "sports-reference.com/cbb/players/craig-smith-1.html",
-   "bceagles.com (Smith roster, 636)"
+   "bceagles.com (Smith roster, 636)",
+   "deseret.com (Smith USU extension, 2020/7/20)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
-   "AnnualSalary": "$1,850,000 (2021-22, Utah)",
-   "Extras": "6-yr $12.6M contract (2021-2027): $1.85M (2021-22) \u2192 $2.05M (2023-24) \u2192 $2.3M (2025-26); $300K base + $550K TV/radio + $550K appearance + $400K outfitter; up to $675K incentives",
-   "Sources": "ksl.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1670, usustats.com (contract details)"
+   "AnnualSalary": "$775,000 (base) + $25K/yr increases (USU contract extension, 2020)",
+   "Extras": "Contract extension with USU (July 2020); then hired by Utah March 2021"
   },
   "Playing": [
    {
@@ -20047,11 +20047,7 @@
    "fullertontitans.com (Sprinkle bio, 95)"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$167,280 (Montana St., 2019) \u2192 $185,711 (2022-23)",
-   "Extras": "$167K (MSU, 2019) \u2192 $186K (2022-23); $25K retention incentive Year 1, $30K Year 2, $35K Year 3, $40K Year 4; $50K for radio/TV appearances; $250K buyout; prior: Utah State assistant (2014-19, Larry Krystkowiak staff), then MSU (4 seasons, 2019-23, 2020-21 Big Sky tournament champ), then Utah State (2023-, $900K base + $25K annual increase)",
-   "Sources": "montanasports.com (salary details), missoulian.com (salary details)"
-  },
+  "Compensation": {},
   "Playing": [
    {
     "Team": "Montana State",
@@ -32159,7 +32155,9 @@
    "https://utahstateaggies.com/news/2021-02-22/usu-athletics-officially-announces-contract-extension-for-head-mens-basketball-coach-craig-smith",
    "https://theathletic.com/2481091/2021-03-27/craig-smith-will-be-tasked-to-reinvigorate-utah-basketball-just-like-he-successfully-did-utah-state",
    "sports-reference.com/cbb/players/craig-smith-1.html",
-   "bceagles.com (Smith roster, 636)"
+   "bceagles.com (Smith roster, 636)",
+   "deseret.com (Smith Utah contract, 2021/3/29)",
+   "sportsdata.usatoday.com (Smith Utah salary)"
   ],
   "ResearchDate": "2026-11-30",
   "Playing": [
@@ -32178,7 +32176,11 @@
      "Sources: sports-reference.com/cbb/players/craig-smith-1.html; bceagles.com (Smith roster, 636)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$1.85M (2022) -> $1.95M (2023) -> $2.05M (2024) -> $2.3M (2025)",
+   "Extras": "6-yr (through 2026-27); $12.6M guaranteed; max bonus $675K/yr; buyout 100% of base (fired Feb 2025)"
+  }
  },
  {
   "School": "Utah St.",
@@ -32762,7 +32764,8 @@
      "Sources: en.wikipedia.org/wiki/Daniyal_Robinson; lrtrojans.com (Robinson bio, 170)"
     ]
    }
-  ]
+  ],
+  "Compensation": {}
  },
  {
   "School": "Marquette",
@@ -36481,7 +36484,8 @@
    "https://www.sports-reference.com/cbb/coaches/david-paulsen-1.html",
    "https://fordhamsports.com/news/2023/3/29/mens-basketball-dave-paulsen-named-head-coach-at-holy-cross.aspx",
    "en.wikipedia.org/wiki/Dave_Paulsen",
-   "goholycross.com (Paulsen bio, 486)"
+   "goholycross.com (Paulsen bio, 486)",
+   "goholycross.com (Paulsen bio, 1348)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -36499,7 +36503,11 @@
      "Sources: en.wikipedia.org/wiki/Dave_Paulsen; goholycross.com (Paulsen bio, 486)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Holy Cross is private)",
+   "Extras": "Hired March 2023; 3x Patriot League Coach of Year; 2003 Div III national champ; then Fordham asst, Holy Cross HC"
+  }
  },
  {
   "School": "Idaho",
@@ -38864,7 +38872,8 @@
    "https://utahstateaggies.com/news/2024/3/19/mens-basketball-utah-states-danny-sprinkle-named-jim-phelan-national-coach-of-year-award-finalist",
    "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903",
    "sports-reference.com/cbb/players/danny-sprinkle-1.html",
-   "fullertontitans.com (Sprinkle bio, 95)"
+   "fullertontitans.com (Sprinkle bio, 95)",
+   "sportsdata.usatoday.com (Sprinkle Utah State salary)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Deduplicated: merged duplicate 2023 Utah State record \u2014 kept the 6-source version; added the Washington 2024- record (34-37) and the msubobcats bio URL.",
@@ -38884,7 +38893,11 @@
      "Sources: sports-reference.com/cbb/players/danny-sprinkle-1.html; fullertontitans.com (Sprinkle bio, 95)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$900,000 (2024, per USA TODAY)",
+   "Extras": "Utah State head coach (2023-24); then hired by Washington March 2024"
+  }
  },
  {
   "School": "Utah Valley",
@@ -44971,7 +44984,8 @@
    "https://coachesdatabase.com/dave-smart",
    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/11/24/G7_Jacksonville.pdf",
    "en.wikipedia.org/wiki/Dave_Smart",
-   "everycollegecoach.com (Smart)"
+   "everycollegecoach.com (Smart)",
+   "pacific.edu (Smart bio, 1237)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -44989,7 +45003,11 @@
      "Sources: en.wikipedia.org/wiki/Dave_Smart; everycollegecoach.com (Smart)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "(not public \u2014 Pacific is private)",
+   "Extras": "Hired March 2024 (from Carleton, 13x Canadian national champ); first NCAA head coaching job"
+  }
  },
  {
   "School": "Pepperdine",
@@ -46647,7 +46665,9 @@
    "https://en.wikipedia.org/wiki/Danny_Sprinkle",
    "https://msubobcats.com/sports/mens-basketball/roster/coaches/danny-sprinkle/903",
    "sports-reference.com/cbb/players/danny-sprinkle-1.html",
-   "fullertontitans.com (Sprinkle bio, 95)"
+   "fullertontitans.com (Sprinkle bio, 95)",
+   "usustats.com (Sprinkle Washington contract PDF)",
+   "sportsdata.usatoday.com (Sprinkle Washington salary)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -46666,7 +46686,11 @@
      "Sources: sports-reference.com/cbb/players/danny-sprinkle-1.html; fullertontitans.com (Sprinkle bio, 95)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3.2M (2024-25) -> $3.3M -> $3.6M -> $3.8M -> $4.0M -> $4.2M (2029-30)",
+   "Extras": "6-yr (through March 31, 2030); max bonus $900K/yr; buyout: Yr1 $6M, Yr2 $5M, Yr3 $4M, Yr4 $3M, Yr5 $1M"
+  }
  },
  {
   "School": "Washington St.",
@@ -50640,7 +50664,9 @@
    "https://meangreensports.com/staff-directory/daniyal-robinson/657",
    "https://sports-reference.com/cbb/coaches/daniyal-robinson-1.html",
    "en.wikipedia.org/wiki/Daniyal_Robinson",
-   "lrtrojans.com (Robinson bio, 170)"
+   "lrtrojans.com (Robinson bio, 170)",
+   "dentorrc.com (Robinson UNT contract, 2025/4/4)",
+   "library.extrapointsmb.com (Robinson contract 2025)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -50658,7 +50684,11 @@
      "Sources: en.wikipedia.org/wiki/Daniyal_Robinson; lrtrojans.com (Robinson bio, 170)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$767,820 (5-yr base + guaranteed incentives)",
+   "Extras": "5-yr contract; retention bonus $100K (Yr1) + $25K/yr; incentives: $10K conf title, $25K conf tourney/at-large"
+  }
  },
  {
   "School": "Oral Roberts",
