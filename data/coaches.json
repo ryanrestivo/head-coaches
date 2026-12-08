@@ -5865,21 +5865,23 @@
    "http://gozips.com/coaches.aspx?rc=396&amp;path=mbball",
    "http://grfx.cstv.com/photos/schools/ill/sports/m-baskbl/auto_pdf/2014-15/release/release_20141128aaa.pdf",
    "http://ohiobobcats.cstv.com/sports/m-baskbl/spec-rel/062708aab.html",
-   "https://gozips.com/news/2017/4/6/4_6_2017_3031"
+   "https://gozips.com/news/2017/4/6/4_6_2017_3031",
+   "en.wikipedia.org/wiki/John_Groce"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
    {
     "Team": "Taylor",
-    "Position": "n/a",
-    "Start": "n/a",
-    "End": "n/a",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
+    "Position": "\u2014 (not specified)",
+    "Start": "1991",
+    "End": "1994",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
     "Honors": [
-     "Graduated from Taylor University (Mathematics)",
-     "Sources: cofcsports.com, gozips.com"
+     "Taylor 1991-94 (NAIA Div II); played basketball",
+     "Then coaching (Taylor, NC State, Butler, Xavier, Ohio, Illinois, Akron, Charleston)",
+     "Sources: en.wikipedia.org/wiki/John_Groce"
     ]
    }
   ],
@@ -23618,10 +23620,28 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Joe_Scott_(basketball)",
    "https://goairforcefalcons.com/sports/mens-basketball/roster/coaches/joe-scott/2394",
-   "https://en.wikipedia.org/wiki/Joe_Scott_(basketball_coach)"
+   "https://en.wikipedia.org/wiki/Joe_Scott_(basketball_coach)",
+   "sports-reference.com/cbb/players/joe-scott-3.html",
+   "en.wikipedia.org/wiki/Joe_Scott_(basketball_coach)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: as HC \u2014 Air Force (2nd stint, 2020-26) 97-183, 0 NCAA/MWC title (none); first Air Force stint \u2014 MWC reg-champ + NCAA at-large 2003-04 (MWC COY); earlier at Denver \u2014 WAC reg-champ (shared) + NIT 2013 (first postseason win) (Wikipedia + Air Force official + SR)."
+  "ReviewNote": "Postseason: as HC \u2014 Air Force (2nd stint, 2020-26) 97-183, 0 NCAA/MWC title (none); first Air Force stint \u2014 MWC reg-champ + NCAA at-large 2003-04 (MWC COY); earlier at Denver \u2014 WAC reg-champ (shared) + NIT 2013 (first postseason win) (Wikipedia + Air Force official + SR).",
+  "Playing": [
+   {
+    "Team": "Princeton",
+    "Position": "Point Guard",
+    "Start": "1983",
+    "End": "1987",
+    "Points": "8.2 PPG (99 games, 4 seasons); 11.9 PPG (SR)",
+    "Rebounds": "2.3 RPG",
+    "Assists": "2.2 APG",
+    "Honors": [
+     "Princeton 1983-87 (4 seasons, Ivy), Point Guard, 8.2 PPG (99 games), 2.3 RPG, 2.2 APG; 11.9 PPG (SR)",
+     "Then coaching (Monmouth, Princeton, Air Force, Princeton, Denver, Holy Cross, Georgia, Air Force)",
+     "Sources: sports-reference.com/cbb/players/joe-scott-3.html; en.wikipedia.org/wiki/Joe_Scott_(basketball_coach)"
+    ]
+   }
+  ]
  },
  {
   "School": "Alabama St.",
@@ -32242,9 +32262,27 @@
    "https://www.southland.org/news/2019-04-03/abilene-christian-extends-mens-basketball-head-coach-joe-golding.aspx",
    "https://www.out-coached.com/coach/Golding,%20Joe?mode=active",
    "https://utepminers.com/sports/mens-basketball/roster/coaches/joe-golding/2697",
-   "https://utepminers.com/sports/mens-basketball/roster/coaches/joe-golding/3114"
+   "https://utepminers.com/sports/mens-basketball/roster/coaches/joe-golding/3114",
+   "acusports.com (Golding ACU bio)",
+   "utepminers.com (Golding UTEP bio)"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Playing": [
+   {
+    "Team": "Abilene Christian",
+    "Position": "Point Guard",
+    "Start": "1994",
+    "End": "1998",
+    "Points": "4.3 PPG (108 games, 4 seasons); 46% FG",
+    "Rebounds": "\u2014 (not specified)",
+    "Assists": "4.2 APG",
+    "Honors": [
+     "Abilene Christian 1994-98 (4 seasons, NAIA/Div II), Point Guard, 4.3 PPG (108 games), 4.2 APG; Teague Point Guard Award (senior); 46% FG",
+     "Then coaching (South Garland HS, Seminole JC, Sachse HS, Collin County JC, ACU, UALR, ACU, UTEP)",
+     "Sources: acusports.com (Golding ACU bio); utepminers.com (Golding UTEP bio)"
+    ]
+   }
+  ]
  },
  {
   "School": "Utah",
@@ -43006,9 +43044,27 @@
    "https://fau.edu/president/blog/welcome-coach-jakus",
    "https://en.wikipedia.org/wiki/John_Jakus",
    "https://fausports.com/documents/download/2025/12/18/25-26_MBB_Game_Notes_vs._Saint_Mary_s.pdf",
-   "https://fausports.com/documents/download/2025/9/25/2024-25_MBB_Record_BookUPDATED7_16_25.pdf"
+   "https://fausports.com/documents/download/2025/9/25/2024-25_MBB_Record_BookUPDATED7_16_25.pdf",
+   "fausports.com (Jakus FAU bio, 1962)",
+   "fausports.com (FAU record book, Jakus)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Trinity International",
+    "Position": "\u2014 (not specified)",
+    "Start": "1995",
+    "End": "1999",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Trinity International 1995-99 (Div II, now Univ. of the Sacred Heart)",
+     "Then coaching (Baylor, Gonzaga, FAU)",
+     "Sources: fausports.com (Jakus FAU bio, 1962); fausports.com (FAU record book, Jakus)"
+    ]
+   }
+  ]
  },
  {
   "School": "Fresno St.",
@@ -48300,9 +48356,27 @@
    "https://en.wikipedia.org/wiki/John_Andrzejek",
    "https://floridagators.com/sports/mens-basketball/roster/coaches/john-andrzejek/1903",
    "https://gocamels.com/news/2025/4/9/mens-basketball-andrzejek-formally-welcomed-as-head-mens-basketball-coach.aspx",
-   "https://si.com/college/louisville/basketball/john-andrzejek-official"
+   "https://si.com/college/louisville/basketball/john-andrzejek-official",
+   "si.com (Andrzejek Louisville, 2026/4/1)",
+   "floridagators.com (Andrzejek Florida, 2023/8/24)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Columbia",
+    "Position": "Team Manager (not a player)",
+    "Start": "2012",
+    "End": "2014",
+    "Points": "\u2014 (not a player; team manager 2012-14, DBO 2014-17)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Columbia 2012-14 (team manager, not a player; philosophy degree 2013); director of basketball operations 2014-17",
+     "Then coaching (Johns Hopkins, Dartmouth, Washington State, Florida, Campbell, Louisville)",
+     "Sources: si.com (Andrzejek Louisville, 2026/4/1); floridagators.com (Andrzejek Florida, 2023/8/24)"
+    ]
+   }
+  ]
  },
  {
   "School": "Central Michigan",
@@ -54503,9 +54577,26 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/John_Groce",
    "https://www.sports-reference.com/cbb/coaches/john-groce-1.html",
-   "https://cofcsports.com/news/2026/3/30/mens-basketball-john-groce-named-head-coach-of-charleston-basketball"
+   "https://cofcsports.com/news/2026/3/30/mens-basketball-john-groce-named-head-coach-of-charleston-basketball",
+   "en.wikipedia.org/wiki/John_Groce"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Taylor",
+    "Position": "\u2014 (not specified)",
+    "Start": "1991",
+    "End": "1994",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Taylor 1991-94 (NAIA Div II); played basketball",
+     "Then coaching (Taylor, NC State, Butler, Xavier, Ohio, Illinois, Akron, Charleston)",
+     "Sources: en.wikipedia.org/wiki/John_Groce"
+    ]
+   }
+  ]
  },
  {
   "School": "Charlotte",
