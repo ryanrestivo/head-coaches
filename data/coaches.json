@@ -42446,7 +42446,8 @@
    "https://herdzone.com/staff-directory/corny-jackson/247",
    "https://sunbeltsports.org/news/2024/6/20/sun-belt-welcomes-four-new-mens-basketball-coaches-for-2024-25-campaign.aspx"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: verified NONE at Marshall \u2014 44-31 (2024-present), 0 NCAA, 0 Sun Belt title (SR + Marshall official)."
  },
  {
   "School": "Maryland Eastern Shore",
@@ -42870,15 +42871,24 @@
     "WinPct": 0.5385
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2025-26",
+    "Tournament": "OVC",
+    "Result": "Regular-Season Co-Champion (15-5; OVC Coach of the Year)",
+    "School": "Morehead State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Jonathan_Mattox",
    "https://msueagles.com/sports/mens-basketball/roster/coaches/jonathan-mattox/1315",
    "https://www.kentucky.com/sports/article287420945.html",
    "https://msueagles.com/staff-directory/jonathan-mattox/181",
-   "https://goeulions.com/news/2025/5/6/mens-basketball-a-labor-of-love-alumni-spotlight-on-jonathan-mattox.aspx"
+   "https://goeulions.com/news/2025/5/6/mens-basketball-a-labor-of-love-alumni-spotlight-on-jonathan-mattox.aspx",
+   "https://www.sports-reference.com/cbb/coaches/jonathan-mattox-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at Morehead State (2024-present) \u2014 OVC reg-champ + OVC COY 2025-26, 0 NCAA, 0 OVC tournament title (SR + Wikipedia)."
  },
  {
   "School": "Mount St. Mary's",
@@ -43799,13 +43809,22 @@
     "WinPct": 0.2188
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2024-25",
+    "Tournament": "Big Sky",
+    "Result": "Conference Tournament (as interim HC)",
+    "School": "Sacramento State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Michael_Czepil",
    "https://hornetsports.com/news/2024/5/22/mens-basketball-david-patrick-resigns-to-accept-job-at-lsu-michael-czepil-named-interim-head-coach.aspx",
-   "https://hornetsports.com/news/2024/9/19/mens-basketball-a-new-era-begins-coach-czepil-ready-to-take-the-helm-of-hornet-basketball.aspx"
+   "https://hornetsports.com/news/2024/9/19/mens-basketball-a-new-era-begins-coach-czepil-ready-to-take-the-helm-of-hornet-basketball.aspx",
+   "https://hornetsports.com/staff-directory/michael-czepil/236"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as INTERIM HC at Sacramento State (2024-25) \u2014 Big Sky Conference Tournament, 0 NCAA, 0 Big Sky title (Sacramento State official + Wikipedia)."
  },
  {
   "School": "Saint Louis",
@@ -44061,13 +44080,22 @@
     "End": "2025"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2023-24",
+    "Tournament": "AAC",
+    "Result": "Regular-Season Championship (first in program history) + first top-25 ranking (No. 24) (as South Florida assistant)",
+    "School": "South Florida"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Ben_Fletcher_%28basketball%29",
    "https://gousfbulls.com/news/2024/10/29/mens-basketball-south-florida-athletics-names-interim-head-mens-basketball-coach.aspx?print=true",
-   "https://wusf.org/text/sports/2024-10-29/usf-names-ben-fletcher-interim-basketball-coach-after-abdur-rahim-death"
+   "https://wusf.org/text/sports/2024-10-29/usf-names-ben-fletcher-interim-basketball-coach-after-abdur-rahim-death",
+   "https://gousfbulls.com/sports/mens-basketball/roster/coaches/ben-fletcher/5075"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as INTERIM HC at South Florida (2024-25) \u2014 13-19, 0 NCAA, 0 AAC title (none); as South Florida assistant (2023-24) \u2014 AAC regular-season championship (first in program history) + first top-25 ranking (No. 24) (Wikipedia + USF official)."
  },
  {
   "School": "Southern Illinois",
@@ -44605,13 +44633,23 @@
     "WinPct": 0.5303
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2025-26",
+    "Tournament": "Southland",
+    "Result": "No. 3 seed (14 SLC wins; program record 8-straight conference wins)",
+    "School": "UT Rio Grande Valley"
+   }
+  ],
   "Sources": [
    "https://goutrgv.com/news/2024/4/5/utrgv-names-kahil-fennell-as-mens-basketball-head-coach.aspx",
    "https://byucougars.com/staff/kahil-fennell",
-   "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304"
+   "https://goutrgv.com/sports/mens-basketball/roster/coaches/kahil-fennell/4304",
+   "https://www.sports-reference.com/cbb/coaches/kahil-fennell-1.html",
+   "https://goutrgv.com/news/2026/3/21/fennell-departs-utrgv-mens-basketball-to-become-head-coach-at-western-michigan.aspx"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at UTRGV (2024-26) \u2014 35-29, No. 3 seed in SLC Tournament 2025-26, 0 NCAA, 0 Southland title (SR + UTRGV official)."
  },
  {
   "School": "UTSA",
@@ -44660,14 +44698,30 @@
     "End": "2026"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "Southland",
+    "Result": "Regular-Season Champion (as Nicholls State HC; Southland COY)",
+    "School": "Nicholls State"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "Southland",
+    "Result": "Regular-Season Champion (as Nicholls State HC)",
+    "School": "Nicholls State"
+   }
+  ],
   "Sources": [
    "https://sports.yahoo.com/articles/university-parts-ways-head-basketball-185339870.html",
    "https://www.dewittdailynews.com/utsa-parts-ways-with-head-coach-in-wake-of-dwi-arrest/",
    "https://digg.com/sports/2vqyaqaw",
-   "https://geauxcolonels.com/staff.aspx?staff=207"
+   "https://geauxcolonels.com/staff.aspx?staff=207",
+   "https://goutsa.com/staff/austin-claunch",
+   "https://www.sports-reference.com/cbb/coaches/austin-claunch-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "ReviewNote": "Postseason: as HC at UTSA (2024-present) \u2014 16-44, 0 NCAA, 0 AAC title (none); earlier at Nicholls State \u2014 Southland reg-champs 2020-21 & 2021-22 + 2020-21 Southland COY, 0 NCAA (UTSA official + SR)."
  },
  {
   "School": "Utah St.",
