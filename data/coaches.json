@@ -12254,14 +12254,18 @@
    "https://www.sports-reference.com/cbb/coaches/mike-davis-6.html",
    "http://detroittitans.com/sports/mens-basketball/roster/coaches/mike-davis/1406",
    "sports-reference.com/cbb/players/mike-davis-2.html",
-   "espn.com (Davis MVSU)"
+   "espn.com (Davis MVSU)",
+   "mvsusports.com (Davis hire, 429); espn.com (Davis MVSU)"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Postseason: as HC \u2014 Detroit Mercy 60-119 (2018-24), 0 NCAA/Horizon title (none); earlier HC: Texas Southern SWAC reg+tourney champs & NCAA 2014-15/16-17/17-18, Indiana Final Four 2001-02 (national runner-up) (SR + Detroit Mercy official).",
   "Compensation": {
-   "AnnualSalary": "~$400,000-425,000 (Detroit Mercy, 2018)",
+   "AnnualSalary": "Not public (MVSU, hired 2026; 35 years coaching experience)",
    "Extras": "~$400-425K (2018, first year) \u2192 $594K (2019) \u2192 $638K (2020) \u2192 $445K (2021) \u2192 $549K (2022) \u2192 $561K (2023) \u2192 $689K (2024); prior: Texas Southern (6 seasons, SWAC CoY), Alabama Birmingham, Indiana",
-   "Sources": "ftw.usatoday.com (salary estimate), theshadowleague.com (contract details), projects.propublica.org (Form 990 data)"
+   "Sources": [
+    "mvsusports.com (Davis hire, 429); espn.com (Davis MVSU)"
+   ],
+   "Context": "Hired April 29, 2026; 35 years coaching experience, 24 seasons as HC, 14 postseason appearances; 9 20-win seasons, winning records in 15 of 24 campaigns; most recently assistant at Memphis 2024-26; before: Detroit Mercy (HC 2018-24), Texas Southern (HC 2012-18), UAB (HC 2006-12), Indiana (HC 2000-06)"
   },
   "Playing": [
    {
@@ -25973,7 +25977,8 @@
    "https://en.wikipedia.org/wiki/Mike_Magpayo",
    "https://www.sports-reference.com/cbb/coaches/mike-magpayo-1.html",
    "sports-reference.com (Magpayo coaching)",
-   "fordhamsports.com (Magpayo Fordham, 3030)"
+   "fordhamsports.com (Magpayo Fordham, 3030)",
+   "espn.com (Magpayo Fordham, 44445478); news.ucr.edu (Magpayo extension, 210521)"
   ],
   "ResearchDate": "2026-10-11",
   "ReviewNote": "THIN-SOURCE FLAG: Only 1 of up-to-5 sources verified (Wikipedia, 200). UCR official bio URL not resolvable from this IP. Coach moved on to Fordham in 2025; UCR may no longer carry his bio, or it's on a JS-shell site not fetchable here. If Ryan can open the UCR athletics site in his browser and confirm his career W-L as UCR HC, the 89-63 (0.5855) figure should be double-checked \u2014 it's the sum of the five per-season records (20-21 through 24-25) stated in the Wikipedia season table. San Francisco stint role = Director of Operations (source says so); 22-7 that season is the TEAM record while he was ODOL, not his own head-coaching stint \u2014 intentionally NOT attached. Fordham (started 2025) has no stated record \u2014 omitted. Education (UC Santa Barbara B.S. Business Economics 2001) sourced from Wikipedia.",
@@ -25992,7 +25997,14 @@
      "Sources: sports-reference.com (Magpayo coaching); fordhamsports.com (Magpayo Fordham, 3030)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (UC Riverside 5-yr contract 2021; Fordham 6-yr deal 2025)",
+   "Context": "UC Riverside: 5-year contract (2021), 2021 Joe B. Hall Award (first Div I HC of Asian American descent); Fordham: 6-year deal (2025); 2023 Big West COY; previously assistant at Columbia (4 seasons), Campbell, UC Riverside",
+   "Sources": [
+    "espn.com (Magpayo Fordham, 44445478); news.ucr.edu (Magpayo extension, 210521)"
+   ]
+  }
  },
  {
   "School": "UC San Diego",
@@ -27292,7 +27304,8 @@
    "https://goduke.com/sports/mens-basketball/roster/coaches/nate-james/3969",
    "https://www.sports-reference.com/cbb/coaches/nate-james-1.html",
    "sports-reference.com/cbb/players/nate-james-1.html",
-   "en.wikipedia.org/wiki/Nate_James_(basketball)"
+   "en.wikipedia.org/wiki/Nate_James_(basketball)",
+   "en.wikipedia.org/wiki/Nate_James_(basketball); austinpeay.gov (James hire)"
   ],
   "ResearchDate": "2026-11-29",
   "ReviewNote": "Austin Peay 21-39 (.350) is his ONLY head-coaching stop (2021-2023), from the per-stop summary line of the Wikipedia record table ('Austin Peay: 21-39 (.350) 11-25 (.306)'); the listed seasons (12-17, 9-22) sum exactly to the stated total. He was fired after 2 seasons (per the Clarksville Now firing article cited by Wikipedia, 2023-03-06), so End: 2023. Duke stints per the infobox: assistant 2009-12 and 2013-18 (named assistant 2013-03-27 per the GoDuke PR; the 2012-13 gap is unstated in the source - not filled in), associate HC 2018-21 (promoted 2018 per the Charlotte Observer article; the CSV row 'Duke / Associate Head Coach' matches). Howard associate HC 2025-present per the infobox (hubison.com bio cited by Wikipedia). No head-coaching record attaches to Duke or Howard (assistant/associate roles). Education: Duke 1996-2001 is his PLAYING career (undrafted 2001); no degree is stated in the verified sources -> empty array (no-fabrication rule). Postseason: no postseason appearances during his Austin Peay seasons per the record table -> empty array. Sources verified from this IP: APSU hire PR (200), Wikipedia (200), both GoDuke PRs (200); the Charlotte Observer link is a real URL but unreachable from this IP (connection failure).",
@@ -27312,7 +27325,14 @@
      "Sources: sports-reference.com/cbb/players/nate-james-1.html; en.wikipedia.org/wiki/Nate_James_(basketball)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (Austin Peay, 2021-2023, 21-39, fired March 2023)",
+   "Context": "Hired April 2021, replaced Matt Figger; 2 seasons, 21-39, fired March 2023; previously Duke associate HC (2018-2021); 2x NCAA champion as Duke assistant (2010, 2015); 5x ACC tournament champion; 2001 NCAA champion as Duke player; McDonald's All-American (1996)",
+   "Sources": [
+    "en.wikipedia.org/wiki/Nate_James_(basketball); austinpeay.gov (James hire)"
+   ]
+  }
  },
  {
   "School": "Bethune Cookman",
@@ -32333,7 +32353,8 @@
    "https://nsjonline.com/article/2021/04/new-uncg-coach-mike-jones-talks-about-taking-over-the-spartans",
    "https://www.sports-reference.com/cbb/schools/north-carolina-greensboro/men/coaches.html",
    "sports-reference.com/cbb/players/mike-jones-34.html",
-   "en.wikipedia.org (UNCG Spartans)"
+   "en.wikipedia.org (UNCG Spartans)",
+   "uncgspartans.com (Jones departure, 39); en.wikipedia.org/wiki/Mike_Jones_(basketball,_born_1965)"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Postseason: as HC at UNCG (2021-26) \u2014 93-69, 0 NCAA, 0 SoCon title (none); earlier at Radford \u2014 Big South tourney champ + NCAA 2017-18, Big South reg-champs 2018-19 & 2019-20 (2x Big South COY) (SR + UNCG official).",
@@ -32352,7 +32373,14 @@
      "Sources: sports-reference.com/cbb/players/mike-jones-34.html; en.wikipedia.org (UNCG Spartans)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (UNCG, 2021-2026, 93-69, 57-33 SoCon; contract not renewed March 2026)",
+   "Context": "Hired April 2021; 5 seasons; 93-69 overall, 57-33 SoCon; 2x Big South COY at Radford (2018, 2020); 10 seasons at Radford; son of Jimmy Jones (ABA/NBA 1967-1977)",
+   "Sources": [
+    "uncgspartans.com (Jones departure, 39); en.wikipedia.org/wiki/Mike_Jones_(basketball,_born_1965)"
+   ]
+  }
  },
  {
   "School": "UNLV",
@@ -33636,7 +33664,8 @@
    "https://www.espn.com/mens-college-basketball/story/_/id/33521484/east-carolina-pirates-hire-tennessee-michael-schwartz-men-basketball-coach",
    "https://www.sports-reference.com/cbb/coaches/michael-schwartz-1.html",
    "https://247sports.com/coach/michael-schwartz-1225/",
-   "ecupirates.com (Schwartz ECU bio, 3742)"
+   "ecupirates.com (Schwartz ECU bio, 3742)",
+   "247sports.com (Schwartz ECU, 184588192); ecupirates.com (Schwartz extension, 250426)"
   ],
   "ResearchDate": "2026-11-30",
   "Playing": [
@@ -33654,7 +33683,14 @@
      "Sources: ecupirates.com (Schwartz ECU bio, 3742)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$900,000 (5-yr contract through 2027, per 247Sports); extended through 2028 (April 2025)",
+   "Context": "Hired 2022, 5-year deal through 2027, $900K/yr; extended through 2027-28 (April 2025); first head coaching gig; previously Tennessee associate HC; 45 years old, LA native; ECU American Athletic Conference",
+   "Sources": [
+    "247sports.com (Schwartz ECU, 184588192); ecupirates.com (Schwartz extension, 250426)"
+   ]
+  }
  },
  {
   "School": "East Texas A&M (TAMU Commerce)",
@@ -49763,7 +49799,8 @@
    "https://en.wikipedia.org/wiki/Mike_Magpayo",
    "https://fanstake.com/coaches/2cb4b3c3597a/mike-magpayo",
    "sports-reference.com (Magpayo coaching)",
-   "fordhamsports.com (Magpayo Fordham, 3030)"
+   "fordhamsports.com (Magpayo Fordham, 3030)",
+   "espn.com (Magpayo Fordham, 44445478); news.ucr.edu (Magpayo extension, 210521)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -49781,7 +49818,14 @@
      "Sources: sports-reference.com (Magpayo coaching); fordhamsports.com (Magpayo Fordham, 3030)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (UC Riverside 5-yr contract 2021; Fordham 6-yr deal 2025)",
+   "Context": "UC Riverside: 5-year contract (2021), 2021 Joe B. Hall Award (first Div I HC of Asian American descent); Fordham: 6-year deal (2025); 2023 Big West COY; previously assistant at Columbia (4 seasons), Campbell, UC Riverside",
+   "Sources": [
+    "espn.com (Magpayo Fordham, 44445478); news.ucr.edu (Magpayo extension, 210521)"
+   ]
+  }
  },
  {
   "School": "Grambling St.",
@@ -57134,7 +57178,8 @@
    "https://mvsusports.com/sports/mens-basketball/roster/coaches/mike-davis/700",
    "https://mvsusports.com/news/2026/4/29/general-mississippi-valley-state-names-mike-davis-head-mens-basketball-coach.aspx",
    "sports-reference.com/cbb/players/mike-davis-2.html",
-   "espn.com (Davis MVSU)"
+   "espn.com (Davis MVSU)",
+   "mvsusports.com (Davis hire, 429); espn.com (Davis MVSU)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -57152,7 +57197,14 @@
      "Sources: sports-reference.com/cbb/players/mike-davis-2.html; espn.com (Davis MVSU)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (MVSU, hired 2026; 35 years coaching experience)",
+   "Context": "Hired April 29, 2026; 35 years coaching experience, 24 seasons as HC, 14 postseason appearances; 9 20-win seasons, winning records in 15 of 24 campaigns; most recently assistant at Memphis 2024-26; before: Detroit Mercy (HC 2018-24), Texas Southern (HC 2012-18), UAB (HC 2006-12), Indiana (HC 2000-06)",
+   "Sources": [
+    "mvsusports.com (Davis hire, 429); espn.com (Davis MVSU)"
+   ]
+  }
  },
  {
   "School": "N.C. State",
