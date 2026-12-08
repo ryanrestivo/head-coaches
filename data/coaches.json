@@ -12419,7 +12419,7 @@
    "https://kentucky.com/sports/college/kentucky-sports/ex-cats/article206368169.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia page is a player/football-focused disambig; no college coaching-career table rendered. Prior stints (Evansville 2018-, NBA asst) and record not extracted \u2014 flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: verified NONE at Evansville \u2014 20-25 (2018-20), 0 NCAA, 0 MVC title (Wikipedia + SR).",
   "Compensation": {
    "AnnualSalary": "$240,000 (base, 2018, Evansville)",
    "Extras": "5-yr contract; base increases $10K/yr; + performance-based incentives + 25% of fundraising revenue (if <20% of base salary)",
@@ -12704,7 +12704,8 @@
    "AnnualSalary": "$225,000 (Florida Gulf Coast, 2018-2021)",
    "Extras": "3-yr $225K/yr contract (2018); $125K less than Dan Dooley's first-year salary; prior: FGCU assistant (7 seasons)",
    "Sources": "fgcu360.com (contract details), naplesnews.com (salary comparison)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at Florida Gulf Coast \u2014 56-60 (2018-22), 0 NCAA, 0 A-Sun title (SR + FGCU official)."
  },
  {
   "School": "Fresno St.",
@@ -13193,7 +13194,7 @@
    "https://missouristatebears.com/sports/mens-basketball/roster/coaches/dr-carson-cunningham/1410"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article lists his coaching stints but the combined HC record/years not cleanly extracted. Incarnate Word 2018-23 tenure is well-documented.",
+  "ReviewNote": "Postseason: verified NONE at Incarnate Word (D1) \u2014 42-105 (2018-23), 0 NCAA/Southland title; earlier at NAIA Carroll College \u2014 2 Frontier Conf reg+tourney titles, 3 NAIA appearances, 2 quarterfinals (Wikipedia + SR).",
   "Compensation": {
    "AnnualSalary": "~$546,000 (Incarnate Word, 2024)",
    "Extras": "~$546K/yr (UIW, 2024); prior: Carroll College NAIA (5 seasons, 107-52, 4 winning seasons, 2 conf titles, 3 NAIA tournament appearances)",
@@ -13228,13 +13229,22 @@
     "UndergraduateDegree": "Communications"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2020-21",
+    "Tournament": "A-10",
+    "Result": "First Round (lost to Saint Joseph's)",
+    "School": "La Salle"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Ashley_Howard",
-   "https://goexplorers.com/news/2018/4/8/mens-basketball-head-coach.aspx?path=mbball"
+   "https://goexplorers.com/news/2018/4/8/mens-basketball-head-coach.aspx?path=mbball",
+   "https://www.sports-reference.com/cbb/schools/la-salle",
+   "https://en.wikipedia.org/wiki/2020%E2%80%9321_La_Salle_Explorers_men%27s_basketball_team"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia 'Ashley Howard' is a disambig page; no clean article for the La Salle basketball coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 La Salle 45-71 (2018-22), 0 NCAA/A-10 title; only 2020-21 A-10 tournament first round (SR + Wikipedia).",
   "Compensation": {
    "AnnualSalary": "~$500,000 (La Salle, 2018-2022)",
    "Extras": "~$500K/yr (La Salle, 2018-22); $504K (2020) \u2192 $509K (2021) \u2192 $487K (2022) \u2192 $530K (2023); 4 seasons: 40-61; departed Mar 2022",
@@ -13402,21 +13412,49 @@
     "UndergraduateYear": 1996
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2018-19",
+    "Tournament": "CBI",
+    "Result": "Quarterfinals (first D1 postseason)",
+    "School": "Longwood"
+   },
+   {
+    "Season": "2020-21",
+    "Tournament": "CBI",
+    "Result": "Quarterfinals",
+    "School": "Longwood"
+   },
+   {
+    "Season": "2021-22",
+    "Tournament": "Big South",
+    "Result": "Regular-Season + Tournament Champion; NCAA (Round of 64)",
+    "School": "Longwood"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "Big South",
+    "Result": "Tournament Champion; NCAA (Round of 64)",
+    "School": "Longwood"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Griff_Aldrich",
    "http://longwoodlancers.com/news/2018/3/21/longwood-names-umbcs-griff-aldrich-head-mens-basketball-coach.aspx",
    "http://longwoodlancers.com/staff.aspx?staff=236",
    "http://umbcretrievers.com/sports/mbkb/coaches/Griff_Aldrich?view=bio",
    "http://www.hscathletics.com/sports/mbkb/2017-18/releases/20180316k79tgw",
-   "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach"
+   "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach",
+   "https://sports-reference.com/cbb/coaches/griff-aldrich-1.html",
+   "https://virginiasports.com/sports/mbball/roster/season/2025-26/staff/griff-aldrich"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "~$32,000-150,000 (Longwood, 2018)",
    "Extras": "Prior: $800K/yr as CFO of private equity firm; took $32K job at Longwood (~2016); now earns $150K; led Longwood to first-ever NCAA D-I tournament appearance (2022)",
    "Sources": "cnbc.com (career details), x.com/darrenrovell (salary comparison), crown.org (current salary)"
-  }
+  },
+  "ReviewNote": "Postseason: CBI quarterfinals 2018-19 & 2020-21 (first D1 postseason); Big South reg+tourney champ + NCAA 2021-22; Big South tourney champ + NCAA 2023-24; Big South Coach of the Year 2021-22 (Wikipedia + SR + UVA official)."
  },
  {
   "School": "Louisville",
@@ -14236,13 +14274,28 @@
     "UndergraduateDegree": "History"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2021-22",
+    "Tournament": "C-USA",
+    "Result": "East Division Champion (C-USA Coach of the Year)",
+    "School": "Middle Tennessee"
+   },
+   {
+    "Season": "2016-17 / 2017-18",
+    "Tournament": "Big South",
+    "Result": "Regular-Season Champion (consecutive; as UNC Asheville HC)",
+    "School": "UNC Asheville"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Nicholas_McDevitt",
-   "https://uncabulldogs.com/sports/mens-basketball/roster/coaches/nick-mcdevitt/218"
+   "https://uncabulldogs.com/sports/mens-basketball/roster/coaches/nick-mcdevitt/218",
+   "https://www.sports-reference.com/cbb/coaches/nick-mcdevitt-1.html",
+   "https://goblueraiders.com/staff-directory/nick-mcdevitt/254"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article is a stub; no coaching-career table. Hired at Middle Tennessee 2018; prior stints and record not extracted \u2014 flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 MTSU 129-136 (2018-22), C-USA East Division champion 2021-22 (C-USA Coach of the Year); earlier at UNC Asheville \u2014 consecutive Big South reg-champs (SR + MTSU official + Wikipedia). Other MTSU NCAA/NIT/CBI runs not verified.",
   "Compensation": {
    "AnnualSalary": "$750,000 (Middle Tennessee, 2018)",
    "Extras": "5-yr $750K/yr contract (2018): $575K base + $175K TV/radio obligations; prior: UNC-Asheville head coach; replaced Kermit Davis ($762K at MTSU)",
