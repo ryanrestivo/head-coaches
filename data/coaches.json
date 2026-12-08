@@ -6727,10 +6727,29 @@
    "http://pittsburghpanthers.cstv.com/sports/m-baskbl/mtt/dixon_jermaine00.html",
    "http://play.hbogo.com/feature/urn:hbo:feature:GWIjITwqLHqmywwEAAAIn",
    "http://washingtontimes.com/metro/20070117-101644-9729r.htm",
-   "https://sports-reference.com/cbb/coaches/juan-dixon-1.html"
+   "https://sports-reference.com/cbb/coaches/juan-dixon-1.html",
+   "sports-reference.com/cbb/players/juan-dixon-1.html",
+   "basketball-reference.com/players/d/dixonju01.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: Coppin State 51-131 (2017-23), no NCAA/MEAC-tourney title; MEAC North division regular-season champion 2020-21 (Wikipedia + SR)."
+  "ReviewNote": "Postseason: Coppin State 51-131 (2017-23), no NCAA/MEAC-tourney title; MEAC North division regular-season champion 2020-21 (Wikipedia + SR).",
+  "Playing": [
+   {
+    "Team": "Maryland",
+    "Position": "Guard",
+    "Start": "1998",
+    "End": "2002",
+    "Points": "16.1 PPG (141 games)",
+    "Rebounds": "4.2 RPG",
+    "Assists": "2.6 APG",
+    "Honors": [
+     "2002 NCAA champion (Maryland) + tournament MOP",
+     "2001-02 ACC POY + Consensus AA; 3x All-ACC; 3x ACC All-Defense",
+     "NBA 7 seasons (Wizards, Blazers, Raptors, Pistons); 2002 1st-round (17th) pick",
+     "Sources: sports-reference.com/cbb/players/juan-dixon-1.html; basketball-reference.com/players/d/dixonju01.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Dayton",
@@ -19138,14 +19157,30 @@
    "http://georgiadogs.com/staff.aspx?staff=2545",
    "http://goracers.com/coaches.aspx?rc=319",
    "https://cofcsports.com/coaches.aspx?rc=267",
-   "https://gousfbulls.com/sports/mens-basketball/roster/coaches/amir-abdur-rahim/4932"
+   "https://gousfbulls.com/sports/mens-basketball/roster/coaches/amir-abdur-rahim/4932",
+   "sports-reference.com/cbb/players/amir-abdur-rahim-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$200,000 (Kennesaw St., 2019) \u2192 $210,000 (2020) \u2192 $220,000 (2021) \u2192 $230,000 (2022)",
    "Extras": "$200K (Kennesaw St., 2019) \u2192 $210K (2020) \u2192 $220K (2021) \u2192 $230K (2022); prior: Georgia assistant (2016-19, Mark Fox staff, 2 NCAA Tournaments), then Kennesaw St. (4 seasons, 2019-23, 26-9 NCAA Tournament 2023), then USF (2023-, $500K base + $1M staff pool, 6-yr $7.35M contract)",
    "Sources": "theksusentinel.com (salary details), midmajormadness.com (salary data), orlandosentinel.com (USF contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "Guard",
+    "Start": null,
+    "End": null,
+    "Points": "15.4 PPG (83 games)",
+    "Rebounds": "3.3 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Duke (83 career games, 15.4 PPG); then NBA - 8 seasons (Jazz, Hornets), 2002 1st-round pick",
+     "Sources: sports-reference.com/cbb/players/amir-abdur-rahim-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Lipscomb",
@@ -23407,9 +23442,27 @@
    "http://kingjamesgospel.com/2016/12/15/mo-williams-play-after-trade/",
    "http://sportsillustrated.cnn.com/basketball/nba/gameflash/2010/11/24/28435_recap.html",
    "http://thesixersense.com/2017/01/06/nba-rumors-philadelphia-76ers-mo-williams-season/",
-   "http://usatoday30.usatoday.com/sports/basketball/games/2005-11-13-pacers-bucks_x.htm"
+   "http://usatoday30.usatoday.com/sports/basketball/games/2005-11-13-pacers-bucks_x.htm",
+   "sports-reference.com/cbb/players/mo-williams-1.html",
+   "basketball-reference.com/players/w/willima01.html"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Alabama",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2003",
+    "Points": "13.1 PPG (64 games)",
+    "Rebounds": "3.9 RPG",
+    "Assists": "4.2 APG",
+    "Honors": [
+     "2x All-SEC; 2001-02 SEC ROY + All-Freshman",
+     "NBA 13 seasons (Jazz, Hornets, Bucks, Kings, Cavs); 2016 NBA champion (Cavs); 1x All-Star",
+     "Sources: sports-reference.com/cbb/players/mo-williams-1.html; basketball-reference.com/players/w/willima01.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Alcorn St.",
@@ -32871,7 +32924,9 @@
    "https://www.sports-reference.com/cbb/coaches/mo-williams-1.html",
    "https://hbcusports.com/2025/07/06/mo-williams-to-be-honored-with-hall-of-fame-nod/",
    "https://gojsutigers.com/sports/mens-basketball/roster/coaches/mo-williams/237",
-   "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx"
+   "https://swac.org/news/2022/3/15/williams-named-jackson-state-head-mens-basketball-coach.aspx",
+   "sports-reference.com/cbb/players/mo-williams-1.html",
+   "basketball-reference.com/players/w/willima01.html"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
@@ -32879,7 +32934,23 @@
    "Extras": "2-yr contract (2026-2028); + postseason bonuses: $20K (Sweet 16), $30K (Elite 8), $50K (Final 4), $100K (National Title); prior: Jackson State head coach",
    "Sources": "kentucky.com (contract details), hbcusports.com (contract details)"
   },
-  "ReviewNote": "Deduplicated: merged duplicate 2022 Jackson State record \u2014 kept the version with Compensation; added the swac.org hire PR and gojsutigers bio URL."
+  "ReviewNote": "Deduplicated: merged duplicate 2022 Jackson State record \u2014 kept the version with Compensation; added the swac.org hire PR and gojsutigers bio URL.",
+  "Playing": [
+   {
+    "Team": "Alabama",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2003",
+    "Points": "13.1 PPG (64 games)",
+    "Rebounds": "3.9 RPG",
+    "Assists": "4.2 APG",
+    "Honors": [
+     "2x All-SEC; 2001-02 SEC ROY + All-Freshman",
+     "NBA 13 seasons (Jazz, Hornets, Bucks, Kings, Cavs); 2016 NBA champion (Cavs); 1x All-Star",
+     "Sources: sports-reference.com/cbb/players/mo-williams-1.html; basketball-reference.com/players/w/willima01.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Kansas State",
@@ -36243,14 +36314,30 @@
    "https://www.sports-reference.com/cbb/coaches/amir-abdur-rahim-1.html",
    "https://gousfbulls.com/sports/mens-basketball/roster/coaches/amir-abdur-rahim/4932",
    "https://apnews.com/article/usf-basketball-coach-abdur-rahim-0bfa22f87ee7edaf63a040da10c74ee4",
-   "https://www.nbcnews.com/news/us-news/usf-mens-basketball-coach-amir-abdur-rahim-dies-43-rcna177243"
+   "https://www.nbcnews.com/news/us-news/usf-mens-basketball-coach-amir-abdur-rahim-dies-43-rcna177243",
+   "sports-reference.com/cbb/players/amir-abdur-rahim-1.html"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$500,000 base; $1.1M total first year (2023-24)",
    "Extras": "6-year, $7.35M USF contract (avg ~$1M+/yr); $500,000 base + supplemental pay for public appearances/media; USF paid a $488,120 buyout to Kennesaw State; bonuses: $25,000 NCAA tournament appearance, $100,000 national championship, $25,000 for a 20-win season, $30,000 for 25 wins; $800/mo automobile stipend; prior: Kennesaw State (ASUN)",
    "Sources": "usforacle.com (contract details), openpayrolls.com (2024 base $500,000), tampabay.com (salary/contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Duke",
+    "Position": "Guard",
+    "Start": null,
+    "End": null,
+    "Points": "15.4 PPG (83 games)",
+    "Rebounds": "3.3 RPG",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Duke (83 career games, 15.4 PPG); then NBA - 8 seasons (Jazz, Hornets), 2002 1st-round pick",
+     "Sources: sports-reference.com/cbb/players/amir-abdur-rahim-1.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Southern",
@@ -46201,10 +46288,28 @@
    "https://basketballquant.com/coaches/mike-scott",
    "https://en.wikipedia.org/wiki/Mike_Scott_(basketball,_born_1986)",
    "https://bamastatesports.com/sports/mens-basketball/roster/coaches/mike-scott/1568",
-   "https://recruit.prephero.com/colleges/california-state-university-bakersfield/mens-basketball"
+   "https://recruit.prephero.com/colleges/california-state-university-bakersfield/mens-basketball",
+   "sports-reference.com/cbb/players/mike-scott-4.html",
+   "basketball-reference.com/players/s/scottmi01.html"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: verified NONE at Cal State Bakersfield \u2014 8-24 (2025-26, acting HC), 2-18 Big West (11th), 0 NCAA, 0 Big West title (Wikipedia + SR)."
+  "ReviewNote": "Postseason: verified NONE at Cal State Bakersfield \u2014 8-24 (2025-26, acting HC), 2-18 Big West (11th), 0 NCAA, 0 Big West title (Wikipedia + SR).",
+  "Playing": [
+   {
+    "Team": "Virginia",
+    "Position": "Forward",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "11.8 PPG (130 games)",
+    "Rebounds": "7.3 RPG",
+    "Assists": "1.0 APG",
+    "Honors": [
+     "2011-12 All-ACC (Virginia)",
+     "NBA 9 seasons (Hawks, Pistons, Warriors, 76ers); 2012 2nd-round pick",
+     "Sources: sports-reference.com/cbb/players/mike-scott-4.html; basketball-reference.com/players/s/scottmi01.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Campbell",
@@ -49169,7 +49274,9 @@
   "Sources": [
    "https://hornetsports.com/sports/mens-basketball/roster/coaches/mike-bibby/1459",
    "https://www.sports-reference.com/cbb/coaches/mike-bibby-1.html",
-   "https://hornetsports.com/staff-directory/mike-bibby/649"
+   "https://hornetsports.com/staff-directory/mike-bibby/649",
+   "en.wikipedia.org/wiki/Mike_Bibby",
+   "basketball-reference.com/players/b/bibbymi01.html"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
@@ -49177,7 +49284,24 @@
    "Extras": "$300K base + $200K supplemental/talent + $21K retention; 5-yr contract (2025-2030); up to $335K performance/academic bonuses; 50% buyout (coach) / 75% (school)",
    "Sources": "sportico.com (contract details), newsweek.com (contract details), celebritynetworth.com (contract details)"
   },
-  "ReviewNote": "Postseason: verified NONE at Sacramento State \u2014 11-27 (2025-present), 0 NCAA, 0 Big Sky/Big West title; the school has 0 NCAA tournaments in program history (SR + Wikipedia)."
+  "ReviewNote": "Postseason: verified NONE at Sacramento State \u2014 11-27 (2025-present), 0 NCAA, 0 Big Sky/Big West title; the school has 0 NCAA tournaments in program history (SR + Wikipedia).",
+  "Playing": [
+   {
+    "Team": "Arizona",
+    "Position": "Guard",
+    "Start": "1996",
+    "End": "1998",
+    "Points": "13.5 PPG (freshman 1996-97)",
+    "Rebounds": "3.2 RPG",
+    "Assists": "5.2 APG",
+    "Honors": [
+     "1997 NCAA champion (Arizona) - 19 pts in OT championship game vs Kentucky",
+     "Pac-10 Freshman of the Year 1996-97; 1998 Wooden Award (3rd place)",
+     "NBA 12 seasons (Suns, Kings, Hornets, Heat, Knicks); 2x All-Star",
+     "Sources: en.wikipedia.org/wiki/Mike_Bibby; basketball-reference.com/players/b/bibbymi01.html"
+    ]
+   }
+  ]
  },
  {
   "School": "Saint Francis",
