@@ -6031,9 +6031,25 @@
    "http://www.al.com/sports/index.ssf/2017/04/former_uab_assistant_basketbal.html",
    "http://www.cstv.com/sports/m-baskbl/stories/021606aay.html",
    "http://www.trentonian.com/articles/2010/10/26/sports/doc4cc79837dda6f515486050.txt",
-   "https://aamusports.com/news/2017/4/12/mens-basketball-donnie-marsh-named-bulldogs-mens-head-basketball-coach.aspx"
+   "https://aamusports.com/news/2017/4/12/mens-basketball-donnie-marsh-named-bulldogs-mens-head-basketball-coach.aspx",
+   "en.wikipedia.org/wiki/Donnie_Marsh"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "Team": "Franklin & Marshall",
+    "Position": "\u2014",
+    "Start": "1975",
+    "End": "1979",
+    "Points": "\u2014 (no stats)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Franklin & Marshall 1975-79 (4 seasons, Div III); then coaching (FIU, Alabama A&M, etc.)",
+     "Sources: en.wikipedia.org/wiki/Donnie_Marsh"
+    ]
+   }
+  ]
  },
  {
   "School": "Arkansas St.",
@@ -32316,10 +32332,29 @@
    "https://www.sports-reference.com/cbb/coaches/dwayne-stephens-2.html",
    "https://www.mlive.com/broncos/2026/03/western-michigan-fires-mens-basketball-coach-dwayne-stephens-after-4-seasons.html",
    "https://www.sports-reference.com/cbb/schools/western-michigan/men",
-   "http://wmubroncos.com/sports/mens-basketball/roster/coaches/dwayne-stephens/4503"
+   "http://wmubroncos.com/sports/mens-basketball/roster/coaches/dwayne-stephens/4503",
+   "sports-reference.com/cbb/players/dwayne-stephens-2.html",
+   "en.wikipedia.org/wiki/Dwayne_Stephens"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Postseason: as HC at Western Michigan (2022-26) \u2014 42-84, 0 NCAA, 0 MAC title (none); as Michigan State AHC (2013-22) \u2014 Final Fours 2014-15 & 2018-19 + NCAA in 6 of 8 seasons; as Marquette assistant \u2014 Final Four 2002-03 + NCAA First Round 2001-02 + NIT First Round 1999-00 (WMU official + SR)."
+  "ReviewNote": "Postseason: as HC at Western Michigan (2022-26) \u2014 42-84, 0 NCAA, 0 MAC title (none); as Michigan State AHC (2013-22) \u2014 Final Fours 2014-15 & 2018-19 + NCAA in 6 of 8 seasons; as Marquette assistant \u2014 Final Four 2002-03 + NCAA First Round 2001-02 + NIT First Round 1999-00 (WMU official + SR).",
+  "Playing": [
+   {
+    "Team": "Michigan State",
+    "Position": "Forward",
+    "Start": "1989",
+    "End": "1993",
+    "Points": "7.3 PPG (122 games, 4 seasons); 11.1 PPG (JR)",
+    "Rebounds": "4.4 RPG (5.6 RPG SR)",
+    "Assists": "2.1 APG",
+    "Honors": [
+     "Michigan State 1989-93 (4 seasons, Big Ten), Forward, 7.3 PPG (122 games), 4.4 RPG, 2.1 APG",
+     "3rd-team Freshman All-America (1989-90); co-captain (SR); 3 pro seasons in Europe",
+     "Then coaching (Oakland, Marquette, Michigan State, Western Michigan, Penn State)",
+     "Sources: sports-reference.com/cbb/players/dwayne-stephens-2.html; en.wikipedia.org/wiki/Dwayne_Stephens"
+    ]
+   }
+  ]
  },
  {
   "School": "Western Carolina",
@@ -44484,9 +44519,25 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Donny_Lind",
    "https://mountathletics.com/news/2024/4/20/mens-basketball-mount-st-marys-names-donny-lind-as-mens-basketball-head-coach.aspx",
-   "https://www.sports-reference.com/cbb/coaches/donny-lind-1.html"
+   "https://www.sports-reference.com/cbb/coaches/donny-lind-1.html",
+   "radfordathletics.com (Lind hire, 2016/6/23)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Loyola (MD)",
+    "Position": "Student Manager",
+    "Start": "\u2014",
+    "End": "\u2014",
+    "Points": "\u2014 (student manager, not a player)",
+    "Rebounds": "\u2014",
+    "Assists": "\u2014",
+    "Honors": [
+     "Loyola (MD) student manager (not a player); then coaching (VCU, Mount St. Mary's, Radford)",
+     "Sources: radfordathletics.com (Lind hire, 2016/6/23)"
+    ]
+   }
+  ]
  },
  {
   "School": "New Orleans",
@@ -45118,9 +45169,28 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Ed_Schilling",
    "https://pepperdinewaves.com/sports/mens-basketball/roster/coaches/ed-schilling/910",
-   "https://www.sports-reference.com/cbb/coaches/ed-schilling-1.html"
+   "https://www.sports-reference.com/cbb/coaches/ed-schilling-1.html",
+   "pepperdinewaves.com (Schilling bio, 910)",
+   "pepperdine.edu (Schilling hire, 2024/4/3)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Miami (OH)",
+    "Position": "Point Guard",
+    "Start": "1985",
+    "End": "1988",
+    "Points": "\u2014 (no per-game stats)",
+    "Rebounds": "\u2014",
+    "Assists": "single-game, season, career assist records (all still standing)",
+    "Honors": [
+     "Miami (OH) 1985-88 (4 seasons, MAC/Horizon), Point Guard; 4-year starter; 2x captain; 3x academic all-conference",
+     "2x NCAA Tournament; single-game/season/career assist records (still standing)",
+     "Then coaching (UMass, Memphis, UCLA, Indiana, GCU, Pepperdine)",
+     "Sources: pepperdinewaves.com (Schilling bio, 910); pepperdine.edu (Schilling hire, 2024/4/3)"
+    ]
+   }
+  ]
  },
  {
   "School": "Rice",
@@ -53096,9 +53166,26 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Dustin_Ford",
    "https://gozips.com/sports/mens-basketball/roster/coaches/dustin-ford/1242",
-   "https://ydr.com/story/sports/college/zips/2026/03/30/dustin-ford-hired-akron-zips-basketball-coach/89374506007"
+   "https://ydr.com/story/sports/college/zips/2026/03/30/dustin-ford-hired-akron-zips-basketball-coach/89374506007",
+   "rgj.com (Ford Akron hire, 2026/3/30)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "Team": "Ohio",
+    "Position": "\u2014",
+    "Start": "1997",
+    "End": "2001",
+    "Points": "7.5 PPG (4 seasons)",
+    "Rebounds": "2.3 RPG",
+    "Assists": "2.7 APG (1.1 SPG)",
+    "Honors": [
+     "Ohio 1997-2001 (4 seasons, MAC), 7.5 PPG, 2.7 APG, 2.3 RPG, 1.1 SPG",
+     "Then coaching (Ohio, Illinois, Akron 18 seasons, Akron HC 2026)",
+     "Sources: rgj.com (Ford Akron hire, 2026/3/30)"
+    ]
+   }
+  ]
  },
  {
   "School": "Arizona St.",
