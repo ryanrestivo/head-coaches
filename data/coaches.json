@@ -10673,7 +10673,8 @@
    "AnnualSalary": "$400,000 (UNC Wilmington, 2017, first year)",
    "Extras": "5-yr $1.5M contract (2017); $400K base + $100K supplemental (year one), +$25K/yr increase; prior: UNC assistant $220K (2017)",
    "Sources": "wect.com (contract details), starnewsonline.com (salary details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/301"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at UNC Wilmington \u2014 26-58 (2017-20), 0 NCAA, 0 CAA regular-season or tournament title (SR + UNCW official year-by-year)."
  },
  {
   "School": "USC Upstate",
@@ -10703,13 +10704,33 @@
     "UndergraduateDegree": "B.S. Business Administration"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2012-13",
+    "Tournament": "CBI",
+    "Result": "Second Round (as USC Upstate assistant)",
+    "School": "USC Upstate"
+   },
+   {
+    "Season": "2014-15",
+    "Tournament": "CBI",
+    "Result": "Second Round (as USC Upstate assistant)",
+    "School": "USC Upstate"
+   },
+   {
+    "Season": "2014-15",
+    "Tournament": "ASUN",
+    "Result": "Championship Final (as USC Upstate assistant)",
+    "School": "USC Upstate"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Kyle_Perry_(basketball)",
-   "https://upstatespartans.com/staff-directory/kyle-perry/27"
+   "https://upstatespartans.com/staff-directory/kyle-perry/27",
+   "https://www.sports-reference.com/cbb/coaches/kyle-perry-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "No clean Wikipedia article for the college basketball coach Kyle Perry at USC Upstate. Flagged for Ryan to verify (tenure, record, prior roles).",
+  "ReviewNote": "Postseason: as HC \u2014 USC Upstate 7-25 (2017-18), 0 NCAA/A-Sun title (none); as USC Upstate assistant \u2014 CBI second round 2012-13 & 2014-15, ASUN championship final 2014-15 (USC Upstate official + SR).",
   "Compensation": {
    "AnnualSalary": "$100,000 (USC Upstate, 2017) \u2192 $125,000 (2018) \u2192 $150,000 (2019-2022)",
    "Extras": "$100K (USC Upstate, 2017) \u2192 $125K (2018) \u2192 $150K (2019-22); prior: USC Upstate assistant (9 seasons, Eddie Payne staff), then USC Upstate (1 season, 2017-18, fired 2018)",
@@ -11112,7 +11133,7 @@
    "https://alcornsports.com/news/2022/5/19/braves-hire-dylan-howard-as-mens-basketball-associate-head-coach.aspx"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Thin Wikipedia article; no coaching-career table rendered. Hired at Alabama A&M 2018; prior roles and record not extracted \u2014 flagged for Ryan to verify."
+  "ReviewNote": "Postseason: verified NONE per SR at Alabama A&M \u2014 31-76 (2018-22), 0 NCAA, 0 SWAC title. (CSV name is 'Dylan Howart'; coach is Dylan Howard. Wikipedia's 'league finals / 78-103' note does not match his A&M span \u2014 not applied.)"
  },
  {
   "School": "Bryant",
@@ -11638,7 +11659,8 @@
    "AnnualSalary": "$110,000 (Chicago State, 2018-2021)",
    "Extras": "$110K/yr (Chicago St., 2018-21) + $1.5K winning record bonus + $1K WAC winning record; 3 seasons: 7-54 (0-30 WAC); mutually parted ways 2021",
    "Sources": "midmajormadness.com (contract details), gocsucougars.com (departure details)"
-  }
+  },
+  "ReviewNote": "Postseason: verified NONE at Chicago State \u2014 7-63 (2018-21), 0 NCAA, 0 Great West title (Wikipedia + SR)."
  },
  {
   "School": "Colorado St.",
@@ -11941,21 +11963,36 @@
     "UndergraduateDegree": "Management Science"
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2017-18",
+    "Tournament": "NCAA",
+    "Result": "UMBC beat Virginia (first 16-over-1 in NCAA history; as UMBC assistant)",
+    "School": "UMBC"
+   },
+   {
+    "Season": "1996-97",
+    "Tournament": "NCAA",
+    "Result": "Coppin State upset South Carolina (as assistant)",
+    "School": "Coppin State"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Eric_Skeeters",
    "http://umbcretrievers.com/sports/mbkb/coaches/Eric_Skeeters?view=bio",
    "http://www.dsuhornets.com/ViewArticle.dbml?DB_LANG=C&amp;ATCLID=211736075&amp;DB_OEM_ID=12900&amp;_ga=2.243618757.1790194753.1532556094-496910749.1522958014",
    "https://andscape.com/features/umbc-assistant-eric-skeeters-is-thread-to-two-of-the-biggest-upsets-in-ncaa-history/",
    "https://apnews.com/ee4f122271374fa7b5e42bf893e80dc4",
-   "https://meacsports.com/news/2018/7/25/delaware-state-names-skeeters-as-next-mens-basketball-coach.aspx"
+   "https://meacsports.com/news/2018/7/25/delaware-state-names-skeeters-as-next-mens-basketball-coach.aspx",
+   "https://www.sports-reference.com/cbb/coaches/eric-skeeters-1.html"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$77,000 (Delaware St., 2018)",
    "Extras": "$77K (Delaware St., 2018); prior: UMBC assistant (2013-18, R.J. Jones staff, 2014 NCAA Tournament), then Delaware St. (3 seasons, 2018-21)",
    "Sources": "bourbonstreet.sportswar.com (salary details), dsuhornets.com (hiring details)"
-  }
+  },
+  "ReviewNote": "Postseason: as HC \u2014 Delaware State 15-67 (2018-21), 0 NCAA/MEAC title (none); as UMBC assistant \u2014 2018 NCAA (UMBC beat Virginia, first 16-over-1); as Coppin State assistant \u2014 1997 NCAA (upset of South Carolina) (Wikipedia + SR)."
  },
  {
   "School": "Detroit Mercy",
@@ -11984,14 +12021,46 @@
     "UndergraduateYear": 2000
    }
   ],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "Season": "2014-15",
+    "Tournament": "SWAC",
+    "Result": "Regular-Season + Tournament Champion; NCAA",
+    "School": "Texas Southern"
+   },
+   {
+    "Season": "2015-16",
+    "Tournament": "SWAC",
+    "Result": "Regular-Season Champion",
+    "School": "Texas Southern"
+   },
+   {
+    "Season": "2016-17",
+    "Tournament": "SWAC",
+    "Result": "Regular-Season + Tournament Champion; NCAA",
+    "School": "Texas Southern"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "SWAC",
+    "Result": "Tournament Champion; NCAA",
+    "School": "Texas Southern"
+   },
+   {
+    "Season": "2001-02",
+    "Tournament": "NCAA",
+    "Result": "Final Four (national runner-up)",
+    "School": "Indiana"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mike_Davis_(basketball)",
    "https://horizonleague.org/news/2018/6/13/ncaa-tournament-tested-mike-davis-named-detroit-mercy-head-mens-basketball-coach.aspx",
-   "https://www.sports-reference.com/cbb/coaches/mike-davis-6.html"
+   "https://www.sports-reference.com/cbb/coaches/mike-davis-6.html",
+   "http://detroittitans.com/sports/mens-basketball/roster/coaches/mike-davis/1406"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Wikipedia article (and disambiguation) doesn't distinguish which Mike Davis was Detroit Mercy's 2018-23 head coach. Prior roles and record not extracted \u2014 flagged for Ryan to verify.",
+  "ReviewNote": "Postseason: as HC \u2014 Detroit Mercy 60-119 (2018-24), 0 NCAA/Horizon title (none); earlier HC: Texas Southern SWAC reg+tourney champs & NCAA 2014-15/16-17/17-18, Indiana Final Four 2001-02 (national runner-up) (SR + Detroit Mercy official).",
   "Compensation": {
    "AnnualSalary": "~$400,000-425,000 (Detroit Mercy, 2018)",
    "Extras": "~$400-425K (2018, first year) \u2192 $594K (2019) \u2192 $638K (2020) \u2192 $445K (2021) \u2192 $549K (2022) \u2192 $561K (2023) \u2192 $689K (2024); prior: Texas Southern (6 seasons, SWAC CoY), Alabama Birmingham, Indiana",
