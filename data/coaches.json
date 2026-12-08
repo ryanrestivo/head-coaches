@@ -9162,11 +9162,7 @@
    "wikipedia.org/wiki/Chris_Jans"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {
-   "AnnualSalary": "$4,400,000 (2025-26, Mississippi State)",
-   "Extras": "Year-by-year: $250K (2018, NMSU), $429K (2019), $529K (2020), $506K (2021), $644K (2022); now Mississippi State: $2.4M (2023), $3.2M (2024), $4.2M (2025), $4.4M (2026); up to $825K incentives; buyout $12M",
-   "Sources": "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/5033, ktsm.com (NMSU contract), espn.com (Mississippi State extension)"
-  },
+  "Compensation": {},
   "Playing": [
    {
     "Team": "Loras",
@@ -25188,7 +25184,9 @@
    "https://siusalukis.com/sports/mens-basketball/roster/coaches/brad-korn/291",
    "https://www.kstatesports.com/sports/mens-basketball/roster/coaches/brad-korn/1428",
    "sports-reference.com/cbb/players/brad-korn-1.html",
-   "semoredhawks.com (Korn hire, 2020/3/23)"
+   "semoredhawks.com (Korn hire, 2020/3/23)",
+   "hoopcoach.org (Southeast Missouri salary, estimated)",
+   "semoredhawks.com (Korn extension, 2025/7/1)"
   ],
   "ResearchDate": "2026-09-05",
   "Playing": [
@@ -25206,7 +25204,11 @@
      "Sources: sports-reference.com/cbb/players/brad-korn-1.html; semoredhawks.com (Korn hire, 2020/3/23)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$190,000-$235,000 (estimated range, unconfirmed)",
+   "Extras": "Extension through April 30, 2030 (July 2025); school average head coach: $214,704"
+  }
  },
  {
   "School": "Tarleton St.",
@@ -34264,7 +34266,9 @@
    "https://www.sports-reference.com/cbb/coaches/chris-jans-1.html",
    "https://fanstake.com/coaches/254ed1a8405e/chris-jans",
    "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763",
-   "wikipedia.org/wiki/Chris_Jans"
+   "wikipedia.org/wiki/Chris_Jans",
+   "espn.com (Jans extension)",
+   "sportsdata.usatoday.com (Jans MS State salary)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -34281,7 +34285,11 @@
      "Sources: wikipedia.org/wiki/Chris_Jans"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$2.4M (2023) -> $3.2M (2024) -> $4.2M (2025) -> $4.4M (2026)",
+   "Extras": "Extension through 2027-28; max bonus $825K; buyout $12M (2026); SEC top-half"
+  }
  },
  {
   "School": "Mississippi Valley St.",
@@ -34406,9 +34414,15 @@
    "https://omavs.com/news/2022/3/18/mens-basketball-crutchfield-named-omaha-mens-basketball-head-coach.aspx",
    "https://omavs.com/sports/mens-basketball/roster/coaches/chris-crutchfield/4162",
    "https://goducks.com/staff-directory/Chris-Crutchfield/1964",
-   "https://en.wikipedia.org/wiki/Chris_Crutchfield"
+   "https://en.wikipedia.org/wiki/Chris_Crutchfield",
+   "docs.nebraska.edu (Crutchfield contract PDF)",
+   "apnews.com (Crutchfield extension)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$275,000 (through 2025) -> $335,000 (2025-26) -> $345,000 (2026-27 through 2029-30)",
+   "Extras": "3-yr extension through 2029-30; signing bonus $20,000; retention bonus $10,000 (2027/28/29/30); first NCAA Tournament in school history (2025)"
+  }
  },
  {
   "School": "New Mexico St.",
@@ -47867,7 +47881,9 @@
    "https://ballstatesports.com/documents/download/2026/1/19/260120_mbb19_ball-state_notes.pdf",
    "https://www.ferrisstatebulldogs.com/sports/mbkb/2024-25/releases/20250414lomuyu",
    "en.wikipedia.org/wiki/Andy_Bronkema",
-   "cmuchippewas.com (Bronkema bio, 1351)"
+   "cmuchippewas.com (Bronkema bio, 1351)",
+   "tldrdailynews.com (Bronkema contract, Detroit News)",
+   "library.extrapointsmb.com (Bronkema contract 2025)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -47885,7 +47901,11 @@
      "Sources: en.wikipedia.org/wiki/Andy_Bronkema; cmuchippewas.com (Bronkema bio, 1351)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$310,000 (minimum, 5-yr contract)",
+   "Extras": "5-yr contract; hired April 2025 (from Div II Ferris State, 2018 national champ); placed on leave Nov 5, 2026"
+  }
  },
  {
   "School": "Chicago St.",
@@ -48827,7 +48847,8 @@
    "https://en.wikipedia.org/wiki/Ben_Howlett_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/ben-howlett-1.html",
    "en.wikipedia.org/wiki/Ben_Howlett_(basketball)",
-   "iuindyjags.com (Howlett bio, 440)"
+   "iuindyjags.com (Howlett bio, 440)",
+   "hoopcoach.org (IU Indy salary, unconfirmed)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -48845,7 +48866,11 @@
      "Sources: en.wikipedia.org/wiki/Ben_Howlett_(basketball); iuindyjags.com (Howlett bio, 440)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$265,000 (estimated, unconfirmed)",
+   "Extras": "Hired May 2025 (from Div II West Liberty, 217-37); no pay or contract length officially reported"
+  }
  },
  {
   "School": "Indiana",
