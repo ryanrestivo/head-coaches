@@ -1,0 +1,97 @@
+{
+  "name": "Levell Sanders",
+  "title": "Head Men's Basketball Coach",
+  "school": "Binghamton University",
+  "term_start": "April 9, 2026",
+  "term_end": "March 31, 2029",
+  "annual_salary": "$361,691",
+  "vehicle_allowance": "$6,000",
+  "bonus_terms": [
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "NCAA Eligibility of men's basketball student-athletes receiving athletically related financial aid for the Spring semester",
+      "criteria": "NCAA Eligibility between 90-99% achieved",
+      "amount": "$2,500"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "NCAA Eligibility of men's basketball student-athletes receiving athletically related financial aid for the Spring semester",
+      "criteria": "NCAA Eligibility of 100% achieved",
+      "amount": "$3,500",
+      "note": "Total NCAA Eligibility bonus shall not exceed $3,500"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Retention of men's basketball student-athletes receiving athletically related financial aid for the Spring semester",
+      "criteria": "Retention between 90-99% achieved",
+      "amount": "$2,500"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Retention of men's basketball student-athletes receiving athletically related financial aid for the Spring semester",
+      "criteria": "Retention of 100% achieved",
+      "amount": "$3,500",
+      "note": "Total Retention bonus shall not exceed $3,500"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Four-year APR for the men's basketball team",
+      "criteria": "Achieve a four-year APR of 960 or greater",
+      "amount": "$3,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Four-year APR for the men's basketball team",
+      "criteria": "Achieve a four-year APR of 975 or greater",
+      "amount": "$5,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Team grade point average of 3.0 or higher for the academic year",
+      "criteria": "Team grade point average of 3.0 or higher",
+      "amount": "$5,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Achieve a 20-win season",
+      "criteria": "Achieve a 20-win season",
+      "amount": "$5,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Conference Coach of the Year (includes \"Co\" COY)",
+      "criteria": "Conference Coach of the Year",
+      "amount": "$5,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Regular season conference champs",
+      "criteria": "Regular season conference champs",
+      "amount": "$5,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Conference Tourney Champs/NCAA Automatic Qualification",
+      "criteria": "Conference Tourney Champs/NCAA Automatic Qualification",
+      "amount": "$10,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Conference Tourney Champs/NCAA Automatic Qualification",
+      "criteria": "NIT post-season appearance",
+      "amount": "$5,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Each NIT post-season win",
+      "criteria": "Each NIT post-season win",
+      "amount": "$5,000"
+    },
+    {
+      "type": "Performance Incentive Schedule",
+      "category": "Each win over an opponent with a top 25 ranking",
+      "criteria": "Each win over an opponent with a top 25 ranking (AP Top 25 or USA Today Coaches Poll)",
+      "amount": "$2,500"
+    }
+  ]
+}
