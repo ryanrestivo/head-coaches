@@ -1,0 +1,222 @@
+{
+  "Levell Sanders": {
+    "coach_name": "Levell Sanders",
+    "institution": "Binghamton University (SUNY)",
+    "state": "New York",
+    "sport": "Men's Basketball",
+    "position": "Head Men's Basketball Coach",
+    "employment_start": "April 9, 2026",
+    "employment_end": "March 31, 2029",
+    "contract_duration": "3 years",
+    "contract_type": "Term appointment (subject to SUNY CBA)",
+    "supervisor": "Eugene Marshall Jr. (Director of Athletics)",
+    "approving_officer": "President D'Alleva",
+    "base_salary": "$361,691",
+    "car_allowance": "$6,000 annual",
+    "performance_incentives": [
+      {
+        "type": "NCAA Eligibility",
+        "tier": "90-99%",
+        "amount": "$2,500"
+      },
+      {
+        "type": "NCAA Eligibility",
+        "tier": "100%",
+        "amount": "$3,500",
+        "note": "Maximum cap"
+      },
+      {
+        "type": "Player Retention",
+        "tier": "90-99%",
+        "amount": "$2,500"
+      },
+      {
+        "type": "Player Retention",
+        "tier": "100%",
+        "amount": "$3,500",
+        "note": "Maximum cap"
+      },
+      {
+        "type": "Four-Year APR",
+        "tier": "960+",
+        "amount": "$3,000"
+      },
+      {
+        "type": "Four-Year APR",
+        "tier": "975+",
+        "amount": "$5,000",
+        "note": "Maximum cap"
+      },
+      {
+        "type": "Team GPA",
+        "tier": "3.0+",
+        "amount": "$5,000"
+      },
+      {
+        "type": "Win Count",
+        "tier": "20+",
+        "amount": "$5,000"
+      },
+      {
+        "type": "Conference Coach of Year (AP/Coaches)",
+        "amount": "$5,000"
+      },
+      {
+        "type": "Conference Regular Season Championship",
+        "amount": "$5,000"
+      },
+      {
+        "type": "NCAA Tournament Win",
+        "amount": "$10,000 per win (R16)"
+      },
+      {
+        "type": "NIT Post-Season Appearance",
+        "amount": "$5,000"
+      },
+      {
+        "type": "NIT Post-Season Win",
+        "amount": "$2,500 per win"
+      },
+      {
+        "type": "Top 25 Ranked Win",
+        "amount": "$2,500 per win"
+      }
+    ],
+    "termination_for_cause": "Article 19 of SUNY CBA",
+    "termination_by_nonrenewal": "Pay remaining base salary through end of agreement; if Coach finds new basketball coaching job, University pays salary difference up to remaining term",
+    "no_outside_income": "University not liable for lost camps, clinics, media, apparel, marketing income",
+    "compliance_requirements": [
+      "No NCAA violations (certify not involved)",
+      "Maintain professional conduct",
+      "Cooperate fully in NCAA investigations",
+      "Report all athletically-related income to President annually",
+      "Provide full access to electronic devices/social media for investigations"
+    ]
+  },
+  "Chris Markwood": {
+    "coach_name": "Chris Markwood",
+    "institution": "University of Maine (UMaine)",
+    "state": "Maine",
+    "sport": "Men's Basketball",
+    "position": "Head Coach and Lecturer in Physical Education",
+    "employment_start": "January 1, 2025",
+    "employment_end": "June 30, 2030",
+    "contract_duration": "6 years",
+    "contract_type": "Full-time non-represented faculty appointment",
+    "reporting_to": "Director of Athletics",
+    "base_salary": "$200,000 (FY25)",
+    "salary_schedule": {
+      "FY25 (Jan 1, 2025 - Jun 30, 2025)": "$200,000",
+      "FY26 (Jul 1, 2025 - Jun 30, 2026)": "$215,000",
+      "FY27 (Jul 1, 2026 - Jun 30, 2027)": "$230,000",
+      "FY28 (Jul 1, 2027 - Jun 30, 2028)": "$245,000",
+      "FY29 (Jul 1, 2028 - Jun 30, 2029)": "$260,000",
+      "FY30 (Jul 1, 2029 - Jun 30, 2030)": "$275,000"
+    },
+    "no_across_board_raises": true,
+    "performance_incentives": [
+      {
+        "type": "NCAA Tournament Appearance",
+        "amount": "$10,000"
+      },
+      {
+        "type": "Win in the NCAA Tournament",
+        "amount": "$15,000"
+      },
+      {
+        "type": "NCAA Sweet Sixteen Appearance",
+        "amount": "1 Month salary ($19,167)"
+      },
+      {
+        "type": "NCAA Champions",
+        "amount": "2 Months salary ($38,333)"
+      },
+      {
+        "type": "Player Retention Bonus Pool",
+        "amount": "$25,000 (for A-C Staff and DAoB)"
+      },
+      {
+        "type": "Team Development Budget",
+        "amount": "$10,000/year"
+      }
+    ]
+  },
+  "James A. Ferry": {
+    "coach_name": "James A. Ferry",
+    "institution": "University of Maryland, Baltimore County (UMBC)",
+    "state": "Maryland",
+    "sport": "Men's Basketball",
+    "position": "Head Men's Basketball Coach",
+    "employment_start": "April 15, 2026",
+    "employment_end": "April 14, 2030",
+    "contract_duration": "4 years",
+    "contract_type": "Amended & Restated Employment Agreement (no tenure)",
+    "reporting_to": "Director of Athletics",
+    "non_represented": true,
+    "base_salary": "$435,000 (2026-27)",
+    "salary_schedule": {
+      "2026-27 (Apr 15, 2026 - Apr 14, 2027)": "$435,000",
+      "2027-28 (Apr 15, 2027 - Apr 14, 2028)": "$440,000",
+      "2028-29 (Apr 15, 2028 - Apr 14, 2029)": "$445,000",
+      "2029-30 (Apr 15, 2029 - Apr 14, 2030)": "$450,000"
+    },
+    "car_allowance": "$6,000 annual (pro-rated)",
+    "performance_incentives": [
+      {
+        "type": "NCAA Tournament Bid",
+        "amount": "$15,000"
+      },
+      {
+        "type": "NCAA Tournament - Round of 32",
+        "amount": "$25,000 (cumulative)"
+      },
+      {
+        "type": "NCAA Tournament - Sweet 16",
+        "amount": "$25,000 (cumulative)"
+      },
+      {
+        "type": "NCAA Tournament - Elite 8",
+        "amount": "$25,000 (cumulative)"
+      },
+      {
+        "type": "NCAA Tournament - Final Four",
+        "amount": "$25,000 (cumulative)"
+      },
+      {
+        "type": "NCAA Tournament - Championship",
+        "amount": "$25,000 (cumulative)"
+      },
+      {
+        "type": "Guarantee Game Win",
+        "amount": "$2,500 per game (min $50K payout)"
+      },
+      {
+        "type": "APR of 1000",
+        "amount": "$5,000/year"
+      }
+    ]
+  },
+  "Jerry Ferry": {
+    "coach_name": "Jerry Ferry",
+    "institution": "University of Maryland, Baltimore County (UMBC)",
+    "state": "Maryland",
+    "sport": "Women's Basketball",
+    "position": "Head Women's Basketball Coach",
+    "employment_start": "June 17, 2021",
+    "employment_end": "TBD (to be extended)",
+    "contract_duration": "5+ years (amended from initial 2021 agreement)",
+    "contract_type": "Non-represented employee agreement",
+    "reporting_to": "Director of Athletics",
+    "base_salary": "$118,960",
+    "contract_years": [
+      "2021-2022 (Jun 17, 2021 - Jun 16, 2022)",
+      "2022-2023 (Jun 17, 2022 - Jun 16, 2023)",
+      "2023-2024 (Jun 17, 2023 - Jun 16, 2024)"
+    ],
+    "salary_increments": [
+      "2021-22: $118,960",
+      "2022-23: $118,960",
+      "2023-24: $118,960"
+    ]
+  }
+}
