@@ -11772,10 +11772,17 @@
    "http://www.charlotteobserver.com/sports/college/article205850739.html",
    "http://www.oneontaathletics.com/hof.aspx?hof=79",
    "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/ron-sanchez/973",
-   "charlotte49ers.com (Sanchez bio, 973)"
+   "charlotte49ers.com (Sanchez bio, 973)",
+   "sportsdata.usatoday.com (Sanchez salary, 4083); augustafreepress.com (Sanchez UVA MOU)"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$650,000 (final year at Charlotte, per Augusta Free Press)",
+   "Context": "5 years at Charlotte (2018-23), 72-78; final total comp $650K/yr; before: Virginia assistant (2014-19, $283.5K); then Virginia interim HC (2024-25, $1.125M for 6 months, $2.25M annualized)",
+   "Sources": [
+    "sportsdata.usatoday.com (Sanchez salary, 4083); augustafreepress.com (Sanchez UVA MOU)"
+   ]
+  },
   "Playing": [
    {
     "Team": "SUNY Oneonta",
@@ -40215,7 +40222,8 @@
    "https://basketball.realgm.com/staff/Roger-Powell-Jr/Summary/3875",
    "https://in.nhsbca.org/blog/2026-ibca-clinic-speakers-and-itinerary/",
    "valpoathletics.com (Powell bio, 686)",
-   "en.wikipedia.org/wiki/Roger_Powell_(basketball)"
+   "en.wikipedia.org/wiki/Roger_Powell_(basketball)",
+   "valpoathletics.com (Powell extension, 260518); valpoathletics.com (Powell bio, 686)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
@@ -40234,7 +40242,14 @@
      "Sources: valpoathletics.com (Powell bio, 686); en.wikipedia.org/wiki/Roger_Powell_(basketball)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (Valparaiso, multi-year extension May 2026; hired April 2023)",
+   "Context": "Hired April 7, 2023; multi-year extension May 2026; 3 seasons (2023-26); 40-59 record; 2025-26: 18-15, 11-9 MVC, first winning season since 2019-20; before: 4 seasons assistant at Gonzaga (2019-23), 5 seasons assistant at Valpo (2011-16), associate HC at Vanderbilt (2016-19); played at Illinois 2001-05 (3x Big Ten champ, 3x S16)",
+   "Sources": [
+    "valpoathletics.com (Powell extension, 260518); valpoathletics.com (Powell bio, 686)"
+   ]
+  }
  },
  {
   "School": "West Virginia",
@@ -47719,12 +47734,17 @@
    "https://virginiasports.com/staff/ron-sanchez-2",
    "https://www.sports-reference.com/cbb/schools/virginia/men/coaches.html",
    "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/4083",
-   "charlotte49ers.com (Sanchez bio, 973)"
+   "charlotte49ers.com (Sanchez bio, 973)",
+   "sportsdata.usatoday.com (Sanchez salary, 4083); augustafreepress.com (Sanchez UVA MOU)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
-   "AnnualSalary": "$1,350,000 (2025, interim HC, partial yr); annualized $2,250,000 as interim HC",
-   "Extras": "Interim HC (Oct 29, 2024 - March 12, 2025); NOT retained; 6 mo asst ($450K/yr) + 6 mo interim HC ($2.25M/yr)"
+   "AnnualSalary": "$650,000 (final year at Charlotte, per Augusta Free Press)",
+   "Extras": "Interim HC (Oct 29, 2024 - March 12, 2025); NOT retained; 6 mo asst ($450K/yr) + 6 mo interim HC ($2.25M/yr)",
+   "Context": "5 years at Charlotte (2018-23), 72-78; final total comp $650K/yr; before: Virginia assistant (2014-19, $283.5K); then Virginia interim HC (2024-25, $1.125M for 6 months, $2.25M annualized)",
+   "Sources": [
+    "sportsdata.usatoday.com (Sanchez salary, 4083); augustafreepress.com (Sanchez UVA MOU)"
+   ]
   },
   "Playing": [
    {
@@ -49415,7 +49435,8 @@
    "https://en.wikipedia.org/wiki/Rob_Summers_(basketball)",
    "https://mutigers.com/sports/mens-basketball/roster/coaches/rob-summers/2692",
    "wvustats.com (Summers WVU, 60449)",
-   "espn.com (Summers WVU, 11127)"
+   "espn.com (Summers WVU, 11127)",
+   "cleveland.com (Summers contract, Terry Pluto); hoopcoach.org (Horizon salaries)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: verified NONE at Cleveland State \u2014 11-22 (2025-26), 6-14 Horizon (10th), 0 NCAA, 0 Horizon title (SR + Wikipedia).",
@@ -49434,7 +49455,14 @@
      "Sources: wvustats.com (Summers WVU, 60449); espn.com (Summers WVU, 11127)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$335K base; $385K total (with media + bonus); 5-yr deal (hired April 2025)",
+   "Context": "5-year deal (April 2025); $335K base, $25K media, $25K bonus = $385K total; $600/mo vehicle; H title bonus $10K, H tournament $15K; $455K staff pool; buyout $1.3M (1yr) \u2192 $200K (4yr)",
+   "Sources": [
+    "cleveland.com (Summers contract, Terry Pluto); hoopcoach.org (Horizon salaries)"
+   ]
+  }
  },
  {
   "School": "Colorado St.",
@@ -50802,7 +50830,8 @@
    "https://longwoodlancers.com/sports/mens-basketball/roster/coaches/ronnie-thomas/1338",
    "https://bridgewatereagles.com/news/2025/4/3/ronnie-thomas-14-named-longwood-mens-basketball-head-coach.aspx",
    "sport-reference.com/cbb/players/ronnie-thomas-2.html",
-   "espn.com (Thomas, 27236)"
+   "espn.com (Thomas, 27236)",
+   "library.extrapointsmb.com (Thomas contract, 10656)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at Longwood (2025-26) \u2014 16-16, 0 NCAA, 0 Big South title (none); earlier at Guilford (associate HC) \u2014 ODAC championships 2017 & 2019 + 2 NCAA D3 tournament appearances (Longwood official + Wikipedia).",
@@ -50821,7 +50850,14 @@
      "Sources: sport-reference.com/cbb/players/ronnie-thomas-2.html; espn.com (Thomas, 27236)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (Longwood, 2025 contract)",
+   "Context": "2025 contract; then UNC Asheville",
+   "Sources": [
+    "library.extrapointsmb.com (Thomas contract, 10656)"
+   ]
+  }
  },
  {
   "School": "Louisiana",
@@ -55090,7 +55126,8 @@
    "https://butlersports.com/sports/mens-basketball/roster/coaches/ronald-nored-12/3887",
    "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html",
    "sports-reference.com/cbb/players/ronald-nored-1.html",
-   "espn.com (Nored Butler, 42250)"
+   "espn.com (Nored Butler, 42250)",
+   "butlersports.com (Nored bio, 3887); podscan.fm (Nored podcast)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: verified NONE at Butler \u2014 6-3 (2026-27, early first season), 0 NCAA, 0 Big East title; as a Butler player \u2014 2x Horizon League Defensive Player of the Year (2010, 2012) (SR + Wikipedia).",
@@ -55110,7 +55147,14 @@
      "Sources: sports-reference.com/cbb/players/ronald-nored-1.html; espn.com (Nored Butler, 42250)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "Not public (Butler, hired March 2026; 10+ years NBA coaching)",
+   "Context": "Hired March 2026; 10+ years NBA coaching (Celtics, Hornets, Pacers, Hawks, Long Island Nets HC); former Butler player 2008-12 (2x NCAA Final, 2x Horizon DPOY); 2012 Academic All-America; before: Brownsburg HS HC (2012-13)",
+   "Sources": [
+    "butlersports.com (Nored bio, 3887); podscan.fm (Nored podcast)"
+   ]
+  }
  },
  {
   "School": "Cal Baptist",
