@@ -141,8 +141,8 @@
       }
     ]
   },
-  "James A. Ferry": {
-    "coach_name": "James A. Ferry",
+  "Jim Ferry (men's, UMBC)": {
+    "coach_name": "Jim Ferry",
     "institution": "University of Maryland, Baltimore County (UMBC)",
     "state": "Maryland",
     "sport": "Men's Basketball",
@@ -194,10 +194,11 @@
         "type": "APR of 1000",
         "amount": "$5,000/year"
       }
-    ]
+    ],
+    "full_name": "James A. Ferry"
   },
-  "Jerry Ferry": {
-    "coach_name": "Jerry Ferry",
+  "Jim Ferry (women's, UMBC)": {
+    "coach_name": "Jim Ferry",
     "institution": "University of Maryland, Baltimore County (UMBC)",
     "state": "Maryland",
     "sport": "Women's Basketball",
@@ -217,6 +218,7 @@
       "2021-22: $118,960",
       "2022-23: $118,960",
       "2023-24: $118,960"
-    ]
+    ],
+    "full_name": "Jerry Ferry"
   }
 }
