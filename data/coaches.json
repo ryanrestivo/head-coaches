@@ -73,7 +73,9 @@
     "Start": "2009",
     "End": "2011",
     "Record": "143-32",
-    "WinPct": 0.8171
+    "WinPct": 0.8171,
+    "Wins": 143,
+    "Losses": 32
    }
   ],
   "PostseasonExperience": [
@@ -182,7 +184,9 @@
     "Start": "2004",
     "End": "2010",
     "Record": "97-70",
-    "WinPct": 0.5808
+    "WinPct": 0.5808,
+    "Wins": 97,
+    "Losses": 70
    },
    {
     "Organization": "Army",
@@ -313,7 +317,9 @@
     "Start": "1997",
     "End": "1999",
     "Record": "43-15",
-    "WinPct": 0.7414
+    "WinPct": 0.7414,
+    "Wins": 43,
+    "Losses": 15
    },
    {
     "Organization": "Buffalo",
@@ -321,7 +327,9 @@
     "Start": "2000",
     "End": "2013",
     "Record": "198-228",
-    "WinPct": 0.4648
+    "WinPct": 0.4648,
+    "Wins": 198,
+    "Losses": 228
    },
    {
     "Organization": "Canisius",
@@ -435,7 +443,9 @@
     "Start": "2016",
     "End": "2021",
     "Record": "40-104",
-    "WinPct": 0.278
+    "WinPct": 0.2778,
+    "Wins": 40,
+    "Losses": 104
    }
   ],
   "PostseasonExperience": [],
@@ -519,7 +529,9 @@
     "Start": "2008",
     "End": "2016",
     "Record": "111-139",
-    "WinPct": 0.444
+    "WinPct": 0.444,
+    "Wins": 111,
+    "Losses": 139
    },
    {
     "Organization": "Columbia",
@@ -527,7 +539,9 @@
     "Start": "2016",
     "End": "2025",
     "Record": "71-150",
-    "WinPct": 0.321
+    "WinPct": 0.3213,
+    "Wins": 71,
+    "Losses": 150
    }
   ],
   "PostseasonExperience": [
@@ -599,7 +613,9 @@
     "Start": "2016",
     "End": "2024",
     "Record": "96-103",
-    "WinPct": 0.482
+    "WinPct": 0.4824,
+    "Wins": 96,
+    "Losses": 103
    },
    {
     "Organization": "William & Mary",
@@ -607,7 +623,9 @@
     "Start": "2024",
     "End": null,
     "Record": "37-27",
-    "WinPct": 0.578
+    "WinPct": 0.5781,
+    "Wins": 37,
+    "Losses": 27
    }
   ],
   "PostseasonExperience": [
@@ -797,7 +815,9 @@
     "Start": "2016",
     "End": null,
     "Record": "157-158",
-    "WinPct": 0.498
+    "WinPct": 0.4984,
+    "Wins": 157,
+    "Losses": 158
    }
   ],
   "PostseasonExperience": [
@@ -888,7 +908,9 @@
     "Start": "2016",
     "End": "2021",
     "Record": "48-94",
-    "WinPct": 0.338
+    "WinPct": 0.338,
+    "Wins": 48,
+    "Losses": 94
    }
   ],
   "Sources": [
@@ -983,7 +1005,9 @@
     "Start": "2016",
     "End": "2018",
     "Record": "16-47",
-    "WinPct": 0.254
+    "WinPct": 0.254,
+    "Wins": 16,
+    "Losses": 47
    }
   ],
   "Sources": [
@@ -1179,7 +1203,9 @@
     "Start": "2009",
     "End": "2016",
     "Record": "102-112",
-    "WinPct": 0.477
+    "WinPct": 0.4766,
+    "Wins": 102,
+    "Losses": 112
    },
    {
     "Organization": "Drexel",
@@ -1187,7 +1213,9 @@
     "Start": "2016",
     "End": null,
     "Record": "9-23",
-    "WinPct": 0.2813
+    "WinPct": 0.2812,
+    "Wins": 9,
+    "Losses": 23
    }
   ],
   "PostseasonExperience": [
@@ -1296,7 +1324,9 @@
     "Start": "2016",
     "End": "2019",
     "Record": "44-57",
-    "WinPct": 0.436
+    "WinPct": 0.4356,
+    "Wins": 44,
+    "Losses": 57
    }
   ],
   "PostseasonExperience": [
@@ -1397,7 +1427,9 @@
     "Start": "2009",
     "End": "2016",
     "Record": "167-73",
-    "WinPct": 0.696
+    "WinPct": 0.6958,
+    "Wins": 167,
+    "Losses": 73
    },
    {
     "Organization": "Georgia Tech",
@@ -1405,7 +1437,9 @@
     "Start": "2016",
     "End": "2023",
     "Record": "109-114",
-    "WinPct": 0.489
+    "WinPct": 0.4888,
+    "Wins": 109,
+    "Losses": 114
    },
    {
     "Organization": "UNLV",
@@ -1667,7 +1701,9 @@
     "Start": "2016",
     "End": "2020",
     "Record": "43-85",
-    "WinPct": 0.336
+    "WinPct": 0.3359,
+    "Wins": 43,
+    "Losses": 85
    }
   ],
   "Education": [
@@ -1797,7 +1833,9 @@
     "Start": "2016",
     "End": "2018",
     "Record": "22-42",
-    "WinPct": 0.344
+    "WinPct": 0.3438,
+    "Wins": 22,
+    "Losses": 42
    }
   ],
   "Education": [
@@ -1926,7 +1964,9 @@
     "Start": "1991",
     "End": "1995",
     "Record": "79-43",
-    "WinPct": 0.648
+    "WinPct": 0.6475,
+    "Wins": 79,
+    "Losses": 43
    },
    {
     "Organization": "Georgia",
@@ -1934,7 +1974,9 @@
     "Start": "1995",
     "End": "1997",
     "Record": "45-19",
-    "WinPct": 0.703
+    "WinPct": 0.7031,
+    "Wins": 45,
+    "Losses": 19
    },
    {
     "Organization": "Kentucky",
@@ -1942,7 +1984,9 @@
     "Start": "1997",
     "End": "2007",
     "Record": "263-83",
-    "WinPct": 0.76
+    "WinPct": 0.7601,
+    "Wins": 263,
+    "Losses": 83
    },
    {
     "Organization": "Minnesota",
@@ -1950,7 +1994,9 @@
     "Start": "2007",
     "End": "2013",
     "Record": "124-81",
-    "WinPct": 0.605
+    "WinPct": 0.6049,
+    "Wins": 124,
+    "Losses": 81
    },
    {
     "Organization": "Texas Tech",
@@ -1958,7 +2004,9 @@
     "Start": "2013",
     "End": "2016",
     "Record": "46-50",
-    "WinPct": 0.479
+    "WinPct": 0.4792,
+    "Wins": 46,
+    "Losses": 50
    },
    {
     "Organization": "Memphis",
@@ -1966,7 +2014,9 @@
     "Start": "2016",
     "End": "2018",
     "Record": "40-26",
-    "WinPct": 0.606
+    "WinPct": 0.6061,
+    "Wins": 40,
+    "Losses": 26
    },
    {
     "Organization": "High Point",
@@ -1974,7 +2024,9 @@
     "Start": "2018",
     "End": "2022",
     "Record": "45-67",
-    "WinPct": 0.402
+    "WinPct": 0.4018,
+    "Wins": 45,
+    "Losses": 67
    }
   ],
   "PostseasonExperience": [
@@ -2083,7 +2135,9 @@
     "Start": "2016",
     "End": "2017",
     "Record": "11-24",
-    "WinPct": 0.314
+    "WinPct": 0.3143,
+    "Wins": 11,
+    "Losses": 24
    },
    {
     "Organization": "Butler",
@@ -2091,7 +2145,9 @@
     "Start": "2017",
     "End": "2022",
     "Record": "83-74",
-    "WinPct": 0.529
+    "WinPct": 0.5287,
+    "Wins": 83,
+    "Losses": 74
    }
   ],
   "PostseasonExperience": [
@@ -2179,7 +2235,9 @@
     "Start": "2016",
     "End": "2023",
     "Record": "81-123",
-    "WinPct": 0.397
+    "WinPct": 0.3971,
+    "Wins": 81,
+    "Losses": 123
    }
   ],
   "PostseasonExperience": [
@@ -2300,7 +2358,9 @@
     "Start": "2016",
     "End": "2017",
     "Record": "28-6",
-    "WinPct": 0.824
+    "WinPct": 0.8235,
+    "Wins": 28,
+    "Losses": 6
    },
    {
     "Organization": "New Mexico",
@@ -2308,7 +2368,9 @@
     "Start": "2017",
     "End": "2021",
     "Record": "58-63",
-    "WinPct": 0.479
+    "WinPct": 0.4793,
+    "Wins": 58,
+    "Losses": 63
    }
   ],
   "PostseasonExperience": [
@@ -2424,7 +2486,9 @@
     "Start": "2016",
     "End": "2018",
     "Record": "35-28",
-    "WinPct": 0.556
+    "WinPct": 0.5556,
+    "Wins": 35,
+    "Losses": 28
    },
    {
     "Organization": "South Alabama",
@@ -2432,7 +2496,9 @@
     "Start": "2018",
     "End": null,
     "Record": "152-106",
-    "WinPct": 0.589
+    "WinPct": 0.5891,
+    "Wins": 152,
+    "Losses": 106
    }
   ],
   "PostseasonExperience": [
@@ -2540,7 +2606,9 @@
     "Start": "2016",
     "End": "2020",
     "Record": "80-50",
-    "WinPct": 0.615
+    "WinPct": 0.6154,
+    "Wins": 80,
+    "Losses": 50
    },
    {
     "Organization": "Wyoming",
@@ -2548,7 +2616,9 @@
     "Start": "2020",
     "End": "2024",
     "Record": "63-59",
-    "WinPct": 0.516
+    "WinPct": 0.5164,
+    "Wins": 63,
+    "Losses": 59
    }
   ],
   "PostseasonExperience": [
@@ -2674,7 +2744,9 @@
     "Start": "1988",
     "End": "1992",
     "Record": "62-60",
-    "WinPct": 0.508
+    "WinPct": 0.5082,
+    "Wins": 62,
+    "Losses": 60
    },
    {
     "Organization": "Daytona Beach CC",
@@ -2682,7 +2754,9 @@
     "Start": "2003",
     "End": "2006",
     "Record": "70-25",
-    "WinPct": 0.737
+    "WinPct": 0.7368,
+    "Wins": 70,
+    "Losses": 25
    },
    {
     "Organization": "Stephen F. Austin",
@@ -2690,7 +2764,9 @@
     "Start": "2013",
     "End": "2016",
     "Record": "89-14",
-    "WinPct": 0.864
+    "WinPct": 0.8641,
+    "Wins": 89,
+    "Losses": 14
    },
    {
     "Organization": "Oklahoma State",
@@ -2698,7 +2774,9 @@
     "Start": "2016",
     "End": "2017",
     "Record": "20-13",
-    "WinPct": 0.606
+    "WinPct": 0.6061,
+    "Wins": 20,
+    "Losses": 13
    },
    {
     "Organization": "Illinois",
@@ -2706,7 +2784,9 @@
     "Start": "2017",
     "End": null,
     "Record": "193-110",
-    "WinPct": 0.637
+    "WinPct": 0.637,
+    "Wins": 193,
+    "Losses": 110
    }
   ],
   "PostseasonExperience": [
@@ -2852,7 +2932,9 @@
     "Start": "2016",
     "End": "2021",
     "Record": "71-77",
-    "WinPct": 0.48
+    "WinPct": 0.4797,
+    "Wins": 71,
+    "Losses": 77
    },
    {
     "Organization": "Georgia Tech",
@@ -2953,7 +3035,9 @@
     "Start": "1993",
     "End": "1999",
     "Record": "123-63",
-    "WinPct": 0.661
+    "WinPct": 0.6613,
+    "Wins": 123,
+    "Losses": 63
    },
    {
     "Organization": "Vanderbilt",
@@ -2961,7 +3045,9 @@
     "Start": "1999",
     "End": "2016",
     "Record": "332-220",
-    "WinPct": 0.601
+    "WinPct": 0.6014,
+    "Wins": 332,
+    "Losses": 220
    },
    {
     "Organization": "Pittsburgh",
@@ -2969,7 +3055,9 @@
     "Start": "2016",
     "End": "2018",
     "Record": "24-41",
-    "WinPct": 0.369
+    "WinPct": 0.3692,
+    "Wins": 24,
+    "Losses": 41
    }
   ],
   "PostseasonExperience": [
@@ -3078,7 +3166,9 @@
     "Start": "2016",
     "End": "2021",
     "Record": "43-103",
-    "WinPct": 0.293
+    "WinPct": 0.2945,
+    "Wins": 43,
+    "Losses": 103
    }
   ],
   "Sources": [
@@ -3176,7 +3266,9 @@
     "Start": "2005",
     "End": "2016",
     "Record": "192-156",
-    "WinPct": 0.552
+    "WinPct": 0.5517,
+    "Wins": 192,
+    "Losses": 156
    },
    {
     "Organization": "Rutgers",
@@ -3184,7 +3276,9 @@
     "Start": "2016",
     "End": null,
     "Record": "161-160",
-    "WinPct": 0.502
+    "WinPct": 0.5016,
+    "Wins": 161,
+    "Losses": 160
    }
   ],
   "PostseasonExperience": [
@@ -3321,7 +3415,9 @@
     "Start": "1993",
     "End": "1997",
     "Record": "53-57",
-    "WinPct": 0.482
+    "WinPct": 0.4818,
+    "Wins": 53,
+    "Losses": 57
    },
    {
     "Organization": "Illinois State",
@@ -3329,7 +3425,9 @@
     "Start": "2007",
     "End": "2012",
     "Record": "104-64",
-    "WinPct": 0.619
+    "WinPct": 0.619,
+    "Wins": 104,
+    "Losses": 64
    },
    {
     "Organization": "SMU",
@@ -3337,7 +3435,9 @@
     "Start": "2016",
     "End": "2022",
     "Record": "125-64",
-    "WinPct": 0.661
+    "WinPct": 0.6614,
+    "Wins": 125,
+    "Losses": 64
    }
   ],
   "PostseasonExperience": [
@@ -3440,7 +3540,9 @@
     "Start": "1997",
     "End": "1999",
     "Record": "67-31",
-    "WinPct": 0.684
+    "WinPct": 0.6837,
+    "Wins": 67,
+    "Losses": 31
    },
    {
     "Organization": "Eastern Kentucky",
@@ -3448,7 +3550,9 @@
     "Start": "2000",
     "End": "2005",
     "Record": "61-80",
-    "WinPct": 0.433
+    "WinPct": 0.4326,
+    "Wins": 61,
+    "Losses": 80
    },
    {
     "Organization": "Massachusetts",
@@ -3456,7 +3560,9 @@
     "Start": "2005",
     "End": "2008",
     "Record": "62-35",
-    "WinPct": 0.639
+    "WinPct": 0.6392,
+    "Wins": 62,
+    "Losses": 35
    },
    {
     "Organization": "Oklahoma State",
@@ -3464,7 +3570,9 @@
     "Start": "2008",
     "End": "2016",
     "Record": "155-111",
-    "WinPct": 0.583
+    "WinPct": 0.5827,
+    "Wins": 155,
+    "Losses": 111
    },
    {
     "Organization": "Saint Louis",
@@ -3472,7 +3580,9 @@
     "Start": "2016",
     "End": "2024",
     "Record": "146-109",
-    "WinPct": 0.573
+    "WinPct": 0.5725,
+    "Wins": 146,
+    "Losses": 109
    },
    {
     "Organization": "Little Rock",
@@ -3605,7 +3715,9 @@
     "Start": "2010",
     "End": "2016",
     "Record": "101-82",
-    "WinPct": 0.552
+    "WinPct": 0.5519,
+    "Wins": 101,
+    "Losses": 82
    },
    {
     "Organization": "San Francisco",
@@ -3613,7 +3725,9 @@
     "Start": "2016",
     "End": "2022",
     "Record": "63-40",
-    "WinPct": 0.612
+    "WinPct": 0.6117,
+    "Wins": 63,
+    "Losses": 40
    },
    {
     "Organization": "Washington State",
@@ -3621,7 +3735,9 @@
     "Start": "2022",
     "End": "2024",
     "Record": "94-71",
-    "WinPct": 0.57
+    "WinPct": 0.5697,
+    "Wins": 94,
+    "Losses": 71
    },
    {
     "Organization": "Stanford",
@@ -3629,7 +3745,9 @@
     "Start": "2024",
     "End": null,
     "Record": "41-27",
-    "WinPct": 0.603
+    "WinPct": 0.6029,
+    "Wins": 41,
+    "Losses": 27
    }
   ],
   "Sources": [
@@ -3743,7 +3861,9 @@
     "Start": "1996",
     "End": "2006",
     "Record": "191-132",
-    "WinPct": 0.591
+    "WinPct": 0.5913,
+    "Wins": 191,
+    "Losses": 132
    },
    {
     "Organization": "Arizona State",
@@ -3751,7 +3871,9 @@
     "Start": "2006",
     "End": "2015",
     "Record": "159-137",
-    "WinPct": 0.537
+    "WinPct": 0.5372,
+    "Wins": 159,
+    "Losses": 137
    },
    {
     "Organization": "Santa Clara",
@@ -3759,7 +3881,9 @@
     "Start": "2016",
     "End": null,
     "Record": "187-129",
-    "WinPct": 0.592
+    "WinPct": 0.5918,
+    "Wins": 187,
+    "Losses": 129
    }
   ],
   "PostseasonExperience": [
@@ -3874,7 +3998,9 @@
     "Start": "2016",
     "End": "2019",
     "Record": "70-33",
-    "WinPct": 0.68
+    "WinPct": 0.6796,
+    "Wins": 70,
+    "Losses": 33
    },
    {
     "Organization": "UNLV",
@@ -3882,7 +4008,9 @@
     "Start": "2019",
     "End": "2021",
     "Record": "29-30",
-    "WinPct": 0.491
+    "WinPct": 0.4915,
+    "Wins": 29,
+    "Losses": 30
    },
    {
     "Organization": "Iowa State",
@@ -3890,7 +4018,9 @@
     "Start": "2021",
     "End": null,
     "Record": "124-53",
-    "WinPct": 0.701
+    "WinPct": 0.7006,
+    "Wins": 124,
+    "Losses": 53
    }
   ],
   "PostseasonExperience": [
@@ -3997,7 +4127,9 @@
     "Start": "2013",
     "End": "2017",
     "Record": "9-8",
-    "WinPct": 0.529
+    "WinPct": 0.5294,
+    "Wins": 9,
+    "Losses": 8
    },
    {
     "Organization": "Southern Utah",
@@ -4005,7 +4137,9 @@
     "Start": "2016",
     "End": "2023",
     "Record": "118-106",
-    "WinPct": 0.527
+    "WinPct": 0.5268,
+    "Wins": 118,
+    "Losses": 106
    },
    {
     "Organization": "Bowling Green",
@@ -4013,7 +4147,9 @@
     "Start": "2023",
     "End": null,
     "Record": "52-46",
-    "WinPct": 0.531
+    "WinPct": 0.5306,
+    "Wins": 52,
+    "Losses": 46
    }
   ],
   "PostseasonExperience": [
@@ -4102,7 +4238,9 @@
     "Start": "2012",
     "End": "2016",
     "Record": "80-53",
-    "WinPct": 0.602
+    "WinPct": 0.6015,
+    "Wins": 80,
+    "Losses": 53
    },
    {
     "Organization": "Stanford",
@@ -4110,7 +4248,9 @@
     "Start": "2016",
     "End": "2024",
     "Record": "126-127",
-    "WinPct": 0.498
+    "WinPct": 0.498,
+    "Wins": 126,
+    "Losses": 127
    },
    {
     "Organization": "UNC Greensboro",
@@ -4265,7 +4405,9 @@
     "Start": "2016",
     "End": "2025",
     "Record": "171-95",
-    "WinPct": 0.643
+    "WinPct": 0.6429,
+    "Wins": 171,
+    "Losses": 95
    }
   ],
   "PostseasonExperience": [
@@ -4342,7 +4484,9 @@
     "Start": "2016",
     "End": "2019",
     "Record": "55-42",
-    "WinPct": 0.567
+    "WinPct": 0.567,
+    "Wins": 55,
+    "Losses": 42
    },
    {
     "Organization": "Ohio",
@@ -4350,7 +4494,9 @@
     "Start": "2019",
     "End": null,
     "Record": "129-93",
-    "WinPct": 0.581
+    "WinPct": 0.5811,
+    "Wins": 129,
+    "Losses": 93
    }
   ],
   "PostseasonExperience": [
@@ -4435,7 +4581,9 @@
     "Start": "2003",
     "End": "2016",
     "Record": "328-123",
-    "WinPct": 0.727
+    "WinPct": 0.7273,
+    "Wins": 328,
+    "Losses": 123
    },
    {
     "Organization": "TCU",
@@ -4443,7 +4591,9 @@
     "Start": "2016",
     "End": null,
     "Record": "199-138",
-    "WinPct": 0.591
+    "WinPct": 0.5905,
+    "Wins": 199,
+    "Losses": 138
    }
   ],
   "PostseasonExperience": [
@@ -4562,7 +4712,9 @@
     "Start": "2016",
     "End": "2020",
     "Record": "51-73",
-    "WinPct": 0.411
+    "WinPct": 0.4113,
+    "Wins": 51,
+    "Losses": 73
    }
   ],
   "Education": [
@@ -4654,7 +4806,9 @@
     "Start": "2013",
     "End": "2016",
     "Record": "30-5",
-    "WinPct": 0.857
+    "WinPct": 0.8571,
+    "Wins": 30,
+    "Losses": 5
    },
    {
     "Organization": "Texas Tech",
@@ -4662,7 +4816,9 @@
     "Start": "2016",
     "End": "2019",
     "Record": "112-55",
-    "WinPct": 0.671
+    "WinPct": 0.6707,
+    "Wins": 112,
+    "Losses": 55
    }
   ],
   "Education": [
@@ -4854,7 +5010,9 @@
     "Start": "2016",
     "End": "2020",
     "Record": "76-57",
-    "WinPct": 0.571
+    "WinPct": 0.5714,
+    "Wins": 76,
+    "Losses": 57
    }
   ],
   "Education": [
@@ -4975,7 +5133,9 @@
     "Start": "2008",
     "End": "2016",
     "Record": "156-115",
-    "WinPct": 0.576
+    "WinPct": 0.5756,
+    "Wins": 156,
+    "Losses": 115
    },
    {
     "Organization": "UCF",
@@ -4983,7 +5143,9 @@
     "Start": "2016",
     "End": null,
     "Record": "189-132",
-    "WinPct": 0.589
+    "WinPct": 0.5888,
+    "Wins": 189,
+    "Losses": 132
    }
   ],
   "Education": [
@@ -5124,7 +5286,9 @@
     "Start": "2015",
     "End": "2015",
     "Record": "8-11",
-    "WinPct": 0.421
+    "WinPct": 0.4211,
+    "Wins": 8,
+    "Losses": 11
    },
    {
     "Organization": "Lenoir-Rhyne",
@@ -5132,7 +5296,9 @@
     "Start": "2015",
     "End": "2016",
     "Record": "21-10",
-    "WinPct": 0.677
+    "WinPct": 0.6774,
+    "Wins": 21,
+    "Losses": 10
    },
    {
     "Organization": "UMBC",
@@ -5140,7 +5306,9 @@
     "Start": "2016",
     "End": "2021",
     "Record": "97-60",
-    "WinPct": 0.618
+    "WinPct": 0.6178,
+    "Wins": 97,
+    "Losses": 60
    },
    {
     "Organization": "Utah State",
@@ -5148,7 +5316,9 @@
     "Start": "2021",
     "End": "2023",
     "Record": "44-25",
-    "WinPct": 0.638
+    "WinPct": 0.6377,
+    "Wins": 44,
+    "Losses": 25
    },
    {
     "Organization": "VCU",
@@ -5156,7 +5326,9 @@
     "Start": "2023",
     "End": "2025",
     "Record": "52-21",
-    "WinPct": 0.712
+    "WinPct": 0.7123,
+    "Wins": 52,
+    "Losses": 21
    },
    {
     "Organization": "Virginia",
@@ -5164,7 +5336,9 @@
     "Start": "2025",
     "End": null,
     "Record": "30-6",
-    "WinPct": 0.833
+    "WinPct": 0.8333,
+    "Wins": 30,
+    "Losses": 6
    }
   ],
   "Education": [
@@ -5294,7 +5468,9 @@
     "Start": "2007",
     "End": "2016",
     "Record": "198-111",
-    "WinPct": 0.641
+    "WinPct": 0.6408,
+    "Wins": 198,
+    "Losses": 111
    },
    {
     "Organization": "UNLV",
@@ -5302,7 +5478,9 @@
     "Start": "2016",
     "End": "2019",
     "Record": "48-48",
-    "WinPct": 0.5
+    "WinPct": 0.5,
+    "Wins": 48,
+    "Losses": 48
    }
   ],
   "Education": [
@@ -5418,7 +5596,9 @@
     "Start": "2016",
     "End": "2021",
     "Record": "67-77",
-    "WinPct": 0.465
+    "WinPct": 0.4653,
+    "Wins": 67,
+    "Losses": 77
    }
   ],
   "Education": [
@@ -5544,7 +5724,9 @@
     "Start": "2016",
     "End": "2024",
     "Record": "110-144",
-    "WinPct": 0.433
+    "WinPct": 0.4331,
+    "Wins": 110,
+    "Losses": 144
    }
   ],
   "Education": [
@@ -5633,7 +5815,9 @@
     "Start": "2011",
     "End": "2016",
     "Record": "124-49",
-    "WinPct": 0.717
+    "WinPct": 0.7168,
+    "Wins": 124,
+    "Losses": 49
    },
    {
     "Organization": "Vanderbilt",
@@ -5641,7 +5825,9 @@
     "Start": "2016",
     "End": "2020",
     "Record": "40-59",
-    "WinPct": 0.404
+    "WinPct": 0.404,
+    "Wins": 40,
+    "Losses": 59
    },
    {
     "Organization": "Grand Canyon",
@@ -5649,7 +5835,9 @@
     "Start": "2020",
     "End": null,
     "Record": "140-52",
-    "WinPct": 0.729
+    "WinPct": 0.7292,
+    "Wins": 140,
+    "Losses": 52
    }
   ],
   "Education": [
@@ -5774,7 +5962,9 @@
     "Start": "1998",
     "End": "2012",
     "Record": "293-166",
-    "WinPct": 0.638
+    "WinPct": 0.6383,
+    "Wins": 293,
+    "Losses": 166
    },
    {
     "Organization": "Western Kentucky",
@@ -5782,7 +5972,9 @@
     "Start": "2016",
     "End": "2023",
     "Record": "139-89",
-    "WinPct": 0.61
+    "WinPct": 0.6096,
+    "Wins": 139,
+    "Losses": 89
    }
   ],
   "Education": [
@@ -5889,7 +6081,9 @@
     "Start": "1995",
     "End": "2016",
     "Record": "410-240",
-    "WinPct": 0.631
+    "WinPct": 0.6308,
+    "Wins": 410,
+    "Losses": 240
    },
    {
     "Organization": "Wright State",
@@ -5897,7 +6091,9 @@
     "Start": "2016",
     "End": "2024",
     "Record": "167-92",
-    "WinPct": 0.644
+    "WinPct": 0.6448,
+    "Wins": 167,
+    "Losses": 92
    },
    {
     "Organization": "Southern Illinois",
@@ -5905,7 +6101,9 @@
     "Start": "2024",
     "End": null,
     "Record": "30-35",
-    "WinPct": 0.4615
+    "WinPct": 0.4615,
+    "Wins": 30,
+    "Losses": 35
    }
   ],
   "Education": [
@@ -6031,7 +6229,9 @@
     "Start": "2016",
     "End": "2020",
     "Record": "60-76",
-    "WinPct": 0.441
+    "WinPct": 0.4412,
+    "Wins": 60,
+    "Losses": 76
    }
   ],
   "Education": [
@@ -6131,7 +6331,9 @@
     "Start": "2008",
     "End": "2012",
     "Record": "85-56",
-    "WinPct": 0.603
+    "WinPct": 0.6028,
+    "Wins": 85,
+    "Losses": 56
    },
    {
     "Organization": "Illinois",
@@ -6139,7 +6341,9 @@
     "Start": "2012",
     "End": "2017",
     "Record": "95-75",
-    "WinPct": 0.559
+    "WinPct": 0.5588,
+    "Wins": 95,
+    "Losses": 75
    },
    {
     "Organization": "Akron",
@@ -6147,7 +6351,9 @@
     "Start": "2017",
     "End": null,
     "Record": "197-94",
-    "WinPct": 0.677
+    "WinPct": 0.677,
+    "Wins": 197,
+    "Losses": 94
    }
   ],
   "Education": [
@@ -6324,7 +6530,9 @@
     "Start": "2017",
     "End": "2018",
     "Record": "3-28",
-    "WinPct": 0.097
+    "WinPct": 0.0968,
+    "Wins": 3,
+    "Losses": 28
    }
   ],
   "Education": [
@@ -6462,7 +6670,9 @@
     "Start": "2017",
     "End": "2023",
     "Record": "82-100",
-    "WinPct": 0.451
+    "WinPct": 0.4505,
+    "Wins": 82,
+    "Losses": 100
    }
   ],
   "Education": [
@@ -6561,7 +6771,9 @@
     "Start": "2017",
     "End": "2021",
     "Record": "76-51",
-    "WinPct": 0.598
+    "WinPct": 0.5984,
+    "Wins": 76,
+    "Losses": 51
    },
    {
     "Organization": "UT Rio Grande Valley",
@@ -6668,7 +6880,9 @@
     "Start": "2013",
     "End": "2017",
     "Record": "95-28",
-    "WinPct": 0.772
+    "WinPct": 0.7724,
+    "Wins": 95,
+    "Losses": 28
    },
    {
     "Organization": "Bethune-Cookman",
@@ -6785,7 +6999,9 @@
     "Start": "2017",
     "End": "2019",
     "Record": "16-47",
-    "WinPct": 0.254
+    "WinPct": 0.254,
+    "Wins": 16,
+    "Losses": 47
    }
   ],
   "Education": [
@@ -6887,7 +7103,9 @@
     "Start": "2017",
     "End": "2022",
     "Record": "149-140",
-    "WinPct": 0.516
+    "WinPct": 0.5156,
+    "Wins": 149,
+    "Losses": 140
    }
   ],
   "Education": [
@@ -7121,7 +7339,9 @@
     "Start": "2017",
     "End": "2023",
     "Record": "51-131",
-    "WinPct": 0.28
+    "WinPct": 0.2802,
+    "Wins": 51,
+    "Losses": 131
    }
   ],
   "Education": [
@@ -7249,7 +7469,9 @@
     "Start": "2017",
     "End": null,
     "Record": "390-205",
-    "WinPct": 0.655
+    "WinPct": 0.6555,
+    "Wins": 390,
+    "Losses": 205
    }
   ],
   "Education": [
@@ -7380,7 +7602,9 @@
     "Start": "2018",
     "End": "2025",
     "Record": "237-191",
-    "WinPct": 0.554
+    "WinPct": 0.5537,
+    "Wins": 237,
+    "Losses": 191
    }
   ],
   "Education": [
@@ -7567,7 +7791,9 @@
     "Start": "2017",
     "End": "2021",
     "Record": "147-143",
-    "WinPct": 0.507
+    "WinPct": 0.5069,
+    "Wins": 147,
+    "Losses": 143
    },
    {
     "Organization": "Portland",
@@ -7739,7 +7965,9 @@
     "Start": "2017",
     "End": "2024",
     "Record": "151-254",
-    "WinPct": 0.373
+    "WinPct": 0.3728,
+    "Wins": 151,
+    "Losses": 254
    }
   ],
   "Education": [
@@ -7804,7 +8032,9 @@
     "Start": "2017",
     "End": null,
     "Record": "203-94",
-    "WinPct": 0.684
+    "WinPct": 0.6835,
+    "Wins": 203,
+    "Losses": 94
    }
   ],
   "Education": [
@@ -7893,7 +8123,9 @@
     "Start": "2017",
     "End": "2022",
     "Record": "94-98",
-    "WinPct": 0.49
+    "WinPct": 0.4896,
+    "Wins": 94,
+    "Losses": 98
    }
   ],
   "Education": [
@@ -8174,8 +8406,10 @@
     "Start": "1988",
     "End": "1992",
     "Record": "132-85",
-    "WinPct": 0.608,
-    "Note": "NJCAA division"
+    "WinPct": 0.6083,
+    "Note": "NJCAA division",
+    "Wins": 132,
+    "Losses": 85
    },
    {
     "Organization": "Stephen F. Austin",
@@ -8195,8 +8429,10 @@
     "Start": "2017",
     "End": null,
     "Record": "302-136",
-    "WinPct": 0.689,
-    "Note": "combined NCAA career"
+    "WinPct": 0.6895,
+    "Note": "combined NCAA career",
+    "Wins": 302,
+    "Losses": 136
    }
   ],
   "Education": [
@@ -8436,8 +8672,10 @@
     "Start": "2019",
     "End": "2022",
     "Record": "229-211",
-    "WinPct": 0.52,
-    "Note": "combined college HC career"
+    "WinPct": 0.5205,
+    "Note": "combined college HC career",
+    "Wins": 229,
+    "Losses": 211
    }
   ],
   "Education": [
@@ -8549,8 +8787,10 @@
     "Start": "2017",
     "End": "2022",
     "Record": "266-119",
-    "WinPct": 0.691,
-    "Note": "combined NCAA career"
+    "WinPct": 0.6909,
+    "Note": "combined NCAA career",
+    "Wins": 266,
+    "Losses": 119
    },
    {
     "Organization": "McNeese",
@@ -8871,7 +9111,9 @@
     "End": "2003",
     "Record": "486-247",
     "WinPct": 0.663,
-    "Note": "well-documented (486-247 at MU)"
+    "Note": "well-documented (486-247 at MU)",
+    "Wins": 486,
+    "Losses": 247
    },
    {
     "Organization": "Milwaukee",
@@ -9089,7 +9331,9 @@
     "Start": "2016",
     "End": "2024",
     "Record": "178-136",
-    "WinPct": 0.567
+    "WinPct": 0.5669,
+    "Wins": 178,
+    "Losses": 136
    },
    {
     "Organization": "James Madison",
@@ -9231,8 +9475,10 @@
     "Start": "2017",
     "End": "2025",
     "Record": "223-141",
-    "WinPct": 0.613,
-    "Note": "combined college career"
+    "WinPct": 0.6126,
+    "Note": "combined college career",
+    "Wins": 223,
+    "Losses": 141
    }
   ],
   "Education": [
@@ -9365,8 +9611,10 @@
     "Start": "2017",
     "End": "2021",
     "Record": "86-69",
-    "WinPct": 0.555,
-    "Note": "college career"
+    "WinPct": 0.5548,
+    "Note": "college career",
+    "Wins": 86,
+    "Losses": 69
    }
   ],
   "Education": [
@@ -9551,8 +9799,10 @@
     "Start": "2022",
     "End": null,
     "Record": "219-103",
-    "WinPct": 0.68,
-    "Note": "college career"
+    "WinPct": 0.6801,
+    "Note": "college career",
+    "Wins": 219,
+    "Losses": 103
    }
   ],
   "Education": [
@@ -9808,8 +10058,10 @@
     "Start": "2024",
     "End": null,
     "Record": "281-207",
-    "WinPct": 0.576,
-    "Note": "combined college career"
+    "WinPct": 0.5758,
+    "Note": "combined college career",
+    "Wins": 281,
+    "Losses": 207
    }
   ],
   "Education": [
@@ -9933,7 +10185,9 @@
     "Start": "2017",
     "End": "2024",
     "Record": "119-109",
-    "WinPct": 0.522
+    "WinPct": 0.5219,
+    "Wins": 119,
+    "Losses": 109
    },
    {
     "Organization": "Michigan",
@@ -10052,8 +10306,10 @@
     "Start": "2017",
     "End": "2023",
     "Record": "164-130",
-    "WinPct": 0.558,
-    "Note": "combined college career"
+    "WinPct": 0.5578,
+    "Note": "combined college career",
+    "Wins": 164,
+    "Losses": 130
    },
    {
     "Organization": "Wichita State",
@@ -10202,8 +10458,10 @@
     "Start": "2017",
     "End": "2021",
     "Record": "244-86",
-    "WinPct": 0.739,
-    "Note": "combined college career"
+    "WinPct": 0.7394,
+    "Note": "combined college career",
+    "Wins": 244,
+    "Losses": 86
    }
   ],
   "Education": [
@@ -10301,8 +10559,10 @@
     "Start": "2019",
     "End": null,
     "Record": "164-128",
-    "WinPct": 0.562,
-    "Note": "combined college career"
+    "WinPct": 0.5616,
+    "Note": "combined college career",
+    "Wins": 164,
+    "Losses": 128
    }
   ],
   "Education": [
@@ -10373,7 +10633,9 @@
     "Start": "2017",
     "End": "2023",
     "Record": "86-93",
-    "WinPct": 0.48
+    "WinPct": 0.4804,
+    "Wins": 86,
+    "Losses": 93
    }
   ],
   "Education": [
@@ -10565,7 +10827,9 @@
     "Start": "2017",
     "End": null,
     "Record": "220-79",
-    "WinPct": 0.736
+    "WinPct": 0.7358,
+    "Wins": 220,
+    "Losses": 79
    }
   ],
   "Education": [
@@ -10763,8 +11027,10 @@
     "Start": "2017",
     "End": "2021",
     "Record": "424-230",
-    "WinPct": 0.644,
-    "Note": "combined college career"
+    "WinPct": 0.6483,
+    "Note": "combined college career",
+    "Wins": 424,
+    "Losses": 230
    }
   ],
   "Education": [
@@ -11022,8 +11288,10 @@
     "Start": "2017",
     "End": "2018",
     "Record": "15-18",
-    "WinPct": 0.455,
-    "Note": "college career (interim tenure at Southern)"
+    "WinPct": 0.4545,
+    "Note": "college career (interim tenure at Southern)",
+    "Wins": 15,
+    "Losses": 18
    },
    {
     "Organization": "Chattahoochee Valley CC",
@@ -11132,8 +11400,10 @@
     "Start": "2017",
     "End": null,
     "Record": "241-155",
-    "WinPct": 0.609,
-    "Note": "combined college career"
+    "WinPct": 0.6086,
+    "Note": "combined college career",
+    "Wins": 241,
+    "Losses": 155
    }
   ],
   "Education": [
@@ -11204,7 +11474,9 @@
     "Start": "2017",
     "End": "2020",
     "Record": "26-58",
-    "WinPct": 0.31
+    "WinPct": 0.3095,
+    "Wins": 26,
+    "Losses": 58
    }
   ],
   "Education": [
@@ -11368,8 +11640,10 @@
     "Start": "2017",
     "End": "2023",
     "Record": "417-241",
-    "WinPct": 0.634,
-    "Note": "combined college career"
+    "WinPct": 0.6337,
+    "Note": "combined college career",
+    "Wins": 417,
+    "Losses": 241
    },
    {
     "Organization": "Penn State",
@@ -11595,8 +11869,10 @@
     "Start": "2017",
     "End": "2024",
     "Record": "297-159",
-    "WinPct": 0.651,
-    "Note": "combined college career"
+    "WinPct": 0.6513,
+    "Note": "combined college career",
+    "Wins": 297,
+    "Losses": 159
    },
    {
     "Organization": "Utah State",
@@ -11780,8 +12056,10 @@
     "Start": "2018",
     "End": "2023",
     "Record": "79-67",
-    "WinPct": 0.541,
-    "Note": "college HC career (Bryant tenure)"
+    "WinPct": 0.5411,
+    "Note": "college HC career (Bryant tenure)",
+    "Wins": 79,
+    "Losses": 67
    }
   ],
   "Education": [
@@ -11870,8 +12148,10 @@
     "Start": "2005",
     "End": "2010",
     "Record": "130-35",
-    "WinPct": 0.788,
-    "Note": "junior college career"
+    "WinPct": 0.7879,
+    "Note": "junior college career",
+    "Wins": 130,
+    "Losses": 35
    },
    {
     "Organization": "California Baptist",
@@ -11879,7 +12159,9 @@
     "Start": "2013",
     "End": "2026",
     "Record": "275-137",
-    "WinPct": 0.667
+    "WinPct": 0.6675,
+    "Wins": 275,
+    "Losses": 137
    }
   ],
   "Education": [
@@ -11974,7 +12256,9 @@
     "End": "2021",
     "Record": "438-292",
     "WinPct": 0.6,
-    "Note": "combined college career"
+    "Note": "combined college career",
+    "Wins": 438,
+    "Losses": 292
    }
   ],
   "Education": [
@@ -12087,7 +12371,9 @@
     "Start": "2018",
     "End": "2023",
     "Record": "87-95",
-    "WinPct": 0.478
+    "WinPct": 0.478,
+    "Wins": 87,
+    "Losses": 95
    },
    {
     "Organization": "Virginia",
@@ -12224,7 +12510,9 @@
     "Start": "2018",
     "End": "2021",
     "Record": "7-63",
-    "WinPct": 0.1
+    "WinPct": 0.1,
+    "Wins": 7,
+    "Losses": 63
    }
   ],
   "Education": [
@@ -12301,8 +12589,10 @@
     "Start": "2018",
     "End": "2025",
     "Record": "237-191",
-    "WinPct": 0.554,
-    "Note": "college HC career"
+    "WinPct": 0.5537,
+    "Note": "college HC career",
+    "Wins": 237,
+    "Losses": 191
    },
    {
     "Organization": "Minnesota",
@@ -12409,8 +12699,10 @@
     "Start": "2018",
     "End": null,
     "Record": "350-180",
-    "WinPct": 0.66,
-    "Note": "college HC career"
+    "WinPct": 0.6604,
+    "Note": "college HC career",
+    "Wins": 350,
+    "Losses": 180
    }
   ],
   "Education": [
@@ -12542,7 +12834,9 @@
     "Start": "2018",
     "End": "2021",
     "Record": "15-67",
-    "WinPct": 0.183
+    "WinPct": 0.1829,
+    "Wins": 15,
+    "Losses": 67
    }
   ],
   "Education": [
@@ -12716,8 +13010,10 @@
     "Start": "2018",
     "End": "2024",
     "Record": "187-82",
-    "WinPct": 0.695,
-    "Note": "college HC career (Drake tenure)"
+    "WinPct": 0.6952,
+    "Note": "college HC career (Drake tenure)",
+    "Wins": 187,
+    "Losses": 82
    },
    {
     "Organization": "West Virginia",
@@ -12842,8 +13138,10 @@
     "Start": "2018",
     "End": "2022",
     "Record": "215-177",
-    "WinPct": 0.548,
-    "Note": "combined college career"
+    "WinPct": 0.5485,
+    "Note": "combined college career",
+    "Wins": 215,
+    "Losses": 177
    }
   ],
   "Education": [
@@ -12931,7 +13229,9 @@
     "Start": "2018",
     "End": null,
     "Record": "370-145",
-    "WinPct": 0.718
+    "WinPct": 0.7184,
+    "Wins": 370,
+    "Losses": 145
    }
   ],
   "Education": [
@@ -13099,7 +13399,9 @@
     "Start": "2018",
     "End": "2026",
     "Record": "113-141",
-    "WinPct": 0.445
+    "WinPct": 0.4449,
+    "Wins": 113,
+    "Losses": 141
    }
   ],
   "Education": [
@@ -13291,7 +13593,9 @@
     "Start": "2018",
     "End": "2022",
     "Record": "56-60",
-    "WinPct": 0.483
+    "WinPct": 0.4828,
+    "Wins": 56,
+    "Losses": 60
    }
   ],
   "Education": [
@@ -13392,8 +13696,10 @@
     "Start": "2018",
     "End": "2024",
     "Record": "92-94",
-    "WinPct": 0.495,
-    "Note": "college career"
+    "WinPct": 0.4946,
+    "Note": "college career",
+    "Wins": 92,
+    "Losses": 94
    }
   ],
   "Education": [
@@ -13500,8 +13806,10 @@
     "Start": "2018",
     "End": "2022",
     "Record": "403-306",
-    "WinPct": 0.568,
-    "Note": "combined college career"
+    "WinPct": 0.5684,
+    "Note": "combined college career",
+    "Wins": 403,
+    "Losses": 306
    }
   ],
   "Education": [
@@ -13663,7 +13971,9 @@
     "End": "2022",
     "Record": "642-369",
     "WinPct": 0.635,
-    "Note": "college career (combined)"
+    "Note": "college career (combined)",
+    "Wins": 642,
+    "Losses": 369
    }
   ],
   "Education": [
@@ -14141,8 +14451,10 @@
     "Start": "2026",
     "End": null,
     "Record": "323-153",
-    "WinPct": 0.679,
-    "Note": "combined college career"
+    "WinPct": 0.6786,
+    "Note": "combined college career",
+    "Wins": 323,
+    "Losses": 153
    }
   ],
   "Education": [
@@ -14263,7 +14575,9 @@
     "Start": "2018",
     "End": "2024",
     "Record": "66-110",
-    "WinPct": 0.375
+    "WinPct": 0.375,
+    "Wins": 66,
+    "Losses": 110
    }
   ],
   "Education": [
@@ -14449,8 +14763,10 @@
     "Start": "2018",
     "End": null,
     "Record": "268-347",
-    "WinPct": 0.436,
-    "Note": "college HC career (St. Peter's + Marist)"
+    "WinPct": 0.4358,
+    "Note": "college HC career (St. Peter's + Marist)",
+    "Wins": 268,
+    "Losses": 347
    }
   ],
   "Education": [
@@ -14607,8 +14923,10 @@
     "Start": "2018",
     "End": "2019",
     "Record": "132-192",
-    "WinPct": 0.407,
-    "Note": "college career (BC + UMES)"
+    "WinPct": 0.4074,
+    "Note": "college career (BC + UMES)",
+    "Wins": 132,
+    "Losses": 192
    }
   ],
   "Education": [
@@ -14746,8 +15064,10 @@
     "Start": "2018",
     "End": "2021",
     "Record": "149-182",
-    "WinPct": 0.451,
-    "Note": "college career (combined)"
+    "WinPct": 0.4502,
+    "Note": "college career (combined)",
+    "Wins": 149,
+    "Losses": 182
    }
   ],
   "Education": [
@@ -15068,8 +15388,10 @@
     "Start": "2018",
     "End": "2023",
     "Record": "477-317",
-    "WinPct": 0.601,
-    "Note": "college career (combined)"
+    "WinPct": 0.6008,
+    "Note": "college career (combined)",
+    "Wins": 477,
+    "Losses": 317
    }
   ],
   "Education": [
@@ -15203,8 +15525,10 @@
     "Start": "2018",
     "End": "2024",
     "Record": "163-146",
-    "WinPct": 0.528,
-    "Note": "combined college career"
+    "WinPct": 0.5275,
+    "Note": "combined college career",
+    "Wins": 163,
+    "Losses": 146
    }
   ],
   "Education": [
@@ -15286,8 +15610,10 @@
     "Start": "2018",
     "End": "2024",
     "Record": "176-143",
-    "WinPct": 0.552,
-    "Note": "college career (combined)"
+    "WinPct": 0.5517,
+    "Note": "college career (combined)",
+    "Wins": 176,
+    "Losses": 143
    }
   ],
   "Education": [
@@ -15375,8 +15701,10 @@
     "Start": "2018",
     "End": "2023",
     "Record": "107-105",
-    "WinPct": 0.505,
-    "Note": "college HC career"
+    "WinPct": 0.5047,
+    "Note": "college HC career",
+    "Wins": 107,
+    "Losses": 105
    },
    {
     "Organization": "UTSA",
@@ -15471,7 +15799,9 @@
     "Start": "2018",
     "End": null,
     "Record": "111-135",
-    "WinPct": 0.451
+    "WinPct": 0.4512,
+    "Wins": 111,
+    "Losses": 135
    }
   ],
   "Education": [
@@ -15705,8 +16035,10 @@
     "Start": "2018",
     "End": null,
     "Record": "288-232",
-    "WinPct": 0.554,
-    "Note": "combined college career"
+    "WinPct": 0.5538,
+    "Note": "combined college career",
+    "Wins": 288,
+    "Losses": 232
    }
   ],
   "Education": [
@@ -15921,8 +16253,10 @@
     "Start": "2018",
     "End": "2022",
     "Record": "64-57",
-    "WinPct": 0.529,
-    "Note": "Saint Peter's 2018-22 (10-22 + 18-12 + 14-11 + 22-12)"
+    "WinPct": 0.5289,
+    "Note": "Saint Peter's 2018-22 (10-22 + 18-12 + 14-11 + 22-12)",
+    "Wins": 64,
+    "Losses": 57
    },
    {
     "Organization": "Seton Hall",
@@ -16034,7 +16368,9 @@
     "Start": "2018",
     "End": "2022",
     "Record": "50-66",
-    "WinPct": 0.431
+    "WinPct": 0.431,
+    "Wins": 50,
+    "Losses": 66
    }
   ],
   "Education": [
@@ -16162,8 +16498,10 @@
     "Start": "2019",
     "End": "2022",
     "Record": "156-183",
-    "WinPct": 0.46,
-    "Note": "college HC career"
+    "WinPct": 0.4602,
+    "Note": "college HC career",
+    "Wins": 156,
+    "Losses": 183
    }
   ],
   "Education": [
@@ -16289,8 +16627,10 @@
     "Start": "2018",
     "End": null,
     "Record": "187-134",
-    "WinPct": 0.583,
-    "Note": "college career (combined)"
+    "WinPct": 0.5826,
+    "Note": "college career (combined)",
+    "Wins": 187,
+    "Losses": 134
    }
   ],
   "Education": [
@@ -16458,8 +16798,10 @@
     "Start": "2018",
     "End": "2023",
     "Record": "191-232",
-    "WinPct": 0.452,
-    "Note": "combined college career"
+    "WinPct": 0.4515,
+    "Note": "combined college career",
+    "Wins": 191,
+    "Losses": 232
    }
   ],
   "Education": [
@@ -16798,8 +17140,10 @@
     "Start": "2018",
     "End": "2019",
     "Record": "338-274",
-    "WinPct": 0.551,
-    "Note": "college career (combined)"
+    "WinPct": 0.5523,
+    "Note": "college career (combined)",
+    "Wins": 338,
+    "Losses": 274
    }
   ],
   "Education": [
@@ -16975,8 +17319,10 @@
     "Start": "2018",
     "End": "2024",
     "Record": "133-201",
-    "WinPct": 0.398,
-    "Note": "combined college career"
+    "WinPct": 0.3982,
+    "Note": "combined college career",
+    "Wins": 133,
+    "Losses": 201
    }
   ],
   "Education": [
@@ -17049,7 +17395,9 @@
     "Start": "2018",
     "End": "2021",
     "Record": "44-47",
-    "WinPct": 0.484
+    "WinPct": 0.4835,
+    "Wins": 44,
+    "Losses": 47
    }
   ],
   "Education": [
@@ -17188,8 +17536,10 @@
     "Start": "2018",
     "End": "2021",
     "Record": "225-193",
-    "WinPct": 0.538,
-    "Note": "combined college career"
+    "WinPct": 0.5383,
+    "Note": "combined college career",
+    "Wins": 225,
+    "Losses": 193
    },
    {
     "Organization": "Texas",
@@ -17441,8 +17791,10 @@
     "Start": "2018",
     "End": "2021",
     "Record": "143-139",
-    "WinPct": 0.507,
-    "Note": "college career (Brevard + WCU + Winthrop)"
+    "WinPct": 0.5071,
+    "Note": "college career (Brevard + WCU + Winthrop)",
+    "Wins": 143,
+    "Losses": 139
    },
    {
     "Organization": "Winthrop",
@@ -17566,8 +17918,10 @@
     "Start": "2018",
     "End": "2022",
     "Record": "155-98",
-    "WinPct": 0.613,
-    "Note": "combined college career"
+    "WinPct": 0.6126,
+    "Note": "combined college career",
+    "Wins": 155,
+    "Losses": 98
    },
    {
     "Organization": "Miami (OH)",
@@ -17658,8 +18012,10 @@
     "Start": "2019",
     "End": null,
     "Record": "266-116",
-    "WinPct": 0.696,
-    "Note": "college career (Buffalo + Alabama)"
+    "WinPct": 0.6963,
+    "Note": "college career (Buffalo + Alabama)",
+    "Wins": 266,
+    "Losses": 116
    }
   ],
   "Education": [
@@ -17736,8 +18092,10 @@
     "Start": "2019",
     "End": null,
     "Record": "164-128",
-    "WinPct": 0.562,
-    "Note": "college HC career"
+    "WinPct": 0.5616,
+    "Note": "college HC career",
+    "Wins": 164,
+    "Losses": 128
    }
   ],
   "Education": [
@@ -17831,8 +18189,10 @@
     "Start": "2019",
     "End": "2024",
     "Record": "256-125",
-    "WinPct": 0.672,
-    "Note": "NCAA career"
+    "WinPct": 0.6719,
+    "Note": "NCAA career",
+    "Wins": 256,
+    "Losses": 125
    }
   ],
   "Education": [
@@ -18056,8 +18416,10 @@
     "Start": "2019",
     "End": "2026",
     "Record": "303-180",
-    "WinPct": 0.627,
-    "Note": "combined college career"
+    "WinPct": 0.6273,
+    "Note": "combined college career",
+    "Wins": 303,
+    "Losses": 180
    },
    {
     "Organization": "Kansas State",
@@ -18232,8 +18594,10 @@
     "Start": "2019",
     "End": "2023",
     "Record": "445-357",
-    "WinPct": 0.555,
-    "Note": "D1 college career (Elmhurst/Lewis/Loyola-Chi/Buffalo)"
+    "WinPct": 0.5549,
+    "Note": "D1 college career (Elmhurst/Lewis/Loyola-Chi/Buffalo)",
+    "Wins": 445,
+    "Losses": 357
    }
   ],
   "Education": [
@@ -18552,7 +18916,9 @@
     "Start": "2019",
     "End": "2022",
     "Record": "125-99",
-    "WinPct": 0.558
+    "WinPct": 0.558,
+    "Wins": 125,
+    "Losses": 99
    },
    {
     "Organization": "Missouri",
@@ -18655,7 +19021,9 @@
     "Start": "2019",
     "End": "2022",
     "Record": "33-52",
-    "WinPct": 0.388
+    "WinPct": 0.3882,
+    "Wins": 33,
+    "Losses": 52
    }
   ],
   "Education": [
@@ -18804,8 +19172,10 @@
     "Start": "2020",
     "End": "2022",
     "Record": "233-208",
-    "WinPct": 0.528,
-    "Note": "college career (Butler/Iowa/Evansville)"
+    "WinPct": 0.5283,
+    "Note": "college career (Butler/Iowa/Evansville)",
+    "Wins": 233,
+    "Losses": 208
    }
   ],
   "Education": [
@@ -18930,8 +19300,10 @@
     "Start": "2019",
     "End": "2023",
     "Record": "128-139",
-    "WinPct": 0.479,
-    "Note": "college HC career (D-I + D-II)"
+    "WinPct": 0.4794,
+    "Note": "college HC career (D-I + D-II)",
+    "Wins": 128,
+    "Losses": 139
    }
   ],
   "Education": [
@@ -19022,8 +19394,10 @@
     "Start": "2019",
     "End": "2022",
     "Record": "156-183",
-    "WinPct": 0.46,
-    "Note": "college HC career (MSMU/Siena/GW)"
+    "WinPct": 0.4602,
+    "Note": "college HC career (MSMU/Siena/GW)",
+    "Wins": 156,
+    "Losses": 183
    }
   ],
   "Education": [
@@ -19161,8 +19535,10 @@
     "Start": "2019",
     "End": "2022",
     "Record": "167-172",
-    "WinPct": 0.493,
-    "Note": "college HC career (Siena + GSU)"
+    "WinPct": 0.4926,
+    "Note": "college HC career (Siena + GSU)",
+    "Wins": 167,
+    "Losses": 172
    },
    {
     "Organization": "SMU",
@@ -19307,7 +19683,9 @@
     "Start": "2019",
     "End": "2023",
     "Record": "27-84",
-    "WinPct": 0.243
+    "WinPct": 0.2432,
+    "Wins": 27,
+    "Losses": 84
    }
   ],
   "Education": [
@@ -19413,7 +19791,9 @@
     "Start": "2019",
     "End": null,
     "Record": "97-107",
-    "WinPct": 0.475
+    "WinPct": 0.4755,
+    "Wins": 97,
+    "Losses": 107
    }
   ],
   "Education": [
@@ -19574,8 +19954,10 @@
     "Start": "2019",
     "End": "2021",
     "Record": "197-278",
-    "WinPct": 0.415,
-    "Note": "college career (PVAM + IUPUI)"
+    "WinPct": 0.4147,
+    "Note": "college career (PVAM + IUPUI)",
+    "Wins": 197,
+    "Losses": 278
    },
    {
     "Organization": "Dallas College Eastfield",
@@ -19686,7 +20068,9 @@
     "Start": "2019",
     "End": "2023",
     "Record": "28-89",
-    "WinPct": 0.239
+    "WinPct": 0.2393,
+    "Wins": 28,
+    "Losses": 89
    },
    {
     "Organization": "Western Colorado",
@@ -19808,8 +20192,10 @@
     "Start": "2019",
     "End": null,
     "Record": "411-264",
-    "WinPct": 0.609,
-    "Note": "NCAA DII career"
+    "WinPct": 0.6089,
+    "Note": "NCAA DII career",
+    "Wins": 411,
+    "Losses": 264
    }
   ],
   "Education": [
@@ -19891,8 +20277,10 @@
     "Start": "2019",
     "End": "2023",
     "Record": "70-82",
-    "WinPct": 0.461,
-    "Note": "college HC career"
+    "WinPct": 0.4605,
+    "Note": "college HC career",
+    "Wins": 70,
+    "Losses": 82
    },
    {
     "Organization": "South Florida",
@@ -20003,8 +20391,10 @@
     "Start": "1997",
     "End": "2019",
     "Record": "582-319",
-    "WinPct": 0.646,
-    "Note": "NCAA career"
+    "WinPct": 0.6459,
+    "Note": "NCAA career",
+    "Wins": 582,
+    "Losses": 319
    },
    {
     "Organization": "Lipscomb",
@@ -20105,8 +20495,10 @@
     "Start": "2019",
     "End": "2024",
     "Record": "90-184",
-    "WinPct": 0.328,
-    "Note": "college career (Nyack + UMES)"
+    "WinPct": 0.3285,
+    "Note": "college career (Nyack + UMES)",
+    "Wins": 90,
+    "Losses": 184
    }
   ],
   "Education": [
@@ -20235,8 +20627,10 @@
     "Start": "2019",
     "End": "2024",
     "Record": "97-123",
-    "WinPct": 0.441,
-    "Note": "college career (Centenary + Mercer)"
+    "WinPct": 0.4409,
+    "Note": "college career (Centenary + Mercer)",
+    "Wins": 97,
+    "Losses": 123
    },
    {
     "Organization": "Georgia Tech",
@@ -20324,8 +20718,10 @@
     "Start": "2019",
     "End": null,
     "Record": "184-124",
-    "WinPct": 0.597,
-    "Note": "Merrimack tenures (2019-, per current record)"
+    "WinPct": 0.5974,
+    "Note": "Merrimack tenures (2019-, per current record)",
+    "Wins": 184,
+    "Losses": 124
    }
   ],
   "Education": [
@@ -20631,7 +21027,9 @@
     "Start": "2019",
     "End": "2023",
     "Record": "138-85",
-    "WinPct": 0.619
+    "WinPct": 0.6188,
+    "Wins": 138,
+    "Losses": 85
    },
    {
     "Organization": "Utah State",
@@ -20775,8 +21173,10 @@
     "Start": "2019",
     "End": null,
     "Record": "133-134",
-    "WinPct": 0.498,
-    "Note": "college HC career (Binghamton + Morgan State)"
+    "WinPct": 0.4981,
+    "Note": "college HC career (Binghamton + Morgan State)",
+    "Wins": 133,
+    "Losses": 134
    }
   ],
   "Education": [
@@ -21210,8 +21610,10 @@
     "Start": "2019",
     "End": null,
     "Record": "373-283",
-    "WinPct": 0.569,
-    "Note": "NCAA DII career"
+    "WinPct": 0.5686,
+    "Note": "NCAA DII career",
+    "Wins": 373,
+    "Losses": 283
    }
   ],
   "Education": [
@@ -21306,7 +21708,9 @@
     "Start": "2006",
     "End": "2018",
     "Record": "277-110",
-    "WinPct": 0.715
+    "WinPct": 0.7158,
+    "Wins": 277,
+    "Losses": 110
    },
    {
     "Organization": "Northern Arizona",
@@ -21419,8 +21823,10 @@
     "Start": "2019",
     "End": null,
     "Record": "305-201",
-    "WinPct": 0.603,
-    "Note": "college career (WKU/SC/UNK)"
+    "WinPct": 0.6028,
+    "Note": "college career (WKU/SC/UNK)",
+    "Wins": 305,
+    "Losses": 201
    }
   ],
   "Education": [
@@ -21547,8 +21953,10 @@
     "Start": "2019",
     "End": null,
     "Record": "184-135",
-    "WinPct": 0.577,
-    "Note": "college career (Stony Brook + Ohio)"
+    "WinPct": 0.5768,
+    "Note": "college career (Stony Brook + Ohio)",
+    "Wins": 184,
+    "Losses": 135
    }
   ],
   "Education": [
@@ -21624,7 +22032,9 @@
     "Start": "2019",
     "End": null,
     "Record": "77-140",
-    "WinPct": 0.355
+    "WinPct": 0.3548,
+    "Wins": 77,
+    "Losses": 140
    }
   ],
   "Education": [
@@ -21772,7 +22182,9 @@
     "Start": "2019",
     "End": null,
     "Record": "105-116",
-    "WinPct": 0.475
+    "WinPct": 0.4751,
+    "Wins": 105,
+    "Losses": 116
    }
   ],
   "Education": [
@@ -21998,7 +22410,9 @@
     "Start": "2019",
     "End": "2022",
     "Record": "160-77",
-    "WinPct": 0.675
+    "WinPct": 0.6751,
+    "Wins": 160,
+    "Losses": 77
    },
    {
     "Organization": "Florida",
@@ -22302,7 +22716,9 @@
     "Start": "2019",
     "End": null,
     "Record": "95-123",
-    "WinPct": 0.436
+    "WinPct": 0.4358,
+    "Wins": 95,
+    "Losses": 123
    }
   ],
   "Education": [
@@ -22444,7 +22860,9 @@
     "End": "2011",
     "Record": "511-189",
     "WinPct": 0.73,
-    "Note": "high school"
+    "Note": "high school",
+    "Wins": 511,
+    "Losses": 189
    },
    {
     "Organization": "Jones County JC",
@@ -22452,8 +22870,10 @@
     "Start": "2012",
     "End": "2014",
     "Record": "45-13",
-    "WinPct": 0.776,
-    "Note": "junior college"
+    "WinPct": 0.7759,
+    "Note": "junior college",
+    "Wins": 45,
+    "Losses": 13
    },
    {
     "Organization": "Southeastern Louisiana",
@@ -22467,8 +22887,10 @@
     "Start": "2019",
     "End": null,
     "Record": "170-215",
-    "WinPct": 0.442,
-    "Note": "college career (SELA + Southern Miss)"
+    "WinPct": 0.4416,
+    "Note": "college career (SELA + Southern Miss)",
+    "Wins": 170,
+    "Losses": 215
    }
   ],
   "Education": [
@@ -22659,7 +23081,9 @@
     "End": null,
     "Record": "253-252",
     "WinPct": 0.501,
-    "Note": "college career (Marshall + UCF + Stetson)"
+    "Note": "college career (Marshall + UCF + Stetson)",
+    "Wins": 253,
+    "Losses": 252
    }
   ],
   "Education": [
@@ -22779,8 +23203,10 @@
     "Start": "2019",
     "End": null,
     "Record": "268-271",
-    "WinPct": 0.497,
-    "Note": "college career (all HC stints)"
+    "WinPct": 0.4972,
+    "Note": "college career (all HC stints)",
+    "Wins": 268,
+    "Losses": 271
    }
   ],
   "Education": [
@@ -22943,8 +23369,10 @@
     "Start": "2019",
     "End": "2026",
     "Record": "228-264",
-    "WinPct": 0.463,
-    "Note": "college career (South Ala + Arkansas + Tenn Tech)"
+    "WinPct": 0.4634,
+    "Note": "college career (South Ala + Arkansas + Tenn Tech)",
+    "Wins": 228,
+    "Losses": 264
    }
   ],
   "Education": [
@@ -23080,8 +23508,10 @@
     "Start": "2019",
     "End": "2025",
     "Record": "385-249",
-    "WinPct": 0.607,
-    "Note": "college career"
+    "WinPct": 0.6073,
+    "Note": "college career",
+    "Wins": 385,
+    "Losses": 249
    },
    {
     "Organization": "Maryland",
@@ -23276,8 +23706,10 @@
     "Start": "2019",
     "End": null,
     "Record": "552-418",
-    "WinPct": 0.569,
-    "Note": "combined college career"
+    "WinPct": 0.5691,
+    "Note": "combined college career",
+    "Wins": 552,
+    "Losses": 418
    }
   ],
   "Education": [
@@ -23390,8 +23822,10 @@
     "Start": "2019",
     "End": null,
     "Record": "527-247",
-    "WinPct": 0.681,
-    "Note": "combined college career"
+    "WinPct": 0.6809,
+    "Note": "combined college career",
+    "Wins": 527,
+    "Losses": 247
    }
   ],
   "Education": [
@@ -23524,8 +23958,10 @@
     "Start": "2019",
     "End": "2022",
     "Record": "155-133",
-    "WinPct": 0.538,
-    "Note": "college career (Wright St + UMKC)"
+    "WinPct": 0.5382,
+    "Note": "college career (Wright St + UMKC)",
+    "Wins": 155,
+    "Losses": 133
    },
    {
     "Organization": "Eastern Michigan",
@@ -23663,8 +24099,10 @@
     "Start": "2019",
     "End": "2021",
     "Record": "223-115",
-    "WinPct": 0.66,
-    "Note": "college career (SDSU + UNLV + Iowa State)"
+    "WinPct": 0.6598,
+    "Note": "college career (SDSU + UNLV + Iowa State)",
+    "Wins": 223,
+    "Losses": 115
    },
    {
     "Organization": "Iowa State",
@@ -23971,8 +24409,10 @@
     "Start": "2019",
     "End": null,
     "Record": "422-342",
-    "WinPct": 0.552,
-    "Note": "college career (Wofford + Virginia Tech)"
+    "WinPct": 0.5524,
+    "Note": "college career (Wofford + Virginia Tech)",
+    "Wins": 422,
+    "Losses": 342
    }
   ],
   "Education": [
@@ -24158,7 +24598,9 @@
     "Start": "2019",
     "End": "2024",
     "Record": "56-91",
-    "WinPct": 0.381
+    "WinPct": 0.381,
+    "Wins": 56,
+    "Losses": 91
    }
   ],
   "Education": [
@@ -24261,7 +24703,9 @@
     "Start": "2019",
     "End": "2022",
     "Record": "58-41",
-    "WinPct": 0.586
+    "WinPct": 0.5859,
+    "Wins": 58,
+    "Losses": 41
    },
    {
     "Organization": "Lassiter HS (GA)",
@@ -24539,8 +24983,10 @@
     "Start": "2025",
     "End": null,
     "Record": "73-108",
-    "WinPct": 0.403,
-    "Note": "college career (Alcorn + Chicago St)"
+    "WinPct": 0.4033,
+    "Note": "college career (Alcorn + Chicago St)",
+    "Wins": 73,
+    "Losses": 108
    }
   ],
   "Education": [
@@ -24610,8 +25056,10 @@
     "Start": "2005",
     "End": "2025",
     "Record": "423-192",
-    "WinPct": 0.688,
-    "Note": "NCAA DII career"
+    "WinPct": 0.6878,
+    "Note": "NCAA DII career",
+    "Wins": 423,
+    "Losses": 192
    }
   ],
   "Education": [
@@ -24749,7 +25197,9 @@
     "Start": "2020",
     "End": "2021",
     "Record": "13-12",
-    "WinPct": 0.52
+    "WinPct": 0.52,
+    "Wins": 13,
+    "Losses": 12
    }
   ],
   "Education": [
@@ -24882,7 +25332,9 @@
     "Start": "2020",
     "End": "2023",
     "Record": "42-44",
-    "WinPct": 0.488
+    "WinPct": 0.4884,
+    "Wins": 42,
+    "Losses": 44
    }
   ],
   "Education": [
@@ -25219,8 +25671,10 @@
     "Start": "2007",
     "End": "2013",
     "Record": "214-173",
-    "WinPct": null,
-    "Note": "combined high school career"
+    "WinPct": 0.553,
+    "Note": "combined high school career",
+    "Wins": 214,
+    "Losses": 173
    },
    {
     "Organization": "UIC",
@@ -25228,8 +25682,10 @@
     "Start": "2020",
     "End": "2024",
     "Record": "47-70",
-    "WinPct": 0.401,
-    "Note": "college career"
+    "WinPct": 0.4017,
+    "Note": "college career",
+    "Wins": 47,
+    "Losses": 70
    }
   ],
   "Education": [
@@ -25382,8 +25838,10 @@
     "Start": "2020",
     "End": "2023",
     "Record": "914-318",
-    "WinPct": 0.742,
-    "Note": "college career total"
+    "WinPct": 0.7419,
+    "Note": "college career total",
+    "Wins": 914,
+    "Losses": 318
    },
    {
     "Organization": "St. John's",
@@ -25526,8 +25984,10 @@
     "Start": "2024",
     "End": null,
     "Record": "267-160",
-    "WinPct": 0.625,
-    "Note": "college career (Georgia Southern + JMU + Vanderbilt)"
+    "WinPct": 0.6253,
+    "Note": "college career (Georgia Southern + JMU + Vanderbilt)",
+    "Wins": 267,
+    "Losses": 160
    }
   ],
   "Education": [
@@ -25650,7 +26110,9 @@
     "Start": "2020",
     "End": null,
     "Record": "87-90",
-    "WinPct": 0.492
+    "WinPct": 0.4915,
+    "Wins": 87,
+    "Losses": 90
    }
   ],
   "Education": [
@@ -25728,8 +26190,10 @@
     "Start": "2008",
     "End": "2014",
     "Record": "152-45",
-    "WinPct": 0.772,
-    "Note": "NJCAA career"
+    "WinPct": 0.7716,
+    "Note": "NJCAA career",
+    "Wins": 152,
+    "Losses": 45
    },
    {
     "Organization": "Northern Colorado",
@@ -25737,8 +26201,10 @@
     "Start": "2020",
     "End": null,
     "Record": "109-83",
-    "WinPct": 0.568,
-    "Note": "NCAA D1 career"
+    "WinPct": 0.5677,
+    "Note": "NCAA D1 career",
+    "Wins": 109,
+    "Losses": 83
    }
   ],
   "Education": [
@@ -25939,8 +26405,10 @@
     "Start": "2021",
     "End": null,
     "Record": "409-356",
-    "WinPct": 0.535,
-    "Note": "combined college career"
+    "WinPct": 0.5346,
+    "Note": "combined college career",
+    "Wins": 409,
+    "Losses": 356
    }
   ],
   "Education": [
@@ -26025,8 +26493,10 @@
     "Start": "2008",
     "End": "2020",
     "Record": "332-74",
-    "WinPct": 0.818,
-    "Note": "high school career"
+    "WinPct": 0.8177,
+    "Note": "high school career",
+    "Wins": 332,
+    "Losses": 74
    },
    {
     "Organization": "Samford",
@@ -26040,8 +26510,10 @@
     "Start": "2025",
     "End": null,
     "Record": "121-64",
-    "WinPct": 0.654,
-    "Note": "college career (Samford + Texas A&M)"
+    "WinPct": 0.6541,
+    "Note": "college career (Samford + Texas A&M)",
+    "Wins": 121,
+    "Losses": 64
    }
   ],
   "Education": [
@@ -26129,7 +26601,9 @@
     "Start": "2020",
     "End": null,
     "Record": "94-98",
-    "WinPct": 0.49
+    "WinPct": 0.4896,
+    "Wins": 94,
+    "Losses": 98
    }
   ],
   "Education": [
@@ -26305,7 +26779,9 @@
     "Start": "2015",
     "End": "2020",
     "Record": "69-86",
-    "WinPct": 0.4452
+    "WinPct": 0.4452,
+    "Wins": 69,
+    "Losses": 86
    },
    {
     "Organization": "Tennessee Martin",
@@ -26313,7 +26789,9 @@
     "Start": "2020",
     "End": "2021",
     "Record": "8-16",
-    "WinPct": 0.3333
+    "WinPct": 0.3333,
+    "Wins": 8,
+    "Losses": 16
    }
   ],
   "PostseasonExperience": [
@@ -26420,7 +26898,9 @@
     "Start": "2020",
     "End": null,
     "Record": "88-68",
-    "WinPct": 0.5641
+    "WinPct": 0.5641,
+    "Wins": 88,
+    "Losses": 68
    }
   ],
   "PostseasonExperience": [
@@ -26507,7 +26987,9 @@
     "Start": "2005",
     "End": "2006",
     "Record": "21-13",
-    "WinPct": 0.6176
+    "WinPct": 0.6176,
+    "Wins": 21,
+    "Losses": 13
    }
   ],
   "PostseasonExperience": [
@@ -26625,7 +27107,9 @@
     "Start": "2020",
     "End": "2025",
     "Record": "89-63",
-    "WinPct": 0.5855
+    "WinPct": 0.5855,
+    "Wins": 89,
+    "Losses": 63
    }
   ],
   "PostseasonExperience": [
@@ -26716,7 +27200,9 @@
     "End": "2020",
     "Record": "159-56",
     "WinPct": 0.7395,
-    "Note": "Division II (CCAA)"
+    "Note": "Division II (CCAA)",
+    "Wins": 159,
+    "Losses": 56
    },
    {
     "Organization": "UC San Diego",
@@ -26725,7 +27211,9 @@
     "End": "2025",
     "Record": "81-63",
     "WinPct": 0.5625,
-    "Note": "Division I (Big West)"
+    "Note": "Division I (Big West)",
+    "Wins": 81,
+    "Losses": 63
    }
   ],
   "PostseasonExperience": [
@@ -26801,7 +27289,9 @@
     "End": null,
     "Record": "133-54",
     "WinPct": 0.7112,
-    "Note": "Through 2025-26"
+    "Note": "Through 2025-26",
+    "Wins": 133,
+    "Losses": 54
    }
   ],
   "PostseasonExperience": [
@@ -26870,7 +27360,9 @@
     "Start": "1993",
     "End": "2005",
     "Record": "284-128",
-    "WinPct": 0.6893
+    "WinPct": 0.6893,
+    "Wins": 284,
+    "Losses": 128
    }
   ],
   "PostseasonExperience": [
@@ -27002,7 +27494,9 @@
     "Start": "1995",
     "End": "1998",
     "Record": "68-28",
-    "WinPct": 0.7083
+    "WinPct": 0.7083,
+    "Wins": 68,
+    "Losses": 28
    },
    {
     "Organization": "Northwest Florida State",
@@ -27010,7 +27504,9 @@
     "Start": "2011",
     "End": "2013",
     "Record": "62-6",
-    "WinPct": 0.9118
+    "WinPct": 0.9118,
+    "Wins": 62,
+    "Losses": 6
    },
    {
     "Organization": "East Tennessee State",
@@ -27018,7 +27514,9 @@
     "Start": "2015",
     "End": "2020",
     "Record": "130-43",
-    "WinPct": 0.7514
+    "WinPct": 0.7514,
+    "Wins": 130,
+    "Losses": 43
    },
    {
     "Organization": "Wake Forest",
@@ -27026,7 +27524,9 @@
     "Start": "2020",
     "End": null,
     "Record": "116-84",
-    "WinPct": 0.58
+    "WinPct": 0.58,
+    "Wins": 116,
+    "Losses": 84
    }
   ],
   "PostseasonExperience": [
@@ -27168,7 +27668,9 @@
     "Start": "2005",
     "End": "2016",
     "Record": "184-170",
-    "WinPct": 0.5198
+    "WinPct": 0.5198,
+    "Wins": 184,
+    "Losses": 170
    },
    {
     "Organization": "Western Illinois",
@@ -27176,7 +27678,9 @@
     "Start": "2020",
     "End": "2023",
     "Record": "39-45",
-    "WinPct": 0.4643
+    "WinPct": 0.4643,
+    "Wins": 39,
+    "Losses": 45
    },
    {
     "Organization": "Southern Utah",
@@ -27184,7 +27688,9 @@
     "Start": "2023",
     "End": null,
     "Record": "35-65",
-    "WinPct": 0.35
+    "WinPct": 0.35,
+    "Wins": 35,
+    "Losses": 65
    }
   ],
   "PostseasonExperience": [
@@ -27276,7 +27782,9 @@
     "Start": "2020",
     "End": "2022",
     "Record": "13-39",
-    "WinPct": 0.25
+    "WinPct": 0.25,
+    "Wins": 13,
+    "Losses": 39
    }
   ],
   "PostseasonExperience": [],
