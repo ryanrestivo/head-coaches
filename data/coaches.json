@@ -24580,6 +24580,7 @@
    "https://web.archive.org/web/20200508201724/https://www.thehawkeye.com/news/20200507/jason-shay-takes-reins-at-east-tennessee-state",
    "https://www.cbssports.com/college-basketball/news/college-basketball-coaching-changes-tracker-east-tennessee-state-stays-in-house-for-steve-forbes-replacement/",
    "https://etsubucs.com/sports/mens-basketball/roster/coaches/jason-shay/842",
+   "https://en.wikipedia.org/wiki/Jason_Shay",
    "https://en.wikipedia.org/wiki/Jason_Shay"
   ],
   "ResearchDate": "2026-09-05",
@@ -24588,7 +24589,18 @@
    "Extras": "base salary $250,000, contract runs through 2023; hired 2019 after 5 seasons as assistant; went 13-12 in 2019-20; resigned after the 2020-21 season following the kneeling controversy; successor Desmond Oliver (hired 2021) started at a similar base; successor Brooks Savage signed a new deal at $300,000 (2026)",
    "Sources": "markybillson.medium.com (contract details, 2020), openpayrolls.com (2021 base $250,000), wjhl.com (successor context)"
   },
-  "ReviewNote": "Postseason: as HC — ETSU 13-12 (2020-21), 0 NCAA/SoCon title (none); as ETSU assistant — 2 SoCon reg-champs + 2 SoCon tourney + 2 NCAA; as Tennessee assistant — Elite Eight 2010; as Wisconsin-Milwaukee assistant — Sweet 16 2005 (ETSU official + Wikipedia)."
+  "ReviewNote": "Postseason: as HC — ETSU 13-12 (2020-21), 0 NCAA/SoCon title (none); as ETSU assistant — 2 SoCon reg-champs + 2 SoCon tourney + 2 NCAA; as Tennessee assistant — Elite Eight 2010; as Wisconsin-Milwaukee assistant — Sweet 16 2005 (ETSU official + Wikipedia).",
+  "Playing": [
+   {
+    "Team": "Missouri State",
+    "Position": "Center",
+    "Start": "2010",
+    "End": "2014",
+    "Points": "12.1 PPG (234 games)",
+    "Rebounds": "6.5",
+    "Assists": "2.1"
+   }
+  ]
  },
  {
   "School": "Georgia Southern",
@@ -24754,15 +24766,22 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "1997-98",
+    "Season": "2007-08",
     "Tournament": "NCAA",
-    "Result": "(as Valparaiso player) - buzzer-beater run, 1998 NCAA tournament appearance",
-    "School": "Valparaiso"
+    "Result": "First Round",
+    "School": "UConn"
+   },
+   {
+    "Season": "2009-10",
+    "Tournament": "NCAA",
+    "Result": "Regional Final",
+    "School": "UConn"
    }
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Bryce_Drew",
-   "https://www.sports-reference.com/cbb/coaches/bryce-drew-1.html"
+   "https://www.sports-reference.com/cbb/coaches/bryce-drew-1.html",
+   "https://en.wikipedia.org/wiki/Bryce_Drew"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "2020 GCU hire confirmed; combined HC record (Valpo/Vanderbilt/GCU) not cleanly extracted - flagged. Player: 1998 NBA draft (16th overall, Houston).",
@@ -24770,7 +24789,18 @@
    "AnnualSalary": "$1,800,000 (base, 2018, Vanderbilt)",
    "Extras": "$578K base (2019, fired March); $3.2M total comp (2019); now at Grand Canyon: $1.37M (2025)",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3871, beaconjournal.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "UConn",
+    "Position": "Center",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "13.5 PPG (341 games)",
+    "Rebounds": "6.2",
+    "Assists": "2.1"
+   }
+  ]
  },
  {
   "School": "Green Bay",
@@ -26805,14 +26835,26 @@
    "https://www.cbssports.com/collegebasketball/eye-on-college-basketball/25267435/candid-coaches-the-best-college-basketball-coaching-hire-of-the-2015-offseason/",
    "https://soconsports.com/news/2020/3/4/all-socons-mens-basketball-teams-announced.aspx",
    "https://en.wikipedia.org/wiki/Steve_Forbes_(basketball)",
-   "sportsdata.usatoday.com (Forbes Wake Forest salary)"
+   "sportsdata.usatoday.com (Forbes Wake Forest salary)",
+   "https://en.wikipedia.org/wiki/Steve_Forbes_(basketball)"
   ],
   "ResearchDate": "2026-11-29",
   "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Barton County CC 68-28, Northwest Florida State 62-6, East Tennessee State 130-43, Wake Forest 116-84). Southwestern CC HC stint (1991-93) has NO stated W-L total in the verified source -> no Record attached (no-fabrication rule). 'Wichita State' (2013-15) is an ASSISTANT stint (listed in the article's coaching-career TOC between Northwest Florida State and East Tennessee State), not a head-coaching stop. Education: Southern Arkansas 1988 stated; degree not specified -> null (not fabricated). Wake Forest 116-84 is his cumulative record through the 2025-26 season (he is the incumbent HC on this 2020 appointment row).",
   "Compensation": {
    "AnnualSalary": "$1.11M (2023, partial); $1.65M (2024); $3.11M (2025); $2.34M (2026)",
    "Extras": "Hired April 30, 2020; Wake Forest is private (990 filings)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Vanderbilt",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "9.3 PPG (241 games)",
+    "Rebounds": "2.1",
+    "Assists": "3.4"
+   }
+  ]
  },
  {
   "School": "Western Illinois",
@@ -27224,7 +27266,8 @@
    "https://web.archive.org/web/20170802193157/http://www.broncosports.com/sports/m-baskbl/mtt/jeff_linder_843538.html",
    "https://issuu.com/usfdonsathletics/docs/usf_mens_bball_media_guide",
    "https://en.wikipedia.org/wiki/Jeff_Linder",
-   "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx"
+   "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx",
+   "https://en.wikipedia.org/wiki/Jeff_Linder"
   ],
   "ResearchDate": "2026-11-29",
   "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table — Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles — no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain.",
@@ -27232,7 +27275,18 @@
    "AnnualSalary": "$155,000 (Northern Colorado, 2016-2021)",
    "Extras": "$155K (UNC, 2016-21); $5K for APR >= 930; $5K for GSR >= 68-72%; $5K for GPA >= 2.5-2.7; $2,500 for Academic All-American; $2,500 for camp 120+ teams; prior: Boise State associate head coach (2011-16, 2 NITs, 2014-15 25-9 school record), then Northern Colorado (5 seasons, 2016-21)",
    "Sources": "uncbears.com (salary details), greeleytribune.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Iowa",
+    "Position": "Guard",
+    "Start": "2004",
+    "End": "2008",
+    "Points": "9.4 PPG (256 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.5"
+   }
+  ]
  },
  {
   "School": "Abilene Christian",
