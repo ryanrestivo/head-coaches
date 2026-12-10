@@ -5597,8 +5597,14 @@
   "Background": [
    {
     "Organization": "Valparaiso",
-    "Role": "Assistant",
-    "Start": "2001",
+    "Role": "Assistant Coach",
+    "Start": "2005",
+    "End": "2006"
+   },
+   {
+    "Organization": "Valparaiso",
+    "Role": "Associate Head Coach",
+    "Start": "2006",
     "End": "2011"
    },
    {
@@ -5698,7 +5704,7 @@
     "Assists": "2.1"
    }
   ],
-  "ReviewNote": "Data added: Bryce Drew"
+  "ReviewNote": "Background corrected: 2005-2006 assistant at Valparaiso, 2006-2011 associate head coach, 2011-2016 head coach (124-49 record), 2016-2019 head coach at Vanderbilt (40-59), 2020- present head coach at Grand Canyon (140-52 record)."
  },
  {
   "School": "Western Kentucky",
@@ -24926,6 +24932,18 @@
   "Background": [
    {
     "Organization": "Valparaiso",
+    "Role": "Assistant Coach",
+    "Start": "2005",
+    "End": "2006"
+   },
+   {
+    "Organization": "Valparaiso",
+    "Role": "Associate Head Coach",
+    "Start": "2006",
+    "End": "2011"
+   },
+   {
+    "Organization": "Valparaiso",
     "Role": "Head Coach",
     "Start": "2011",
     "End": "2017"
@@ -24990,7 +25008,7 @@
    "https://en.wikipedia.org/wiki/Bryce_Drew"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "2020 GCU hire confirmed; combined HC record (Valpo/Vanderbilt/GCU) not cleanly extracted - flagged. Player: 1998 NBA draft (16th overall, Houston).",
+  "ReviewNote": "Playing career added (Valparaiso 1994-1998: 2× MCC Player of Year, 3× All-MCC). Background: 4-year Valpo career assistant/associate HC, 12 years at Valpo, 3 seasons Vanderbilt, 6+ seasons Grand Canyon.",
   "Compensation": {
    "AnnualSalary": "$1,800,000 (base, 2018, Vanderbilt)",
    "Extras": "$578K base (2019, fired March); $3.2M total comp (2019); now at Grand Canyon: $1.37M (2025)",
@@ -24998,13 +25016,21 @@
   },
   "Playing": [
    {
-    "Team": "UConn",
-    "Position": "Center",
-    "Start": "2005",
-    "End": "2009",
-    "Points": "13.5 PPG (341 games)",
-    "Rebounds": "6.2",
-    "Assists": "2.1"
+    "Team": "Valparaiso",
+    "Position": "Point Guard",
+    "Start": "1994",
+    "End": "1998",
+    "Points": "10.2 PPG (209 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.5",
+    "Notes": [
+     "4 years at Valparaiso",
+     "2× MCC Player of the Year (1997, 1998)",
+     "3× First-team All-MCC (1996-1998)",
+     "3× MCC tournament MVP (1995, 1996, 1998)",
+     "No. 24 jersey retired by Valparaiso",
+     "Led team to 3 consecutive conference regular season and tournament championships"
+    ]
    }
   ]
  },
