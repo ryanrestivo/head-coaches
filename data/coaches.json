@@ -2397,7 +2397,27 @@
    "https://www.nicollethegators.com/sports/mens-basketball/roster/coaches/richie-riley/",
    "http://www.southlandconference.com/sports/general/2018/6/14/ma_RBMB_0614180612.aspx"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Playing": [
+   {
+    "team": "Eastern Kentucky",
+    "position": "n/a",
+    "start": "2001",
+    "end": "2002",
+    "points": "n/a",
+    "rebounds": "n/a",
+    "assists": "n/a",
+    "honors": [
+     "1 season at Eastern Kentucky (under Travis Ford)",
+     "Sources: en.wikipedia.org/wiki/Richie_Riley"
+    ]
+   }
+  ],
+  "Compensation": {
+   "AnnualSalary": "$332,000 (South Alabama, 2018-2020) → $400,000 (2020-24)",
+   "Extras": "$332K (2018-20, original contract) → $400K (2020-24, ext.); prior: Nicholls head coach (2016-18, Southland co-champ 2018), Clemson assistant (Brad Brownell staff); then South Alabama (4 seasons, 2 20-win seasons)",
+   "Sources": "al.com (salary + extension details), usajaguars.com (hiring details)"
+  }
  },
  {
   "School": "Northern Colorado",
@@ -3789,7 +3809,11 @@
     "UndergraduateDegree": "B.A. Business Administration"
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$4.3M (2026, before extension) -> $6M (10-yr extension, through 2036)",
+   "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard",
+   "Sources": []
+  }
  },
  {
   "School": "Southern Utah",
@@ -5004,7 +5028,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$3.25M (2025-26, first year) -> $4.15M (2026-27, extension)",
+   "Extras": "Contract through 2032; $500K base + $2.25M supplemental + $1.4M licensing; +$100K/yr; Win R64 $25K; buyout scales $15M-> $2M",
+   "Sources": []
+  }
  },
  {
   "School": "UNLV",
@@ -6622,7 +6650,11 @@
    "sports-reference.com/cbb/coaches/lamont-paris-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$3.75M (2025) -> $4M (2026)",
+   "Extras": "Buyout ~$12M (2026); max bonus $765K",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "College of Wooster",
@@ -7105,7 +7137,11 @@
    "http://www.twincities.com/sports/ci_23079049/shooter-now-ex-gophers-assistant-niko-medved-savors"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$3.0M (2025-26, $400K base + $2.6M supplemental) -> $3.2M (2026-27, after raise)",
+   "Extras": "6-yr deal (through 2031-32); $400K base + $2.6M supplemental (+$100K/yr); 17th highest Big Ten pay; $100K raise (2025 ext)",
+   "Sources": []
+  }
  },
  {
   "School": "Duquesne",
@@ -9248,7 +9284,11 @@
    "wikipedia.org/wiki/Chris_Jans"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$2.4M (2023) -> $3.2M (2024) -> $4.2M (2025) -> $4.4M (2026)",
+   "Extras": "Extension through 2027-28; max bonus $825K; buyout $12M (2026); SEC top-half",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Loras",
@@ -9526,7 +9566,11 @@
    "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/chris-holtmann/723"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "(not public — DePaul is private; Holtmann took lower salary to fund roster NIL)",
+   "Extras": "Extension through 2031 (Sept 2026); took lower salary to fund NIL efforts",
+   "Sources": []
+  }
  },
  {
   "School": "Oklahoma St.",
@@ -9991,7 +10035,12 @@
    "https://appstatesports.com/sports/mens-basketball/roster/coaches/dustin-kerns/1217",
    "https://gobluehose.com/sports/mens-basketball/roster/coaches/dustin-kerns/624"
   ],
-  "ResearchDate": "2026-09-05"
+  "ResearchDate": "2026-09-05",
+  "Compensation": {
+   "AnnualSalary": "$375,000 (Appalachian State)",
+   "Extras": "5-yr contract (2019-2024) extended to 2030; +$10K-15K APR bonuses + postseason bonuses (NCAA/NIT/Sun Belt)",
+   "Sources": "s3.us-east-2.amazonaws.com (contract PDF), openpayrolls.com (2025 salary)"
+  }
  },
  {
   "School": "Quinnipiac",
@@ -11322,7 +11371,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$3.7M (first year) -> $4.2M (Year 6); 6-yr contract (2026)",
+   "Extras": "Buyout 70% of remaining salary (~$4M+); annual raise $100K",
+   "Sources": []
+  }
  },
  {
   "School": "Alabama A&M",
@@ -11775,7 +11828,11 @@
    "charlotte49ers.com (Sanchez bio, 973)"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$1,350,000 (2025, interim HC, partial yr); annualized $2,250,000 as interim HC",
+   "Extras": "Interim HC (Oct 29, 2024 - March 12, 2025); NOT retained; 6 mo asst ($450K/yr) + 6 mo interim HC ($2.25M/yr)",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "SUNY Oneonta",
@@ -11991,7 +12048,11 @@
    "https://csurams.com/sports/mens-basketball/roster/coaches/niko-medved/3446"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$3.0M (2025-26, $400K base + $2.6M supplemental) -> $3.2M (2026-27, after raise)",
+   "Extras": "6-yr deal (through 2031-32); $400K base + $2.6M supplemental (+$100K/yr); 17th highest Big Ten pay; $100K raise (2025 ext)",
+   "Sources": []
+  }
  },
  {
   "School": "Connecticut",
@@ -12402,7 +12463,11 @@
    "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$550K base + $3.7M supplemental (2025-26) -> $4.1M supplemental (2029-30); 6-yr $27M deal",
+   "Extras": "6-yr $27M (through 2030-31); $550K base + $3.7M supplemental (+$100K/yr); signing bonus $50K + $25K moving; buyout back $10M (decreasing); Indiana paid his $4.6M WVU buyout",
+   "Sources": []
+  }
  },
  {
   "School": "East Carolina",
@@ -15574,7 +15639,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$2.22M (2024, per Seton Hall 990); 6-yr $24M extension",
+   "Extras": "6-yr $24M extension; Big East Coach of the Year; 60 hrs/wk (990)",
+   "Sources": []
+  }
  },
  {
   "School": "San Diego",
@@ -16819,7 +16888,11 @@
    "en.wikipedia.org/wiki/Rodney_Terry"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "5-yr $15.3M contract (2022, ~$3M/yr); $3.00M (2024-25)",
+   "Extras": "Buyout ~$5.4M (2025); max bonus $450K; fired March 2025 after First Four exit",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "St. Edward's",
@@ -18650,7 +18723,12 @@
      "Sources: sports-reference.com (Christian, MStMarys 2002); basketball.realgm.com (Christian)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$200,000 (Mount St. Mary's, 2012-2018) — Siena 5-yr contract (2018-23)",
+   "Extras": "$200K/yr (Mount St. Mary's, 2012-18); 5-yr Siena contract (2018-23); prior: Mount St. Mary's 6 seasons, 2 NCAA Tournaments (15-seed 2017, 2018); then Siena (fired 2023)",
+   "Sources": "poughkeepsiejournal.com (salary details), apnews.com (hiring details), promethean.siena.edu (contract details)"
+  }
  },
  {
   "School": "Georgia St.",
@@ -18810,7 +18888,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "5-yr $10M contract (2022, ~$2M/yr)",
+   "Extras": "$4.78M total comp (2024, per SMU 990) + $4.27M separation payment (2024)",
+   "Sources": []
+  }
  },
  {
   "School": "Holy Cross",
@@ -20249,7 +20331,11 @@
    "fullertontitans.com (Sprinkle bio, 95)"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$3.2M (2024-25) -> $3.3M -> $3.6M -> $3.8M -> $4.0M -> $4.2M (2029-30)",
+   "Extras": "6-yr (through March 31, 2030); max bonus $900K/yr; buyout: Yr1 $6M, Yr2 $5M, Yr3 $4M, Yr4 $3M, Yr5 $1M",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Montana State",
@@ -22659,7 +22745,11 @@
    "http://www.espn.com/mens-college-basketball/story/_/id/26429544/virginia-tech-williams-taking-texas-job"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$500K base + $4.3M supplemental (2025-26) -> $4.8M supplemental (2030-31); 6-yr $30.3M deal",
+   "Extras": "6-yr (through 2031); base $500K + supplemental $4.3M (+$100K/yr); incentives up to $950K/yr; retention bonus $1M (2031); NO buyout clause",
+   "Sources": []
+  }
  },
  {
   "School": "Troy",
@@ -22737,7 +22827,12 @@
    "https://troytrojans.com/sports/mens-basketball/roster/coaches/scott-cross/1974"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Combined UT Arlington + Troy record not cleanly extracted; 2019 Troy tenure well-documented."
+  "ReviewNote": "Combined UT Arlington + Troy record not cleanly extracted; 2019 Troy tenure well-documented.",
+  "Compensation": {
+   "AnnualSalary": "$2,100,000 (2026-27, Georgia Tech)",
+   "Extras": "5-yr $11.5M contract (2026-2031): $2.1M → $2.2M → $2.3M → $2.4M → $2.5M ($100K/yr raises)",
+   "Sources": "ajc.com (contract details), boydsbets.com (2026-27 salary), reddit.com (contract details)"
+  }
  },
  {
   "School": "Tulane",
@@ -23189,7 +23284,11 @@
    "https://unlvrebels.com/sports/mens-basketball/roster/coaches/tj-otzelberger/3303"
   ],
   "ResearchDate": "2026-09-05",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$4.3M (2026, before extension) -> $6M (10-yr extension, through 2036)",
+   "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard",
+   "Sources": []
+  }
  },
  {
   "School": "Utah Valley",
@@ -23949,7 +24048,12 @@
      "Sources: sports-reference.com/cbb/players/mo-williams-1.html; basketball-reference.com/players/w/willima01.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$500,000 (2026-27, 2027-28, Kentucky)",
+   "Extras": "2-yr contract (2026-2028); + postseason bonuses: $20K (Sweet 16), $30K (Elite 8), $50K (Final 4), $100K (National Title); prior: Jackson State head coach",
+   "Sources": "kentucky.com (contract details), hbcusports.com (contract details)"
+  }
  },
  {
   "School": "Alcorn St.",
@@ -24433,7 +24537,12 @@
    "https://www.sports-reference.com/cbb/coaches/bryce-drew-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "2020 GCU hire confirmed; combined HC record (Valpo/Vanderbilt/GCU) not cleanly extracted - flagged. Player: 1998 NBA draft (16th overall, Houston)."
+  "ReviewNote": "2020 GCU hire confirmed; combined HC record (Valpo/Vanderbilt/GCU) not cleanly extracted - flagged. Player: 1998 NBA draft (16th overall, Houston).",
+  "Compensation": {
+   "AnnualSalary": "$1,800,000 (base, 2018, Vanderbilt)",
+   "Extras": "$578K base (2019, fired March); $3.2M total comp (2019); now at Grand Canyon: $1.37M (2025)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3871, beaconjournal.com (salary details)"
+  }
  },
  {
   "School": "Green Bay",
@@ -24983,7 +25092,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$2.71M (2024, partial year, per PC 990)",
+   "Extras": "$2.48M base + $100K bonuses (2024); private school (full contract not public); signed extension after 2026 season",
+   "Sources": []
+  }
  },
  {
   "School": "Loyola Marymount",
@@ -26886,7 +26999,12 @@
    "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx"
   ],
   "ResearchDate": "2026-11-29",
-  "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table — Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles — no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain."
+  "ReviewNote": "Two clean per-stop head-coaching totals from the Wikipedia record table — Northern Colorado 80-50 (.615, 2016-20) and Wyoming 63-59 (.516, 2020-24); both attached. Career overall 143-109 (.567). All earlier stints (Colorado asst. director of basketball ops 2000-01, Emporia State, Midland, Weber State, San Francisco, Boise State) were ASSISTANT / non-head roles — no head-coaching records for those. The CSV row 'Wyoming 2020, prev Northern Colorado / Head Coach' matches (he came straight off a 4-yr Northern Colorado HC stint). Education: no college/degree stated in the verified source (played at Mesa State 1995-96 and Western State 1997-2000, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CIT champion 2017-18 (Northern Colorado) and NCAA First Four 2021-22 (Wyoming), both per the record tables. Note: the kauffmansports + broncosports links are Wayback-archived (originals 2016/2017); the live URL is the same domain.",
+  "Compensation": {
+   "AnnualSalary": "$155,000 (Northern Colorado, 2016-2021)",
+   "Extras": "$155K (UNC, 2016-21); $5K for APR >= 930; $5K for GSR >= 68-72%; $5K for GPA >= 2.5-2.7; $2,500 for Academic All-American; $2,500 for camp 120+ teams; prior: Boise State associate head coach (2011-16, 2 NITs, 2014-15 25-9 school record), then Northern Colorado (5 seasons, 2016-21)",
+   "Sources": "uncbears.com (salary details), greeleytribune.com (salary details)"
+  }
  },
  {
   "School": "Abilene Christian",
@@ -28178,7 +28296,12 @@
      "Sources: sports-reference.com/cbb/players/pat-kelsey-1.html"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,300,000 (2025-26, Louisville)",
+   "Extras": "$2.3M (2024-25) → $3.3M (2025-26, 1-yr extension + $1M raise); contract through 2030; + $50K signing bonus",
+   "Sources": "courier-journal.com (contract details), espn.com (extension details), sportsdata.usatoday.com (salary details)"
+  }
  },
  {
   "School": "Chicago St.",
@@ -29426,7 +29549,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$1.1M (2022, first year) -> $1.7M (2023) -> $1.79M (FY2024, 990)",
+   "Extras": "Highest-paid Villanova employee (FY2024); succeeded Jay Wright (retired 2022)",
+   "Sources": []
+  }
  },
  {
   "School": "George Mason",
@@ -29517,7 +29644,11 @@
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "CSV row '2021 George Mason A10, Previous = Tennessee / Assistant Coach' matches: named the 11th GMU head coach March 23, 2021 (official GMU PR, full text verified) coming from Tennessee, where he was an assistant under Rick Barnes (hired April 2019). GMU record 34-29 (.540) attached: stated by the AP wire ('34-29 in two seasons at George Mason'), the Providence Journal ('He finished 34-29 with the Patriots, including 20-13 in 2022-23'), NBC Sports, the Wikipedia record table, and stats.ncaa.org; season split 14-16 (2021-22) + 20-13 (2022-23) per the Wikipedia table and stats.ncaa.org (14+20=34, 16+13=29 sums exactly). Left for Providence (16th head coach, March 23, 2023, friars.com bio verified live 200). Providence 2023-26 record 48-52 (.480) attached: stated in the stats.ncaa.org coaching summary ('Providence | 3 | 48-52 (.480)'); tenure end 2026 per the Wikipedia career history ('2023-2026: Providence'). Current-status FLAG: Wikipedia prose says that in April 2026 he was hired as an assistant at North Carolina under Michael Malone and 'later that month, he informed UNC that he no longer wished to pursue the position' - so as of this research date his current employer is UNKNOWN; no current Background entry added. Postseason: 2023-24 NIT berth at Providence (friars.com bio: 'the Friars earned six quad one victories and advanced to the NIT', 21-14 first season); no NCAA/NIT/CBI appearance is stated for his GMU seasons or Providence 2024-25/2025-26 in my sources - conference-tournament results (A-10 second round 2021-22, quarterfinal 2022-23) omitted per the national-postseason-only convention. Background per the Tennessee 'English File' + GMU/Providence bios: Tulsa 2015-16 director of player development (the 2016 NCAA Tournament bid was as assistant staff - team result, excluded), Tulsa assistant 2016-17, Colorado assistant 2017-19 (NIT quarterfinal 2019 was as an assistant - excluded), Tennessee assistant 2019-21 (NCAA No. 5 seed 2021 was as an assistant - excluded). Education: 'degree in general studies from Missouri in 2012' (all official bios; B.A./B.S. type not stated - not fabricated). Playing career (Missouri 2008-12, 2012 NBA Draft 44th overall, Detroit Pistons 2012-13, two years overseas, brief Chicago Bulls stint 2014) is a playing career - excluded per the coaching-only rubric. Sources verified live 200: GMU roster bio, Providence roster bio; the GMU PR, Wikipedia, stats.ncaa.org and the AP/NBC/ProJ articles verified via full-text search results.",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$1.93M (2023-24); $3.02M (2024, per PC 990)",
+   "Extras": "6-yr extension (2024, through 2029-30); buyout $8-9M (fired after 3 seasons, March 2026)",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Missouri",
@@ -31368,7 +31499,12 @@
      "Under Gene Keady"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$3,000,000 (2019-20, Missouri — reduced 10% May-Jul 2020)",
+   "Extras": "Now at Missouri State: $600K (2024-25) → $625K (2025-26) 5-yr contract through 2029",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2668, news-leader.com (Missouri State contract)"
+  }
  },
  {
   "School": "Montana",
@@ -32156,7 +32292,12 @@
    "http://mercerbears.com/staff-directory/ryan-ridder/2637"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Postseason: as HC — Tennessee Martin 48-47 (2021-24), OVC reg-champ 2023-24 (shared) + OVC tourney No. 2 seed, OVC semifinals 2022-23, 0 NCAA; earlier at Bethune-Cookman — MEAC reg-champ 2017-18 (the MEAC crown), 0 NCAA (SR + Mercer bio)."
+  "ReviewNote": "Postseason: as HC — Tennessee Martin 48-47 (2021-24), OVC reg-champ 2023-24 (shared) + OVC tourney No. 2 seed, OVC semifinals 2022-23, 0 NCAA; earlier at Bethune-Cookman — MEAC reg-champ 2017-18 (the MEAC crown), 0 NCAA (SR + Mercer bio).",
+  "Compensation": {
+   "AnnualSalary": "$147,135 (Bethune Cookman, 2017)",
+   "Extras": "$147K (BCU, 2017); prior: Daytona State (4 seasons, 95 wins, 4 Mid-Florida Conference championships), then Bethune Cookman (2 seasons, 2017-19)",
+   "Sources": "projects.propublica.org (Form 990 data), bcuathletics.com (hiring details)"
+  }
  },
  {
   "School": "Texas",
@@ -32264,7 +32405,11 @@
    "okstate.com (Lutz bio, 3745)"
   ],
   "ResearchDate": "2026-11-30",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$2.4M (2025) -> $2.55M (2026)",
+   "Extras": "Max bonus $600K; buyout ~$6.4M (2026); one of the lowest Big 12 salaries",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Texas Lutheran",
@@ -32602,7 +32747,12 @@
    "https://utrgvrider.com/a-story-far-from-finished",
    "https://letsgopeay.com/coaches.aspx?rc=583&amp;path=mbball"
   ],
-  "ResearchDate": "2026-11-30"
+  "ResearchDate": "2026-11-30",
+  "Compensation": {
+   "AnnualSalary": "~$270,000 (Austin Peay, 2017)",
+   "Extras": "5-yr $1.35M contract (2017); then UTRGV: $320K/yr; paid $250K to resign (2024)",
+   "Sources": "theleafchronicle.com (contract details), progresstimes.net (UTRGV salary + buyout)"
+  }
  },
  {
   "School": "UTEP",
@@ -32779,7 +32929,11 @@
    "virginiasports.com (Odom bio, 2026-27)"
   ],
   "ResearchDate": "2026-11-30",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$3.25M (2025-26, first year) -> $4.15M (2026-27, extension)",
+   "Extras": "Contract through 2032; $500K base + $2.25M supplemental + $1.4M licensing; +$100K/yr; Win R64 $25K; buyout scales $15M-> $2M",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Hampden-Sydney",
@@ -33365,7 +33519,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$767,820 (5-yr base + guaranteed incentives)",
+   "Extras": "5-yr contract; retention bonus $100K (Yr1) + $25K/yr; incentives: $10K conf title, $25K conf tourney/at-large",
+   "Sources": []
+  }
  },
  {
   "School": "Marquette",
@@ -33541,7 +33699,14 @@
    }
   ],
   "HeadCoachingRecords": [],
-  "PostseasonExperience": [],
+  "PostseasonExperience": [
+   {
+    "season": "2025-26",
+    "tournament": "Big Ten",
+    "result": "Tournament Second Round",
+    "school": "Indiana"
+   }
+  ],
   "Sources": [
    "https://en.wikipedia.org/wiki/List_of_Grand_Canyon_Antelopes_men%27s_basketball_head_coaches",
    "https://gculopes.com/sports/mens-basketball/coaches/year",
@@ -33554,7 +33719,11 @@
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Postseason: no cited D2 postseason found at Grand Canyon (D2 era, 2004-07, CCAA/PacWest; SR tracks D1 only). Later D1 career for context — Drake: MVC reg-champ 2018-19 + 2 MVC tourney champs + 3 NCAAs (2020-21/2022-23/2023-24), 2x MVC COY; West Virginia (2024-25); Indiana (2025-present) (SR + IU).",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$550K base + $3.7M supplemental (2025-26) -> $4.1M supplemental (2029-30); 6-yr $27M deal",
+   "Extras": "6-yr $27M (through 2030-31); $550K base + $3.7M supplemental (+$100K/yr); signing bonus $50K + $25K moving; buyout back $10M (decreasing); Indiana paid his $4.6M WVU buyout",
+   "Sources": []
+  }
  },
  {
   "School": "Valparaiso",
@@ -34818,7 +34987,11 @@
    "en.wikipedia.org/wiki/Kevin_Willard"
   ],
   "ResearchDate": "2026-11-30",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$4,000,000 (current)",
+   "Extras": "7-yr extension (March 2022, through 2029); buyout $19,350,000; max bonus $695,000",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Western Kentucky + Pittsburgh",
@@ -34927,7 +35100,12 @@
    "https://getsomemaction.com/news/2022/3/31/mens-basketball-travis-steele-named-miami-basketball-head-coach.aspx",
    "https://goxavier.com/news/2018/3/31/travis-steele-is-xaviers-new-head-mens-basketball-coach"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "~$1,700,000 (Xavier, 2018-2023)",
+   "Extras": "$1,696,282 (Xavier, 2022, 5-yr contract 2018-23); prior: Xavier assistant (10 seasons, 9 under Chris Mack, associate HC 2015-18), Indiana assistant (2006-08, John Calipari staff); brother of Akron HC John Groce; then Xavier (2 seasons, 51-37, fired 2020)",
+   "Sources": "sportsdata.usatoday.com (salary data), cbssports.com (hiring details), wcpo.com (hiring details)"
+  }
  },
  {
   "School": "Milwaukee",
@@ -35521,7 +35699,12 @@
    "https://www.sports-reference.com/cbb/coaches/david-patrick-1.html",
    "https://en.wikipedia.org/wiki/David_Patrick_(basketball)"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$261,000 (UC Riverside, 2018-2023)",
+   "Extras": "5-yr $261K/yr contract (UC Riverside, 2018-23) + performance clauses; prior: TCU assistant (2 seasons, Jamie Dixon staff), LSU assistant, Saint Mary's assistant, Nicholls St. assistant; then UC Riverside (5 seasons)",
+   "Sources": "pressenterprise.com (contract details), highlandernews.org (hiring details)"
+  }
  },
  {
   "School": "Saint Peter's",
@@ -36487,7 +36670,12 @@
    "https://bgsufalcons.com/documents/download/2025/3/27/MBB_Record_Book.pdf",
    "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$246,108 (2023, Southern Utah)",
+   "Extras": "$149K (early) → $246K (2023); extension through 2027; Big Sky Coach of the Year (2021)",
+   "Sources": "openpayrolls.com (payroll records), bozemandailychronicle.com (salary chart), suutbirds.com (extension details)"
+  }
  },
  {
   "School": "Bryant",
@@ -36669,7 +36857,27 @@
    "https://www.basketball-reference.com/coaches/madsema01c.html",
    "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "team": "Stanford",
+    "position": "n/a",
+    "start": "n/a",
+    "end": "n/a",
+    "points": "n/a",
+    "rebounds": "n/a",
+    "assists": "n/a",
+    "honors": [
+     "Former Stanford standout",
+     "Sources: midutahradio.com"
+    ]
+   }
+  ],
+  "Compensation": {
+   "AnnualSalary": "$225,000 (Utah Valley)",
+   "Extras": "Contract runs through 3/15/2022; Receives $25,000 for securing $150,000 in guarantee game compensation. Receives a $25,000 retention bonus. Has bonuses for both total attendance and student attendance. Receives $5,000 for winning a buy game against an out-of-state opponent. Receives $10,000 for winning 20 games. Receives $5,000 for each CBI or CIT win.",
+   "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
+  }
  },
  {
   "School": "Charleston Southern",
@@ -37227,7 +37435,11 @@
     ]
    }
   ],
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "(not public — Creighton is private; first season)",
+   "Extras": "Hired 2026 (first season; took over after Greg McDermott's retirement)",
+   "Sources": []
+  }
  },
  {
   "School": "Holy Cross",
@@ -40128,7 +40340,11 @@
    "virginiasports.com (Odom bio, 2026-27)"
   ],
   "ResearchDate": "2026-12-01",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$3.25M (2025-26, first year) -> $4.15M (2026-27, extension)",
+   "Extras": "Contract through 2032; $500K base + $2.25M supplemental + $1.4M licensing; +$100K/yr; Win R64 $25K; buyout scales $15M-> $2M",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Hampden-Sydney",
@@ -40614,7 +40830,11 @@
    "okstate.com (Lutz bio, 3745)"
   ],
   "ResearchDate": "2026-12-01",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$2.4M (2025) -> $2.55M (2026)",
+   "Extras": "Max bonus $600K; buyout ~$6.4M (2026); one of the lowest Big 12 salaries",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Texas Lutheran",
@@ -40816,7 +41036,12 @@
    "https://www.sports-reference.com/cbb/coaches/paul-mills-1.html",
    "https://goshockers.com/sports/mens-basketball/roster/coaches/paul-mills/1372"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1,400,000 (Wichita State, 2026-27)",
+   "Extras": "10-yr $10.22M contract: $8M guaranteed + $1.57M other; $1.4M (2026) → $1.5M (2027); prior: Oral Roberts (2017)",
+   "Sources": "kansas.com (contract details), sports.yahoo.com (salary details), wichita.edu (contract PDF)"
+  }
  },
  {
   "School": "Arkansas",
@@ -41699,7 +41924,12 @@
    "https://cofcsports.com/sports/mens-basketball/roster/coaches/chris-mack/1215",
    "https://cofcsports.com/news/2024/4/2/chris-mack-named-next-head-charleston-mens-basketball-coach"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$1,400,000 (2026-27, South Florida)",
+   "Extras": "5-yr $8.3M contract; $500K base + $900K supplemental; buyout $1.3M (CofC)",
+   "Sources": "usforacle.com (contract details), facebook.com (buyout details)"
+  }
  },
  {
   "School": "Chicago St.",
@@ -42704,7 +42934,11 @@
    "https://gopsusports.com/staff/micah-shrewsberry"
   ],
   "ResearchDate": "2026-12-01",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$3.26M (2026, USA Today)",
+   "Extras": "Notre Dame 2023- (succeeding Mike Brey ~$2.5M)",
+   "Sources": []
+  }
  },
  {
   "School": "Portland",
@@ -42781,7 +43015,12 @@
    "https://sites.up.edu/upbeat/new-mens-basketball-coach-shantay-legans/",
    "https://portlandpilots.com/sports/mens-basketball/roster/coaches/shantay-legans/2462"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$130,000 (Eastern Washington, 2017-2022)",
+   "Extras": "5-yr contract: $130K base + $5K/yr raises → $150K (2022); + incentives: $2,500 (20 wins), $3,000 (Big Sky title), $5,000 (NCAA win), $5,000 (APR 950+)",
+   "Sources": "spokesman.com (contract details), spokesman.com (2021 salary details)"
+  }
  },
  {
   "School": "Portland St.",
@@ -45201,7 +45440,12 @@
    "https://www.sports-reference.com/cbb/coaches/ryan-ridder-1.html",
    "https://mercerbears.com/news/2024/3/15/mens-basketball-mercer-announces-ryan-ridder-as-mens-basketball-head-coach"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$147,135 (Bethune Cookman, 2017)",
+   "Extras": "$147K (BCU, 2017); prior: Daytona State (4 seasons, 95 wins, 4 Mid-Florida Conference championships), then Bethune Cookman (2 seasons, 2017-19)",
+   "Sources": "projects.propublica.org (Form 990 data), bcuathletics.com (hiring details)"
+  }
  },
  {
   "School": "Mercyhurst",
@@ -46311,7 +46555,11 @@
    "collegefootballbusiness.com (SMU 990)"
   ],
   "ResearchDate": "2026-12-01",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "5-yr $10M contract (2022, ~$2M/yr)",
+   "Extras": "$4.78M total comp (2024, per SMU 990) + $4.27M separation payment (2024)",
+   "Sources": []
+  }
  },
  {
   "School": "SMU",
@@ -46714,7 +46962,12 @@
      "Sources: cuse.com, sports-reference"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$800,000-3,000,000 (Syracuse, 2026)",
+   "Extras": "~$400K-600K (Siena, 2024); left for Syracuse 2026; estimated $800K-3M+ (varies by source)",
+   "Sources": "sports.yahoo.com (Siena salary), sienahoop.proboards.com (Syracuse salary), facebook.com (Syracuse salary)"
+  }
  },
  {
   "School": "South Florida",
@@ -46898,7 +47151,27 @@
    "https://siusalukis.com/news/2024/3/28/mens-basketball-news-scott-nagy-named-southern-illinois-mens-basketball-coach",
    "https://www.sports-reference.com/cbb/coaches/scott-nagy-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Playing": [
+   {
+    "team": "Delta State",
+    "position": "n/a",
+    "start": "1984",
+    "end": "1988",
+    "points": "n/a",
+    "rebounds": "n/a",
+    "assists": "n/a",
+    "honors": [
+     "4-year player at Delta State (1984-1988)",
+     "Sources: en.wikipedia.org/wiki/Scott_Nagy"
+    ]
+   }
+  ],
+  "Compensation": {
+   "AnnualSalary": "$500,000 (base, Wright State, 2016-2021)",
+   "Extras": "5-yr contract: $500K base; + bonuses: $41,667 (NCAA bid), $10K (NCAA win), $20,833 (NIT); prior: South Dakota State (21 seasons)",
+   "Sources": "daytondailynews.com (contract details)"
+  }
  },
  {
   "School": "Stanford",
@@ -47367,7 +47640,12 @@
    "https://goutrgv.com/news/2026/3/21/fennell-departs-utrgv-mens-basketball-to-become-head-coach-at-western-michigan.aspx"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at UTRGV (2024-26) — 35-29, No. 3 seed in SLC Tournament 2025-26, 0 NCAA, 0 Southland title (SR + UTRGV official)."
+  "ReviewNote": "Postseason: as HC at UTRGV (2024-26) — 35-29, No. 3 seed in SLC Tournament 2025-26, 0 NCAA, 0 Southland title (SR + UTRGV official).",
+  "Compensation": {
+   "AnnualSalary": "$400,000 (base, 2026-27, Western Michigan)",
+   "Extras": "5-yr contract: $400K → $425K → $450K → $475K → $500K ($25K/yr raises); + bonuses: $5K (MAC winning record), $5K (nonconference winning record), $5K (MAC coach of the year), $2.5K (NIT bid), up to $7.5K (attendance), up to $5K (academic); 75% buyout (both ways)",
+   "Sources": "detroitnews.com (contract details), sports.yahoo.com (contract details), hoopcoach.org (salary range)"
+  }
  },
  {
   "School": "UTSA",
@@ -47439,7 +47717,12 @@
    "https://www.sports-reference.com/cbb/coaches/austin-claunch-1.html"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at UTSA (2024-present) — 16-44, 0 NCAA, 0 AAC title (none); earlier at Nicholls State — Southland reg-champs 2020-21 & 2021-22 + 2020-21 Southland COY, 0 NCAA (UTSA official + SR)."
+  "ReviewNote": "Postseason: as HC at UTSA (2024-present) — 16-44, 0 NCAA, 0 AAC title (none); earlier at Nicholls State — Southland reg-champs 2020-21 & 2021-22 + 2020-21 Southland COY, 0 NCAA (UTSA official + SR).",
+  "Compensation": {
+   "AnnualSalary": "$95,000 (Nicholls State, 2018)",
+   "Extras": "$95K (2018, initial) → $130K (2020, 2-yr ext. through 2024) + $4.2K vehicle; + $10K Southland tourney + $5K conf title + $5K/NCAA win + $2.5K CoY; $65K buyout; prior: Clemson assistant (2013-16), George Mason (2012-13); then Alabama assistant (2023-)",
+   "Sources": "al.com (salary details), ftw.usatoday.com (contract details)"
+  }
  },
  {
   "School": "Utah St.",
@@ -47532,7 +47815,11 @@
    "sports-reference.com/cbb/players/jerrod-calhoun-1.html"
   ],
   "ResearchDate": "2026-12-01",
-  "Compensation": {},
+  "Compensation": {
+   "AnnualSalary": "$3.7M (first year) -> $4.2M (Year 6); 6-yr contract (2026)",
+   "Extras": "Buyout 70% of remaining salary (~$4M+); annual raise $100K",
+   "Sources": []
+  },
   "Playing": [
    {
     "Team": "Cleveland State",
@@ -48073,7 +48360,11 @@
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at West Virginia (2024-25) — 19-13 (10-10 Big 12), Big 12 tournament Second Round, 0 NCAA, 0 Big 12 title (SR + IU).",
-  "Compensation": {}
+  "Compensation": {
+   "AnnualSalary": "$550K base + $3.7M supplemental (2025-26) -> $4.1M supplemental (2029-30); 6-yr $27M deal",
+   "Extras": "6-yr $27M (through 2030-31); $550K base + $3.7M supplemental (+$100K/yr); signing bonus $50K + $25K moving; buyout back $10M (decreasing); Indiana paid his $4.6M WVU buyout",
+   "Sources": []
+  }
  },
  {
   "School": "Western Carolina",
@@ -48639,7 +48930,12 @@
    "https://en.wikipedia.org/wiki/Donte_Jackson_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/donte-jackson-1.html"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$120,000 (Grambling St., 2017) → $130,000 (2021-23)",
+   "Extras": "$120K (Grambling St., 2017) → $127.6K (2019) → $130K (2021-23); prior: Houston assistant (2013-17, Kelvin Sampson staff, 2016 Sweet 16), then Grambling St. (4 seasons, 2017-21, SWAC championship 2017-18, beat Georgia Tech 2017-18, 11-game winning streak)",
+   "Sources": "thenewsstar.com (salary details), midmajormadness.com (salary data)"
+  }
  },
  {
   "School": "Alcorn St.",
@@ -49010,7 +49306,12 @@
      "Sources: sports-reference.com (Christian, MStMarys 2002); basketball.realgm.com (Christian)"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$200,000 (Mount St. Mary's, 2012-2018) — Siena 5-yr contract (2018-23)",
+   "Extras": "$200K/yr (Mount St. Mary's, 2012-18); 5-yr Siena contract (2018-23); prior: Mount St. Mary's 6 seasons, 2 NCAA Tournaments (15-seed 2017, 2018); then Siena (fired 2023)",
+   "Sources": "poughkeepsiejournal.com (salary details), apnews.com (hiring details), promethean.siena.edu (contract details)"
+  }
  },
  {
   "School": "Cal St. Bakersfield",
@@ -49769,7 +50070,12 @@
    "https://basketballquant.com/coaches/eric-henderson"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Drake (2025-present) — 14-20, 0 NCAA, 0 MVC title (none); earlier at South Dakota State — 4x Summit reg-champs, 2x Summit tourney champs, NCAA 2021-22 (13-seed) & 2023-24 (15-seed), 2x Summit COY (SR + basketballquant)."
+  "ReviewNote": "Postseason: as HC at Drake (2025-present) — 14-20, 0 NCAA, 0 MVC title (none); earlier at South Dakota State — 4x Summit reg-champs, 2x Summit tourney champs, NCAA 2021-22 (13-seed) & 2023-24 (15-seed), 2x Summit COY (SR + basketballquant).",
+  "Compensation": {
+   "AnnualSalary": "$275,000 (South Dakota St., 2019-2023) → $300,000 (2023-24)",
+   "Extras": "$275K/yr (South Dakota St., 2019-23) → $300K (2023-24); $10K for 20-win season; $5K for Power 5/AAC/Big East regular season win; prior: South Dakota St. assistant (2012-19, T.J. Otzelberger staff); then South Dakota St. (2 seasons, 2020-21 26-9 14-1 in Summit League, Summit League co-champ 2021, NCAA Tournament 2020-21)",
+   "Sources": "midmajormadness.com (salary data), sportsdata.usatoday.com (salary data), grandforksherald.com (salary details)"
+  }
  },
  {
   "School": "Florida A&M",
@@ -51583,7 +51889,12 @@
      "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
     ]
    }
-  ]
+  ],
+  "Compensation": {
+   "AnnualSalary": "$4,000,000 (2026-27, LSU)",
+   "Extras": "7-yr contract (2026-2033): $400K base + $3.6M supplemental (2026-27), escalating to $4.5M (2032-33); + bonuses: $50K (SEC), $50K (SEC tournament), $50K (NCAA bid), $100K (R32), $150K (S16), $200K (E8), $300K (F4), $500K (Finals), $800K (National Title); buyout $5M (decreasing $1M/yr)",
+   "Sources": "louisianasports.net (contract details), boydsbets.com (2026-27 salary)"
+  }
  },
  {
   "School": "Navy",
@@ -55318,7 +55629,12 @@
    "https://espn.com/mens-college-basketball/story/_/id/48258968/amid-scandal-csub-looks-hire-usc-todd-lee-sources-say",
    "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$265,000 (South Dakota, 2018-2022)",
+   "Extras": "$265K/yr (South Dakota, 2018-22) → $276K (2022); $2,500 bonus per postseason game; prior: South Dakota State assistant (5 seasons), South Dakota head coach (4 seasons); fired 2022",
+   "Sources": "grandforksherald.com (salary details), usatoday.com (salary + firing details)"
+  }
  },
  {
   "School": "Campbell",
@@ -56136,7 +56452,12 @@
    "https://emueagles.com/news/2026/3/23/mens-basketball-emu-to-introduce-head-coach-billy-donlon-thursday-march-26-at-10-am",
    "https://apnews.com/article/eastern-michigan-coach-donlon-afcf2c5eb30a25ba829dc709b7ef1da9"
   ],
-  "ResearchDate": "2026-12-01"
+  "ResearchDate": "2026-12-01",
+  "Compensation": {
+   "AnnualSalary": "$350,000 (UMKC)",
+   "Extras": "Contract runs through 3/31/2025; Receives $2,500 for beating a ranked team. Receives $5,000 for winning 20 or more games. Receives $2,000 for a non-NCAA or NIT postseason appearance.",
+   "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
+  }
  },
  {
   "School": "FIU",
@@ -58095,7 +58416,12 @@
    "https://pepperdinewaves.com/documents/download/2026-12-5/PEPP-FGCU-Program.pdf"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at Pepperdine (2026-27, first season) — 6-4, 0 NCAA, 0 WCC title (none yet); earlier at Longwood (2018-25) — Big South reg+tourney champ + NCAA 2021-22 (0-2), Big South tourney champ + NCAA 2023-24 (SR + Pepperdine official)."
+  "ReviewNote": "Postseason: as HC at Pepperdine (2026-27, first season) — 6-4, 0 NCAA, 0 WCC title (none yet); earlier at Longwood (2018-25) — Big South reg+tourney champ + NCAA 2021-22 (0-2), Big South tourney champ + NCAA 2023-24 (SR + Pepperdine official).",
+  "Compensation": {
+   "AnnualSalary": "~$32,000-150,000 (Longwood, 2018)",
+   "Extras": "Prior: $800K/yr as CFO of private equity firm; took $32K job at Longwood (~2016); now earns $150K; led Longwood to first-ever NCAA D-I tournament appearance (2022)",
+   "Sources": "cnbc.com (career details), x.com/darrenrovell (salary comparison), crown.org (current salary)"
+  }
  },
  {
   "School": "Providence",
@@ -59422,7 +59748,42 @@
    "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1085"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at UNC Greensboro (2026-27, early first season) — 0-0, 0 NCAA, 0 SoCon title (none yet); earlier — UAB: CUSA tourney champ + NCAA Round of 32 2014-15 (beat No. 3 Iowa State); Stanford: NIT 2018; UNC assistant: 2 national championships, 5 Final Fours, 12 NCAA berths (Wikipedia + UNCG official)."
+  "ReviewNote": "Postseason: as HC at UNC Greensboro (2026-27, early first season) — 0-0, 0 NCAA, 0 SoCon title (none yet); earlier — UAB: CUSA tourney champ + NCAA Round of 32 2014-15 (beat No. 3 Iowa State); Stanford: NIT 2018; UNC assistant: 2 national championships, 5 Final Fours, 12 NCAA berths (Wikipedia + UNCG official).",
+  "Playing": [
+   {
+    "team": "California",
+    "position": "Guard",
+    "start": "1992",
+    "end": "1993",
+    "points": "7.2 PPG",
+    "rebounds": "1.6 RPG",
+    "assists": "2.5 APG",
+    "honors": [
+     "Played with Jason Kidd at Cal",
+     "Sourced from sports-reference, Stanford, Wikipedia"
+    ]
+   },
+   {
+    "team": "Kansas",
+    "position": "Guard",
+    "start": "1994",
+    "end": "1997",
+    "points": "12.5 PPG",
+    "rebounds": "3.8 RPG",
+    "assists": "3.4 APG",
+    "honors": [
+     "Big 8 Newcomer of Year (1994-95)",
+     "Naismith + Wooden Award candidate",
+     "3x Big 8/12 conference titles",
+     "Sourced from sports-reference, Stanford, Wikipedia"
+    ]
+   }
+  ],
+  "Compensation": {
+   "AnnualSalary": "~$525,000 (UAB, 2015) → ~$3.1M avg (Stanford, 2016-20)",
+   "Extras": "$525K/yr at UAB (2012-16); Stanford: ~$3.1M avg over contract; prior: Kansas + UNC assistant (Roy Williams staff, 5 Final Fours, 2 titles)",
+   "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/300 (UAB salary), mercurynews.com (Stanford contract details)"
+  }
  },
  {
   "School": "UT Rio Grande Valley",
