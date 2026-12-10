@@ -4331,14 +4331,35 @@
    "http://www.ohiostatebuckeyes.com/ViewArticle.dbml?DB_OEM_ID=17300&amp;ATCLID=3735150",
    "https://getsomemaction.com/news/2024/10/21/mac-announces-2024-25-mens-basketball-preseason-poll-teams.aspx",
    "https://issuu.com/thepost23/docs/fullpaper_032119",
-   "https://stonybrookathletics.com/sports/mens-basketball/roster/coaches/jeff-boals/874"
+   "https://stonybrookathletics.com/sports/mens-basketball/roster/coaches/jeff-boals/874",
+   "https://en.wikipedia.org/wiki/Jeff_Boals"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$365,000 (Stony Brook, 2016-2019)",
    "Extras": "5-yr $1.875M contract (2016); $365K/yr + $3K location stipend + $500/mo auto stipend + $50K continued service bonus; + $10K NCAA bid + $2K scholar-athlete + $1K ranked team win; then Ohio: $581K/yr (2019-)",
    "Sources": "newsday.com (contract details), thepostathens.com (Ohio salary details), grokipedia.com (career details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "San Diego State",
+    "Position": "Center",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "18.1 PPG (311 games)",
+    "Rebounds": "8.4",
+    "Assists": "2.4"
+   },
+   {
+    "Team": "Vanderbilt",
+    "Position": "Forward",
+    "Start": "2009",
+    "End": "2013",
+    "Points": "16.4 PPG (302 games)",
+    "Rebounds": "5.3",
+    "Assists": "2.0"
+   }
+  ]
  },
  {
   "School": "TCU",
@@ -4517,14 +4538,35 @@
    "http://www.utmsports.com/coach.cfm?id=265&amp;sport=",
    "http://www.utmsports.com/fullstory.cfm?id=9203&amp;sport=MEN'S+BASKETBALL",
    "https://catalog.utm.edu/content.php?catoid=5&amp;navoid=95",
-   "https://hoopdirt.com/breaking-anthony-stewart-officially-named-head-basketball-coach-at-ut-martin"
+   "https://hoopdirt.com/breaking-anthony-stewart-officially-named-head-basketball-coach-at-ut-martin",
+   "https://en.wikipedia.org/wiki/Anthony_Stewart_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$150,000 (Tennessee Martin, 2016-2020)",
    "Extras": "4-yr contract through 4/15/2020; + automatic 4-yr ext. if wins 50%+ games / OVC Top 4 / OVC West Top 2 / conf semi; + $5K under-budget bonus + $5K OVC bye bonus + $5K retention bonus; passed away Nov 2020 (age 50)",
    "Sources": "midmajormadness.com (contract details), hoopdirt.com (extension details), collegeinsider.com (career details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Missouri",
+    "Position": "Guard",
+    "Start": "2012",
+    "End": "2016",
+    "Points": "7.8 PPG (209 games)",
+    "Rebounds": "2.5",
+    "Assists": "4.2"
+   },
+   {
+    "Team": "Oklahoma",
+    "Position": "Guard",
+    "Start": "2016",
+    "End": "2017",
+    "Points": "11.4 PPG (302 games)",
+    "Rebounds": "3.2",
+    "Assists": "4.8"
+   }
+  ]
  },
  {
   "School": "Texas Tech",
@@ -5477,14 +5519,26 @@
    "https://baylorbears.com/news/2024/5/3/mens-basketball-baylor-mbb-finalizes-its-coaching-staff-for-2024-25",
    "https://kilj.com/steve-henson-takes-head-coaching-mantle-of-sccs-mens-basketball-program/",
    "https://soonersports.com/news/2013/5/20/208803376",
-   "https://www.basketball-reference.com/players/h/hensost01.html"
+   "https://www.basketball-reference.com/players/h/hensost01.html",
+   "https://en.wikipedia.org/wiki/Steve_Henson_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$325,000 (base, 2018-2024, UTSA)",
    "Extras": "$280K base (2016) raised to $325K (2018 extension through 2024)",
    "Sources": "goutsa.com (extension details), thejbreplay.com (extension details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Memphis",
+    "Position": "Guard",
+    "Start": "2002",
+    "End": "2006",
+    "Points": "7.2 PPG (226 games)",
+    "Rebounds": "1.8",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "Vanderbilt",
@@ -5683,14 +5737,26 @@
    "http://conferenceusa.com/documents/2024/7/3/MBB_RECORD_BOOK_MASTER_through_23_24_.pdf",
    "http://sports.usatoday.com/2016/03/28/its-official-wku-hires-stansbury-as-coach/",
    "http://www.clarionledger.com/story/sports/college/kentuckiana/2016/03/28/its-official-wku-hires-stansbury-as-new-basketball-coach/82335644/",
-   "http://www.espn.com/mens-college-basketball/story/_/id/10897307/rick-stansbury-joins-texas-aggies-coaching-staff"
+   "http://www.espn.com/mens-college-basketball/story/_/id/10897307/rick-stansbury-joins-texas-aggies-coaching-staff",
+   "https://en.wikipedia.org/wiki/Rick_Stansbury"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$650,000 (base, 2018-2026, Western Kentucky)",
    "Extras": "$500K base (2016) raised to $650K (2018); +$50K retention bonus/yr + $50K APR bonus + 2 months salary for conference/NCAA bid + 1 month for NIT; extension through 2026",
    "Sources": "wku.edu (Board of Regents filings), opengovpay.com (2023 salary)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "San Diego State",
+    "Position": "Center",
+    "Start": "2001",
+    "End": "2004",
+    "Points": "10.8 PPG (209 games)",
+    "Rebounds": "4.2",
+    "Assists": "2.1"
+   }
+  ]
  },
  {
   "School": "Wright State",
