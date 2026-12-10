@@ -533,7 +533,11 @@
       "contract_type": "Fixed term Agreement (not renewable unless new written agreement executed); no tenure claim",
       "reporting_to": "Director of the Department of Intercollegiate Athletics (Supervisor)",
       "approving_officer": "Board of Trustees (University System of Maryland)",
-      "base_salary": 435000,
+      "base_salary": {
+        "integer": 435000,
+        "string": "$435,000",
+        "currency": "$"
+      },
       "salary_schedule": [
         {
           "period": "2021-2022",
@@ -1031,12 +1035,14 @@
       "state": "Vermont",
       "sport": "Men's Basketball",
       "position": "Head Coach - Men's Basketball",
-      "employment_start": "November 1, 2019",
-      "employment_end": "June 30, 2027",
       "contract_duration": "8 years",
       "contract_type": "Full-time, twelve-month exempt staff employee",
       "reporting_to": "Athletics Director",
-      "base_salary": 50500,
+      "base_salary": {
+        "integer": 50500,
+        "string": "$50,500",
+        "currency": "$"
+      },
       "salary_schedule": {
         "2019-2027": "$50,500"
       },
@@ -1108,7 +1114,21 @@
           "type": "Compensation revision",
           "detail": "Revenue bonus changed to 100% of game guarantee revenue (max $120K)"
         }
-      ]
+      ],
+      "contract_start_date": "November 1, 2019",
+      "contract_end_date": "June 30, 2027",
+      "approving_officer": "UNIVERSITY ADMINISTRATION",
+      "tickets": null,
+      "academic_incentives": {},
+      "compliance": {},
+      "termination": {},
+      "additional_terms": {},
+      "contest_guarantee_revenue": null,
+      "data_source": {
+        "file": "BECKER_ 2019-2023 Mens BBall_Head Coach_Redacted_extracted.txt",
+        "extraction_date": "2026-12-09",
+        "parsed_by": "manual_pdf_text_extraction"
+      }
     }
   }
 }
