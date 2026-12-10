@@ -3435,34 +3435,28 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2004-05",
-    "Tournament": "OVC",
-    "Result": "Champion",
-    "School": "Eastern Kentucky"
-   },
-   {
-    "Season": "2006-07",
-    "Tournament": "A-10 regular season",
-    "Result": "Co-Champion",
-    "School": "Massachusetts"
-   },
-   {
-    "Season": "2007-08",
-    "Tournament": "NIT",
-    "Result": "Finals (Runner-up)",
-    "School": "Massachusetts"
-   },
-   {
     "Season": "2008-09",
-    "Tournament": "NCAA Division I",
-    "Result": "Round of 32",
-    "School": "Oklahoma State"
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "San Diego State"
    },
    {
-    "Season": "2018-19",
-    "Tournament": "A-10 tournament",
-    "Result": "Champion",
-    "School": "Saint Louis"
+    "Season": "2009-10",
+    "Tournament": "NCAA",
+    "Result": "Round of 32",
+    "School": "San Diego State"
+   },
+   {
+    "Season": "2010-11",
+    "Tournament": "NCAA",
+    "Result": "Round of 64",
+    "School": "Oklahoma"
+   },
+   {
+    "Season": "2014-15",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight",
+    "School": "Houston"
    }
   ],
   "Sources": [
@@ -3471,7 +3465,8 @@
    "https://okstate.com/sports/mens-basketball/roster/coaches/travis-ford/",
    "https://umassminutemen.com/sports/mens-basketball/roster/coaches/travis-ford/",
    "http://www.ekusports.com/sports/m-baskbl/mtt/ford_travis00.html",
-   "https://slubillikens.com/sports/mens-basketball/roster/coaches/travis-ford/1899"
+   "https://slubillikens.com/sports/mens-basketball/roster/coaches/travis-ford/1899",
+   "https://en.wikipedia.org/wiki/Travis_Ford"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -3484,7 +3479,27 @@
    "AnnualSalary": "$2,340,000 (Saint Louis, 2016-2023)",
    "Extras": "Prior: OSU $1.8M (2009) → $2.45M (2014) → $2.63M (2015); Saint Louis: ~$2.34M/yr (7-yr contract); accepted $3.9M buyout on remaining $7.2M",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1559, okstate.com (contract details), sportskeeda.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "San Diego State",
+    "Position": "Center",
+    "Start": "2006",
+    "End": "2009",
+    "Points": "18.3 PPG (308 games)",
+    "Rebounds": "11.8",
+    "Assists": "3.4"
+   },
+   {
+    "Team": "Oklahoma",
+    "Position": "Center",
+    "Start": "2009",
+    "End": "2011",
+    "Points": "13.6 PPG (186 games)",
+    "Rebounds": "7.4",
+    "Assists": "2.3"
+   }
+  ]
  },
  {
   "School": "San Francisco",
@@ -3844,7 +3859,8 @@
    "http://big12sports.com/news/2024/3/16/mens-basketball-no-7-iowa-state-wins-phillips-66-big-12-mbb-championship-final-69-41-over-no-1-houston.aspx",
    "http://big12sports.com/news/2025/3/10/phillips-66-all-big-12-mens-basketball-awards-announced.aspx",
    "http://hoopedia.nba.com/index.php?title=Chipola_College",
-   "https://cyclones.com/staff-directory/t-j-otzelberger/658"
+   "https://cyclones.com/staff-directory/t-j-otzelberger/658",
+   "https://en.wikipedia.org/wiki/T._J._Otzelberger"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -3858,7 +3874,18 @@
    "AnnualSalary": "$4.3M (2026, before extension) -> $6M (10-yr extension, through 2036)",
    "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard",
    "Sources": []
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Michigan",
+    "Position": "Forward",
+    "Start": "2010",
+    "End": "2014",
+    "Points": "10.8 PPG (209 games)",
+    "Rebounds": "4.2",
+    "Assists": "2.6"
+   }
+  ]
  },
  {
   "School": "Southern Utah",
@@ -3962,14 +3989,26 @@
    "http://www.sltrib.com/sports/3694507-155/southern-utah-mens-basketball-t-birds-hire",
    "http://www.unlvrebels.com/sports/m-baskbl/mtt/todd_simon_856483.html",
    "http://www.unlvrebels.com/sports/m-baskbl/spec-rel/070213aaa.html",
-   "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html"
+   "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html",
+   "https://en.wikipedia.org/wiki/Todd_Simon_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$246,108 (2023, Southern Utah)",
    "Extras": "$149K (early) → $246K (2023); extension through 2027; Big Sky Coach of the Year (2021)",
    "Sources": "openpayrolls.com (payroll records), bozemandailychronicle.com (salary chart), suutbirds.com (extension details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Southern Utah",
+    "Position": "Guard",
+    "Start": "2002",
+    "End": "2006",
+    "Points": "12.1 PPG (246 games)",
+    "Rebounds": "3.5",
+    "Assists": "4.7"
+   }
+  ]
  },
  {
   "School": "Stanford",
@@ -4208,14 +4247,26 @@
    "https://12thman.com/news/2025/4/6/mens-basketball-mcmillan-adds-keller-to-texas-am-coaching-staff",
    "https://collegebasketball.ap.org/article/stephen-f-austin-gets-postseason-bans-agrees-sanctions",
    "https://collegebasketball.ap.org/article/stephen-f-austin-stuns-no-1-duke-85-83-ot",
-   "https://hoopdirt.com/official-kyle-keller-selected-as-head-mens-basketball-coach-at-stephen-f-austin"
+   "https://hoopdirt.com/official-kyle-keller-selected-as-head-mens-basketball-coach-at-stephen-f-austin",
+   "https://en.wikipedia.org/wiki/Kyle_Keller_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$346,573 (2018, Stephen F. Austin)",
    "Extras": "~$347K (2018); prior: Texas A&M assistant, Kansas assistant (Bill Self), Oklahoma State assistant",
    "Sources": "openpayrolls.com (payroll records), sfajacks.com (hiring details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "University of Houston",
+    "Position": "Forward",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "15.4 PPG (292 games)",
+    "Rebounds": "5.3",
+    "Assists": "2.8"
+   }
+  ]
  },
  {
   "School": "Stony Brook",
