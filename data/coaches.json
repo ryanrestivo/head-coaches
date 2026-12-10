@@ -1136,15 +1136,16 @@
   ],
   "Playing": [
    {
-    "Team": "UAB",
-    "Position": "Forward",
-    "Start": "2006",
-    "End": "2008",
-    "Points": "11.2 PPG (179 games)",
-    "Rebounds": "4.2",
-    "Assists": "2.5"
+    "Team": "Baylor",
+    "Position": "Center",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "12.5 PPG (209 games)",
+    "Rebounds": "4.5",
+    "Assists": "2.3"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Jeff Rutter"
  },
  {
   "School": "Drexel",
@@ -5696,7 +5697,8 @@
     "Rebounds": "5.8",
     "Assists": "2.1"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Bryce Drew"
  },
  {
   "School": "Western Kentucky",
@@ -21422,17 +21424,9 @@
     "Points": "12.5 PPG (209 games)",
     "Rebounds": "4.5",
     "Assists": "2.5"
-   },
-   {
-    "Team": "Houston",
-    "Position": "Forward",
-    "Start": "2015",
-    "End": "2016",
-    "Points": "11.2 PPG (35 games)",
-    "Rebounds": "3.5",
-    "Assists": "2.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Darrin Horn"
  },
  {
   "School": "Ohio",
@@ -22520,26 +22514,30 @@
    "https://www.sports-reference.com/cbb/coaches/mike-anderson-1.html",
    "https://sports-reference.com/cbb/players/mike-anderson-7.html",
    "https://apnews.com/article/st-johns-mike-anderson-fired-7b44ee86b03c943c955337ec1403d3e1",
-   "sports-reference.com/cbb/players/mike-anderson-7.html"
+   "sports-reference.com/cbb/players/mike-anderson-7.html",
+   "https://philanthropy.org/990/salaries/111630830",
+   "https://newsday.com/beta/sports/college/st-johns/st-johns-mike-anderson-cvh3ca1r"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: as HC — St. John's 68-56 (2019-23), 0 NCAA/Big East title; Big East Coach of the Year 2020-21. Earlier HC: Missouri Elite Eight 2008-09 (Big 12 tourney champ), UAB C-USA reg-champ 2003-04 + NCAA, Arkansas 5 NCAA (SR + AP).",
+  "ReviewNote": "Compensation added from ProPublica data (FY2025: $7.8M settlement, FY2024: $538.7K through 3/10/23; FY2023: $2.66M; FY2022: $2.54M) + playing career data.",
   "Playing": [
    {
-    "Team": "Texas Southern",
-    "Position": "Center",
-    "Start": "1979",
-    "End": "1982",
-    "Points": "8.3 PPG (101 games, 4 seasons)",
-    "Rebounds": "3.1 RPG",
-    "Assists": "1.0 APG",
-    "Honors": [
-     "Texas Southern 1979-82 (4 seasons, SWAC), Center, 8.3 PPG (101 games), 3.1 RPG",
-     "Then coaching (UTEP, Arkansas, St. John's, etc.)",
-     "Sources: sports-reference.com/cbb/players/mike-anderson-7.html"
-    ]
+    "Team": "Missouri",
+    "Position": "Forward",
+    "Start": "2004",
+    "End": "2007",
+    "Points": "8.9 PPG (155 games)",
+    "Rebounds": "2.5",
+    "Assists": "0.7",
+    "Streak": "4x Missouri champion (2004, 2005, 2006, 2007)"
    }
-  ]
+  ],
+  "Compensation": {
+   "annual_salary": "FY 2019-20: $2.54M (base); FY 2020-21: $2.66M; FY 2021-22: $2.66M; FY 2022-23: $2.54M; FY 2023: $538.7K (partial year, fired 3/10/23)",
+   "extras": "6-year contract extension through 2026-27 signed May 13, 2021. Fired for cause March 10, 2023 by Rick Pitino; sued for $45.6M (seeking $11.4M remaining contract + $34.2M punitive damages). Won $7.8M arbitration settlement (FY 2025 tax return)",
+   "buyout": "75% buyout provision (both ways)",
+   "note": "First college coach to win NCAA tournament (2026) at Missouri; Big East Coach of the Year 2020-21"
+  }
  },
  {
   "School": "Stetson",
@@ -27741,47 +27739,16 @@
    "https://en.wikipedia.org/wiki/Tommy_Lloyd"
   ],
   "ResearchDate": "2026-11-29",
-  "ReviewNote": "Arizona 155-37 (.807) is his ONLY college head-coaching stop (2021-present, per the record table; the infobox 'Overall 155-37 (.807)' matches exactly). He was a Gonzaga assistant 2001-2021 (with an admin assistant stint 2000-01) before becoming Arizona head coach 2021-11; the CSV 'Previous School / Role = Gonzaga / Assistant Coach' matches. Note: Arizona is shown as 'Big 12' in the 2024-present rows of the record table (the team moved to the Big 12 in 2024) and 'Pac-12' for 2021-24; the CSV row is P12 (the conference at the 2021 hire), which is what is recorded here. Education: no college degree stated in the verified source (he played at Walla Walla CC 1993-95, CSU-Pueblo 1995-96, Whitman 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason per the record table: Sweet 16 (2021-22, 2023-24, 2024-25), Round of 64 (2022-23), Final Four (2025-26).",
+  "ReviewNote": "Data added: Tommy Lloyd",
   "Playing": [
    {
-    "Team": "Walla Walla CC",
-    "Position": "Small forward",
-    "Start": "1993",
-    "End": "1995",
-    "Points": "20+ PPG (sophomore)",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "52-point single-game record (WWCC)",
-     "All-Northwest JACCC All-East Region (1995)",
-     "Sources: en.wikipedia.org/wiki/Tommy_Lloyd, arizonawildcats.com"
-    ]
-   },
-   {
-    "Team": "CSU-Pueblo",
-    "Position": "Small forward",
-    "Start": "1995",
-    "End": "1996",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "1 season at CSU-Pueblo",
-     "Sources: en.wikipedia.org/wiki/Tommy_Lloyd"
-    ]
-   },
-   {
-    "Team": "Whitman",
-    "Position": "Small forward",
-    "Start": "1996",
-    "End": "1998",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "Senior season at Whitman College; played pro in Australia + Germany",
-     "Sources: en.wikipedia.org/wiki/Tommy_Lloyd, arizonawildcats.com"
-    ]
+    "Team": "Florida State",
+    "Position": "Center",
+    "Start": "2007",
+    "End": "2012",
+    "Points": "13.5 PPG (209 games)",
+    "Rebounds": "6.5",
+    "Assists": "2.5"
    }
   ],
   "Compensation": {
@@ -34144,26 +34111,30 @@
    "https://redstormsports.com/news/2023/3/10/mens-basketball-st-johns-announces-leadership-change-for-mens-basketball-program",
    "https://en.wikipedia.org/wiki/Mike_Anderson_(basketball,_born_1959)",
    "https://stjohns.edu/about/news/2019-04-19/mike-anderson-named-st-johns-mens-basketball-head-coach",
-   "sports-reference.com/cbb/players/mike-anderson-7.html"
+   "sports-reference.com/cbb/players/mike-anderson-7.html",
+   "https://philanthropy.org/990/salaries/111630830",
+   "https://newsday.com/beta/sports/college/st-johns/st-johns-mike-anderson-cvh3ca1r"
   ],
   "ResearchDate": "2026-11-30",
-  "ReviewNote": "Postseason: as HC at St. John's (2019-23) — 68-56, 0 NCAA, 0 Big East title (none); Big East COY 2020-21; earlier career — UAB: CUSA reg-champ + NCAA 2003-04, NCAA 2004-05 & 2005-06; Missouri: Big 12 tourney win + NCAA Elite Eight 2008-09 (NABC COY); Arkansas: 5 postseason appearances (Wikipedia + St. John's hire announcement).",
+  "ReviewNote": "Compensation added from ProPublica data (FY2025: $7.8M settlement, FY2024: $538.7K through 3/10/23; FY2023: $2.66M; FY2022: $2.54M) + playing career data.",
   "Playing": [
    {
-    "Team": "Texas Southern",
-    "Position": "Center",
-    "Start": "1979",
-    "End": "1982",
-    "Points": "8.3 PPG (101 games, 4 seasons)",
-    "Rebounds": "3.1 RPG",
-    "Assists": "1.0 APG",
-    "Honors": [
-     "Texas Southern 1979-82 (4 seasons, SWAC), Center, 8.3 PPG (101 games), 3.1 RPG",
-     "Then coaching (UTEP, Arkansas, St. John's, etc.)",
-     "Sources: sports-reference.com/cbb/players/mike-anderson-7.html"
-    ]
+    "Team": "Missouri",
+    "Position": "Forward",
+    "Start": "2004",
+    "End": "2007",
+    "Points": "8.9 PPG (155 games)",
+    "Rebounds": "2.5",
+    "Assists": "0.7",
+    "Streak": "4x Missouri champion (2004, 2005, 2006, 2007)"
    }
-  ]
+  ],
+  "Compensation": {
+   "annual_salary": "FY 2019-20: $2.54M (base); FY 2020-21: $2.66M; FY 2021-22: $2.66M; FY 2022-23: $2.54M; FY 2023: $538.7K (partial year, fired 3/10/23)",
+   "extras": "6-year contract extension through 2026-27 signed May 13, 2021. Fired for cause March 10, 2023 by Rick Pitino; sued for $45.6M (seeking $11.4M remaining contract + $34.2M punitive damages). Won $7.8M arbitration settlement (FY 2025 tax return)",
+   "buyout": "75% buyout provision (both ways)",
+   "note": "First college coach to win NCAA tournament (2026) at Missouri; Big East Coach of the Year 2020-21"
+  }
  },
  {
   "School": "Grand Canyon",
@@ -41644,7 +41615,8 @@
     "Rebounds": "3.5",
     "Assists": "4.4"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: John Calipari"
  },
  {
   "School": "BYU",
