@@ -1,0 +1,62 @@
+{
+  "coach_name": "Jim Ferry",
+  "institution": "University of Maryland, Baltimore County (UMBC)",
+  "institution_abbrev": "UMBC",
+  "state": "Maryland",
+  "sport": "Women's Basketball",
+  "position": "Head Women's Basketball Coach",
+  "contract_start_date": "2021-06-17",
+  "contract_end_date": null,
+  "contract_duration": "5+ years (amended from initial 2021 agreement)",
+  "contract_type": "Non-represented employee agreement",
+  "reporting_to": "Director of Athletics",
+  "approving_officer": "President (unspecified)",
+  "base_salary": {
+    "integer": 118960,
+    "string": "$118,960",
+    "currency": "$",
+    "citation": "Contract - base salary clause"
+  },
+  "salary_schedule": [
+    {
+      "period": "2021-2022 (Jun 17, 2021 - Jun 16, 2022)",
+      "amount_integer": 118960,
+      "amount_string": "$118,960",
+      "citation": "2021-2022 contract year"
+    },
+    {
+      "period": "2022-2023 (Jun 17, 2022 - Jun 16, 2023)",
+      "amount_integer": 118960,
+      "amount_string": "$118,960",
+      "citation": "2022-2023 contract year"
+    },
+    {
+      "period": "2023-2024 (Jun 17, 2023 - Jun 16, 2024)",
+      "amount_integer": 118960,
+      "amount_string": "$118,960",
+      "citation": "2023-2024 contract year"
+    }
+  ],
+  "car_allowance": null,
+  "tickets": null,
+  "performance_incentives": [],
+  "revenue_bonus": null,
+  "contest_guarantee_revenue": null,
+  "academic_incentives": [],
+  "benefits": null,
+  "compliance": null,
+  "termination": null,
+  "early_termination_penalty": null,
+  "retention_bonus": null,
+  "contract_amendments": [],
+  "additional_terms": {
+    "summer_campsclinics": "Not specified in excerpt",
+    "outside_compensation": "Not specified in excerpt",
+    "contract_source": "2021 UMBC Women's BC Coach Agreement"
+  },
+  "data_source": {
+    "file": "Jim Ferry 041521 (1)_extracted.txt (women's)",
+    "extraction_date": "2026-12-09",
+    "parsed_by": "manual_pdf_text_extraction"
+  }
+}

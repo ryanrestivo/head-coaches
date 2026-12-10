@@ -1,0 +1,208 @@
+{
+  "coach_name": "Dwayne Killings",
+  "institution": "University at Albany",
+  "institution_abbrev": "UAlbany",
+  "state": "New York",
+  "sport": "Men's Basketball",
+  "position": "Head Men's Basketball Coach",
+  "contract_start_date": "2026-01-29",
+  "contract_end_date": "2027-04-30",
+  "contract_duration": "22 months",
+  "contract_type": "Term appointment; subject to UUP CBA & SUNY Board of Trustees Policies",
+  "reporting_to": "Athletics Director (not specified in excerpt)",
+  "approving_officer": "President (unspecified in excerpt)",
+  "base_salary": {
+    "integer": 415383,
+    "string": "$415,383",
+    "currency": "$",
+    "citation": "Employment clause - annual base salary"
+  },
+  "salary_schedule": [],
+  "car_allowance": {
+    "amount_integer": 500,
+    "amount_string": "$500/month ($6,000/year)",
+    "period": "monthly",
+    "taxable": true,
+    "citation": "Employment clause - automobile allowance"
+  },
+  "tickets": {
+    "men_basketball_home": 12,
+    "men_basketball_playoff": 6,
+    "ncaa_games": 6,
+    "nit_games": 6,
+    "football_home": 4,
+    "womens_basketball": 4,
+    "mens_lacrosse": 4
+  },
+  "performance_incentives": [
+    {
+      "type": "Conference Regular Season Champion",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Sole or co-champion of the conference",
+      "citation": "Incentive Compensation Section - Conference Regular Season"
+    },
+    {
+      "type": "America East Post Season Tournament Championship",
+      "amount_integer": 10000,
+      "amount_string": "$10,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Team wins the America East Conference tournament (includes automatic bid to NCAA Tournament)",
+      "citation": "Incentive Compensation Section - America East Post Season Tournament Championship"
+    },
+    {
+      "type": "NCAA Tournament Win (1st game)",
+      "amount_integer": 10000,
+      "amount_string": "$10,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Team wins first game in NCAA Tournament",
+      "citation": "Incentive Compensation Section - NCAA Tournament Win"
+    },
+    {
+      "type": "NCAA Tournament Win (each subsequent game)",
+      "amount_integer": 25000,
+      "amount_string": "$25,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Each additional game won in NCAA Tournament",
+      "citation": "Incentive Compensation Section - NCAA Tournament Win (each subsequent)"
+    },
+    {
+      "type": "NIT Tournament Win (each game)",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Each NIT game won",
+      "citation": "Incentive Compensation Section - NIT Tournament Win"
+    },
+    {
+      "type": "Victory Over Top 25 Opponent",
+      "amount_integer": 1000,
+      "amount_string": "$1,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Opponent must be ranked on date of contest (USA Today Coaches Poll or AP)",
+      "citation": "Incentive Compensation Section - Victory Over Top 25 Opponent"
+    },
+    {
+      "type": "Conference Coach of the Year",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Named Conference Coach of the Year by AP, Naismith Trophy, NBA, SN, Jim Phelan, Hugh Durham, or USBA",
+      "citation": "Incentive Compensation Section - Conference Coach of the Year"
+    },
+    {
+      "type": "Academic Year - Team GPA 3.0+",
+      "amount_integer": 2500,
+      "amount_string": "$2,500",
+      "recipients": ["Head Coach"],
+      "conditions": "Team average GPA of 3.0 or better for courses taken during academic year (fall & spring)",
+      "citation": "Incentive Compensation Section - Academic Achievement (GPA)"
+    },
+    {
+      "type": "Academic Year - APR 985+",
+      "amount_integer": 1000,
+      "amount_string": "$1,000",
+      "recipients": ["Head Coach"],
+      "conditions": "AD APR 985+ AND men's basketball APR 985+",
+      "citation": "Incentive Compensation Section - Academic Achievement (APR)"
+    },
+    {
+      "type": "Academic Year - APR 1000",
+      "amount_integer": 1500,
+      "amount_string": "$1,500",
+      "recipients": ["Head Coach"],
+      "conditions": "1,000 single-year APR score",
+      "citation": "Incentive Compensation Section - Academic Achievement (APR 1000)"
+    },
+    {
+      "type": "Properly Documented Travel & Out-of-Pocket Expenses",
+      "amount_integer": 0,
+      "amount_string": "Reimbursed as documented",
+      "recipients": ["Head Coach"],
+      "conditions": "Includes travel for spouse and children to NCAA Tournament and one multi-team event every two years",
+      "citation": "Incentive Compensation Section - Travel Expenses"
+    }
+  ],
+  "revenue_bonus": null,
+  "contest_guarantee_revenue": {
+    "threshold": 175000,
+    "program_share": "50%",
+    "coach_share": "50%",
+    "allowed_use": [
+      "One-time assistant coach supplementary compensation",
+      "Support staff supplementary compensation",
+      "Program operations"
+    ],
+    "restricted": "Cannot be used to enhance employee's own compensation",
+    "citation": "Incentive Compensation Section - Contest Guarantee Revenue"
+  },
+  "academic_incentives": [
+    {
+      "type": "Team GPA 3.0+",
+      "threshold": "3.0",
+      "amount_integer": 2500,
+      "amount_string": "$2,500",
+      "citation": "Incentive Compensation Section - Academic Achievement"
+    },
+    {
+      "type": "APR 985+",
+      "threshold": "985",
+      "amount_integer": 1000,
+      "amount_string": "$1,000",
+      "citation": "Incentive Compensation Section - Academic Achievement"
+    },
+    {
+      "type": "APR 1000",
+      "threshold": "1000",
+      "amount_integer": 1500,
+      "amount_string": "$1,500",
+      "citation": "Incentive Compensation Section - Academic Achievement"
+    }
+  ],
+  "benefits": null,
+  "compliance": {
+    "ncaa_violations": "Disciplinary or corrective action per Article 19; major/intentional violations = misconduct, up to suspension without pay or termination",
+    "cooperation_obligations": [
+      "Affirmatively report instances of noncompliance to NCAA national office",
+      "Preserve relevant materials/documentation",
+      "Assist in developing information to determine if violation occurred",
+      "Timely participation in interviews with complete truthful responses",
+      "Full disclosure of relevant information in requested format",
+      "Provide access to all electronic devices and accounts",
+      "Access to all social media, messaging, and other applications",
+      "Instruct legal counsel/agents to cooperate fully",
+      "Encourage spouses, family, representatives to cooperate"
+    ],
+    "outside_activities": "Must comply with NCAA legislation and NY State ethics laws",
+    "booster_gratuities": "No accepting/receiving from boosters/alumni associations if violates NCAA legislation"
+  },
+  "termination": {
+    "for_cause": "Governs per SUNY Board of Trustees policies and UUP Agreement",
+    "by_university_without_cause": "See below: Period 1 (Jan 29 2026 - Apr 30 2026): $300,000; Period 2 (remaining term): $200,000",
+    "nonrenewal": "22-month term; not renewable"
+  },
+  "early_termination_penalty": {
+    "amount_integer": 300000,
+    "amount_string": "$300,000",
+    "period": "January 29, 2026 - April 30, 2026",
+    "citation": "Contract clause - Early Termination Penalty (first period)"
+  },
+  "retention_bonus": null,
+  "contract_amendments": [],
+  "new_institution_requirements": {
+    "home_and_home_series": "Two games total at UAlbany home venue within 3 years of resignation",
+    "alternative_payment": 200000,
+    "citation": "Contract clause - New Institution Requirements"
+  },
+  "additional_terms": {
+    "summer_campsclinics": "Opportunity to conduct per UAlbany policies",
+    "outside_compensation": "Not specified in excerpt; UUP CBA likely applies",
+    "contract_source": "FOIL Release 08242026 and 07242026"
+  },
+  "data_source": {
+    "file": "ORIGINAL Killings 2026-2027.pdf",
+    "extraction_date": "2026-12-09",
+    "parsed_by": "manual_pdf_text_extraction"
+  }
+}

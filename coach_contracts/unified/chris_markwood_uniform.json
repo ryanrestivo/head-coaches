@@ -1,0 +1,228 @@
+{
+  "coach_name": "Chris Markwood",
+  "institution": "University of Maine System (University of Maine)",
+  "institution_abbrev": "UMaine",
+  "state": "Maine",
+  "sport": "Men's Basketball",
+  "position": "Head Coach - Men's Basketball and Lecturer in Physical Education",
+  "contract_start_date": "2025-01-01",
+  "contract_end_date": "2030-06-30",
+  "contract_duration": "6 years",
+  "contract_type": "Full-time non-represented faculty member (not automatically renewable)",
+  "reporting_to": "Director of Athletics (or designee)",
+  "approving_officer": "President and Board of Trustees (if required)",
+  "base_salary": {
+    "integer": 200000,
+    "string": "$200,000",
+    "currency": "$",
+    "citation": "Section 3.1 - Compensation"
+  },
+  "salary_schedule": [
+    {"period": "2025-2026", "amount_integer": 200000, "amount_string": "$200,000", "citation": "FY25: January 1, 2025-June 30, 2025"},
+    {"period": "2026-2027", "amount_integer": 215000, "amount_string": "$215,000", "citation": "FY26: July 1, 2025-June 30, 2026"},
+    {"period": "2027-2028", "amount_integer": 230000, "amount_string": "$230,000", "citation": "FY27: July 1, 2026-June 30, 2027"},
+    {"period": "2028-2029", "amount_integer": 245000, "amount_string": "$245,000", "citation": "FY28: July 1, 2027-June 30, 2028"},
+    {"period": "2029-2030", "amount_integer": 260000, "amount_string": "$260,000", "citation": "FY29: July 1, 2028-June 30, 2029"},
+    {"period": "2030-2031", "amount_integer": 275000, "amount_string": "$275,000", "citation": "FY30: July 1, 2029-June 30, 2030"}
+  ],
+  "car_allowance": null,
+  "tickets": {
+    "men_basketball_home": "As determined by Athletic Director",
+    "men_basketball_playoff": "As determined by Athletic Director",
+    "ncaa_games": "As determined by Athletic Director",
+    "nit_games": null,
+    "football_home": null,
+    "womens_basketball": null,
+    "mens_lacrosse": null
+  },
+  "performance_incentives": [
+    {
+      "type": "America East Championship Weekend appearance (host first-round playoff)",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Team finishes in top 4 in AE regular season and hosts a first round playoff game",
+      "citation": "Section 3.5.d.i"
+    },
+    {
+      "type": "America East Regular Season Championship",
+      "amount_integer": 10000,
+      "amount_string": "$10,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Team wins the America East Conference regular season championship",
+      "citation": "Section 3.5.d.1"
+    },
+    {
+      "type": "NCAA Tournament Appearance",
+      "amount_integer": 10000,
+      "amount_string": "$10,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Team earns at-large NCAA Tournament berth (sharing bonus possible)",
+      "citation": "Section 3.5.d.ii"
+    },
+    {
+      "type": "NCAA Tournament Win (1st game)",
+      "amount_integer": 15000,
+      "amount_string": "$15,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Team wins first game in NCAA Tournament",
+      "citation": "Section 3.5.d.2"
+    },
+    {
+      "type": "NCAA Tournament Sweet Sixteen Appearance",
+      "amount_integer": 215000,
+      "amount_string": "1 month's salary ($215,000 in 2027)",
+      "recipients": ["Head Coach"],
+      "conditions": "Team reaches NCAA Tournament Sweet Sixteen",
+      "citation": "Section 3.5.d.3"
+    },
+    {
+      "type": "NCAA Tournament Champions",
+      "amount_integer": 275000,
+      "amount_string": "2 months' salary ($275,000 in 2029)",
+      "recipients": ["Head Coach"],
+      "conditions": "Team wins the NCAA Tournament",
+      "citation": "Section 3.5.d.4"
+    },
+    {
+      "type": "America East Coach of the Year",
+      "amount_integer": 10000,
+      "amount_string": "$10,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Named America East Coach of the Year",
+      "citation": "Section 3.5.d.6"
+    },
+    {
+      "type": "Guarantee Game Revenue (initial $200K+)",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "After meeting initial $200K commitment, 50% of revenue over $200K allocated to program operations",
+      "citation": "Section 3.5.b"
+    },
+    {
+      "type": "Total Retention Bonus Pool",
+      "amount_integer": 25000,
+      "amount_string": "$25,000",
+      "recipients": ["Head Coach", "Assistant Coaches", "Director of Basketball Operations"],
+      "conditions": "Distributed at discretion of Director of Athletics with consultation",
+      "citation": "Section 3.5.c"
+    },
+    {
+      "type": "Academic Achievement - APR 1000+",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Men's basketball annual APR at 1000 or above",
+      "citation": "Section 3.5.d - Academic bonuses"
+    },
+    {
+      "type": "Academic Achievement - Team GPA 3.0+",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Collective men's basketball team GPA at 3.0 or above",
+      "citation": "Section 3.5.d - Academic bonuses"
+    },
+    {
+      "type": "Academic Achievement - Graduation Success Rate 100%",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "recipients": ["Head Coach"],
+      "conditions": "Men's basketball Graduation Success Rate is 100% or above",
+      "citation": "Section 3.5.d - Academic bonuses"
+    },
+    {
+      "type": "1st Attendance Bonus + Assistants/Directors",
+      "amount_integer": 2500,
+      "amount_string": "$2,500 for each assistant and DBO",
+      "recipients": ["Head Coach", "Assistant Coaches", "Director of Basketball Operations"],
+      "conditions": "Additional $2,500 for each assistant coach and DBO when attendance bonus qualifies",
+      "citation": "Section 3.5.d.i"
+    },
+    {
+      "type": "America East Championship or 20 Wins (extension)",
+      "amount_integer": 15000,
+      "amount_string": "$15,000 per additional year (max 2 years)",
+      "recipients": ["Head Coach"],
+      "conditions": "Team wins America East championship OR reaches 20 wins, adding 2 more years with $15K/year raise",
+      "citation": "Section 3.5.d"
+    },
+    {
+      "type": "Home Game Attendance Bonus (cumulative)",
+      "amount_integer": 12500,
+      "amount_string": "$12,500 pool per season when cumulative attendance exceeds previous season",
+      "recipients": ["Head Coach", "Assistant Coaches", "Director of Basketball Operations"],
+      "conditions": "Total bonus pool when cumulative paid home game regular season attendance exceeds previous season",
+      "citation": "Section 3.5.d"
+    }
+  ],
+  "revenue_bonus": null,
+  "contest_guarantee_revenue": {
+    "threshold": 200000,
+    "program_share": "50%",
+    "coach_share": "50%",
+    "allowed_use": [
+      "Student-athlete experience budget",
+      "Program operations budget",
+      "Not for personnel/bonus distributions"
+    ],
+    "restricted": "Cannot be used for personnel bonuses directly; Coach has 50% discretion for program operations",
+    "citation": "Section 3.5.b"
+  },
+  "academic_incentives": [
+    {
+      "type": "APR 1000+",
+      "threshold": "1000",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "citation": "Section 3.5.d"
+    },
+    {
+      "type": "Team GPA 3.0+",
+      "threshold": "3.0",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "citation": "Section 3.5.d"
+    },
+    {
+      "type": "Graduation Success Rate 100%",
+      "threshold": "100%",
+      "amount_integer": 5000,
+      "amount_string": "$5,000",
+      "citation": "Section 3.5.d"
+    }
+  ],
+  "benefits": {
+    "standard_benefits": "University of Maine System faculty benefits (group insurance, retirement programs)",
+    "travel_reimbursement": "Not specified in contract",
+    "public_appearances": "Per University policies as assigned by Athletic Director",
+    "summer_camps": "Required to participate as assigned by Director of Athletics"
+  },
+  "compliance": {
+    "ncaa_violations": "Subject to NCAA infractions process (suspensions without pay or termination of employment)",
+    "cooperation_obligations": [
+      "Immediately advise Athletic Director of suspected violations",
+      "Fully cooperate with and participate in any investigation of alleged violations",
+      "Follow University policies and NCAA/Conference rules/regulations"
+    ],
+    "outside_activities": "Disclosure required; must comply with University policies, NCAA and America East rules",
+    "booster_gratuities": "Must comply with UMS Conflict of Interest Policy"
+  },
+  "termination": {
+    "for_cause": "Suspension/termination for incompetence, misconduct, or moral turpitude; 30-day cure period; President has final decision-making authority after 7-day appeal window",
+    "by_university_without_cause": "Notified by 15 Mar each year; liquidated damages of remaining balance paid monthly for 12 months ($53,750/month at 2029 salary level)",
+    "nonrenewal": "Not automatically renewable; requires written offer from University + President/Board approval",
+    "automatic": "Auto-terminates if Coach dies or is permanently disabled (3+ months)"
+  },
+  "additional_terms": {
+    "summer_campsclinics": "Required to participate as assigned by Director of Athletics (additional compensation at AD's discretion)",
+    "outside_compensation": "Disclosure required; approval by AD; must not conflict with UMS COI Policy",
+    "contract_source": "Personnel File Copy - Coaching Employment Agreement, signed 2025"
+  },
+  "data_source": {
+    "file": "Markwood, C. - Coaching Agreement (2025-2030)_extracted.txt",
+    "extraction_date": "2026-12-09",
+    "parsed_by": "manual_pdf_text_extraction"
+  }
+}
