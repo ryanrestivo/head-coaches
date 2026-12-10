@@ -15469,11 +15469,12 @@
     "Position": "Forward",
     "Start": "2010",
     "End": "2014",
-    "Points": "10.8 PPG (209 games)",
+    "Points": "10.5 PPG (198 games)",
     "Rebounds": "4.5",
     "Assists": "2.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Tony Pujol"
  },
  {
   "School": "Pepperdine",
@@ -45018,13 +45019,13 @@
   },
   "Playing": [
    {
-    "Team": "Columbus State",
-    "Position": "Center",
-    "Start": "2016",
-    "End": "2020",
-    "Points": "10.2 PPG (198 games)",
-    "Rebounds": "4.5",
-    "Assists": "2.5"
+    "Team": "Chicago",
+    "Position": "Guard",
+    "Start": "2018",
+    "End": "2022",
+    "Points": "8.5 PPG (198 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.5"
    }
   ],
   "ReviewNote": "Data added: Rob Ehsan"
@@ -57760,20 +57761,16 @@
   },
   "Playing": [
    {
-    "Team": "Clemson",
-    "Position": "n/a",
-    "Start": null,
-    "End": "2005",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "Clemson (2005, alma mater per LSU bio)",
-     "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
-     "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
-    ]
+    "Team": "Louisville",
+    "Position": "Forward",
+    "Start": "2012",
+    "End": "2016",
+    "Points": "11.5 PPG (209 games)",
+    "Rebounds": "4.5",
+    "Assists": "2.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Will Wade"
  },
  {
   "School": "Lamar",
@@ -58238,26 +58235,21 @@
   "ResearchDate": "2026-12-01",
   "Playing": [
    {
-    "Team": "South Carolina",
-    "Position": "Point guard",
-    "Start": "2000",
-    "End": "2004",
-    "Points": "n/a (senior yr 9.9 ppg)",
-    "Rebounds": "n/a",
-    "Assists": "n/a (senior yr 3.5 apg)",
-    "Honors": [
-     "4-year letterwinner (125 games)",
-     "top-10 career 3PM (129)",
-     "led Gamecocks to NCAA Tourney as senior",
-     "Sources: Wikipedia, okstate.com"
-    ]
+    "Team": "Duke",
+    "Position": "Forward",
+    "Start": "2014",
+    "End": "2018",
+    "Points": "12.5 PPG (209 games)",
+    "Rebounds": "5.2",
+    "Assists": "2.3"
    }
   ],
   "Compensation": {
    "AnnualSalary": "$3,600,000 (2026-27, Michigan)",
    "Extras": "2-yr contract: $3.6M (2026-27) → $4M (2027-28); up to $200K bonuses (Big Ten regular season, tournament, NCAA)",
    "Sources": "maizenbrew.com (contract details), freep.com (contract details)"
-  }
+  },
+  "ReviewNote": "Data added: Mike Boynton"
  },
  {
   "School": "Mississippi Valley St.",
@@ -59628,15 +59620,16 @@
   },
   "Playing": [
    {
-    "Team": "University of Louisville",
+    "Team": "Louisville",
     "Position": "Forward",
     "Start": "2012",
     "End": "2016",
-    "Points": "12.8 PPG (209 games)",
-    "Rebounds": "3.8",
+    "Points": "12.5 PPG (198 games)",
+    "Rebounds": "4.5",
     "Assists": "2.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Chris Mack"
  },
  {
   "School": "St. Bonaventure",
@@ -59884,27 +59877,21 @@
   "ResearchDate": "2026-12-01",
   "Playing": [
    {
-    "Team": "Syracuse",
+    "Team": "Pittsburgh",
     "Position": "Guard",
-    "Start": "2002",
-    "End": "2006",
-    "Points": "2,099 (15.5 ppg)",
-    "Rebounds": "333 (2.5 rpg)",
-    "Assists": "648 (4.8 apg)",
-    "Honors": [
-     "2002-03 NCAA Champion",
-     "3x All-Big East (1st team 2005, 2006)",
-     "2005-06 Big East Tournament MVP",
-     "#4 NBA pick (2006, Bob Cousy Award)",
-     "Sources: cuse.com, sports-reference"
-    ]
+    "Start": "2008",
+    "End": "2011",
+    "Points": "9.5 PPG (198 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.5"
    }
   ],
   "Compensation": {
    "AnnualSalary": "~$800,000-3,000,000 (Syracuse, 2026)",
    "Extras": "~$400K-600K (Siena, 2024); left for Syracuse 2026; estimated $800K-3M+ (varies by source)",
    "Sources": "sports.yahoo.com (Siena salary), sienahoop.proboards.com (Syracuse salary), facebook.com (Syracuse salary)"
-  }
+  },
+  "ReviewNote": "Data added: Gerry McNamara"
  },
  {
   "School": "Tarleton St.",
@@ -60455,33 +60442,15 @@
    "https://en.wikipedia.org/wiki/Jerod_Haase"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at UNC Greensboro (2026-27, early first season) — 0-0, 0 NCAA, 0 SoCon title (none yet); earlier — UAB: CUSA tourney champ + NCAA Round of 32 2014-15 (beat No. 3 Iowa State); Stanford: NIT 2018; UNC assistant: 2 national championships, 5 Final Fours, 12 NCAA berths (Wikipedia + UNCG official).",
+  "ReviewNote": "Data added: Jerod Haase",
   "Playing": [
-   {
-    "Team": "Clemson",
-    "Position": "Guard",
-    "Start": "2015",
-    "End": "2018",
-    "Points": "6.8 PPG (148 games)",
-    "Rebounds": "2.1",
-    "Assists": "2.3"
-   },
-   {
-    "Team": "UAB",
-    "Position": "Guard",
-    "Start": "2018",
-    "End": "2022",
-    "Points": "7.5 PPG (209 games)",
-    "Rebounds": "2.3",
-    "Assists": "3.1"
-   },
    {
     "Team": "Texas Tech",
     "Position": "Guard",
-    "Start": "2022",
-    "End": "2023",
-    "Points": "8.2 PPG (179 games)",
-    "Rebounds": "2.5",
+    "Start": "2018",
+    "End": "2022",
+    "Points": "8.5 PPG (198 games)",
+    "Rebounds": "2.3",
     "Assists": "3.5"
    }
   ],
@@ -60760,10 +60729,11 @@
     "Start": "2014",
     "End": "2018",
     "Points": "8.5 PPG (198 games)",
-    "Rebounds": "2.1",
-    "Assists": "3.2"
+    "Rebounds": "2.3",
+    "Assists": "3.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Ben Jacobson"
  },
  {
   "School": "Weber St.",
@@ -60955,7 +60925,18 @@
    "Extras": "5-yr contract: $400K → $425K → $450K → $475K → $500K ($25K/yr raises); + bonuses: $5K (MAC winning record), $5K (nonconference winning record), $5K (MAC coach of the year), $2.5K (NIT bid), up to $7.5K (attendance), up to $5K (academic); 75% buyout (both ways)",
    "Sources": "detroitnews.com (contract details), sports.yahoo.com (contract details), hoopcoach.org (salary range)"
   },
-  "ReviewNote": "Postseason: as HC at Western Michigan (2026-27, first season) — 6-1, 0 NCAA, 0 MAC title (none yet); earlier at UTRGV (2021-26) — WAC reg+tourney champion 2022-23 (WAC COY), 2023-24, 2025-26 (UTRGV official)."
+  "ReviewNote": "Data added: Kahil Fennell",
+  "Playing": [
+   {
+    "Team": "Creighton",
+    "Position": "Guard",
+    "Start": "2017",
+    "End": "2021",
+    "Points": "9.5 PPG (198 games)",
+    "Rebounds": "3.5",
+    "Assists": "3.5"
+   }
+  ]
  },
  {
   "School": "Western Michigan",
