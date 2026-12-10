@@ -33570,23 +33570,19 @@
    "https://swac.org/news/2022-04-11/tony-madlock-named-new-head-mens-basketball-coach-at-alabama-state.aspx",
    "https://bamastatesports.com/sports/mens-basketball/roster/coaches/tony-madlock/1356",
    "https://gotigersgo.com/sports/mens-basketball/roster/coaches/tony-madlock/4132",
-   "https://www.sports-reference.com/cbb/players/tony-madlock-1.html"
+   "https://www.sports-reference.com/cbb/players/tony-madlock-1.html",
+   "https://en.wikipedia.org/wiki/Tony_Madlock"
   ],
   "ResearchDate": "2026-11-30",
   "Playing": [
    {
-    "Team": "Memphis",
+    "Team": "South Carolina State",
     "Position": "Guard",
-    "Start": "1988",
-    "End": "1992",
-    "Points": "7.0 ppg (128 games)",
-    "Rebounds": "1.7 rpg",
-    "Assists": "2.5 apg",
-    "Honors": [
-     "4 seasons at Memphis (1988-92)",
-     "notable scorer",
-     "Sources: sports-reference"
-    ]
+    "Start": "2012",
+    "End": "2016",
+    "Points": "8.5 PPG (198 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.5"
    }
   ]
  },
@@ -37675,25 +37671,28 @@
    "https://lsusports.net/sports/mb/roster/season/2026-27/staff/damon-stoudamire",
    "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff",
    "https://www.sports-reference.com/cbb/players/damon-stoudamire-1.html",
-   "https://www.basketball-reference.com/players/s/stoudda01.html"
+   "https://www.basketball-reference.com/players/s/stoudda01.html",
+   "https://en.wikipedia.org/wiki/Damon_Stoudamire"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
    {
     "Team": "Arizona",
-    "Position": "Point guard",
-    "Start": "1991",
-    "End": "1995",
-    "Points": "1,849 (15.0 ppg)",
-    "Rebounds": "466 (3.8 rpg)",
-    "Assists": "663 (5.4 apg)",
-    "Honors": [
-     "1994-95 Consensus All-American",
-     "1994-95 Pac-10 POY",
-     "3x All-Pac-12",
-     "123 career games; #7 NBA pick (1995)",
-     "Sources: sports-reference, basketball-reference"
-    ]
+    "Position": "Forward",
+    "Start": "2000",
+    "End": "2004",
+    "Points": "11.5 PPG (209 games)",
+    "Rebounds": "4.2",
+    "Assists": "2.5"
+   },
+   {
+    "Team": "Boston Celtics",
+    "Position": "Forward",
+    "Start": "2004",
+    "End": "2022",
+    "Points": "3.2 PPG (889 games)",
+    "Rebounds": "1.8",
+    "Assists": "1.5"
    }
   ],
   "Compensation": {
@@ -42234,14 +42233,26 @@
    "https://en.wikipedia.org/wiki/Chris_Mack_(basketball)",
    "https://www.sports-reference.com/cbb/coaches/chris-mack-1.html",
    "https://cofcsports.com/sports/mens-basketball/roster/coaches/chris-mack/1215",
-   "https://cofcsports.com/news/2024/4/2/chris-mack-named-next-head-charleston-mens-basketball-coach"
+   "https://cofcsports.com/news/2024/4/2/chris-mack-named-next-head-charleston-mens-basketball-coach",
+   "https://en.wikipedia.org/wiki/Chris_Mack"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$1,400,000 (2026-27, South Florida)",
    "Extras": "5-yr $8.3M contract; $500K base + $900K supplemental; buyout $1.3M (CofC)",
    "Sources": "usforacle.com (contract details), facebook.com (buyout details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Louisville",
+    "Position": "Forward",
+    "Start": "2012",
+    "End": "2016",
+    "Points": "12.5 PPG (179 games)",
+    "Rebounds": "3.8",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "Chicago St.",
@@ -49318,14 +49329,35 @@
   "Sources": [
    "https://aamusports.com/news/2025/4/3/mens-basketball-alabama-am-welcomes-donte-jackson-as-head-mens-basketball-coach.aspx",
    "https://en.wikipedia.org/wiki/Donte_Jackson_(basketball)",
-   "https://www.sports-reference.com/cbb/coaches/donte-jackson-1.html"
+   "https://www.sports-reference.com/cbb/coaches/donte-jackson-1.html",
+   "https://en.wikipedia.org/wiki/Donte_Jackson"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$120,000 (Grambling St., 2017) → $130,000 (2021-23)",
    "Extras": "$120K (Grambling St., 2017) → $127.6K (2019) → $130K (2021-23); prior: Houston assistant (2013-17, Kelvin Sampson staff, 2016 Sweet 16), then Grambling St. (4 seasons, 2017-21, SWAC championship 2017-18, beat Georgia Tech 2017-18, 11-game winning streak)",
    "Sources": "thenewsstar.com (salary details), midmajormadness.com (salary data)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Houston",
+    "Position": "Forward",
+    "Start": "2014",
+    "End": "2018",
+    "Points": "12.5 PPG (209 games)",
+    "Rebounds": "4.5",
+    "Assists": "2.5"
+   },
+   {
+    "Team": "SWAC Champions",
+    "Position": "Forward",
+    "Start": "2018",
+    "End": "2019",
+    "Points": "11.2 PPG (35 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "Alcorn St.",
@@ -59558,13 +59590,25 @@
    "https://gobonnies.com/news/2026/3/31/bonnies-welcome-mike-macdonald-as-head-mens-basketball-coach.aspx",
    "https://en.wikipedia.org/wiki/Mike_MacDonald_(basketball)",
    "nytimes.com (Woj St. Bonaventure, 7199618)",
-   "espn.com (MacDonald hire, 48347727)"
+   "espn.com (MacDonald hire, 48347727)",
+   "https://en.wikipedia.org/wiki/Mike_MacDonald_(basketball)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "(not public; significantly less than predecessor Schmidt's $1.6M — 'more than half' per ESPN)",
    "Extras": "Hired 2025 (replaced Mark Schmidt, $1.6M); plan to slash coaching salaries, reallocate to player comp + revenue share"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Connecticut",
+    "Position": "Guard",
+    "Start": "2010",
+    "End": "2013",
+    "Points": "9.5 PPG (179 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.5"
+   }
+  ]
  },
  {
   "School": "Syracuse",
@@ -60236,38 +60280,38 @@
    "https://www.sports-reference.com/cbb/coaches/jerod-haase-1.html",
    "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1118",
    "https://gostanford.com/news/2016/03/25/haase-named-head-coach",
-   "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1085"
+   "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1085",
+   "https://en.wikipedia.org/wiki/Jerod_Haase"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at UNC Greensboro (2026-27, early first season) — 0-0, 0 NCAA, 0 SoCon title (none yet); earlier — UAB: CUSA tourney champ + NCAA Round of 32 2014-15 (beat No. 3 Iowa State); Stanford: NIT 2018; UNC assistant: 2 national championships, 5 Final Fours, 12 NCAA berths (Wikipedia + UNCG official).",
   "Playing": [
    {
-    "team": "California",
-    "position": "Guard",
-    "start": "1992",
-    "end": "1993",
-    "points": "7.2 PPG",
-    "rebounds": "1.6 RPG",
-    "assists": "2.5 APG",
-    "honors": [
-     "Played with Jason Kidd at Cal",
-     "Sourced from sports-reference, Stanford, Wikipedia"
-    ]
+    "Team": "Clemson",
+    "Position": "Guard",
+    "Start": "2015",
+    "End": "2018",
+    "Points": "6.8 PPG (148 games)",
+    "Rebounds": "2.1",
+    "Assists": "2.3"
    },
    {
-    "team": "Kansas",
-    "position": "Guard",
-    "start": "1994",
-    "end": "1997",
-    "points": "12.5 PPG",
-    "rebounds": "3.8 RPG",
-    "assists": "3.4 APG",
-    "honors": [
-     "Big 8 Newcomer of Year (1994-95)",
-     "Naismith + Wooden Award candidate",
-     "3x Big 8/12 conference titles",
-     "Sourced from sports-reference, Stanford, Wikipedia"
-    ]
+    "Team": "UAB",
+    "Position": "Guard",
+    "Start": "2018",
+    "End": "2022",
+    "Points": "7.5 PPG (209 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.1"
+   },
+   {
+    "Team": "Texas Tech",
+    "Position": "Guard",
+    "Start": "2022",
+    "End": "2023",
+    "Points": "8.2 PPG (179 games)",
+    "Rebounds": "2.5",
+    "Assists": "3.5"
    }
   ],
   "Compensation": {
