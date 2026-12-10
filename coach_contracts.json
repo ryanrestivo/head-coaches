@@ -220,5 +220,276 @@
       "2023-24: $118,960"
     ],
     "full_name": "Jerry Ferry"
+  },
+  "Dwayne Killings": {
+    "coach_name": "Dwayne Killings",
+    "institution": "University at Albany",
+    "state": "New York",
+    "sport": "Men's Basketball",
+    "position": "Head Men's Basketball Coach",
+    "employment_start": "January 29, 2026",
+    "employment_end": "April 30, 2027",
+    "contract_duration": "22 months",
+    "contract_type": "Term appointment (subject to UUP CBA & SUNY Board of Trustees Policies)",
+    "approving_officer": "President (unspecified)",
+    "base_salary": 415383,
+    "car_allowance": {
+      "amount": 500,
+      "period": "Per month",
+      "annual_total": 6000,
+      "taxable": true
+    },
+    "tickets": {
+      "men_basketball_home": 12,
+      "america_east_playoff": 6,
+      "nit_games": 6,
+      "ncaa_games": 6,
+      "football_home": 4,
+      "womens_basketball": 4,
+      "mens_lacrosse": 4
+    },
+    "performance_incentives": [
+      {
+        "type": "Conference Regular Season Champion",
+        "amount": 5000,
+        "recipients": [
+          "Head Coach"
+        ],
+        "note": "Sole or co-champion of the conference"
+      },
+      {
+        "type": "America East Post Season Tournament Championship",
+        "amount": 10000,
+        "recipients": [
+          "Head Coach"
+        ],
+        "note": "Includes automatic NCAA bid"
+      },
+      {
+        "type": "NCAA Tournament - 1st Win",
+        "amount": 10000,
+        "recipients": [
+          "Head Coach"
+        ]
+      },
+      {
+        "type": "NCAA Tournament - Each Subsequent Win",
+        "amount": 25000,
+        "recipients": [
+          "Head Coach"
+        ]
+      },
+      {
+        "type": "NIT - Each Win",
+        "amount": 5000,
+        "recipients": [
+          "Head Coach"
+        ]
+      },
+      {
+        "type": "Victory Over Top 25 Opponent",
+        "amount": 1000,
+        "recipients": [
+          "Head Coach"
+        ],
+        "note": "Opponent must be ranked on date of contest"
+      },
+      {
+        "type": "Conference Coach of the Year",
+        "amount": 5000,
+        "recipients": [
+          "Head Coach"
+        ],
+        "eligible_organizations": [
+          "Naismith Trophy",
+          "Associated Press",
+          "National Association of Basketball Coaches",
+          "The Sporting News",
+          "Jim Phelan Award",
+          "Hugh Durham Award",
+          "United States Basketball Writers Association"
+        ]
+      },
+      {
+        "type": "Academic Year - Team GPA 3.0+",
+        "amount": 2500,
+        "recipients": [
+          "Head Coach"
+        ]
+      },
+      {
+        "type": "Academic Year - APR 985+",
+        "amount": 1000,
+        "recipients": [
+          "Head Coach"
+        ],
+        "requirement": "AD APR 985+ AND men's basketball APR 985+"
+      },
+      {
+        "type": "Academic Year - APR 1000",
+        "amount": 1500,
+        "recipients": [
+          "Head Coach"
+        ]
+      },
+      {
+        "type": "Travel & Out-of-Pocket Expenses",
+        "recipients": [
+          "Head Coach"
+        ],
+        "note": "Properly documented, reimbursed. Includes spouse/children travel to NCAA Tournament + 1 multi-team event every 2 years"
+      }
+    ],
+    "assistant_coach_incentives": {
+      "conference_reg_season_champion": 1000,
+      "conference_playoff_tournament_champion": 1000,
+      "ncaa_tournament_one_win": 1000,
+      "ncaa_tournament_subsequent_wins": 1000,
+      "conference_coach_of_year": 1000
+    },
+    "contest_guarantee_revenue": {
+      "program_responsible": 175000,
+      "ad_receives_over_175k": "50%",
+      "coach_discretion_over_175k": "50%",
+      "allowed_use": [
+        "One-time assistant coach supplementary compensation",
+        "Support staff supplementary compensation",
+        "Program operations"
+      ],
+      "restricted": "Cannot be used to enhance employee's own compensation"
+    },
+    "early_termination_penalty": {
+      "to_another_division1": {
+        "amount": 300000,
+        "period": "January 29, 2026 - April 30, 2026"
+      },
+      "remaining_term": {
+        "amount": 200000,
+        "period": "May 1, 2026 - April 30, 2027"
+      }
+    },
+    "new_institution_requirements": {
+      "home_and_home_series": {
+        "details": "Two games total at UAlbany home venue",
+        "completion_window": "Within 3 years of resignation",
+        "alternative_payment": 200000
+      }
+    },
+    "termination_by_university_without_cause": {
+      "first_period": {
+        "period": "January 29, 2026 - April 30, 2026",
+        "payout": "One year of basic annual salary"
+      },
+      "remaining_period": {
+        "period": "May 1, 2026 - April 30, 2027",
+        "payout": "Remaining balance on contract term"
+      }
+    },
+    "compliance": {
+      "ncaa_violations": "Disciplinary action up to suspension without pay or termination",
+      "cooperation_obligations": [
+        "Affirmatively report noncompliance to NCAA national office",
+        "Preserve relevant materials/documentation",
+        "Assist in investigating possible violations",
+        "Timely participation in interviews with complete truthful responses",
+        "Full disclosure of relevant information in requested format",
+        "Access to all electronic devices and accounts",
+        "Access to all social media/messaging apps",
+        "Preserve integrity of investigation",
+        "Instruct counsel/agents to cooperate fully"
+      ],
+      "outside_activities": "Must comply with NCAA legislation and NY State ethics laws",
+      "booster_gratuities": "Prohibited - must comply with NCAA legislation"
+    },
+    "additional_terms": {
+      "summer_campsclinics": "Opportunity to conduct pursuant to UAlbany policies",
+      "uup_agreement": "Subject to United University Professions collective bargaining agreement"
+    }
+  },
+  "John Becker": {
+    "coach_name": "John Becker",
+    "institution": "University of Vermont",
+    "institution_abbrev": "UVM",
+    "state": "Vermont",
+    "sport": "Men's Basketball",
+    "position": "Head Coach - Men's Basketball",
+    "employment_start": "November 1, 2019",
+    "employment_end": "June 30, 2027",
+    "contract_duration": "8 years",
+    "contract_type": "Full-time, twelve-month exempt staff employee",
+    "reporting_to": "Athletics Director",
+    "base_salary": 50500,
+    "salary_schedule": {
+      "2019-2027": "$50,500"
+    },
+    "benefits": {
+      "standard": "UVM full-time exempt non-unionized staff benefits",
+      "travel": "Reimbursed for scouting/recruiting/development trips",
+      "tickets": "Complimentary athletic event tickets (ATD)",
+      "public_appearances": "Requires Athletic Director consent (except game events)"
+    },
+    "performance_incentives": [
+      {
+        "type": "Regular Season Finish (Top 4 in AE, host first-round playoff)",
+        "amount": 5000
+      },
+      {
+        "type": "America East Regular Season Championship",
+        "amount": 10000
+      },
+      {
+        "type": "America East Tournament Championship or At-Large NCAA Selection",
+        "amount": 20000
+      },
+      {
+        "type": "NCAA Tournament Win (1st game)",
+        "amount": 30000
+      },
+      {
+        "type": "NCAA Tournament Win (each additional game)",
+        "amount": 30000
+      },
+      {
+        "type": "NIT Tournament Win (per game)",
+        "amount": 12000
+      },
+      {
+        "type": "America East Coach of the Year",
+        "amount": 10000
+      },
+      {
+        "type": "Academic Achievement - APR 1000+",
+        "amount": 5000
+      },
+      {
+        "type": "Academic Achievement - Team GPA 3.0+",
+        "amount": 5000
+      },
+      {
+        "type": "Academic Achievement - Graduation Success Rate 100%",
+        "amount": 5000
+      }
+    ],
+    "revenue_bonus": {
+      "period_2019_2023": {
+        "type": "50% of revenue above $80K from game guarantees",
+        "cap": 82500
+      },
+      "period_2023_2024_onward": {
+        "type": "100% of revenue from game guarantees (per 2024 amendment)",
+        "cap": 120000
+      }
+    },
+    "retention_bonus": {
+      "amount": 30000,
+      "condition": "Still serving as head coach on September 1, 2021"
+    },
+    "contract_amendments": [
+      {
+        "date": "June 24, 2024",
+        "type": "Compensation revision",
+        "detail": "Revenue bonus changed to 100% of game guarantee revenue (max $120K)"
+      }
+    ]
   }
 }
