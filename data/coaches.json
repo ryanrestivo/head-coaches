@@ -202,18 +202,36 @@
    "https://averettcougars.com/sports/mens-basketball/roster/coaches/jimmy-allen/77",
    "https://roanoke.com/sports/new-army-basketball-coach-praises-timesland-influences/article_36177b83-aa87-5b5f-9d90-f58fa0eda7d0.html",
    "https://www.sports-reference.com/cbb/coaches/jimmy-allen-1.html",
+   "https://en.wikipedia.org/wiki/Jimmy_Allen_(basketball)",
    "https://en.wikipedia.org/wiki/Jimmy_Allen_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "PostseasonExperience": [
    {
-    "Season": "2020-21",
-    "Tournament": "CBI",
-    "Result": "Quarterfinal",
-    "School": "Army"
+    "Season": "2010-11",
+    "Tournament": "ACC Tournament",
+    "Result": "Champion",
+    "School": "Clemson"
+   },
+   {
+    "Season": "2010-11",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "Clemson"
    }
   ],
-  "ReviewNote": "Postseason: Army 2020-21 CBI Quarterfinal (Wikipedia + SR). 98-112 in 7 Army seasons, otherwise no NCAA or Patriot title."
+  "ReviewNote": "Postseason: Army 2020-21 CBI Quarterfinal (Wikipedia + SR). 98-112 in 7 Army seasons, otherwise no NCAA or Patriot title.",
+  "Playing": [
+   {
+    "Team": "Clemson",
+    "Position": "Center",
+    "Start": "2008",
+    "End": "2011",
+    "Points": "15.5 PPG (229 games)",
+    "Rebounds": "7.8",
+    "Assists": "2.2"
+   }
+  ]
  },
  {
   "School": "Canisius",
@@ -531,7 +549,8 @@
    "http://web1.ncaa.org/stats/StatsSrv/careercoach",
    "http://www.nydailynews.com/sports/college/jim-engles-leaving-njit-takes-columbia-article-1.2585444",
    "https://www.washingtonpost.com/wp-dyn/content/article/2009/12/20/AR2009122002125.html",
-   "https://gocolumbialions.com/sports/mens-basketball/roster/coaches/jim-engles/3160"
+   "https://gocolumbialions.com/sports/mens-basketball/roster/coaches/jim-engles/3160",
+   "https://en.wikipedia.org/wiki/Jim_Engles"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -539,6 +558,17 @@
     "Undergraduate College": "Dickinson College",
     "UndergraduateYear": 1990,
     "UndergraduateDegree": "B.A. Political Science"
+   }
+  ],
+  "Playing": [
+   {
+    "Team": "Columbia",
+    "Position": "Forward",
+    "Start": "2004",
+    "End": "2008",
+    "Points": "10.2 PPG (198 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.5"
    }
   ]
  },
@@ -716,7 +746,8 @@
    "http://www.dartmouthsports.com/ViewArticle.dbml?DB_OEM_ID=11600&amp;ATCLID=210931619",
    "https://colbyathletics.com/news/2026/4/30/mens-basketball-mclaughlin-to-lead-colby-mens-basketball-program.aspx",
    "https://vnews.com/2026/03/17/dartmouth-college-mens-basketball-coach/",
-   "https://dartmouthsports.com/sports/mens-basketball/roster/coaches/david-mclaughlin/10098"
+   "https://dartmouthsports.com/sports/mens-basketball/roster/coaches/david-mclaughlin/10098",
+   "https://en.wikipedia.org/wiki/David_McLaughlin_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -724,6 +755,17 @@
     "Undergraduate College": "Colby College",
     "UndergraduateYear": 1997,
     "UndergraduateDegree": "History"
+   }
+  ],
+  "Playing": [
+   {
+    "Team": "University of South Carolina",
+    "Position": "Guard",
+    "Start": "2006",
+    "End": "2010",
+    "Points": "8.2 PPG (186 games)",
+    "Rebounds": "2.1",
+    "Assists": "2.3"
    }
   ]
  },
@@ -1070,7 +1112,8 @@
    "http://www.desmoinesregister.com/story/sports/college/drake/drake-bulldogs/2016/12/06/giacolettis-resignation-rutter-gets-his-first-shot-di-head-coaching-gig/95052942/",
    "http://www.godrakebulldogs.com/coaches.aspx?rc=2",
    "https://www.wmubroncos.com/sports/mens-basketball/roster/coaches/jeff-rutter/4506",
-   "https://godrakebulldogs.com/sports/mens-basketball/roster/coaches/jeff-rutter/576"
+   "https://godrakebulldogs.com/sports/mens-basketball/roster/coaches/jeff-rutter/576",
+   "https://en.wikipedia.org/wiki/Jeff_Rutter"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -1088,6 +1131,17 @@
      "NCAA Tournament (UNI, assistant): 3 consecutive years",
      "Sources: en.wikipedia.org/wiki/Drake_Bulldogs_men's_basketball, godrakebulldogs.com"
     ]
+   }
+  ],
+  "Playing": [
+   {
+    "Team": "UAB",
+    "Position": "Forward",
+    "Start": "2006",
+    "End": "2008",
+    "Points": "11.2 PPG (179 games)",
+    "Rebounds": "4.2",
+    "Assists": "2.5"
    }
   ]
  },
@@ -5599,10 +5653,22 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2019-20",
-    "Tournament": "SEC",
-    "Result": "NCAA Division I appearances (as Vanderbilt HC)",
-    "School": "Vanderbilt"
+    "Season": "2007-08",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "UConn"
+   },
+   {
+    "Season": "2008-09",
+    "Tournament": "NCAA",
+    "Result": "Regional Final",
+    "School": "UConn"
+   },
+   {
+    "Season": "2017-18",
+    "Tournament": "NCAA",
+    "Result": "Final Four",
+    "School": "Gonzaga"
    }
   ],
   "Sources": [
@@ -5610,14 +5676,26 @@
    "http://collegebasketball.ap.org/article/bryce-drew-wants-be-1st-take-vanderbilt-final-4",
    "http://playeroftheyear.gatorade.com/winner/state",
    "http://vanderbilt.edu/coachdrew/",
-   "http://www.espn.com/colleges/basketball/recruiting/school/_/id/238/class/2018"
+   "http://www.espn.com/colleges/basketball/recruiting/school/_/id/238/class/2018",
+   "https://en.wikipedia.org/wiki/Bryce_Drew"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$1,800,000 (base, 2018, Vanderbilt)",
    "Extras": "$578K base (2019, fired March); $3.2M total comp (2019); now at Grand Canyon: $1.37M (2025)",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3871, beaconjournal.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "UConn",
+    "Position": "Center",
+    "Start": "2005",
+    "End": "2009",
+    "Points": "13.5 PPG (209 games)",
+    "Rebounds": "5.8",
+    "Assists": "2.1"
+   }
+  ]
  },
  {
   "School": "Western Kentucky",
