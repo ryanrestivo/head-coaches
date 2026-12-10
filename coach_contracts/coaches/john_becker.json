@@ -1,0 +1,86 @@
+{
+  "coach_name": "John Becker",
+  "institution": "University of Vermont",
+  "institution_abbrev": "UVM",
+  "state": "Vermont",
+  "sport": "Men's Basketball",
+  "position": "Head Coach - Men's Basketball",
+  "employment_start": "November 1, 2019",
+  "employment_end": "June 30, 2027",
+  "contract_duration": "8 years",
+  "contract_type": "Full-time, twelve-month exempt staff employee",
+  "reporting_to": "Athletics Director",
+  "base_salary": 50500,
+  "salary_schedule": {
+    "2019-2027": "$50,500"
+  },
+  "benefits": {
+    "standard": "UVM full-time exempt non-unionized staff benefits",
+    "travel": "Reimbursed for scouting/recruiting/development trips",
+    "tickets": "Complimentary athletic event tickets (ATD)",
+    "public_appearances": "Requires Athletic Director consent (except game events)"
+  },
+  "performance_incentives": [
+    {
+      "type": "Regular Season Finish (Top 4 in AE, host first-round playoff)",
+      "amount": 5000
+    },
+    {
+      "type": "America East Regular Season Championship",
+      "amount": 10000
+    },
+    {
+      "type": "America East Tournament Championship or At-Large NCAA Selection",
+      "amount": 20000
+    },
+    {
+      "type": "NCAA Tournament Win (1st game)",
+      "amount": 30000
+    },
+    {
+      "type": "NCAA Tournament Win (each additional game)",
+      "amount": 30000
+    },
+    {
+      "type": "NIT Tournament Win (per game)",
+      "amount": 12000
+    },
+    {
+      "type": "America East Coach of the Year",
+      "amount": 10000
+    },
+    {
+      "type": "Academic Achievement - APR 1000+",
+      "amount": 5000
+    },
+    {
+      "type": "Academic Achievement - Team GPA 3.0+",
+      "amount": 5000
+    },
+    {
+      "type": "Academic Achievement - Graduation Success Rate 100%",
+      "amount": 5000
+    }
+  ],
+  "revenue_bonus": {
+    "period_2019_2023": {
+      "type": "50% of revenue above $80K from game guarantees",
+      "cap": 82500
+    },
+    "period_2023_2024_onward": {
+      "type": "100% of revenue from game guarantees (per 2024 amendment)",
+      "cap": 120000
+    }
+  },
+  "retention_bonus": {
+    "amount": 30000,
+    "condition": "Still serving as head coach on September 1, 2021"
+  },
+  "contract_amendments": [
+    {
+      "date": "June 24, 2024",
+      "type": "Compensation revision",
+      "detail": "Revenue bonus changed to 100% of game guarantee revenue (max $120K)"
+    }
+  ]
+}

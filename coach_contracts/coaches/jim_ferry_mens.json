@@ -1,5 +1,5 @@
 {
-  "name": "James A. Ferry",
+  "name": "Jim Ferry",
   "title": "Head Men's Basketball Coach",
   "school": "UMBC",
   "term_start": "April 15, 2026",
@@ -95,5 +95,7 @@
       "criteria": "Total retention bonus pool of twenty-five-thousand dollars ($25,000) for distribution to each assistant coach and the Director of Basketball Operations, and Coach, and distributed at the discretion of the Director of Athletics in consultation with the Coach, at the conclusion of each fiscal year, starting at the conclusion of FY25 (June 30, 2025)",
       "amount": "$25,000"
     }
-  ]
+  ],
+  "coach_name": "Jim Ferry",
+  "full_name": "Jim Ferry"
 }
