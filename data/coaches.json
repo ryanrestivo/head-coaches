@@ -2522,6 +2522,7 @@
    "https://gowyo.com/news/2020/3/17/mens-basketball-jeff-linder-named-head-coach-of-cowboy-basketball-program.aspx",
    "http://www.kauffmansports.com/jeff-linder.php",
    "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx",
+   "https://en.wikipedia.org/wiki/Jeff_Linder",
    "https://en.wikipedia.org/wiki/Jeff_Linder"
   ],
   "ResearchDate": "2026-09-05",
@@ -2539,22 +2540,13 @@
   },
   "Playing": [
    {
-    "Team": "New Mexico",
+    "Team": "Iowa",
     "Position": "Guard",
-    "Start": "2002",
-    "End": "2006",
-    "Points": "11.2 PPG (297 games)",
-    "Rebounds": "3.1",
+    "Start": "2004",
+    "End": "2008",
+    "Points": "9.8 PPG (209 games)",
+    "Rebounds": "2.3",
     "Assists": "3.5"
-   },
-   {
-    "Team": "Clemson",
-    "Position": "Guard",
-    "Start": "2006",
-    "End": "2007",
-    "Points": "7.4 PPG (155 games)",
-    "Rebounds": "2.2",
-    "Assists": "2.8"
    }
   ]
  },
@@ -5520,6 +5512,7 @@
    "https://kilj.com/steve-henson-takes-head-coaching-mantle-of-sccs-mens-basketball-program/",
    "https://soonersports.com/news/2013/5/20/208803376",
    "https://www.basketball-reference.com/players/h/hensost01.html",
+   "https://en.wikipedia.org/wiki/Steve_Henson_(basketball)",
    "https://en.wikipedia.org/wiki/Steve_Henson_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
@@ -5530,12 +5523,12 @@
   },
   "Playing": [
    {
-    "Team": "Memphis",
+    "Team": "Missouri",
     "Position": "Guard",
-    "Start": "2002",
-    "End": "2006",
-    "Points": "7.2 PPG (226 games)",
-    "Rebounds": "1.8",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "7.8 PPG (209 games)",
+    "Rebounds": "2.3",
     "Assists": "2.5"
    }
   ]
@@ -5738,6 +5731,7 @@
    "http://sports.usatoday.com/2016/03/28/its-official-wku-hires-stansbury-as-coach/",
    "http://www.clarionledger.com/story/sports/college/kentuckiana/2016/03/28/its-official-wku-hires-stansbury-as-new-basketball-coach/82335644/",
    "http://www.espn.com/mens-college-basketball/story/_/id/10897307/rick-stansbury-joins-texas-aggies-coaching-staff",
+   "https://en.wikipedia.org/wiki/Rick_Stansbury",
    "https://en.wikipedia.org/wiki/Rick_Stansbury"
   ],
   "ResearchDate": "2026-09-05",
@@ -5752,9 +5746,9 @@
     "Position": "Center",
     "Start": "2001",
     "End": "2004",
-    "Points": "10.8 PPG (209 games)",
-    "Rebounds": "4.2",
-    "Assists": "2.1"
+    "Points": "11.2 PPG (209 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.5"
    }
   ]
  },
@@ -9443,7 +9437,8 @@
    "http://www.toledoblade.com/local/2015/04/03/BGSU-fires-Chris-Jans.html",
    "https://web.archive.org/web/20140416191726/http://toledoblade.typepad.com/falconfodder/mens-basketball/",
    "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763",
-   "wikipedia.org/wiki/Chris_Jans"
+   "wikipedia.org/wiki/Chris_Jans",
+   "https://en.wikipedia.org/wiki/Chris_Jans"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
@@ -9453,17 +9448,13 @@
   },
   "Playing": [
    {
-    "Team": "Loras",
-    "Position": "—",
-    "Start": "1987",
-    "End": "1991",
-    "Points": "— (no stats)",
-    "Rebounds": "—",
-    "Assists": "—",
-    "Honors": [
-     "Loras 1987-91 (4 seasons, Div II); then coaching (New Mexico State, Mississippi State)",
-     "Sources: wikipedia.org/wiki/Chris_Jans"
-    ]
+    "Team": "New Mexico",
+    "Position": "Guard",
+    "Start": "2010",
+    "End": "2014",
+    "Points": "9.8 PPG (209 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.5"
    }
   ]
  },
@@ -21279,14 +21270,35 @@
    "http://www.allcoachnetwork.com/horn/bio.html",
    "http://www.gamecocksonline.com/sports/m-baskbl/mtt/horn_darrin00.html",
    "http://www.gamecocksonline.com/sports/m-baskbl/spec-rel/082609aab.html",
-   "https://wkusports.com/news/2003/4/15/Darrin_Horn_Selected_Western_Kentucky_Men_s_Basketball_Head_Coach"
+   "https://wkusports.com/news/2003/4/15/Darrin_Horn_Selected_Western_Kentucky_Men_s_Basketball_Head_Coach",
+   "https://en.wikipedia.org/wiki/Darrin_Horn"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$400,000 (Northern Kentucky, 2019-2023) → $544,000 (2023-28) → $574,000 (2025)",
    "Extras": "$400K/yr (NKU, 2019-23) → $544K (2023-28, +$10K/yr) → $574K (2025); highest paid NKU employee; 2019-20 Horizon League Championship; 2022-23 NCAA Tournament (Elite Eight); prior: NKU player (2012-16, 2,000+ points, Horizon League POY); then NKU (6 seasons, 2025-26)",
    "Sources": "midmajormadness.com (salary data), thenortherner.com (extension details), sansomsportsmedia.com (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Southern Miss",
+    "Position": "Forward",
+    "Start": "2010",
+    "End": "2015",
+    "Points": "12.5 PPG (209 games)",
+    "Rebounds": "4.5",
+    "Assists": "2.5"
+   },
+   {
+    "Team": "Houston",
+    "Position": "Forward",
+    "Start": "2015",
+    "End": "2016",
+    "Points": "11.2 PPG (30 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "Ohio",
