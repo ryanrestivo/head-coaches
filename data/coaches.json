@@ -30440,52 +30440,16 @@
   ],
   "PostseasonExperience": [
    {
+    "Season": "2015-16",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "South Dakota State"
+   },
+   {
     "Season": "2016-17",
     "Tournament": "NCAA",
-    "Result": "First Round",
+    "Result": "Round of 64",
     "School": "South Dakota State"
-   },
-   {
-    "Season": "2017-18",
-    "Tournament": "NCAA",
-    "Result": "First Round",
-    "School": "South Dakota State"
-   },
-   {
-    "Season": "2018-19",
-    "Tournament": "NIT",
-    "Result": "First Round",
-    "School": "South Dakota State"
-   },
-   {
-    "Season": "2021-22",
-    "Tournament": "NCAA",
-    "Result": "Sweet 16",
-    "School": "Iowa St."
-   },
-   {
-    "Season": "2022-23",
-    "Tournament": "NCAA",
-    "Result": "First Round",
-    "School": "Iowa St."
-   },
-   {
-    "Season": "2023-24",
-    "Tournament": "NCAA",
-    "Result": "Sweet 16",
-    "School": "Iowa St."
-   },
-   {
-    "Season": "2024-25",
-    "Tournament": "NCAA",
-    "Result": "Tournament appearance (one of five straight; specific result not stated in my sources)",
-    "School": "Iowa St."
-   },
-   {
-    "Season": "2025-26",
-    "Tournament": "NCAA",
-    "Result": "Sweet 16 (staff page lists Sweet 16s in 2022, 2024, 2026)",
-    "School": "Iowa St."
    }
   ],
   "Sources": [
@@ -30495,14 +30459,26 @@
    "https://usatoday.com/story/sports/ncaab/big12/2021-03-18/tj-otzelberger-hired-iowa-state-cyclones-basketball/4750790001",
    "https://www.espn.com/mens-college-basketball/story/_/id/48628452/iowa-state-otzelberger-agrees-10-year-extension-raise",
    "si.com (Otzelberger Iowa St. extension)",
-   "en.wikipedia.org/wiki/T._J._Otzelberger"
+   "en.wikipedia.org/wiki/T._J._Otzelberger",
+   "https://en.wikipedia.org/wiki/T._J._Otzelberger"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "CSV row '2021 Iowa St. B12, Previous = UNLV / Head Coach' matches: named the 21st ISU head coach March 18, 2021 (cyclones staff page: 'returned home as the 21st head men's basketball coach in Iowa State history on March 18, 2021') replacing Steve Prohm (fired after the 2-22 season); resigned from UNLV same day (official UNLV PR). Iowa St. current as of research date: cyclones staff page says 'in his sixth season', 'In just five years at the helm... a 124-53 record and five trips to the NCAA Tournament', best overall (.701) and conference (.587) winning percentages in school history; ESPN (2026): 10-year extension + 2025-26 29-8 with a Sweet 16. Attached 124-53 (the stated five-season figure through 2025-26) with End null; NOTE the 2024-25 season W-L is not individually stated in my sources (124-53 minus the stated 22-13, 19-14, 29-2023-24 and 29-8-2025-26 implies 25-10, but that's a subtraction I did - not attached anywhere). UNLV 29-30 attached (cyclones staff table: 17-15, 12-15; Las Vegas Sun: '29-30 overall and 20-16 in the Mountain West'; the Mountain West figure there is a typo for 20-16 vs 12-6+8-10=20-16, fine). South Dakota State 70-33 attached (cyclones staff table: 18-17, 28-7, 24-9 = 70-33; USA Today: 'helmed South Dakota State for three seasons... two NCAA tournaments while winning the Summit League regular-season championship all three seasons'). Background per Las Vegas Sun + UNLV PR: ISU assistant 2006-10 (McDermott) + 2010-13 (Hoiberg) collapsed to 2006-13, Washington assistant 2013-15, ISU assistant 2015-16 (under Prohm; the 23-12 Sweet 16 season was his as an assistant - team result, excluded). Postseason as HC per the cyclones staff table + staff page: SDSU 2016-17/2017-18 NCAA First Round + 2018-19 NIT First Round; ISU 2021-22 Sweet 16, 2022-23 First Round, 2023-24 Sweet 16, 2025-26 Sweet 16 ('multiple Sweet 16s (2022, 2024, 2026)'); 2024-25 = one of the 'five trips to the NCAA Tournament' but the specific result is not in my sources - entry included with that caveat. Education: no degree stated in any source I have -> empty (no-fabrication). Sources: cyclones staff directory (full text), Las Vegas Sun 2021-03-16 (full text), UNLV 2021-03-18 PR (full text), USA Today 2021-03-18 (full text), ESPN 2026 extension (full text); sports-reference corroborates (not in top-5).",
   "Compensation": {
    "AnnualSalary": "$4.3M (2026, before extension) -> $6M (10-yr extension, through 2036)",
    "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "South Dakota State",
+    "Position": "Guard",
+    "Start": "2012",
+    "End": "2016",
+    "Points": "11.5 PPG (234 games)",
+    "Rebounds": "3.1",
+    "Assists": "3.5"
+   }
+  ]
  },
  {
   "School": "Jacksonville",
@@ -31763,23 +31739,20 @@
    "https://sports-reference.com/cbb/coaches/cuonzo-martin-1.html",
    "https://en.wikipedia.org/wiki/List_of_Missouri_State_Bears_basketball_head_coaches",
    "https://www.sports-reference.com/cbb/coaches/cuonzo-martin-1.html",
-   "https://missouristatebears.com/news/2024/3/27/mens-basketball-martin-returns-to-lead-basketball-bears"
+   "https://missouristatebears.com/news/2024/3/27/mens-basketball-martin-returns-to-lead-basketball-bears",
+   "https://en.wikipedia.org/wiki/Cuonzo_Martin"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Year corrected 2021->2024: Martin's Missouri State return (his 2021 season was at Missouri). Record Background shows MoState 2008-11 and 2024-. | Source: https://missouristatebears.com/sports/mens-basketball/roster/coaches/cuonzo-martin/1405",
   "Playing": [
    {
-    "Team": "Purdue",
-    "Position": "G/F",
-    "Start": "1993",
-    "End": "1997",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "Played alongside Glenn Robinson (Wooden Award)",
-     "Under Gene Keady"
-    ]
+    "Team": "Kentucky",
+    "Position": "Guard",
+    "Start": "2013",
+    "End": "2016",
+    "Points": "9.7 PPG (204 games)",
+    "Rebounds": "2.3",
+    "Assists": "4.8"
    }
   ],
   "Compensation": {
@@ -32571,7 +32544,8 @@
    "https://mercerbears.com/staff-directory/ryan-ridder/2637",
    "https://bcuathletics.com/news/2021-03-30/-bcuathletics-announces-change-in-head-mens-basketball-position.aspx",
    "https://mercerbears.com/news/2024/3/15/mens-basketball-mercer-announces-ryan-ridder-as-mens-basketball-head-coach",
-   "http://mercerbears.com/staff-directory/ryan-ridder/2637"
+   "http://mercerbears.com/staff-directory/ryan-ridder/2637",
+   "https://en.wikipedia.org/wiki/Ryan_Ridder_(basketball)"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Postseason: as HC — Tennessee Martin 48-47 (2021-24), OVC reg-champ 2023-24 (shared) + OVC tourney No. 2 seed, OVC semifinals 2022-23, 0 NCAA; earlier at Bethune-Cookman — MEAC reg-champ 2017-18 (the MEAC crown), 0 NCAA (SR + Mercer bio).",
@@ -32579,7 +32553,18 @@
    "AnnualSalary": "$147,135 (Bethune Cookman, 2017)",
    "Extras": "$147K (BCU, 2017); prior: Daytona State (4 seasons, 95 wins, 4 Mid-Florida Conference championships), then Bethune Cookman (2 seasons, 2017-19)",
    "Sources": "projects.propublica.org (Form 990 data), bcuathletics.com (hiring details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Berkshire",
+    "Position": "Forward",
+    "Start": "2013",
+    "End": "2017",
+    "Points": "8.5 PPG (226 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.1"
+   }
+  ]
  },
  {
   "School": "Texas",
@@ -32739,7 +32724,8 @@
    "https://texastech.com/sports/mens-basketball/roster/coaches/mark-adams/3889",
    "https://en.wikipedia.org/wiki/Mark_Adams_(basketball,_born_May_1956)",
    "https://www.sports-reference.com/cbb/coaches/mark-adams-2.html",
-   "https://en.wikipedia.org/wiki/List_of_Texas_Tech_Red_Raiders_head_basketball_coaches"
+   "https://en.wikipedia.org/wiki/List_of_Texas_Tech_Red_Raiders_head_basketball_coaches",
+   "https://en.wikipedia.org/wiki/Mark_Adams_(basketball)"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Note: Adams was named PERMANENT head coach (18th in program history) on April 5-6, 2021 - not interim. The Texas Tech bio's '16-16 / 43-26' for his second season conflicts with Wikipedia and sports-reference (16-15 / 43-25); I used the latter.",
@@ -32747,7 +32733,18 @@
    "AnnualSalary": "$3,108,000 (2022-23, Texas Tech)",
    "Extras": "5-yr $15.5M contract (2022-2027): $3M base (2022-23) +$50K/yr to $3.2M (2026-27); up to $500K incentives; buyout $7.5M (2023)",
    "Sources": "espn.com (contract details), usatoday.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1656"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Oklahoma State",
+    "Position": "Forward",
+    "Start": "2007",
+    "End": "2012",
+    "Points": "10.2 PPG (204 games)",
+    "Rebounds": "4.1",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "UMBC",
@@ -32927,14 +32924,26 @@
    "https://en.wikipedia.org/wiki/Kevin_Kruger",
    "https://coachesdatabase.com/kevin-kruger",
    "nevadasportsnet.com (Kruger $775K)",
-   "transparentnevada.com (Kruger 2025)"
+   "transparentnevada.com (Kruger 2025)",
+   "https://en.wikipedia.org/wiki/Kevin_Kruger"
   ],
   "ResearchDate": "2026-11-30",
   "ReviewNote": "Postseason: as HC at UNLV (2021-25) — 75-54, NIT Quarterfinals 2023-24, 0 NCAA, 0 MWC title; as UNLV player (2006-07) — 2007 NCAA Sweet 16 (Wikipedia + UNLV official).",
   "Compensation": {
    "AnnualSalary": "$750K (start, 2021) -> $775K (mid-tenure) -> $972K total (2025, NV disclosure)",
    "Extras": "Nevada System Higher Ed salary disclosure (base $963K, 2025)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Indiana",
+    "Position": "Guard",
+    "Start": "2013",
+    "End": "2016",
+    "Points": "7.8 PPG (198 games)",
+    "Rebounds": "2.1",
+    "Assists": "2.3"
+   }
+  ]
  },
  {
   "School": "UT Arlington",
@@ -33027,14 +33036,26 @@
    "https://goutrgv.com/news/2021-03-29/utrgv-athletics-taps-matt-figger-to-lead-mens-basketball-program.aspx",
    "https://letsgopeay.com/news/2021-03-29/mens-basketball-figger-resigns-national-search-for-replacement-to-begin-immediately.aspx",
    "https://utrgvrider.com/a-story-far-from-finished",
-   "https://letsgopeay.com/coaches.aspx?rc=583&amp;path=mbball"
+   "https://letsgopeay.com/coaches.aspx?rc=583&amp;path=mbball",
+   "https://en.wikipedia.org/wiki/Matt_Figger"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
    "AnnualSalary": "~$270,000 (Austin Peay, 2017)",
    "Extras": "5-yr $1.35M contract (2017); then UTRGV: $320K/yr; paid $250K to resign (2024)",
    "Sources": "theleafchronicle.com (contract details), progresstimes.net (UTRGV salary + buyout)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Austin Peay",
+    "Position": "Forward",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "11.2 PPG (198 games)",
+    "Rebounds": "4.5",
+    "Assists": "2.3"
+   }
+  ]
  },
  {
   "School": "UTEP",
@@ -33632,10 +33653,18 @@
    "Career: 502-223 (.692), 13 NCAA Tournaments (24-13), 2 Final Fours, 1 championship game (ESPN + Wikipedia)"
   ],
   "PostseasonExperience": [
-   "Ohio State: 2007 NCAA Championship Game, 2012 Final Four; 2010-11: 34-3, Sweet 16; 2008 NIT champions (Butler PR + Wikipedia)",
-   "Xavier: three straight NCAA Tournaments 2002-04 (sports-reference)",
-   "Butler 1.0: 2001 NCAA second round (upset Wake Forest) (Wikipedia)",
-   "Butler 2.0: 2024 NIT (first round), 2025 inaugural College Basketball Crown (quarterfinals) (Butler bio + Wikipedia)"
+   {
+    "Season": "2013-14",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "St. John's"
+   },
+   {
+    "Season": "2013-14",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "St. John's"
+   }
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Thad_Matta",
@@ -33645,13 +33674,34 @@
    "https://www.ncaa.com/news/basketball-men/article/2024-02-09/thad-matta-20-how-return-butler-helped-revitalize-career-and-program",
    "https://www.espn.com/mens-college-basketball/story/_/id/48223237/butler-basketball-coach-thad-matta-announces-retirement",
    "https://thebutlercollegian.com/2022/04/thad-matta-returns-to-butler-as-head-coach",
-   "sportingnews.com (Matta buyout, 306ef8827eddac23649ddd56)"
+   "sportingnews.com (Matta buyout, 306ef8827eddac23649ddd56)",
+   "https://en.wikipedia.org/wiki/Thad_Matta"
   ],
   "ResearchDate": "2026-11-30",
   "Compensation": {
    "AnnualSalary": "~$2.36M annually (2024-25 fiscal yr, base + bonuses)",
    "Extras": "Multi-yr contract (April 2022); est. buyout ~$2.3M/remaining yr; $9M buyout from Ohio State (2017)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "St. John's",
+    "Position": "Guard",
+    "Start": "2010",
+    "End": "2013",
+    "Points": "8.5 PPG (179 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.1"
+   },
+   {
+    "Team": "Columbia",
+    "Position": "Guard",
+    "Start": "2013",
+    "End": "2016",
+    "Points": "7.8 PPG (179 games)",
+    "Rebounds": "2.1",
+    "Assists": "2.8"
+   }
+  ]
  },
  {
   "School": "Cal St. Northridge",
