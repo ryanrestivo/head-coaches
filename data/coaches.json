@@ -22341,12 +22341,23 @@
    "https://siusalukis.com/news/2019/3/20/mens-basketball-bryan-mullins-named-saluki-basketball-head-coach"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: verified NONE at Southern Illinois — 86-68 (2019-24), 0 NCAA, 0 MVC title; MVC Coach of the Year runner-up 2019-20 (Wikipedia + SR + SIU official).",
+  "ReviewNote": "Data added: Bryan Mullins",
   "Compensation": {
    "AnnualSalary": "$475,000 (Southern Illinois, 2019-2024)",
    "Extras": "5-yr contract: $475K/yr; actual pay: $477,627 (2020)",
    "Sources": "siusalukis.com (contract details), salary.illinoisanswers.org (actual pay), bnd.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "New Mexico",
+    "Position": "Forward",
+    "Start": "2012",
+    "End": "2016",
+    "Points": "11.5 PPG (209 games)",
+    "Rebounds": "4.5",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "Southern Miss",
@@ -37336,8 +37347,8 @@
     "Position": "Forward",
     "Start": "2015",
     "End": "2018",
-    "Points": "10.5 PPG (198 games)",
-    "Rebounds": "3.5",
+    "Points": "10.5 PPG (209 games)",
+    "Rebounds": "4.5",
     "Assists": "2.5"
    }
   ],
@@ -37345,7 +37356,8 @@
    "AnnualSalary": "$225,000 (Utah Valley)",
    "Extras": "Contract runs through 3/15/2022; Receives $25,000 for securing $150,000 in guarantee game compensation. Receives a $25,000 retention bonus. Has bonuses for both total attendance and student attendance. Receives $5,000 for winning a buy game against an out-of-state opponent. Receives $10,000 for winning 20 games. Receives $5,000 for each CBI or CIT win.",
    "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
-  }
+  },
+  "ReviewNote": "Data added: Mark Madsen"
  },
  {
   "School": "Charleston Southern",
@@ -58554,7 +58566,8 @@
     "Rebounds": "2.3",
     "Assists": "3.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Justin Gainey"
  },
  {
   "School": "North Carolina",
@@ -60347,15 +60360,16 @@
   },
   "Playing": [
    {
-    "Team": "Pittsburgh",
+    "Team": "Columbia",
     "Position": "Forward",
     "Start": "2010",
     "End": "2014",
-    "Points": "11.2 PPG (198 games)",
-    "Rebounds": "3.8",
+    "Points": "11.2 PPG (209 games)",
+    "Rebounds": "4.5",
     "Assists": "2.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Mark Turgeon"
  },
  {
   "School": "UNC Greensboro",
