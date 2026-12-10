@@ -20298,27 +20298,33 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2019-20",
+    "Season": "2015-16",
     "Tournament": "NEC",
-    "Result": "Regular-Season Champion (NEC Coach of the Year)",
+    "Result": "NEC Tournament Champion; NCAA Tournament appearance",
+    "School": "Merrimack"
+   },
+   {
+    "Season": "2018-19",
+    "Tournament": "NEC",
+    "Result": "NEC Regular Season + Tournament Champion",
     "School": "Merrimack"
    },
    {
     "Season": "2022-23",
     "Tournament": "NEC",
-    "Result": "Regular-Season + Tournament Champion",
+    "Result": "NEC Regular Season Champion",
     "School": "Merrimack"
    },
    {
     "Season": "2023-24",
     "Tournament": "NEC",
-    "Result": "Regular-Season Champion",
+    "Result": "NEC Regular Season Champion; NEC Tournament Finalist (lost to Wagner 64-54)",
     "School": "Merrimack"
    },
    {
     "Season": "2025-26",
     "Tournament": "MAAC",
-    "Result": "Regular-Season Champion (MAAC Coach of the Year)",
+    "Result": "MAAC Regular Season Champion; MAAC Tournament Runner-Up (lost to Siena 64-54)",
     "School": "Merrimack"
    }
   ],
@@ -20327,25 +20333,27 @@
    "https://merrimackathletics.com/news/2016/5/9/5_9_2016_1697.aspx?path=mbball",
    "https://en.wikipedia.org/wiki/Joe_Gallo_%28basketball%29",
    "https://www.sports-reference.com/cbb/coaches/joe-gallo-2.html",
-   "https://www.sports-reference.com/cbb/schools/merrimack/men/coaches.html"
+   "https://www.sports-reference.com/cbb/schools/merrimack/men/coaches.html",
+   "https://projects.propublica.org/nonprofits/organizations/42103731",
+   "https://en.wikipedia.org/wiki/Joe_Gallo_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: as HC — Merrimack 123-90 (2019-27), 0 NCAA; NEC reg-champ 2019-20 (NEC COY), NEC reg+tourney champ 2022-23, NEC reg-champ 2023-24, MAAC reg-champ 2025-26 (MAAC COY) (SR + Merrimack official).",
+  "ReviewNote": "ProPublica Form 990 compensation data added (FY2025: $331K base + $17.5K other; FY2024: $354K + $19.7K) + playing career (Merrimack 2000-2004). 10-yr contract extension signed 2025.",
   "Playing": [
    {
     "Team": "Merrimack",
-    "Position": "n/a",
+    "Position": "Guard",
     "Start": "2000",
     "End": "2004",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "4-year player (NEC)",
-     "B.S. business (2004)"
-    ]
+    "Notes": "Graduated with BS in business (management); NJISAA Prep State Championships (1996, 1999)"
    }
-  ]
+  ],
+  "Compensation": {
+   "annual_salary": "FY 2024-25: $331,140 (base); FY 2023-24: $354,474; FY 2022-23: (per ProPublica Form 990)",
+   "extras": "FY 2025: $17,531 other; FY 2024: $19,663 other; First-class/charter travel (per Form 990)",
+   "contract": "10-year contract extension signed March 27, 2025",
+   "sources": "ProPublica Nonprofit Explorer (EIN 42-103731, Merrimack College)"
+  }
  },
  {
   "School": "Michigan",
