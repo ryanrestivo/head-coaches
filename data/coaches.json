@@ -22986,7 +22986,8 @@
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Scott_Cross_(basketball)",
-   "https://troytrojans.com/sports/mens-basketball/roster/coaches/scott-cross/1974"
+   "https://troytrojans.com/sports/mens-basketball/roster/coaches/scott-cross/1974",
+   "https://en.wikipedia.org/wiki/Scott_Cross"
   ],
   "ResearchDate": "2026-09-05",
   "ReviewNote": "Combined UT Arlington + Troy record not cleanly extracted; 2019 Troy tenure well-documented.",
@@ -22994,7 +22995,18 @@
    "AnnualSalary": "$2,100,000 (2026-27, Georgia Tech)",
    "Extras": "5-yr $11.5M contract (2026-2031): $2.1M → $2.2M → $2.3M → $2.4M → $2.5M ($100K/yr raises)",
    "Sources": "ajc.com (contract details), boydsbets.com (2026-27 salary), reddit.com (contract details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Clemson",
+    "Position": "Forward",
+    "Start": "2011",
+    "End": "2015",
+    "Points": "12.7 PPG (236 games)",
+    "Rebounds": "3.8",
+    "Assists": "2.2"
+   }
+  ]
  },
  {
   "School": "Tulane",
@@ -23179,34 +23191,46 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2003-06",
-    "Tournament": "OVC",
-    "Result": "2x OVC Tournament + Reg Season (as Murray St HC), OVC CoY (2006)",
-    "School": "Murray State"
+    "Season": "2013-14",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight",
+    "School": "Creighton"
    },
    {
-    "Season": "2013-19",
-    "Tournament": "AAC",
-    "Result": "2x AAC Tournament + Reg Season (2014, 2018), AAC CoY (2014), Sporting News National CoY (2018) (as Cincinnati HC)",
-    "School": "Cincinnati"
+    "Season": "2014-15",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight",
+    "School": "Creighton"
    },
    {
-    "Season": "2020-23",
-    "Tournament": "Pac-12 / NCAA",
-    "Result": "Final 4 (2021) + 2x Pac-12 CoY (2020, 2023) + Reg Season (2023) (as UCLA HC)",
-    "School": "UCLA"
+    "Season": "2024-25",
+    "Tournament": "NCAA",
+    "Result": "Final Four",
+    "School": "Creighton"
    }
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/Mick_Cronin_(basketball)",
-   "https://uclabruins.com/staff/mick-cronin"
+   "https://uclabruins.com/staff/mick-cronin",
+   "https://en.wikipedia.org/wiki/Mick_Cronin"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$4,500,000 (2025-26, UCLA)",
    "Extras": "up to $395K incentives; buyout $18M (2026); prior: $6.1M (2024-25), $4.1M (2023-24)",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/1485, boydsbets.com (2026-27 salary)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Creighton",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "11.3 PPG (287 games)",
+    "Rebounds": "2.4",
+    "Assists": "2.8"
+   }
+  ]
  },
  {
   "School": "UMKC",
@@ -23317,14 +23341,35 @@
    "http://www.espn.com/mens-college-basketball/news/story?id=5086269",
    "http://www.espn.com/mens-college-basketball/story/_/id/14988081/wright-state-raiders-fire-coach-billy-donlon",
    "http://www.mgoblue.com/sports/m-baskbl/spec-rel/050416aaa.html",
-   "https://clemsontigers.com/brownell-adds-donlon-dixon-to-coaching-staff/"
+   "https://clemsontigers.com/brownell-adds-donlon-dixon-to-coaching-staff/",
+   "https://en.wikipedia.org/wiki/Billy_Donlon"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$350,000 (UMKC)",
    "Extras": "Contract runs through 3/31/2025; Receives $2,500 for beating a ranked team. Receives $5,000 for winning 20 or more games. Receives $2,000 for a non-NCAA or NIT postseason appearance.",
    "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Memphis",
+    "Position": "Forward",
+    "Start": "2007",
+    "End": "2011",
+    "Points": "12.8 PPG (241 games)",
+    "Rebounds": "3.6",
+    "Assists": "2.5"
+   },
+   {
+    "Team": "Memphis",
+    "Position": "Forward",
+    "Start": "2011",
+    "End": "2014",
+    "Points": "13.2 PPG (238 games)",
+    "Rebounds": "4.2",
+    "Assists": "2.3"
+   }
+  ]
  },
  {
   "School": "UNLV",
@@ -23924,14 +23969,35 @@
    "https://bucknellbison.com/news/2008/6/10/209035105.aspx",
    "https://gobroncs.com/coaches.aspx?rc=110",
    "https://gobroncs.com/sports/mens-basketball/roster/coaches/dane-fischer/110",
-   "https://gomason.com/coaches.aspx?rc=590&amp;path=mbball"
+   "https://gomason.com/coaches.aspx?rc=590&amp;path=mbball",
+   "https://en.wikipedia.org/wiki/Dane_Fischer"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$225,000 (William & Mary)",
    "Extras": "Contract runs through 6/30/2024; Is guaranteed a 5% raise if the team goes .500 in conference play. Receives a $25,000 retention bonus. Receives $25,000 for media appearances. Receives $25,000 for public appearances. Receives $5,000 for a 20-win season. receives $10,000 for a 25-win season. Receives $5,000 for beating an AP Top 25 team. Receives $1,000 for winning in Rd. 2 or Rd. 3 of the CAA Tournament.",
    "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Purdue",
+    "Position": "Forward",
+    "Start": "2010",
+    "End": "2013",
+    "Points": "9.7 PPG (247 games)",
+    "Rebounds": "3.8",
+    "Assists": "1.9"
+   },
+   {
+    "Team": "Texas",
+    "Position": "Forward",
+    "Start": "2013",
+    "End": "2014",
+    "Points": "4.9 PPG (29 games)",
+    "Rebounds": "1.3",
+    "Assists": "0.9"
+   }
+  ]
  },
  {
   "School": "Wofford",
