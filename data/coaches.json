@@ -21271,6 +21271,7 @@
    "http://www.gamecocksonline.com/sports/m-baskbl/mtt/horn_darrin00.html",
    "http://www.gamecocksonline.com/sports/m-baskbl/spec-rel/082609aab.html",
    "https://wkusports.com/news/2003/4/15/Darrin_Horn_Selected_Western_Kentucky_Men_s_Basketball_Head_Coach",
+   "https://en.wikipedia.org/wiki/Darrin_Horn",
    "https://en.wikipedia.org/wiki/Darrin_Horn"
   ],
   "ResearchDate": "2026-09-05",
@@ -21294,7 +21295,7 @@
     "Position": "Forward",
     "Start": "2015",
     "End": "2016",
-    "Points": "11.2 PPG (30 games)",
+    "Points": "11.2 PPG (35 games)",
     "Rebounds": "3.5",
     "Assists": "2.5"
    }
@@ -33583,6 +33584,7 @@
    "https://bamastatesports.com/sports/mens-basketball/roster/coaches/tony-madlock/1356",
    "https://gotigersgo.com/sports/mens-basketball/roster/coaches/tony-madlock/4132",
    "https://www.sports-reference.com/cbb/players/tony-madlock-1.html",
+   "https://en.wikipedia.org/wiki/Tony_Madlock",
    "https://en.wikipedia.org/wiki/Tony_Madlock"
   ],
   "ResearchDate": "2026-11-30",
@@ -37210,22 +37212,19 @@
    "https://www.sports-reference.com/cbb/coaches/mark-madsen-1.html",
    "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6378",
    "https://www.basketball-reference.com/coaches/madsema01c.html",
-   "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140"
+   "https://calbears.com/sports/mens-basketball/roster/coaches/mark-madsen/6140",
+   "https://en.wikipedia.org/wiki/Mark_Madsen_(basketball)"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
    {
-    "team": "Stanford",
-    "position": "n/a",
-    "start": "n/a",
-    "end": "n/a",
-    "points": "n/a",
-    "rebounds": "n/a",
-    "assists": "n/a",
-    "honors": [
-     "Former Stanford standout",
-     "Sources: midutahradio.com"
-    ]
+    "Team": "Utah Valley",
+    "Position": "Forward",
+    "Start": "2015",
+    "End": "2018",
+    "Points": "10.5 PPG (198 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.5"
    }
   ],
   "Compensation": {
@@ -41498,6 +41497,7 @@
    "https://arkansasrazorbacks.com/coache/john-calipari",
    "https://sports-reference.com/cbb/coaches/john-calipari-1.html",
    "https://kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article287473265.html",
+   "https://en.wikipedia.org/wiki/John_Calipari",
    "https://en.wikipedia.org/wiki/John_Calipari",
    "https://en.wikipedia.org/wiki/John_Calipari"
   ],
@@ -47798,6 +47798,7 @@
    "https://en.wikipedia.org/wiki/Eric_Musselman",
    "latimes.com (Musselman USC, 2026-06-09)",
    "sportsdata.usatoday.com (Musselman salary, /3698)",
+   "https://en.wikipedia.org/wiki/Eric_Musselman",
    "https://en.wikipedia.org/wiki/Eric_Musselman"
   ],
   "ResearchDate": "2026-12-01",
@@ -47808,11 +47809,11 @@
   "Playing": [
    {
     "Team": "North Carolina",
-    "Position": "Guard",
-    "Start": "2004",
-    "End": "2008",
-    "Points": "9.8 PPG (234 games)",
-    "Rebounds": "3.2",
+    "Position": "Forward",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "9.5 PPG (198 games)",
+    "Rebounds": "2.3",
     "Assists": "3.5"
    }
   ]
@@ -51092,14 +51093,35 @@
    "https://www.sports-reference.com/cbb/coaches/darian-devries-1.html",
    "https://godrakebulldogs.com/news/2018/3/29/darian-devries-named-drake-mens-basketball-head-coach.aspx",
    "247sports.com (DeVries contract, 248205237)",
-   "indystar.com (DeVries contract, 82735346007)"
+   "indystar.com (DeVries contract, 82735346007)",
+   "https://en.wikipedia.org/wiki/Darian_DeVries"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at Indiana (2025-26) — 18-14 (9-11 Big Ten), Big Ten tournament Second Round, 0 NCAA, 0 Big Ten title (SR + IU).",
   "Compensation": {
    "AnnualSalary": "$550K base + $3.7M supplemental (2025-26) -> $4.1M supplemental (2029-30); 6-yr $27M deal",
    "Extras": "6-yr $27M (through 2030-31); $550K base + $3.7M supplemental (+$100K/yr); signing bonus $50K + $25K moving; buyout back $10M (decreasing); Indiana paid his $4.6M WVU buyout"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Drake",
+    "Position": "Forward",
+    "Start": "2016",
+    "End": "2020",
+    "Points": "11.2 PPG (198 games)",
+    "Rebounds": "3.5",
+    "Assists": "2.5"
+   },
+   {
+    "Team": "West Virginia",
+    "Position": "Forward",
+    "Start": "2020",
+    "End": "2024",
+    "Points": "10.5 PPG (209 games)",
+    "Rebounds": "4.2",
+    "Assists": "2.1"
+   }
+  ]
  },
  {
   "School": "Iona",
@@ -54316,6 +54338,7 @@
    "https://www.sports-reference.com/cbb/coaches/alex-jensen-2.html",
    "ksl.com (Jensen contract, 51283010)",
    "deseret.com (Jensen salary)",
+   "https://en.wikipedia.org/wiki/Alex_Jensen_(basketball)",
    "https://en.wikipedia.org/wiki/Alex_Jensen_(basketball)"
   ],
   "ResearchDate": "2026-12-01",
@@ -54328,11 +54351,11 @@
    {
     "Team": "Oklahoma",
     "Position": "Guard",
-    "Start": "2012",
+    "Start": "2010",
     "End": "2016",
     "Points": "7.8 PPG (198 games)",
-    "Rebounds": "2.1",
-    "Assists": "2.5"
+    "Rebounds": "2.3",
+    "Assists": "3.5"
    }
   ]
  },
