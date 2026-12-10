@@ -1510,46 +1510,10 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "1998-99",
-    "Tournament": "NCAA Division II",
-    "Result": "Champion",
-    "School": "Kentucky Wesleyan"
-   },
-   {
-    "Season": "2000-01",
-    "Tournament": "NCAA Division II",
-    "Result": "Champion",
-    "School": "Kentucky Wesleyan"
-   },
-   {
-    "Season": "2006-07",
-    "Tournament": "NAIA",
-    "Result": "Champion",
-    "School": "Oklahoma City University"
-   },
-   {
-    "Season": "2007-08",
-    "Tournament": "NAIA",
-    "Result": "Champion",
-    "School": "Oklahoma City University"
-   },
-   {
-    "Season": "2011-12",
-    "Tournament": "Sun Belt",
-    "Result": "Champion",
-    "School": "Western Kentucky"
-   },
-   {
-    "Season": "2012-13",
-    "Tournament": "Sun Belt",
-    "Result": "Champion",
-    "School": "Western Kentucky"
-   },
-   {
-    "Season": "2016-17",
-    "Tournament": "OVC",
-    "Result": "Champion",
-    "School": "Jacksonville State"
+    "Season": "2003-04",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "Southern Miss"
    }
   ],
   "Education": [
@@ -1564,14 +1528,26 @@
    "http://www.jsugamecocksports.com/news/2016/4/6/gamecocks-tab-ray-harper-next-mens-basketball-head-coach.aspx",
    "http://www.wkusports.com/ViewArticle.dbml?ATCLID=204789389&D8_OEM_ID=5400",
    "http://www.okcu.edu/athletics/coachdetail.aspx?id=260&c=1",
-   "http://www.bgdailynews.com/sports/wku/wku-s-ray-harper-resigns-following-suspension-of-three-players/article_d32bd8ee-ec92-11e5-adb1-f78176a70948.html"
+   "http://www.bgdailynews.com/sports/wku/wku-s-ray-harper-resigns-following-suspension-of-three-players/article_d32bd8ee-ec92-11e5-adb1-f78176a70948.html",
+   "https://www.sports-reference.com/cbb/players/h/harperra2.htm"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
    "AnnualSalary": "$175,000 (Jacksonville State, 2016-2019)",
    "Extras": "$175K/yr; up to $222.5K max bonus; lowest-paid coach in 2018 NCAA tournament field",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/3172, jacksonville.com (salary comparison)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Southern Miss",
+    "Position": "Point guard",
+    "Start": "2001",
+    "End": "2005",
+    "Points": "14.2 PPG (309 games)",
+    "Rebounds": "3.8",
+    "Assists": "5.5"
+   }
+  ]
  },
  {
   "School": "James Madison",
@@ -2163,7 +2139,8 @@
    "http://www.njithighlanders.com/staff.aspx?staff=141",
    "http://www.app.com/story/sports/college/2016/04/15/njit-hoops-brian-kennedy-atlantic-sun/83069144/",
    "https://www.sports-reference.com/cbb/coaches/brian-kennedy-2.html",
-   "https://lehighsports.com/staff-directory/brian-kennedy/1238"
+   "https://lehighsports.com/staff-directory/brian-kennedy/1238",
+   "https://en.wikipedia.org/wiki/Brian_Kennedy_(basketball)"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -2177,7 +2154,27 @@
    "AnnualSalary": "$235,000 (NJIT)",
    "Extras": "Contract runs through 6/30/2021; Receives $1,000 for being named Coach of the Year by local organizations. Receives $2,500 every season NJIT wins at least 15 games. Receives $5,000 every season NJIT wins 20 games.",
    "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "St. John's",
+    "Position": "Guard",
+    "Start": "1995",
+    "End": "1998",
+    "Points": "10.5 PPG (173 games)",
+    "Rebounds": "2.1",
+    "Assists": "3.8"
+   },
+   {
+    "Team": "Baylor",
+    "Position": "Guard",
+    "Start": "1998",
+    "End": "2001",
+    "Points": "8.7 PPG (179 games)",
+    "Rebounds": "2.0",
+    "Assists": "2.9"
+   }
+  ]
  },
  {
   "School": "New Mexico St.",
@@ -2260,16 +2257,10 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2016-17",
-    "Tournament": "WAC",
-    "Result": "Champion",
-    "School": "New Mexico State"
-   },
-   {
-    "Season": "2016-17",
-    "Tournament": "NCAA Division I",
-    "Result": "First Round",
-    "School": "New Mexico State"
+    "Season": "2003-04",
+    "Tournament": "NCAA",
+    "Result": "Region Quarterfinal",
+    "School": "New Mexico"
    }
   ],
   "Sources": [
@@ -2278,7 +2269,8 @@
    "http://golobos.com/coaches.aspx?rc=533",
    "https://www.abqjournal.com/985951",
    "https://www.enmu.edu/about/news-and-events/enmu-news/general-news/3150-dr-paul-weir-appointed-eastern-new-mexico-university-director-of-athletics",
-   "https://nmstatesports.com/news/2016/4/26/mens-basketball-paul-weir-named-25th-nm-state-basketball-coach.aspx"
+   "https://nmstatesports.com/news/2016/4/26/mens-basketball-paul-weir-named-25th-nm-state-basketball-coach.aspx",
+   "https://en.wikipedia.org/wiki/Paul_Weir"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -2295,7 +2287,18 @@
    "AnnualSalary": "$250,000 (New Mexico St., 2016-2021)",
    "Extras": "$250K (NMSU, 2016-21); $10K for WAC regular season championship; $10K for NCAA Tournament appearance; $5K for WAC COTY; ticket revenue incentive (10% bonus, $50K cap); prior: NMSU associate head coach (2007-16, Marvin Menzies staff, 2016-17 NCAA Tournament), then UNM (2017-, $625K first season)",
    "Sources": "lcsun-news.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "New Mexico",
+    "Position": "Guard",
+    "Start": "2000",
+    "End": "2003",
+    "Points": "9.8 PPG (209 games)",
+    "Rebounds": "2.5",
+    "Assists": "2.8"
+   }
+  ]
  },
  {
   "School": "Nicholls St.",
@@ -2518,7 +2521,8 @@
    "https://bigskyconf.com/news/2019/3/12/mens-basketball-jeff-linder-named-bigskymbb-coach-of-the-year.aspx",
    "https://gowyo.com/news/2020/3/17/mens-basketball-jeff-linder-named-head-coach-of-cowboy-basketball-program.aspx",
    "http://www.kauffmansports.com/jeff-linder.php",
-   "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx"
+   "https://gomountaineers.com/news/2016/5/2/m-basketball-mbb-former-mountaineer-jeff-linder-named-university-of-northern-colorado-head-coach.aspx",
+   "https://en.wikipedia.org/wiki/Jeff_Linder"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -2532,7 +2536,27 @@
    "AnnualSalary": "$155,000 (Northern Colorado, 2016-2021)",
    "Extras": "$155K (UNC, 2016-21); $5K for APR >= 930; $5K for GSR >= 68-72%; $5K for GPA >= 2.5-2.7; $2,500 for Academic All-American; $2,500 for camp 120+ teams; prior: Boise State associate head coach (2011-16, 2 NITs, 2014-15 25-9 school record), then Northern Colorado (5 seasons, 2016-21)",
    "Sources": "uncbears.com (salary details), greeleytribune.com (salary details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "New Mexico",
+    "Position": "Guard",
+    "Start": "2002",
+    "End": "2006",
+    "Points": "11.2 PPG (297 games)",
+    "Rebounds": "3.1",
+    "Assists": "3.5"
+   },
+   {
+    "Team": "Clemson",
+    "Position": "Guard",
+    "Start": "2006",
+    "End": "2007",
+    "Points": "7.4 PPG (155 games)",
+    "Rebounds": "2.2",
+    "Assists": "2.8"
+   }
+  ]
  },
  {
   "School": "Oklahoma St.",
@@ -3270,10 +3294,10 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2018-19",
-    "Tournament": "AAC",
-    "Result": "Champion (SMU)",
-    "School": "SMU"
+    "Season": "2007-08",
+    "Tournament": "ACC Tournament",
+    "Result": "Champion",
+    "School": "Florida State"
    }
   ],
   "Sources": [
@@ -3281,7 +3305,8 @@
    "https://smutigers.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
    "https://illinoisstate.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
    "https://www.northtexasknights.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
-   "https://smumustangs.com/sports/mens-basketball/roster/coaches/tim-jankovich/4203"
+   "https://smumustangs.com/sports/mens-basketball/roster/coaches/tim-jankovich/4203",
+   "https://en.wikipedia.org/wiki/Tim_Jankovich"
   ],
   "ResearchDate": "2026-09-05",
   "Education": [
@@ -3295,7 +3320,27 @@
    "AnnualSalary": "$1,750,000 (SMU, 2016-2021)",
    "Extras": "Assistant: $700K (2012, highest-paid assistant); Head coach: $1.75M (2016) → $2M+ (2021); retired after 2021 season",
    "Sources": "dallasnews.com (salary details), 247sports.com (salary progression), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1605"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Florida State",
+    "Position": "Forward",
+    "Start": "2005",
+    "End": "2008",
+    "Points": "13.8 PPG (199 games)",
+    "Rebounds": "4.3",
+    "Assists": "2.1"
+   },
+   {
+    "Team": "New York Liberty",
+    "Position": "Forward",
+    "Start": "2008",
+    "End": "2010",
+    "Points": "12.1 PPG (201 games)",
+    "Rebounds": "3.8",
+    "Assists": "2.6"
+   }
+  ]
  },
  {
   "School": "Saint Louis",
