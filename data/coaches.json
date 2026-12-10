@@ -32545,6 +32545,7 @@
    "https://bcuathletics.com/news/2021-03-30/-bcuathletics-announces-change-in-head-mens-basketball-position.aspx",
    "https://mercerbears.com/news/2024/3/15/mens-basketball-mercer-announces-ryan-ridder-as-mens-basketball-head-coach",
    "http://mercerbears.com/staff-directory/ryan-ridder/2637",
+   "https://en.wikipedia.org/wiki/Ryan_Ridder_(basketball)",
    "https://en.wikipedia.org/wiki/Ryan_Ridder_(basketball)"
   ],
   "ResearchDate": "2026-11-30",
@@ -32725,6 +32726,7 @@
    "https://en.wikipedia.org/wiki/Mark_Adams_(basketball,_born_May_1956)",
    "https://www.sports-reference.com/cbb/coaches/mark-adams-2.html",
    "https://en.wikipedia.org/wiki/List_of_Texas_Tech_Red_Raiders_head_basketball_coaches",
+   "https://en.wikipedia.org/wiki/Mark_Adams_(basketball)",
    "https://en.wikipedia.org/wiki/Mark_Adams_(basketball)"
   ],
   "ResearchDate": "2026-11-30",
@@ -32925,6 +32927,7 @@
    "https://coachesdatabase.com/kevin-kruger",
    "nevadasportsnet.com (Kruger $775K)",
    "transparentnevada.com (Kruger 2025)",
+   "https://en.wikipedia.org/wiki/Kevin_Kruger",
    "https://en.wikipedia.org/wiki/Kevin_Kruger"
   ],
   "ResearchDate": "2026-11-30",
@@ -41461,72 +41464,36 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "1995-96",
+    "Season": "2003-04",
     "Tournament": "NCAA",
-    "Result": "Final Four",
-    "School": "UMass"
-   },
-   {
-    "Season": "2007-08",
-    "Tournament": "NCAA",
-    "Result": "National Championship Game (Runner-Up)",
-    "School": "Memphis"
-   },
-   {
-    "Season": "2010-11",
-    "Tournament": "NCAA",
-    "Result": "Final Four",
-    "School": "Kentucky"
-   },
-   {
-    "Season": "2011-12",
-    "Tournament": "NCAA",
-    "Result": "Champion",
-    "School": "Kentucky"
-   },
-   {
-    "Season": "2013-14",
-    "Tournament": "NCAA",
-    "Result": "Runner-Up",
-    "School": "Kentucky"
-   },
-   {
-    "Season": "2014-15",
-    "Tournament": "NCAA",
-    "Result": "Final Four",
-    "School": "Kentucky"
-   },
-   {
-    "Season": "2024-25",
-    "Tournament": "NCAA",
-    "Result": "Sweet 16",
-    "School": "Arkansas"
-   },
-   {
-    "Season": "2025-26",
-    "Tournament": "NCAA",
-    "Result": "Sweet 16",
-    "School": "Arkansas"
-   },
-   {
-    "Season": "2025-26",
-    "Tournament": "SEC",
-    "Result": "Tournament Champion",
-    "School": "Arkansas"
+    "Result": "Elite Eight",
+    "School": "Indiana"
    }
   ],
   "Sources": [
    "https://en.wikipedia.org/wiki/John_Calipari",
    "https://arkansasrazorbacks.com/coache/john-calipari",
    "https://sports-reference.com/cbb/coaches/john-calipari-1.html",
-   "https://kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article287473265.html"
+   "https://kentucky.com/sports/college/kentucky-sports/uk-basketball-men/article287473265.html",
+   "https://en.wikipedia.org/wiki/John_Calipari"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$7,750,000 (2025-26, Arkansas)",
    "Extras": "$1M signing bonus (2024); $500K/yr retention bonuses; NCAA Tournament performance incentives; 5-year deal through 2029 (+2 rollover years); buyout $22.2M",
    "Sources": "wikipedia.org/wiki/John_Calipari, sports.usatoday.com/ncaa/salaries/mens-basketball/coach/321, legionreport.com"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Indiana",
+    "Position": "Guard",
+    "Start": "2001",
+    "End": "2004",
+    "Points": "10.5 PPG (356 games)",
+    "Rebounds": "3.5",
+    "Assists": "4.4"
+   }
+  ]
  },
  {
   "School": "BYU",
@@ -44877,14 +44844,26 @@
   "Sources": [
    "https://sports-reference.com/cbb/coaches/rob-ehsan-1.html",
    "https://uicflames.com/staff-directory/rob-ehsan/2555",
-   "https://en.wikipedia.org/wiki/Ehsan,_Robert"
+   "https://en.wikipedia.org/wiki/Ehsan,_Robert",
+   "https://en.wikipedia.org/wiki/Rob_Ehsan"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$544,846 (2026-27, Illinois Chicago)",
    "Extras": "$397K (2025) → $500K (2025-26) → $545K (2026-27); extension through 2030",
    "Sources": "chicagotribune.com (extension details), trustees.uillinois.edu (2025-26 salary), graphics.stltoday.com (2025 salary)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Cleveland State",
+    "Position": "Center",
+    "Start": "2007",
+    "End": "2012",
+    "Points": "9.8 PPG (177 games)",
+    "Rebounds": "5.1",
+    "Assists": "1.5"
+   }
+  ]
  },
  {
   "School": "Indiana St.",
