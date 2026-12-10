@@ -763,7 +763,7 @@
     "Assists": "2.3"
    }
   ],
-  "ReviewNote": "Data added: David Mclaughlin"
+  "ReviewNote": "Data added: David McLaughlin"
  },
  {
   "School": "Delaware",
@@ -920,7 +920,18 @@
     "School": "Denver"
    }
   ],
-  "ReviewNote": "Postseason: Denver 48-94 (2016-21), no NCAA/NIT/CBI/CIT and no Summit title; only the 2018 Summit League tournament (1 win over Oral Roberts) (Wikipedia + Denver Post)."
+  "ReviewNote": "Postseason: Denver 48-94 (2016-21), no NCAA/NIT/CBI/CIT and no Summit title; only the 2018 Summit League tournament (1 win over Oral Roberts) (Wikipedia + Denver Post).",
+  "Playing": [
+   {
+    "Team": "UConn",
+    "Position": "Point guard",
+    "Start": "1993",
+    "End": "1997",
+    "Points": "9.9 PPG (224 games)",
+    "Rebounds": "2.3",
+    "Assists": "4.2"
+   }
+  ]
  },
  {
   "School": "Detroit Mercy",
@@ -53126,11 +53137,12 @@
     "Position": "Forward",
     "Start": "2008",
     "End": "2012",
-    "Points": "10.5 PPG (209 games)",
-    "Rebounds": "3.8",
+    "Points": "10.5 PPG (198 games)",
+    "Rebounds": "3.5",
     "Assists": "2.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Fran McCaffery"
  },
  {
   "School": "Radford",
@@ -54466,7 +54478,7 @@
    "https://en.wikipedia.org/wiki/Alex_Jensen_(basketball)"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: verified NONE at Utah — 13-22 (2025-26), 0 NCAA, 0 Big 12 title (SR + Wikipedia).",
+  "ReviewNote": "Data added: Alex Jensen",
   "Compensation": {
    "AnnualSalary": "$3.6M (2025-26, Year 1) -> $4.1M (2030-31, Year 6)",
    "Extras": "6-yr $21.6M min / $26.1M max (through 2031); base $300K + appearance/fundraising $2.5M + outfitter $400K + multimedia $400K (8th-highest Big 12)"
