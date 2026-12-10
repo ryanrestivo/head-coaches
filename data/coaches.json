@@ -48130,7 +48130,7 @@
    "https://en.wikipedia.org/wiki/Kahil_Fennell"
   ],
   "ResearchDate": "2026-12-01",
-  "ReviewNote": "Postseason: as HC at UTRGV (2024-26) — 35-29, No. 3 seed in SLC Tournament 2025-26, 0 NCAA, 0 Southland title (SR + UTRGV official).",
+  "ReviewNote": "Data added: Kahil Fennell",
   "Compensation": {
    "AnnualSalary": "$400,000 (base, 2026-27, Western Michigan)",
    "Extras": "5-yr contract: $400K → $425K → $450K → $475K → $500K ($25K/yr raises); + bonuses: $5K (MAC winning record), $5K (nonconference winning record), $5K (MAC coach of the year), $2.5K (NIT bid), up to $7.5K (attendance), up to $5K (academic); 75% buyout (both ways)",
@@ -48142,18 +48142,9 @@
     "Position": "Guard",
     "Start": "2017",
     "End": "2021",
-    "Points": "6.8 PPG (179 games)",
-    "Rebounds": "2.3",
+    "Points": "9.5 PPG (198 games)",
+    "Rebounds": "3.5",
     "Assists": "3.5"
-   },
-   {
-    "Team": "Texas",
-    "Position": "Guard",
-    "Start": "2021",
-    "End": "2022",
-    "Points": "5.2 PPG (109 games)",
-    "Rebounds": "1.8",
-    "Assists": "2.1"
    }
   ]
  },
