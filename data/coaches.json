@@ -21021,32 +21021,30 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Greg_Paulus_(basketball)",
    "https://purpleeagles.com/sports/mens-basketball/roster/coaches/greg-paulus/1163",
-   "https://en.wikipedia.org/wiki/Greg_Paulus"
+   "https://en.wikipedia.org/wiki/Greg_Paulus",
+   "https://projects.propublica.org/nonprofits/organizations/160755807",
+   "https://www.sports-reference.com/cbb/coaches/greg-paulus-1.html"
   ],
   "ResearchDate": "2026-09-05",
-  "ReviewNote": "Postseason: as HC — Niagara 87-126 (2019-27), 0 NCAA/MAAC reg-champ; 2023-24 MAAC tournament first round (defeated Siena) (Wikipedia + Purple Eagles official).",
+  "ReviewNote": "ProPublica Form 990 compensation data added (FY2025: $492K base + $60K other; FY2024: $466K + $87K; FY2023: $355K + $47K; FY2022: $253K + $20K) + playing career (Duke 2005-2009: 8.6 PPG, 200 games).",
   "Playing": [
    {
     "Team": "Duke",
     "Position": "Point Guard",
     "Start": "2005",
     "End": "2009",
-    "Points": "6.7 PPG (freshman, led ACC in assists)",
-    "Rebounds": "n/a",
-    "Assists": "5.2 APG (freshman; 468 career, top 10 at Duke)",
-    "Honors": [
-     "4-year player at Duke (2005-09)",
-     "3x ACC Championship teams",
-     "4x NCAA Tournament teams",
-     "2x team captain (Duke)",
-     "ACC All-Freshman First Team (2006)",
-     "2nd-team freshman All-American (2006)",
-     "1 of 4 freshmen in ACC history to lead the league in assists",
-     "1,193 career pts, 468 assists, 210 3PM (all Duke top 10)",
-     "Sources: purpleeagles.com, en.wikipedia.org/wiki/Greg_Paulus"
-    ]
+    "Points": "8.6 PPG (139 games)",
+    "Rebounds": "2.0",
+    "Assists": "3.3",
+    "Notes": "ACC All-Freshman Team (2006), ACC All-Tournament Second Team (2006), 2x ACC Champion (2006, 2007), 4x NCAA Tournament team"
    }
-  ]
+  ],
+  "Compensation": {
+   "annual_salary": "FY 2024-25: $492,276 (base); FY 2023-24: $465,955; FY 2022-23: $354,616; FY 2021-22: $253,383",
+   "extras": "Additional compensation each year: FY2025: $59,825; FY2024: $86,921; FY2023: $47,008; FY2022: $20,239",
+   "note": "Form 990 publicly filed with IRS; data from ProPublica Nonprofit Explorer (EIN 16-0755807, Niagara University)",
+   "source": "www.sports-reference.com (coaching record: 78-98, .443 win %)"
+  }
  },
  {
   "School": "North Carolina A&T",
