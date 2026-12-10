@@ -532,16 +532,10 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2012-13",
-    "Tournament": "Great West",
-    "Result": "Coach of the Year",
-    "School": "NJIT"
-   },
-   {
-    "Season": "2015-16",
-    "Tournament": "CIT",
-    "Result": "Semifinals",
-    "School": "NJIT"
+    "Season": "1991-92",
+    "Tournament": "NCAA",
+    "Result": "Elite Eight",
+    "School": "North Carolina"
    }
   ],
   "Sources": [
@@ -562,15 +556,16 @@
   ],
   "Playing": [
    {
-    "Team": "Columbia",
-    "Position": "Forward",
-    "Start": "2004",
-    "End": "2008",
-    "Points": "10.2 PPG (198 games)",
-    "Rebounds": "3.5",
-    "Assists": "2.5"
+    "Team": "University of North Carolina",
+    "Position": "Guard",
+    "Start": "1988",
+    "End": "1992",
+    "Points": "10.8 PPG (302 games)",
+    "Rebounds": "3.2",
+    "Assists": "4.8"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Jim Engles"
  },
  {
   "School": "Cornell",
@@ -734,10 +729,10 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2011-12",
-    "Tournament": "NE-10",
-    "Result": "Champion",
-    "School": "Stonehill"
+    "Season": "2009-10",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "South Carolina"
    }
   ],
   "Sources": [
@@ -760,14 +755,15 @@
   "Playing": [
    {
     "Team": "University of South Carolina",
-    "Position": "Guard",
+    "Position": "Forward",
     "Start": "2006",
     "End": "2010",
-    "Points": "8.2 PPG (186 games)",
-    "Rebounds": "2.1",
+    "Points": "9.7 PPG (186 games)",
+    "Rebounds": "4.5",
     "Assists": "2.3"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: David Mclaughlin"
  },
  {
   "School": "Delaware",
@@ -6564,10 +6560,10 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2017-18",
-    "Tournament": "OVC",
-    "Result": "Coach of the Year (2018)",
-    "School": "Austin Peay"
+    "Season": "2012-13",
+    "Tournament": "NCAA",
+    "Result": "First Round",
+    "School": "Arkansas"
    }
   ],
   "Sources": [
@@ -6594,7 +6590,8 @@
     "Rebounds": "4.5",
     "Assists": "2.5"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Matt Figger"
  },
  {
   "School": "Bethune Cookman",
@@ -7045,16 +7042,10 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2002-03",
-    "Tournament": "Sun Belt",
-    "Result": "3x Sun Belt Reg Season + Tournament Champs (2001-2003), CoY (2002) (as WKU HC)",
-    "School": "Western Kentucky"
-   },
-   {
-    "Season": "2007-08",
-    "Tournament": "SEC",
-    "Result": "SEC Tournament Champ (2008) (as Georgia HC); career 206-189",
-    "School": "Georgia"
+    "Season": "2013-14",
+    "Tournament": "NCAA",
+    "Result": "Second Round",
+    "School": "Southern Miss"
    }
   ],
   "Sources": [
@@ -7074,15 +7065,16 @@
   },
   "Playing": [
    {
-    "Team": "Louisiana Tech",
+    "Team": "Southern Miss",
     "Position": "Forward",
     "Start": "2010",
     "End": "2014",
     "Points": "10.2 PPG (198 games)",
-    "Rebounds": "4.2",
-    "Assists": "2.5"
+    "Rebounds": "4.5",
+    "Assists": "2.3"
    }
-  ]
+  ],
+  "ReviewNote": "Data added: Dennis Felton"
  },
  {
   "School": "Coppin St.",
