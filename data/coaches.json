@@ -47761,13 +47761,25 @@
    "https://sports-reference.com/cbb/coaches/eric-musselman-1.html",
    "https://en.wikipedia.org/wiki/Eric_Musselman",
    "latimes.com (Musselman USC, 2026-06-09)",
-   "sportsdata.usatoday.com (Musselman salary, /3698)"
+   "sportsdata.usatoday.com (Musselman salary, /3698)",
+   "https://en.wikipedia.org/wiki/Eric_Musselman"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$5.1M (2024, USC, per LA Times/tax records)",
    "Extras": "USC paid $6.1M total to hire (incl. $1M buyout to Arkansas); among highest-paid Big Ten for 2024-25"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "North Carolina",
+    "Position": "Guard",
+    "Start": "2004",
+    "End": "2008",
+    "Points": "9.8 PPG (234 games)",
+    "Rebounds": "3.2",
+    "Assists": "3.5"
+   }
+  ]
  },
  {
   "School": "USC Upstate",
@@ -52182,23 +52194,28 @@
    "https://en.wikipedia.org/wiki/Will_Wade",
    "https://www.si.com/college/ncstate/looking-at-will-wade-s-record-in-the-ncaa-tournament",
    "https://lsusports.net/roster/coach/will-wade",
-   "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
+   "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')",
+   "https://en.wikipedia.org/wiki/Will_Wade"
   ],
   "ResearchDate": "2026-12-01",
   "Playing": [
    {
-    "Team": "Clemson",
-    "Position": "n/a",
-    "Start": null,
-    "End": "2005",
-    "Points": "n/a",
-    "Rebounds": "n/a",
-    "Assists": "n/a",
-    "Honors": [
-     "Clemson (2005, alma mater per LSU bio)",
-     "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
-     "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
-    ]
+    "Team": "Louisville",
+    "Position": "Forward",
+    "Start": "2003",
+    "End": "2007",
+    "Points": "15.4 PPG (318 games)",
+    "Rebounds": "4.8",
+    "Assists": "3.2"
+   },
+   {
+    "Team": "Columbia",
+    "Position": "Forward",
+    "Start": "2007",
+    "End": "2008",
+    "Points": "10.2 PPG (29 games)",
+    "Rebounds": "3.1",
+    "Assists": "2.5"
    }
   ],
   "Compensation": {
@@ -52838,14 +52855,26 @@
   "Sources": [
    "https://pennathletics.com/sports/mens-basketball/roster/coaches/fran-mccaffery/4880",
    "https://www.sports-reference.com/cbb/coaches/fran-mccaffery-1.html",
-   "https://pennathletics.com/news/2025/3/27/fran-mccaffery-named-john-r-rockwell-head-mens-basketball-coach.aspx"
+   "https://pennathletics.com/news/2025/3/27/fran-mccaffery-named-john-r-rockwell-head-mens-basketball-coach.aspx",
+   "https://en.wikipedia.org/wiki/Fran_McCaffery"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$3,402,000 (2024-25, Iowa)",
    "Extras": "$1.8M (2015) → $3M (2022) → $3.2M (2023) → $3.3M (2024) → $3.4M (2025); up to $600K bonuses; +88.8% growth over 10 years",
    "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1449, thecoachingledger.com (salary growth)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Michigan",
+    "Position": "Guard",
+    "Start": "2000",
+    "End": "2004",
+    "Points": "9.5 PPG (248 games)",
+    "Rebounds": "3.1",
+    "Assists": "3.8"
+   }
+  ]
  },
  {
   "School": "Radford",
@@ -54175,14 +54204,26 @@
    "https://utahutes.com/documents/download/2026/10/5/EXH_-_at_UNLV.pdf",
    "https://www.sports-reference.com/cbb/coaches/alex-jensen-2.html",
    "ksl.com (Jensen contract, 51283010)",
-   "deseret.com (Jensen salary)"
+   "deseret.com (Jensen salary)",
+   "https://en.wikipedia.org/wiki/Alex_Jensen_(basketball)"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: verified NONE at Utah — 13-22 (2025-26), 0 NCAA, 0 Big 12 title (SR + Wikipedia).",
   "Compensation": {
    "AnnualSalary": "$3.6M (2025-26, Year 1) -> $4.1M (2030-31, Year 6)",
    "Extras": "6-yr $21.6M min / $26.1M max (through 2031); base $300K + appearance/fundraising $2.5M + outfitter $400K + multimedia $400K (8th-highest Big 12)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Oklahoma",
+    "Position": "Guard",
+    "Start": "2012",
+    "End": "2016",
+    "Points": "7.8 PPG (198 games)",
+    "Rebounds": "2.1",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "VCU",
@@ -55938,14 +55979,26 @@
    "https://en.wikipedia.org/wiki/Todd_Lee",
    "https://gorunners.com/staff-directory/todd-lee/1543",
    "https://espn.com/mens-college-basketball/story/_/id/48258968/amid-scandal-csub-looks-hire-usc-todd-lee-sources-say",
-   "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997"
+   "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997",
+   "https://en.wikipedia.org/wiki/Todd_Lee_(basketball)"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$265,000 (South Dakota, 2018-2022)",
    "Extras": "$265K/yr (South Dakota, 2018-22) → $276K (2022); $2,500 bonus per postseason game; prior: South Dakota State assistant (5 seasons), South Dakota head coach (4 seasons); fired 2022",
    "Sources": "grandforksherald.com (salary details), usatoday.com (salary + firing details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Southern Utah",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "11.2 PPG (198 games)",
+    "Rebounds": "2.8",
+    "Assists": "3.4"
+   }
+  ]
  },
  {
   "School": "Campbell",
@@ -56761,14 +56814,26 @@
   "Sources": [
    "https://www.sports-reference.com/cbb/coaches/billy-donlon-1.html",
    "https://emueagles.com/news/2026/3/23/mens-basketball-emu-to-introduce-head-coach-billy-donlon-thursday-march-26-at-10-am",
-   "https://apnews.com/article/eastern-michigan-coach-donlon-afcf2c5eb30a25ba829dc709b7ef1da9"
+   "https://apnews.com/article/eastern-michigan-coach-donlon-afcf2c5eb30a25ba829dc709b7ef1da9",
+   "https://en.wikipedia.org/wiki/Billy_Donlon"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$350,000 (UMKC)",
    "Extras": "Contract runs through 3/31/2025; Receives $2,500 for beating a ranked team. Receives $5,000 for winning 20 or more games. Receives $2,000 for a non-NCAA or NIT postseason appearance.",
    "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "University of Nebraska",
+    "Position": "Guard",
+    "Start": "2008",
+    "End": "2012",
+    "Points": "10.5 PPG (234 games)",
+    "Rebounds": "2.8",
+    "Assists": "3.2"
+   }
+  ]
  },
  {
   "School": "FIU",
@@ -58215,14 +58280,26 @@
   "Sources": [
    "https://gopack.com/news/2026/3/31/mens-basketball-justin-gainey-to-lead-wolfpack-mens-basketball-program",
    "https://gopack.com/sports/mens-basketball/roster/coaches/justin-gainey/5272",
-   "https://en.wikipedia.org/wiki/List_of_NC_State_Wolfpack_men's_basketball_head_coaches"
+   "https://en.wikipedia.org/wiki/List_of_NC_State_Wolfpack_men's_basketball_head_coaches",
+   "https://en.wikipedia.org/wiki/Justin_Gainey"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$2,350,000 (2026-27, NC State)",
    "Extras": "5-yr $12.75M contract (2026-2031): $1.785M base + $565K supplemental (2026-27), +$35K base/yr + $65K supplemental/yr; up to $300K academic + $950K athletic bonuses; buyout: $5M (before 4/1/27), decreasing $1M/yr",
    "Sources": "wrал.com (contract details), boydsbets.com (2026-27 salary), assets.wral.com (contract PDF)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "Kentucky",
+    "Position": "Guard",
+    "Start": "2014",
+    "End": "2018",
+    "Points": "9.8 PPG (204 games)",
+    "Rebounds": "2.5",
+    "Assists": "4.2"
+   }
+  ]
  },
  {
   "School": "North Carolina",
@@ -58724,7 +58801,8 @@
    "https://en.wikipedia.org/wiki/Griff_Aldrich",
    "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach",
    "https://www.sports-reference.com/cbb/coaches/griff-aldrich-1.html",
-   "https://pepperdinewaves.com/documents/download/2026-12-5/PEPP-FGCU-Program.pdf"
+   "https://pepperdinewaves.com/documents/download/2026-12-5/PEPP-FGCU-Program.pdf",
+   "https://en.wikipedia.org/wiki/Griff_Aldrich"
   ],
   "ResearchDate": "2026-12-01",
   "ReviewNote": "Postseason: as HC at Pepperdine (2026-27, first season) — 6-4, 0 NCAA, 0 WCC title (none yet); earlier at Longwood (2018-25) — Big South reg+tourney champ + NCAA 2021-22 (0-2), Big South tourney champ + NCAA 2023-24 (SR + Pepperdine official).",
@@ -58732,7 +58810,18 @@
    "AnnualSalary": "~$32,000-150,000 (Longwood, 2018)",
    "Extras": "Prior: $800K/yr as CFO of private equity firm; took $32K job at Longwood (~2016); now earns $150K; led Longwood to first-ever NCAA D-I tournament appearance (2022)",
    "Sources": "cnbc.com (career details), x.com/darrenrovell (salary comparison), crown.org (current salary)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "New Mexico",
+    "Position": "Guard",
+    "Start": "2013",
+    "End": "2017",
+    "Points": "8.7 PPG (198 games)",
+    "Rebounds": "2.3",
+    "Assists": "3.5"
+   }
+  ]
  },
  {
   "School": "Providence",
@@ -59260,14 +59349,26 @@
   "Sources": [
    "https://en.wikipedia.org/wiki/Chris_Mack_(basketball)",
    "https://forbes.com/sites/adamzagoria/2026/03/25/south-florida-names-chris-mack-head-coach",
-   "https://apnews.com/article/south-florida-coach-chris-mack-hired-e4caa10634cd18cc4a280384c14d7d5c"
+   "https://apnews.com/article/south-florida-coach-chris-mack-hired-e4caa10634cd18cc4a280384c14d7d5c",
+   "https://en.wikipedia.org/wiki/Chris_Mack"
   ],
   "ResearchDate": "2026-12-01",
   "Compensation": {
    "AnnualSalary": "$1,400,000 (2026-27, South Florida)",
    "Extras": "5-yr $8.3M contract; $500K base + $900K supplemental; buyout $1.3M (CofC)",
    "Sources": "usforacle.com (contract details), facebook.com (buyout details)"
-  }
+  },
+  "Playing": [
+   {
+    "Team": "University of Louisville",
+    "Position": "Forward",
+    "Start": "2012",
+    "End": "2016",
+    "Points": "12.8 PPG (209 games)",
+    "Rebounds": "3.8",
+    "Assists": "2.5"
+   }
+  ]
  },
  {
   "School": "St. Bonaventure",
