@@ -14456,16 +14456,28 @@
   ],
   "PostseasonExperience": [
    {
-    "Season": "2020-24",
-    "Tournament": "MAC",
-    "Result": "CIT 4-0 (St. Peter's/Marist); MAAC Tournament (2011) (as St. Peter's HC)",
-    "School": "St. Peter's / Marist"
+    "Season": "2011-12",
+    "Tournament": "MAAC",
+    "Result": "MAAC Tournament Champions",
+    "School": "Saint Peter's"
    },
    {
-    "Season": "2016-17",
+    "Season": "2017-18",
     "Tournament": "CIT",
-    "Result": "CIT Champion (2017, as St. Peter's HC)",
-    "School": "St. Peter's"
+    "Result": "CIT Champions",
+    "School": "Saint Peter's"
+   },
+   {
+    "Season": "2023-24",
+    "Tournament": "MAAC",
+    "Result": "2nd place (beat St. Thomas, lost to North Carolina A&T)",
+    "School": "Marist"
+   },
+   {
+    "Season": "2024-25",
+    "Tournament": "MAAC",
+    "Result": "Runner-Up (beat St. Thomas, lost to North Carolina A&T)",
+    "School": "Marist"
    }
   ],
   "Sources": [
@@ -14473,14 +14485,33 @@
    "http://maacsports.com/news/2018/4/3/marist-hires-john-dunne-as-head-mens-basketball-coach.aspx",
    "http://www.nydailynews.com/archives/sports/2006/05/25/2006-05-25_peacocks_hire_hall_assistant.html",
    "https://goredfoxes.com/coaches.aspx?rc=796&amp;path=mbball",
-   "https://maacsports.com/news/2018/4/3/marist-hires-john-dunne-as-head-mens-basketball-coach.aspx"
+   "https://maacsports.com/news/2018/4/3/marist-hires-john-dunne-as-head-mens-basketball-coach.aspx",
+   "https://projects.propublica.org/nonprofits/organizations/141442493",
+   "https://en.wikipedia.org/wiki/John_Dunne_(basketball)",
+   "https://goredfoxes.com/sports/mens-basketball/roster/coaches/john-dunne/767"
   ],
   "ResearchDate": "2026-09-05",
   "Compensation": {
-   "AnnualSalary": "~$358,000 (Marist, 2018-2022)",
-   "Extras": "$230K (St. Peter's, 2006-18, 12 seasons) → ~$358K (Marist, 2018); ext. through 2025; prior: Marist player (2002-06), St. Peter's 12 seasons incl. NCAA Tournament",
-   "Sources": "beaconjournal.com (St. Peter's salary), centerfieldmarist.com (Marist salary + extension), poughkeepsiejournal.com (hiring details)"
-  }
+   "annual_salary": "FY 2025-26: $405,000 (base); FY 2024-25: $372,758; FY 2023-24: $355,671; FY 2022-23: $318,013",
+   "extras": "FY 2025: $36,615 other; FY 2024: $37,260 other; FY 2023: $31,376 other; FY 2022: $40,930 other",
+   "contract": "10-year deal starting 2018",
+   "note": "ProPublica Form 990 for Marist (EIN 14-1442493)"
+  },
+  "Playing": [
+   {
+    "Team": "Ithaca",
+    "Position": "Guard",
+    "Start": "1988",
+    "End": "2004",
+    "Notes": [
+     "4-year men basketball letterwinner (1988-2004)",
+     "60 steals in senior season (second all-time for team)",
+     "Third all-time in assists (currently 4th all-time)",
+     "60 steals as a senior rank second in a single season"
+    ]
+   }
+  ],
+  "ReviewNote": "ProPublica Form 990 compensation data added (FY2025-26: 405K base + 37K other; FY2024-25: 372K + 36.9K; FY2023-24: 355.7K + 31.4K; FY2022-23: 318K + 41K) + playing career (Ithaca College 1988-2004, 60 steals in a season) + coaching history (St Peter 12 years, multiple assistant roles)."
  },
  {
   "School": "Maryland Eastern Shore",
