@@ -1,69 +1,229 @@
 {
-  "total_coaches": 5,
+  "total_coaches": 6,
   "last_updated": "2026-12-10",
   "schema_version": "2.0",
-  "description": "Head Coach Contracts Data - Uniform Schema with citations",
+  "description": "Head Coach Contracts Data \u2014 Unified Schema with citations",
   "coaches": {
-    "jim_ferry_womens": {
-      "coach_name": "Jim Ferry",
-      "institution": "University of Maryland, Baltimore County (UMBC)",
-      "institution_abbrev": "UMBC",
-      "state": "Maryland",
-      "sport": "Women's Basketball",
-      "position": "Head Women's Basketball Coach",
-      "contract_start_date": "2021-06-17",
-      "contract_end_date": null,
-      "contract_duration": "5+ years (amended from initial 2021 agreement)",
-      "contract_type": "Non-represented employee agreement",
-      "reporting_to": "Director of Athletics",
-      "approving_officer": "President (unspecified)",
+    "levell_sanders": {
+      "coach_name": "Levell Sanders",
+      "institution": "Binghamton University (SUNY)",
+      "institution_abbrev": "Binghamton",
+      "state": "New York",
+      "sport": "Men's Basketball",
+      "position": "Head Men's Basketball Coach",
+      "contract_start_date": "2026-04-09",
+      "contract_end_date": "2029-03-31",
+      "contract_duration": "3 years",
+      "contract_type": "Term appointment (subject to SUNY CBA)",
+      "reporting_to": "Eugene Marshall Jr. (Director of Athletics)",
+      "approving_officer": "President D'Alleva",
       "base_salary": {
-        "integer": 118960,
-        "string": "$118,960",
+        "integer": 361691,
+        "string": "$361,691",
         "currency": "$",
-        "citation": "Contract - base salary clause"
+        "citation": "Contract Section 1 (compensation clause)"
       },
-      "salary_schedule": [
-        {
-          "period": "2021-2022 (Jun 17, 2021 - Jun 16, 2022)",
-          "amount_integer": 118960,
-          "amount_string": "$118,960",
-          "citation": "2021-2022 contract year"
-        },
-        {
-          "period": "2022-2023 (Jun 17, 2022 - Jun 16, 2023)",
-          "amount_integer": 118960,
-          "amount_string": "$118,960",
-          "citation": "2022-2023 contract year"
-        },
-        {
-          "period": "2023-2024 (Jun 17, 2023 - Jun 16, 2024)",
-          "amount_integer": 118960,
-          "amount_string": "$118,960",
-          "citation": "2023-2024 contract year"
-        }
-      ],
+      "salary_schedule": [],
       "car_allowance": null,
       "tickets": null,
-      "performance_incentives": [],
+      "performance_incentives": [
+        {
+          "type": "NCAA Eligibility (90-99%)",
+          "amount_integer": 2500,
+          "amount_string": "$2,500",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team achieves 90-99% NCAA eligibility",
+          "citation": "Performance Incentives Section - NCAA Eligibility Tier 1"
+        },
+        {
+          "type": "NCAA Eligibility (100%)",
+          "amount_integer": 3500,
+          "amount_string": "$3,500",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team achieves 100% NCAA eligibility (max cap)",
+          "citation": "Performance Incentives Section - NCAA Eligibility Tier 2 (Maximum cap)"
+        },
+        {
+          "type": "Player Retention (90-99%)",
+          "amount_integer": 2500,
+          "amount_string": "$2,500",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team achieves 90-99% player retention",
+          "citation": "Performance Incentives Section - Player Retention Tier 1"
+        },
+        {
+          "type": "Player Retention (100%)",
+          "amount_integer": 3500,
+          "amount_string": "$3,500",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team achieves 100% player retention (max cap)",
+          "citation": "Performance Incentives Section - Player Retention Tier 2 (Maximum cap)"
+        },
+        {
+          "type": "Four-Year APR (90-99%)",
+          "amount_integer": 3500,
+          "amount_string": "$3,500",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team achieves 90-99% Four-Year APR",
+          "citation": "Performance Incentives Section - Four-Year APR Tier 1"
+        },
+        {
+          "type": "Four-Year APR (100%)",
+          "amount_integer": 5000,
+          "amount_string": "$5,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team achieves 100% Four-Year APR (max cap)",
+          "citation": "Performance Incentives Section - Four-Year APR Tier 2 (Maximum cap)"
+        },
+        {
+          "type": "Team GPA 3.0+",
+          "amount_integer": 5000,
+          "amount_string": "$5,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team average GPA of 3.0 or better",
+          "citation": "Performance Incentives Section - Team GPA Bonus"
+        },
+        {
+          "type": "Team GPA 3.0+ (Max Cap)",
+          "amount_integer": 7500,
+          "amount_string": "$7,500",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team average GPA of 3.0+ for second year (max cap)",
+          "citation": "Performance Incentives Section - Team GPA Bonus (Maximum cap)"
+        },
+        {
+          "type": "APR 985+",
+          "amount_integer": 1000,
+          "amount_string": "$1,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "AD APR 985+ AND men's basketball APR 985+",
+          "citation": "Performance Incentives Section - APR Bonus Tier 1"
+        },
+        {
+          "type": "APR 1000",
+          "amount_integer": 1500,
+          "amount_string": "$1,500",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "1,000 single-year APR score",
+          "citation": "Performance Incentives Section - APR Bonus Tier 2"
+        },
+        {
+          "type": "Travel & Out-of-Pocket Expenses",
+          "amount_integer": 0,
+          "amount_string": "Reimbursed as incurred",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Properly documented expenses",
+          "citation": "Performance Incentives Section - Travel Expenses (not a fixed amount, reimbursable)"
+        },
+        {
+          "type": "Conference Champion",
+          "amount_integer": 10000,
+          "amount_string": "$10,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team wins the conference championship",
+          "citation": "Performance Incentives Section - Conference Championship"
+        },
+        {
+          "type": "NCAA Tournament Appearance",
+          "amount_integer": 5000,
+          "amount_string": "$5,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team earns NCAA Tournament bid",
+          "citation": "Performance Incentives Section - NCAA Tournament Appearance"
+        },
+        {
+          "type": "Conference Final Four",
+          "amount_integer": 10000,
+          "amount_string": "$10,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team reaches conference final four",
+          "citation": "Performance Incentives Section - Conference Final Four"
+        },
+        {
+          "type": "Conference Elite 8",
+          "amount_integer": 10000,
+          "amount_string": "$10,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team reaches conference Elite 8",
+          "citation": "Performance Incentives Section - Conference Elite 8"
+        },
+        {
+          "type": "Conference Championship (max cap)",
+          "amount_integer": 15000,
+          "amount_string": "$15,000",
+          "recipients": [
+            "Head Coach"
+          ],
+          "conditions": "Team wins conference championship (max cap)",
+          "citation": "Performance Incentives Section - Conference Championship (Maximum cap)"
+        }
+      ],
       "revenue_bonus": null,
       "contest_guarantee_revenue": null,
       "academic_incentives": [],
-      "benefits": null,
-      "compliance": null,
-      "termination": null,
-      "early_termination_penalty": null,
-      "retention_bonus": null,
-      "contract_amendments": [],
+      "benefits": {
+        "standard_benefits": "SUNY employee benefits",
+        "travel_reimbursement": "Properly documented expenses reimbursed",
+        "public_appearances": "As assigned by Athletics Department",
+        "summer_camps": "Not specified"
+      },
+      "compliance": {
+        "ncaa_violations": "Disciplinary action up to suspension without pay or termination",
+        "cooperation_obligations": [
+          "Affirmatively report instances of noncompliance to NCAA national office",
+          "Preserve relevant materials/documentation",
+          "Assist in investigating alleged violations",
+          "Timely participation in interviews with complete truthful responses",
+          "Full disclosure of relevant information in requested format",
+          "Provide access to all electronic devices and accounts"
+        ],
+        "outside_activities": "Must comply with NCAA legislation and NY State ethics laws",
+        "booster_gratuities": "Prohibited \u2014 must comply with NCAA legislation"
+      },
+      "termination": {
+        "for_cause": "SUNY CBA Article 19 provisions",
+        "by_university_without_cause": "SUNY CBA provisions (not specified in contract excerpt)",
+        "nonrenewal": "3-year term without automatic renewal"
+      },
       "additional_terms": {
-        "summer_campsclinics": "Not specified in excerpt",
-        "outside_compensation": "Not specified in excerpt",
-        "contract_source": "2021 UMBC Women's BC Coach Agreement"
+        "summer_campsclinics": "Not specified",
+        "outside_compensation": "Must comply with NCAA legislation and NY State ethics laws",
+        "contract_source": "FOIL Release 08242026, 07242026"
       },
       "data_source": {
-        "file": "Jim Ferry 041521 (1)_extracted.txt (women's)",
+        "file": "fovil_08242026_and_07242026.pdf",
         "extraction_date": "2026-12-09",
-        "parsed_by": "manual_pdf_text_extraction"
+        "parsed_by": "manual_pdf_text_extraction + FOIL response documents"
       }
     },
     "chris_markwood": {
@@ -360,228 +520,6 @@
         "parsed_by": "manual_pdf_text_extraction"
       }
     },
-    "levell_sanders": {
-      "coach_name": "Levell Sanders",
-      "institution": "Binghamton University (SUNY)",
-      "institution_abbrev": "Binghamton",
-      "state": "New York",
-      "sport": "Men's Basketball",
-      "position": "Head Men's Basketball Coach",
-      "contract_start_date": "2026-04-09",
-      "contract_end_date": "2029-03-31",
-      "contract_duration": "3 years",
-      "contract_type": "Term appointment (subject to SUNY CBA)",
-      "reporting_to": "Eugene Marshall Jr. (Director of Athletics)",
-      "approving_officer": "President D'Alleva",
-      "base_salary": {
-        "integer": 361691,
-        "string": "$361,691",
-        "currency": "$",
-        "citation": "Contract Section 1 (compensation clause)"
-      },
-      "salary_schedule": [],
-      "car_allowance": null,
-      "tickets": null,
-      "performance_incentives": [
-        {
-          "type": "NCAA Eligibility (90-99%)",
-          "amount_integer": 2500,
-          "amount_string": "$2,500",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team achieves 90-99% NCAA eligibility",
-          "citation": "Performance Incentives Section - NCAA Eligibility Tier 1"
-        },
-        {
-          "type": "NCAA Eligibility (100%)",
-          "amount_integer": 3500,
-          "amount_string": "$3,500",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team achieves 100% NCAA eligibility (max cap)",
-          "citation": "Performance Incentives Section - NCAA Eligibility Tier 2 (Maximum cap)"
-        },
-        {
-          "type": "Player Retention (90-99%)",
-          "amount_integer": 2500,
-          "amount_string": "$2,500",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team achieves 90-99% player retention",
-          "citation": "Performance Incentives Section - Player Retention Tier 1"
-        },
-        {
-          "type": "Player Retention (100%)",
-          "amount_integer": 3500,
-          "amount_string": "$3,500",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team achieves 100% player retention (max cap)",
-          "citation": "Performance Incentives Section - Player Retention Tier 2 (Maximum cap)"
-        },
-        {
-          "type": "Four-Year APR (90-99%)",
-          "amount_integer": 3500,
-          "amount_string": "$3,500",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team achieves 90-99% Four-Year APR",
-          "citation": "Performance Incentives Section - Four-Year APR Tier 1"
-        },
-        {
-          "type": "Four-Year APR (100%)",
-          "amount_integer": 5000,
-          "amount_string": "$5,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team achieves 100% Four-Year APR (max cap)",
-          "citation": "Performance Incentives Section - Four-Year APR Tier 2 (Maximum cap)"
-        },
-        {
-          "type": "Team GPA 3.0+",
-          "amount_integer": 5000,
-          "amount_string": "$5,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team average GPA of 3.0 or better",
-          "citation": "Performance Incentives Section - Team GPA Bonus"
-        },
-        {
-          "type": "Team GPA 3.0+ (Max Cap)",
-          "amount_integer": 7500,
-          "amount_string": "$7,500",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team average GPA of 3.0+ for second year (max cap)",
-          "citation": "Performance Incentives Section - Team GPA Bonus (Maximum cap)"
-        },
-        {
-          "type": "APR 985+",
-          "amount_integer": 1000,
-          "amount_string": "$1,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "AD APR 985+ AND men's basketball APR 985+",
-          "citation": "Performance Incentives Section - APR Bonus Tier 1"
-        },
-        {
-          "type": "APR 1000",
-          "amount_integer": 1500,
-          "amount_string": "$1,500",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "1,000 single-year APR score",
-          "citation": "Performance Incentives Section - APR Bonus Tier 2"
-        },
-        {
-          "type": "Travel & Out-of-Pocket Expenses",
-          "amount_integer": 0,
-          "amount_string": "Reimbursed as incurred",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Properly documented expenses",
-          "citation": "Performance Incentives Section - Travel Expenses (not a fixed amount, reimbursable)"
-        },
-        {
-          "type": "Conference Champion",
-          "amount_integer": 10000,
-          "amount_string": "$10,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team wins the conference championship",
-          "citation": "Performance Incentives Section - Conference Championship"
-        },
-        {
-          "type": "NCAA Tournament Appearance",
-          "amount_integer": 5000,
-          "amount_string": "$5,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team earns NCAA Tournament bid",
-          "citation": "Performance Incentives Section - NCAA Tournament Appearance"
-        },
-        {
-          "type": "Conference Final Four",
-          "amount_integer": 10000,
-          "amount_string": "$10,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team reaches conference final four",
-          "citation": "Performance Incentives Section - Conference Final Four"
-        },
-        {
-          "type": "Conference Elite 8",
-          "amount_integer": 10000,
-          "amount_string": "$10,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team reaches conference Elite 8",
-          "citation": "Performance Incentives Section - Conference Elite 8"
-        },
-        {
-          "type": "Conference Championship (max cap)",
-          "amount_integer": 15000,
-          "amount_string": "$15,000",
-          "recipients": [
-            "Head Coach"
-          ],
-          "conditions": "Team wins conference championship (max cap)",
-          "citation": "Performance Incentives Section - Conference Championship (Maximum cap)"
-        }
-      ],
-      "revenue_bonus": null,
-      "contest_guarantee_revenue": null,
-      "academic_incentives": [],
-      "benefits": {
-        "standard_benefits": "SUNY employee benefits",
-        "travel_reimbursement": "Properly documented expenses reimbursed",
-        "public_appearances": "As assigned by Athletics Department",
-        "summer_camps": "Not specified"
-      },
-      "compliance": {
-        "ncaa_violations": "Disciplinary action up to suspension without pay or termination",
-        "cooperation_obligations": [
-          "Affirmatively report instances of noncompliance to NCAA national office",
-          "Preserve relevant materials/documentation",
-          "Assist in investigating alleged violations",
-          "Timely participation in interviews with complete truthful responses",
-          "Full disclosure of relevant information in requested format",
-          "Provide access to all electronic devices and accounts"
-        ],
-        "outside_activities": "Must comply with NCAA legislation and NY State ethics laws",
-        "booster_gratuities": "Prohibited \u2014 must comply with NCAA legislation"
-      },
-      "termination": {
-        "for_cause": "SUNY CBA Article 19 provisions",
-        "by_university_without_cause": "SUNY CBA provisions (not specified in contract excerpt)",
-        "nonrenewal": "3-year term without automatic renewal"
-      },
-      "additional_terms": {
-        "summer_campsclinics": "Not specified",
-        "outside_compensation": "Must comply with NCAA legislation and NY State ethics laws",
-        "contract_source": "FOIL Release 08242026, 07242026"
-      },
-      "data_source": {
-        "file": "fovil_08242026_and_07242026.pdf",
-        "extraction_date": "2026-12-09",
-        "parsed_by": "manual_pdf_text_extraction + FOIL response documents"
-      }
-    },
     "jim_ferry_mens": {
       "coach_name": "Jim Ferry",
       "institution": "University of Maryland, Baltimore County (UMBC)",
@@ -790,6 +728,68 @@
       },
       "data_source": {
         "file": "Ferry, Jim 041521 (1)_extracted.txt",
+        "extraction_date": "2026-12-09",
+        "parsed_by": "manual_pdf_text_extraction"
+      }
+    },
+    "jim_ferry_womens": {
+      "coach_name": "Jim Ferry",
+      "institution": "University of Maryland, Baltimore County (UMBC)",
+      "institution_abbrev": "UMBC",
+      "state": "Maryland",
+      "sport": "Women's Basketball",
+      "position": "Head Women's Basketball Coach",
+      "contract_start_date": "2021-06-17",
+      "contract_end_date": null,
+      "contract_duration": "5+ years (amended from initial 2021 agreement)",
+      "contract_type": "Non-represented employee agreement",
+      "reporting_to": "Director of Athletics",
+      "approving_officer": "President (unspecified)",
+      "base_salary": {
+        "integer": 118960,
+        "string": "$118,960",
+        "currency": "$",
+        "citation": "Contract - base salary clause"
+      },
+      "salary_schedule": [
+        {
+          "period": "2021-2022 (Jun 17, 2021 - Jun 16, 2022)",
+          "amount_integer": 118960,
+          "amount_string": "$118,960",
+          "citation": "2021-2022 contract year"
+        },
+        {
+          "period": "2022-2023 (Jun 17, 2022 - Jun 16, 2023)",
+          "amount_integer": 118960,
+          "amount_string": "$118,960",
+          "citation": "2022-2023 contract year"
+        },
+        {
+          "period": "2023-2024 (Jun 17, 2023 - Jun 16, 2024)",
+          "amount_integer": 118960,
+          "amount_string": "$118,960",
+          "citation": "2023-2024 contract year"
+        }
+      ],
+      "car_allowance": null,
+      "tickets": null,
+      "performance_incentives": [],
+      "revenue_bonus": null,
+      "contest_guarantee_revenue": null,
+      "academic_incentives": [],
+      "benefits": null,
+      "compliance": null,
+      "termination": null,
+      "early_termination_penalty": null,
+      "retention_bonus": null,
+      "contract_amendments": [],
+      "additional_terms": {
+        "summer_campsclinics": "Not specified in excerpt",
+        "outside_compensation": "Not specified in excerpt",
+        "contract_source": "2021 UMBC Women's BC Coach Agreement"
+      },
+      "data_source": {
+        "file": "Jim Ferry 041521 (1)_extracted.txt (women's)",
         "extraction_date": "2026-12-09",
         "parsed_by": "manual_pdf_text_extraction"
       }
@@ -1023,6 +1023,92 @@
         "extraction_date": "2026-12-09",
         "parsed_by": "manual_pdf_text_extraction"
       }
+    },
+    "John Becker": {
+      "coach_name": "John Becker",
+      "institution": "University of Vermont",
+      "institution_abbrev": "UVM",
+      "state": "Vermont",
+      "sport": "Men's Basketball",
+      "position": "Head Coach - Men's Basketball",
+      "employment_start": "November 1, 2019",
+      "employment_end": "June 30, 2027",
+      "contract_duration": "8 years",
+      "contract_type": "Full-time, twelve-month exempt staff employee",
+      "reporting_to": "Athletics Director",
+      "base_salary": 50500,
+      "salary_schedule": {
+        "2019-2027": "$50,500"
+      },
+      "benefits": {
+        "standard": "UVM full-time exempt non-unionized staff benefits",
+        "travel": "Reimbursed for scouting/recruiting/development trips",
+        "tickets": "Complimentary athletic event tickets (ATD)",
+        "public_appearances": "Requires Athletic Director consent (except game events)"
+      },
+      "performance_incentives": [
+        {
+          "type": "Regular Season Finish (Top 4 in AE, host first-round playoff)",
+          "amount": 5000
+        },
+        {
+          "type": "America East Regular Season Championship",
+          "amount": 10000
+        },
+        {
+          "type": "America East Tournament Championship or At-Large NCAA Selection",
+          "amount": 20000
+        },
+        {
+          "type": "NCAA Tournament Win (1st game)",
+          "amount": 30000
+        },
+        {
+          "type": "NCAA Tournament Win (each additional game)",
+          "amount": 30000
+        },
+        {
+          "type": "NIT Tournament Win (per game)",
+          "amount": 12000
+        },
+        {
+          "type": "America East Coach of the Year",
+          "amount": 10000
+        },
+        {
+          "type": "Academic Achievement - APR 1000+",
+          "amount": 5000
+        },
+        {
+          "type": "Academic Achievement - Team GPA 3.0+",
+          "amount": 5000
+        },
+        {
+          "type": "Academic Achievement - Graduation Success Rate 100%",
+          "amount": 5000
+        }
+      ],
+      "revenue_bonus": {
+        "period_2019_2023": {
+          "type": "50% of revenue above $80K from game guarantees",
+          "cap": 82500
+        },
+        "period_2023_2024_onward": {
+          "type": "100% of revenue from game guarantees (per 2024 amendment)",
+          "cap": 120000
+        }
+      },
+      "retention_bonus": {
+        "amount": 30000,
+        "condition": "Still serving as head coach on September 1, 2021"
+      },
+      "contract_amendments": [
+        {
+          "date": "June 24, 2024",
+          "type": "Compensation revision",
+          "detail": "Revenue bonus changed to 100% of game guarantee revenue (max $120K)"
+        }
+      ]
     }
   }
 }
