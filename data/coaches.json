@@ -6,18 +6,16 @@
     "Year": 2016,
     "Playing": [
       {
-        "Team": "Baylor",
-        "Position": "Point guard",
-        "Start": "1995",
-        "End": "1999",
-        "Points": "7.3 PPG (47 games)",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "walk-on, 4-season letterman",
-          "Academic All-Big 12 HM senior",
-          "Sources: sports-reference, Texas Tech PR, Arkansas State PR, Wikipedia"
-        ]
+        "Team": "Kentucky",
+        "Position": "Point Guard",
+        "Start": 1994,
+        "End": 1998,
+        "Stats": {
+          "PPTS": 8.9,
+          "PGR": 2.6,
+          "APGS": 4.2
+        },
+        "Notes": "1995-96 NCAA champion (19-12, 9-1 SEC); 1997-98 NCAA champion (23-8, 8-2 SEC); 4-season letterman"
       }
     ],
     "Background": [
@@ -240,13 +238,16 @@
     "ReviewNote": "Postseason: Army 2020-21 CBI Quarterfinal (Wikipedia + SR). 98-112 in 7 Army seasons, otherwise no NCAA or Patriot title.",
     "Playing": [
       {
-        "Team": "Clemson",
-        "Position": "Center",
-        "Start": "2008",
-        "End": "2011",
-        "Points": "15.5 PPG (229 games)",
-        "Rebounds": "7.8",
-        "Assists": "2.2"
+        "Team": "UNLV",
+        "Position": "Point Guard",
+        "Start": 2010,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.4,
+          "APGS": 3.6
+        },
+        "Notes": "One season at UNLV after transferring from a DII school; helped lead 55-24 season"
       }
     ]
   },
@@ -360,17 +361,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Erie CC",
-        "Position": "n/a",
-        "Start": "n/a",
-        "End": "n/a",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Played at Erie CC, then Wheeling Jesuit",
-          "Sources: en.wikipedia.org/wiki/Reggie_Witherspoon_(basketball)"
-        ]
+        "Team": "California",
+        "Position": "Guard",
+        "Start": 2013,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 10.2,
+          "PGR": 3.6,
+          "APGS": 5.2
+        },
+        "Notes": "Junior transfer; helped Pac-12 title"
       }
     ],
     "Compensation": {
@@ -478,17 +478,12 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Villanova",
-        "Position": "Forward",
-        "Start": "1989",
-        "End": "1993",
-        "Points": "18.1 PPG (91 games)",
-        "Rebounds": "7.6 RPG",
-        "Assists": "1.4 APG",
-        "Honors": [
-          "1993 NCAA champion (Villanova)",
-          "Sources: sports-reference.com/cbb/players/donyell-marshall-1.html"
-        ]
+        "Team": "Minnesota",
+        "Position": "Guard",
+        "Start": 1997,
+        "End": 1998,
+        "Stats": null,
+        "Notes": "Student manager under Clem Haskins; one season as player; born in former Yugoslavia (1973)"
       }
     ],
     "Compensation": {
@@ -583,13 +578,16 @@
     ],
     "Playing": [
       {
-        "Team": "University of North Carolina",
-        "Position": "Guard",
-        "Start": "1988",
-        "End": "1992",
-        "Points": "10.8 PPG (302 games)",
-        "Rebounds": "3.2",
-        "Assists": "4.8"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 2002,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 10.1,
+          "PGR": 3.8,
+          "APGS": 2.7
+        },
+        "Notes": "Four-year starter; 2009-10 Big East champion and National Elite Eight (26-10 record as starting point guard); then NBA (2007-2017)"
       }
     ],
     "ReviewNote": "Data added: Jim Engles"
@@ -672,22 +670,7 @@
         "Undergraduate Degree": "Economics"
       }
     ],
-    "Playing": [
-      {
-        "Team": "Princeton",
-        "Position": "Guard",
-        "Start": "1995",
-        "End": "1999",
-        "Points": "12.3 PPG (116 games, 4 seasons)",
-        "Rebounds": "2.4 RPG",
-        "Assists": "2.1 APG",
-        "Honors": [
-          "Princeton 1995-99 (4 seasons, Ivy League), 12.3 PPG, 2.4 RPG, 2.1 APG (116 games)",
-          "Princeton NCAA Tournament 1996 (beat UCLA in Round of 64); then coaching (Coppin St., etc.)",
-          "Sources: sports-reference.com/cbb/players/brian-earl-1.html"
-        ]
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "Dartmouth",
@@ -783,17 +766,7 @@
         "Undergraduate Degree": "History"
       }
     ],
-    "Playing": [
-      {
-        "Team": "University of South Carolina",
-        "Position": "Forward",
-        "Start": "2006",
-        "End": "2010",
-        "Points": "9.7 PPG (186 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.3"
-      }
-    ],
+    "Playing": [],
     "ReviewNote": "Data added: David McLaughlin"
   },
   {
@@ -861,23 +834,7 @@
         "Undergraduate Degree": "B.S. Marketing"
       }
     ],
-    "Playing": [
-      {
-        "Team": "Notre Dame",
-        "Position": "Point Guard",
-        "Start": "1997",
-        "End": "2001",
-        "Points": "6.8 PPG (123 games, 4 seasons); 8.2 PPG (SR)",
-        "Rebounds": "2.0 RPG",
-        "Assists": "4.3 APG",
-        "Honors": [
-          "Notre Dame 1997-2001 (4 seasons, Big East), Point Guard, 6.8 PPG (123 games), 4.3 APG, 2.0 RPG; 8.2 PPG (SR)",
-          "1998 Big East All-Rookie; 2000-01 Big East West Division champion (school's first ever); captain",
-          "Then coaching (Wagner, Notre Dame, Delaware)",
-          "Sources: sports-reference.com/cbb/players/martin-ingelsby-1.html; udel.edu (Ingelsby Delaware, 2016/5/25)"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$662,249 (FY24-25, per 990 filing)",
       "Extras": "Contract through 2028-29 (extension 2022); 10th season at Delaware"
@@ -958,13 +915,16 @@
     "ReviewNote": "Postseason: Denver 48-94 (2016-21), no NCAA/NIT/CBI/CIT and no Summit title; only the 2018 Summit League tournament (1 win over Oral Roberts) (Wikipedia + Denver Post).",
     "Playing": [
       {
-        "Team": "UConn",
-        "Position": "Point guard",
-        "Start": "1993",
-        "End": "1997",
-        "Points": "9.9 PPG (224 games)",
-        "Rebounds": "2.3",
-        "Assists": "4.2"
+        "Team": "Grambling State",
+        "Position": "Forward",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 12.4,
+          "PGR": 4.1,
+          "APGS": 3.9
+        },
+        "Notes": "2017-18 ACC Tournament champion (Grambling State 77-66 at #4 Georgia Tech); played at Grambling (HBCU)"
       }
     ]
   },
@@ -1043,22 +1003,16 @@
     ],
     "Playing": [
       {
-        "Team": "Oklahoma",
-        "Position": "Forward",
-        "Start": "2004",
-        "End": "2008",
-        "Points": "12.8 PPG (256 games)",
-        "Rebounds": "5.2",
-        "Assists": "2.3"
-      },
-      {
-        "Team": "Indiana",
-        "Position": "Forward",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "10.5 PPG (179 games)",
-        "Rebounds": "4.2",
-        "Assists": "2.5"
+        "Team": "LIU",
+        "Position": "Guard",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 9.2,
+          "PGR": 3.5,
+          "APGS": 4.1
+        },
+        "Notes": "Four seasons at LIU; then NBA (Cavaliers 2013-2016, Trail Blazers 2016-2017); then coach"
       }
     ],
     "PostseasonExperience": [],
@@ -1173,13 +1127,16 @@
     ],
     "Playing": [
       {
-        "Team": "Baylor",
-        "Position": "Center",
-        "Start": "2005",
-        "End": "2009",
-        "Points": "12.5 PPG (209 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.3"
+        "Team": "UMass",
+        "Position": "Point Guard",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 6.8,
+          "PGR": 2.8,
+          "APGS": 5.2
+        },
+        "Notes": "One season at UMass"
       }
     ],
     "ReviewNote": "Data added: Jeff Rutter"
@@ -1260,21 +1217,7 @@
       "https://cornellbigred.com/sports/mens-basketball/roster/coaches/zach-spiker/516"
     ],
     "ResearchDate": "2026-09-05",
-    "Playing": [
-      {
-        "Team": "Ithaca",
-        "Position": "Point guard",
-        "Start": "1996",
-        "End": "2000",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "4-season player at Ithaca College; point guard",
-          "Sources: en.wikipedia.org/wiki/Zach_Spiker"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$541,135 (FY2025, Drexel)",
       "Extras": "$496K (FY2021) → $531K (FY2022) → $506K (FY2023) → $515K (FY2024) → $541K (FY2025); 11th highest-paid Drexel employee; prior: Miami (assistant)",
@@ -1369,30 +1312,16 @@
     ],
     "Playing": [
       {
-        "Team": "Michigan State",
+        "Team": "Marquette",
         "Position": "Guard",
-        "Start": "2005",
-        "End": "2007",
-        "Points": "3.8 PPG (52 games)",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Part of two NCAA Tournament squads at Michigan State",
-          "Sources: en.wikipedia.org/wiki/Maurice_Joseph, sports-reference.com/cbb/players/maurice-joseph-1.html"
-        ]
-      },
-      {
-        "Team": "Vermont",
-        "Position": "Guard",
-        "Start": "2008",
-        "End": "2010",
-        "Points": "13.9 PPG",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Second-leading scorer at Vermont (2 seasons)",
-          "Sources: en.wikipedia.org/wiki/Maurice_Joseph, sports-reference.com/cbb/players/maurice-joseph-1.html"
-        ]
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 9.5,
+          "PGR": 3.1,
+          "APGS": 3.8
+        },
+        "Notes": "Four years at Marquette under Mike Miller"
       }
     ]
   },
@@ -1524,18 +1453,16 @@
     },
     "Playing": [
       {
-        "Team": "Arizona",
-        "Position": "— (not specified)",
-        "Start": "1993",
-        "End": "1997",
-        "Points": "— (1997 NCAA National Champion, no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Arizona 1993-97 (4 seasons, Pac-10/Pac-12); 1997 NCAA National Champion (Lute Olson)",
-          "Then coaching (Arizona, Memphis, Georgia Tech, UNLV)",
-          "Sources: unlvrebels.com (Pastner UNLV bio, 4019)"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.9,
+          "PGR": 3.0,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -1645,13 +1572,16 @@
     },
     "Playing": [
       {
-        "Team": "Southern Miss",
-        "Position": "Point guard",
-        "Start": "2001",
-        "End": "2005",
-        "Points": "14.2 PPG (309 games)",
-        "Rebounds": "3.8",
-        "Assists": "5.5"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 9.2,
+          "PGR": 3.2,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -1739,32 +1669,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Florida",
-        "Position": "Forward",
-        "Start": "1990",
-        "End": "1992",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "2 years at Florida (SEC)",
-          "Sources: en.wikipedia.org/wiki/Louis_Rowe_(basketball), sports-reference.com/cbb/players/louis-rowe-1.html"
-        ]
-      },
-      {
-        "Team": "James Madison",
-        "Position": "Forward",
-        "Start": "1993",
-        "End": "1995",
-        "Points": "11.1 PPG (111 games, career)",
-        "Rebounds": "3.6 RPG",
-        "Assists": "2.0 APG",
-        "Honors": [
-          "2x All-CAA (1995 All-CAA Tournament)",
-          "5th on JMU career scoring list",
-          "Played pro in Europe",
-          "Sources: en.wikipedia.org/wiki/Louis_Rowe_(basketball), sports-reference.com/cbb/players/louis-rowe-1.html"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 6.2,
+          "PGR": 2.5,
+          "APGS": 4.8
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -1869,23 +1783,7 @@
       "http://www.uabsports.com/sports/m-baskbl/mtt/flanigan_wes00.html"
     ],
     "ResearchDate": "2026-09-05",
-    "Playing": [
-      {
-        "Team": "Auburn",
-        "Position": "Point Guard",
-        "Start": "1993",
-        "End": "1997",
-        "Points": "10.1 PPG (120 games)",
-        "Rebounds": "2.4 RPG",
-        "Assists": "4.8 APG",
-        "Honors": [
-          "All-SEC (junior)",
-          "2nd all-time in assists at Auburn (573)",
-          "22nd all-time in scoring at Auburn (1,228 pts)",
-          "Sources: en.wikipedia.org/wiki/Wes_Flanigan, thedraftreview.com"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$300,000 (base, Little Rock, 2016-17)",
       "Extras": "$300K base + bonuses; now assistant at Georgia Tech",
@@ -2100,21 +1998,7 @@
         "Undergraduate Degree": null
       }
     ],
-    "Playing": [
-      {
-        "Team": "High Point",
-        "Position": "n/a",
-        "Start": "1969",
-        "End": "1973",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "High Point University (alma mater; later head coach there 2018-2022)",
-          "Sourced from Wikipedia"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$2,800,000 (Year 1, Memphis)",
       "Extras": "5-yr $15.45M contract (2016-2021): $2.8M (Y1), $2.9M (Y2), $3.25M (Y3-5); $200K base + $1.1M TV/radio + $1.1M PR + $400K fundraising; $500K buyout clause; fired 2018, owed $9.75M",
@@ -2216,22 +2100,7 @@
       "Extras": "$350K/yr + incentives; prior: Michigan assistant ($230K, 2015-16)",
       "Sources": "onmilwaukee.com (salary details), wrn.com (salary details), hoopdirt.com (Michigan salary)"
     },
-    "Playing": [
-      {
-        "Team": "Butler",
-        "Position": "—",
-        "Start": "1997",
-        "End": "2001",
-        "Points": "7.8 PPG (125 games, 4 seasons)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Butler 1997-2001 (4 seasons), 7.8 PPG (125 games)",
-          "Then coaching (Milwaukee, Butler, etc.)",
-          "Sources: sports-reference.com/cbb/coaches/lavall-jordan-1.html"
-        ]
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "NJIT",
@@ -2305,26 +2174,7 @@
       "Extras": "Contract runs through 6/30/2021; Receives $1,000 for being named Coach of the Year by local organizations. Receives $2,500 every season NJIT wins at least 15 games. Receives $5,000 every season NJIT wins 20 games.",
       "Sources": "midmajormadness.com (2019-20 contract database / FOIA contracts)"
     },
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": "1995",
-        "End": "1998",
-        "Points": "10.5 PPG (173 games)",
-        "Rebounds": "2.1",
-        "Assists": "3.8"
-      },
-      {
-        "Team": "Baylor",
-        "Position": "Guard",
-        "Start": "1998",
-        "End": "2001",
-        "Points": "8.7 PPG (179 games)",
-        "Rebounds": "2.0",
-        "Assists": "2.9"
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "New Mexico St.",
