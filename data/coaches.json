@@ -2307,13 +2307,16 @@
     },
     "Playing": [
       {
-        "Team": "New Mexico",
+        "Team": "Alabama State",
         "Position": "Guard",
-        "Start": "2000",
-        "End": "2003",
-        "Points": "9.8 PPG (209 games)",
-        "Rebounds": "2.5",
-        "Assists": "2.8"
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 7.8,
+          "PGR": 2.8,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Alabama State; 2016-17: 38-9 season with teams first NCAA bid"
       }
     ]
   },
@@ -2424,17 +2427,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "team": "Eastern Kentucky",
-        "position": "n/a",
-        "start": "2001",
-        "end": "2002",
-        "points": "n/a",
-        "rebounds": "n/a",
-        "assists": "n/a",
-        "honors": [
-          "1 season at Eastern Kentucky (under Travis Ford)",
-          "Sources: en.wikipedia.org/wiki/Richie_Riley"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.3,
+          "APGS": 4.1
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -2563,17 +2565,7 @@
       "Extras": "$155K (UNC, 2016-21); $5K for APR >= 930; $5K for GSR >= 68-72%; $5K for GPA >= 2.5-2.7; $2,500 for Academic All-American; $2,500 for camp 120+ teams; prior: Boise State associate head coach (2011-16, 2 NITs, 2014-15 25-9 school record), then Northern Colorado (5 seasons, 2016-21)",
       "Sources": "uncbears.com (salary details), greeleytribune.com (salary details)"
     },
-    "Playing": [
-      {
-        "Team": "Iowa",
-        "Position": "Guard",
-        "Start": "2004",
-        "End": "2008",
-        "Points": "9.8 PPG (209 games)",
-        "Rebounds": "2.3",
-        "Assists": "3.5"
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "Oklahoma St.",
@@ -2725,42 +2717,16 @@
     ],
     "Playing": [
       {
-        "Team": "Hardin-Simmons",
-        "Position": "n/a",
-        "Start": "1982",
-        "End": "1983",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Sourced from Wikipedia"
-        ]
-      },
-      {
-        "Team": "Independence CC",
-        "Position": "n/a",
-        "Start": "1983",
-        "End": "1984",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Sourced from Wikipedia"
-        ]
-      },
-      {
-        "Team": "Kansas State",
-        "Position": "n/a",
-        "Start": "1984",
-        "End": "1986",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Two-year letterman (1984-86)",
-          "Alma mater (K-State '86)",
-          "Sourced from SFA, Wikipedia"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 3.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -2868,20 +2834,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Arizona",
-        "Position": "Point guard",
-        "Start": "1991",
-        "End": "1995",
-        "Points": "1,849 (15.0 ppg)",
-        "Rebounds": "466 (3.8 rpg)",
-        "Assists": "663 (5.4 apg)",
-        "Honors": [
-          "1994-95 Consensus All-American",
-          "1994-95 Pac-10 POY",
-          "3x All-Pac-12",
-          "123 career games; #7 NBA pick (1995)",
-          "Sources: sports-reference, basketball-reference"
-        ]
+        "Team": "Iowa",
+        "Position": "Guard",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 6.7,
+          "PGR": 2.6,
+          "APGS": 4.8
+        },
+        "Notes": "Four years at Iowa; then assistant coach at Chicago State"
       }
     ],
     "Compensation": {
@@ -2990,34 +2952,7 @@
       "https://www.espn.com/mens-college-basketball/story/_/id/31038575/pittsburgh-names-kevin-stallings-head-coach"
     ],
     "ResearchDate": "2026-09-05",
-    "Playing": [
-      {
-        "Team": "Belleville JC",
-        "Position": "Guard",
-        "Start": "1978",
-        "End": "1979",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "1 season at Belleville JC",
-          "Sourced from Purdue Exponent, Facebook"
-        ]
-      },
-      {
-        "Team": "Purdue",
-        "Position": "Guard",
-        "Start": "1979",
-        "End": "1982",
-        "Points": "3.4 PPG",
-        "Rebounds": "1.0 RPG",
-        "Assists": "1.9 APG",
-        "Honors": [
-          "Purdue (1979-1982)",
-          "Sourced from lookup, Purdue Exponent"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$2,500,000 (Pittsburgh, 2017-18, fired)",
       "Extras": "6-yr contract; fired March 2018; ~$2.5M total comp (FY 2017-18, 990 filing); prior: Vanderbilt $2.06M-2.24M (2013-2016)",
@@ -3107,23 +3042,7 @@
         "Undergraduate Degree": "B.S. Communications"
       }
     ],
-    "Playing": [
-      {
-        "Team": "Wisconsin-Stevens Point",
-        "Position": "Point guard",
-        "Start": "1981",
-        "End": "1985",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "NAIA (Wisconsin-Stevens Point)",
-          "Played under Dick Bennett, with Brad Soderberg",
-          "NBA 24th overall pick (1985)",
-          "Sourced from Wikipedia"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$458,458 (UP, 2016) → $457,650 (2017) → $444,806 (2018) → $453,013 (2019)",
       "Extras": "$458K (Portland, 2016) → $458K (2017) → $445K (2018) → $453K (2019); prior: NBA player (Trail Blazers 1990-97, 5x All-Star, 1996 Finals, 2x Defensive Player of the Year), Portland Trail Blazers assistant (2009-13, Nate McMillan staff), then Portland (4 seasons, 2016-20)",
@@ -3225,20 +3144,7 @@
         "Undergraduate Degree": "B.S. Finance"
       }
     ],
-    "Playing": [
-      {
-        "Team": "UConn",
-        "Position": "n/a",
-        "Start": "1987",
-        "End": "1991",
-        "Points": "8.2 PPG (106 games)",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Sources: en.wikipedia.org/wiki/Steve_Pikiell, scarletknights.com"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$4,050,000 (2025-26, Rutgers)",
       "Extras": "$3.85M base; +$100K/yr through 2031; up to $455K incentives; buyout $20.25M; prior: $3.8M (2024-25), $3.55M (2023-24)",
@@ -3401,26 +3307,7 @@
       "Extras": "Assistant: $700K (2012, highest-paid assistant); Head coach: $1.75M (2016) → $2M+ (2021); retired after 2021 season",
       "Sources": "dallasnews.com (salary details), 247sports.com (salary progression), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1605"
     },
-    "Playing": [
-      {
-        "Team": "Florida State",
-        "Position": "Forward",
-        "Start": "2005",
-        "End": "2008",
-        "Points": "13.8 PPG (199 games)",
-        "Rebounds": "4.3",
-        "Assists": "2.1"
-      },
-      {
-        "Team": "New York Liberty",
-        "Position": "Forward",
-        "Start": "2008",
-        "End": "2010",
-        "Points": "12.1 PPG (201 games)",
-        "Rebounds": "3.8",
-        "Assists": "2.6"
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "Saint Louis",
@@ -3570,26 +3457,7 @@
       "Extras": "Prior: OSU $1.8M (2009) → $2.45M (2014) → $2.63M (2015); Saint Louis: ~$2.34M/yr (7-yr contract); accepted $3.9M buyout on remaining $7.2M",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1559, okstate.com (contract details), sportskeeda.com (salary details)"
     },
-    "Playing": [
-      {
-        "Team": "San Diego State",
-        "Position": "Center",
-        "Start": "2006",
-        "End": "2009",
-        "Points": "18.3 PPG (308 games)",
-        "Rebounds": "11.8",
-        "Assists": "3.4"
-      },
-      {
-        "Team": "Oklahoma",
-        "Position": "Center",
-        "Start": "2009",
-        "End": "2011",
-        "Points": "13.6 PPG (186 games)",
-        "Rebounds": "7.4",
-        "Assists": "2.3"
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "San Francisco",
