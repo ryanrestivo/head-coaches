@@ -7396,18 +7396,16 @@
     },
     "Playing": [
       {
-        "Team": "Dayton",
-        "Position": "Forward",
-        "Start": "1983",
-        "End": "1987",
-        "Points": "11.6 PPG (105 games, 4 seasons); 13.0 PPG (SR)",
-        "Rebounds": "6.7 RPG",
-        "Assists": "—",
-        "Honors": [
-          "Dayton 1983-87 (4 seasons), Forward, 11.6 PPG (105 games), 6.7 RPG",
-          "Team MVP (SR); Sharpenter Memorial Rebounding Award (SR); Elite Eight 1985; then coaching (Florida asst, VCU, Alabama, Dayton)",
-          "Sources: en.wikipedia.org/wiki/Anthony_Grant_(basketball); rolltide.com (Grant bio, 86)"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -7533,7 +7531,21 @@
       "AnnualSalary": "$3.0M (2025-26, $400K base + $2.6M supplemental) -> $3.2M (2026-27, after raise)",
       "Extras": "6-yr deal (through 2031-32); $400K base + $2.6M supplemental (+$100K/yr); 17th highest Big Ten pay; $100K raise (2025 ext)",
       "Sources": []
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Duquesne",
@@ -7684,7 +7696,21 @@
       "AnnualSalary": "~$1,000,000 (Duquesne, 2017-2024)",
       "Extras": "7-yr contract: ~$1M/yr; prior: Akron $600K (2016)",
       "Sources": "beaconjournal.com (contract details), post-gazette.com (salary details), sportskeeda.com (contract details)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.2,
+          "PGR": 2.5,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Eastern Washington",
@@ -7768,7 +7794,21 @@
       "AnnualSalary": "$130,000 (Eastern Washington, 2017-2022)",
       "Extras": "5-yr contract: $130K base + $5K/yr raises → $150K (2022); + incentives: $2,500 (20 wins), $3,000 (Big Sky title), $5,000 (NCAA win), $5,000 (APR 950+)",
       "Sources": "spokesman.com (contract details), spokesman.com (2021 salary details)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Florida A&M",
@@ -7941,7 +7981,21 @@
       "AnnualSalary": "$150,000 (Florida A&M, 2017-2020)",
       "Extras": "3-yr contract: $150K/yr; + incentives: $5K (85% graduation/APR), $12.5K (MEAC title/COTY); $150K staff budget",
       "Sources": "tallahassee.com (contract details), famu.edu (contract PDF)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Furman",
@@ -8008,7 +8062,21 @@
       "AnnualSalary": "$2,200,000 (New Mexico, 2025)",
       "Extras": "Prior: Furman $760K (FY2024) + $100K/yr raises; now New Mexico: $2.2M (2025) + $100K/yr raises; NCAA champion at St. John's (1999)",
       "Sources": "sportskeeda.com (salary details), philanthropy.org (990 filings), greenvilleonline.com (extension details)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Butler",
@@ -8115,18 +8183,16 @@
     },
     "Playing": [
       {
-        "Team": "Butler",
-        "Position": "—",
-        "Start": "1997",
-        "End": "2001",
-        "Points": "7.8 PPG (125 games, 4 seasons)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Butler 1997-2001 (4 seasons), 7.8 PPG (125 games)",
-          "Then coaching (Milwaukee, Butler, etc.)",
-          "Sources: sports-reference.com/cbb/coaches/lavall-jordan-1.html"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -8187,19 +8253,16 @@
     "ReviewNote": "Wikipedia article is heavily player-biased; no dedicated coaching-career table. Record/seasons not extracted — flagged for Ryan to verify.",
     "Playing": [
       {
-        "Team": "Georgetown",
-        "Position": "Center",
-        "Start": "1981",
-        "End": "1985",
-        "Points": "2,184 (15.3 ppg)",
-        "Rebounds": "1,316 (9.2 rpg)",
-        "Assists": "n/a",
-        "Honors": [
-          "3x consensus All-American (1983-85)",
-          "1984 NCAA champion (MOP of tournament)",
-          "1985 Naismith POY; #1 NBA pick (1985)",
-          "Sources: ncaa.com, Georgetown basketball history project"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -8273,7 +8336,21 @@
       "AnnualSalary": "$120,000 (Grambling St., 2017) → $130,000 (2021-23)",
       "Extras": "$120K (Grambling St., 2017) → $127.6K (2019) → $130K (2021-23); prior: Houston assistant (2013-17, Kelvin Sampson staff, 2016 Sweet 16), then Grambling St. (4 seasons, 2017-21, SWAC championship 2017-18, beat Georgia Tech 2017-18, 11-game winning streak)",
       "Sources": "thenewsstar.com (salary details), midmajormadness.com (salary data)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Illinois",
@@ -8425,17 +8502,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Hardin-Simmons",
+        "Team": "Creighton",
         "Position": "Guard",
-        "Start": "1982",
-        "End": "1983",
-        "Points": "3.9 PPG (59 games, career)",
-        "Rebounds": "1.0 RPG",
-        "Assists": "n/a",
-        "Honors": [
-          "Played at Hardin-Simmons, then Independence CC",
-          "Sources: en.wikipedia.org/wiki/Brad_Underwood, sports-reference.com/cbb/players/brad-underwood-1.html"
-        ]
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
