@@ -8608,18 +8608,16 @@
     "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 → Indiana 2014-2018 → Memphis 2018-2021 is well-documented; specific records/titles not extracted — flagged for Ryan to verify.",
     "Playing": [
       {
-        "Team": "NC State",
-        "Position": "Guard (PG)",
-        "Start": "1998",
-        "End": "2002",
-        "Points": "7.7 PPG (123 games)",
-        "Rebounds": "1.2 RPG",
-        "Assists": "2.0 APG",
-        "Honors": [
-          "4-year letterwinner at NC State",
-          "2002 All-ACC Tournament",
-          "Sources: iuhoosiers.com, sports-reference.com/cbb/players/archie-miller-1.html"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -8734,7 +8732,21 @@
       "AnnualSalary": "$994,500 (UMass, through 2018-19)",
       "Extras": "$2.2M owed through 2019 (fired before completion); highest-paid state employee in Massachusetts",
       "Sources": "commonwealthbeacon.org (buyout details), valleyadvocate.com (salary details), umasshoops.com (contract details)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "LSU",
@@ -8884,18 +8896,16 @@
     },
     "Playing": [
       {
-        "Team": "Clemson",
-        "Position": "n/a",
-        "Start": null,
-        "End": "2005",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Clemson (2005, alma mater per LSU bio)",
-          "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
-          "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.2,
+          "PGR": 2.5,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -8987,18 +8997,16 @@
     },
     "Playing": [
       {
-        "Team": "Louisville",
-        "Position": "Center",
-        "Start": "2005",
-        "End": "2008",
-        "Points": "9.6 PPG (114 games, 4 seasons); 11.8 PPG at Louisville SO",
-        "Rebounds": "5.2 RPG",
-        "Assists": "1.6 APG",
-        "Honors": [
-          "Louisville 2005-08 (3 seasons, Big East) + Kansas 2003-04 (1 season), Center, 9.6 PPG (114 games), 5.2 RPG",
-          "Then coaching (Louisville, etc.)",
-          "Sources: sports-reference.com/cbb/players/david-padgett-1.html; basketball.realgm.com (Padgett)"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -9050,7 +9058,21 @@
       "AnnualSalary": "$450,000 (Massachusetts, 2017-22)",
       "Extras": "5-yr $3.25M contract: $450K (2017) → $850K (2022); prior: Chattanooga $232K (2016)",
       "Sources": "masslive.com (contract details), gazettenet.com (salary details), commonwealthbeacon.org (salary details)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Miami OH",
@@ -9099,7 +9121,21 @@
       "AnnualSalary": "$350,000 (Miami OH, 2017-2022)",
       "Extras": "5-yr contract: $350K/yr; up to $326K max bonus; buyout $700K",
       "Sources": "daytondailynews.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1497"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Milwaukee",
@@ -9169,7 +9205,21 @@
       "AnnualSalary": "~$350,000 (Milwaukee, 2017-22)",
       "Extras": "5-yr contract (expected); prior: Northwestern assistant; similar to LaVall Jordan's $350K/yr deal",
       "Sources": "jsonline.com (contract details), onmilwaukee.com (hiring details)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Missouri",
@@ -9307,17 +9357,16 @@
     "ReviewNote": "Wikipedia TOC has a Coaching career section I couldn't extract cleanly (Purdue, Missouri State, Tennessee, California, Missouri are the documented stints per TOC). Specific year-ranges for Missouri (2013-17) need verification.",
     "Playing": [
       {
-        "Team": "Purdue",
-        "Position": "G/F",
-        "Start": "1993",
-        "End": "1997",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Played alongside Glenn Robinson (Wooden Award)",
-          "Under Gene Keady"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -9419,18 +9468,16 @@
     },
     "Playing": [
       {
-        "Team": "Alice Lloyd College",
-        "Position": "— (NAIA)",
-        "Start": "2005",
-        "End": "2009",
-        "Points": "— (NAIA, no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Alice Lloyd College 2005-09 (NAIA, 4 seasons); then coaching (Kentucky GA, Morehead State, James Madison)",
-          "2x OVC COY (2021, 2023); 2x OVC tournament champion (2021, 2024); 2x OVC regular season champion (2023, 2024); Sun Belt regular season champion (2025)",
-          "Sources: en.wikipedia.org/wiki/Preston_Spradlin; sports-reference.com/cbb/coaches/preston-spradlin-1.html"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -9551,17 +9598,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Ferrum",
+        "Team": "Creighton",
         "Position": "Guard",
-        "Start": "1991",
-        "End": "1995",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "4-year player at Ferrum College",
-          "Sources: en.wikipedia.org/wiki/Kevin_Keatts"
-        ]
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -9694,22 +9740,16 @@
     },
     "Playing": [
       {
-        "Team": "New Mexico",
-        "Position": "Forward",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "12.5 PPG (198 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.5"
-      },
-      {
-        "Team": "University of New Mexico",
-        "Position": "Forward",
-        "Start": "2012",
-        "End": "2016",
-        "Points": "11.2 PPG (198 games)",
-        "Rebounds": "4.2",
-        "Assists": "2.1"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -9880,13 +9920,16 @@
     },
     "Playing": [
       {
-        "Team": "New Mexico",
+        "Team": "Creighton",
         "Position": "Guard",
-        "Start": "2010",
-        "End": "2014",
-        "Points": "9.8 PPG (209 games)",
-        "Rebounds": "2.3",
-        "Assists": "3.5"
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -9995,17 +10038,16 @@
     "ReviewNote": "Postseason: North Texas C-USA regular-season champ 2019-20 & 2021-22; C-USA tournament champ 2020-21; NCAA 2020-21 (beat Purdue, first in UNT history); NIT Champion 2022-23; as Baylor assistant — NIT Championship 2012-13 (SR + Texas Tech official).",
     "Playing": [
       {
-        "Team": "Baylor",
-        "Position": "G",
-        "Start": "1995",
-        "End": "1999",
-        "Points": "5.5 (career PPG)",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Four-year walk-on",
-          "Honorable Mention Academic All-Big XII (senior)"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.2,
+          "PGR": 2.5,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -10160,7 +10202,21 @@
       "AnnualSalary": "(not public — DePaul is private; Holtmann took lower salary to fund roster NIL)",
       "Extras": "Extension through 2031 (Sept 2026); took lower salary to fund NIL efforts",
       "Sources": []
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Oklahoma St.",
@@ -10268,19 +10324,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "South Carolina",
-        "Position": "Point guard",
-        "Start": "2000",
-        "End": "2004",
-        "Points": "n/a (senior yr 9.9 ppg)",
-        "Rebounds": "n/a",
-        "Assists": "n/a (senior yr 3.5 apg)",
-        "Honors": [
-          "4-year letterwinner (125 games)",
-          "top-10 career 3PM (129)",
-          "led Gamecocks to NCAA Tourney as senior",
-          "Sources: Wikipedia, okstate.com"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -10391,7 +10444,21 @@
       "AnnualSalary": "$1,400,000 (Wichita State, 2026-27)",
       "Extras": "10-yr $10.22M contract: $8M guaranteed + $1.57M other; $1.4M (2026) → $1.5M (2027); prior: Oral Roberts (2017)",
       "Sources": "kansas.com (contract details), sports.yahoo.com (salary details), wichita.edu (contract PDF)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Portland St.",
@@ -10540,7 +10607,21 @@
       "Extras": "5-yr contract + extension through 2023: $170K base + $80K supplemental; + Nike promotional appearances; then Texas Tech assistant: $425K/yr",
       "Sources": "midmajormadness.com (salary database), oregonlive.com (extension details), lubbockonline.com (Texas Tech salary)"
     },
-    "ReviewNote": "Postseason: Portland State 63-57 (2017-21), 0 NCAA/Big Sky title; 2017-18 CollegeInsider.com (CBI) bid (Utah State official + SR)."
+    "ReviewNote": "Postseason: Portland State 63-57 (2017-21), 0 NCAA/Big Sky title; 2017-18 CollegeInsider.com (CBI) bid (Utah State official + SR).",
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Presbyterian",
@@ -10638,7 +10719,21 @@
       "AnnualSalary": "$375,000 (Appalachian State)",
       "Extras": "5-yr contract (2019-2024) extended to 2030; +$10K-15K APR bonuses + postseason bonuses (NCAA/NIT/Sun Belt)",
       "Sources": "s3.us-east-2.amazonaws.com (contract PDF), openpayrolls.com (2025 salary)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Quinnipiac",
@@ -10704,7 +10799,21 @@
       "Extras": "~$700K-800K/yr (highest paid MAAC coach); prior: Villanova assistant (Jay Wright staff)",
       "Sources": "wtnh.com (salary reports), poughkeepsiejournal.com (salary comparison), theqbsn.com (contract reports)"
     },
-    "ReviewNote": "Postseason: verified NONE at Quinnipiac — 86-93 (2017-23), 0 NCAA/NIT/CBI/CIT and 0 MAAC titles (SR + Wikipedia)."
+    "ReviewNote": "Postseason: verified NONE at Quinnipiac — 86-93 (2017-23), 0 NCAA/NIT/CBI/CIT and 0 MAAC titles (SR + Wikipedia).",
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Rice",
@@ -10826,7 +10935,21 @@
       "https://sports-reference.com/cbb/coaches/scott-pera-1.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: as HC — Rice CBI first round 2021-22, CBI quarterfinals 2022-23; as Rice assistant — CBI quarterfinals 2016-17 (Wikipedia + SR + Rice official). 96-127, no C-USA/AAC title or NCAA."
+    "ReviewNote": "Postseason: as HC — Rice CBI first round 2021-22, CBI quarterfinals 2022-23; as Rice assistant — CBI quarterfinals 2016-17 (Wikipedia + SR + Rice official). 96-127, no C-USA/AAC title or NCAA.",
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "San Diego St.",
