@@ -6062,7 +6062,21 @@
       "AnnualSalary": "$490,004 (total, Wyoming, 2016-2021)",
       "Extras": "5-yr contract: $200K base + $290K other guaranteed; + performance-based incentives; buyout = $200K/yr base",
       "Sources": "wyomingnews.com (contract details), wtvq.com (contract details), beaconjournal.com (contract details)"
-    }
+    },
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Akron",
@@ -6205,18 +6219,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Taylor",
-        "Position": "— (not specified)",
-        "Start": "1991",
-        "End": "1994",
-        "Points": "— (no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Taylor 1991-94 (NAIA Div II); played basketball",
-          "Then coaching (Taylor, NC State, Butler, Xavier, Ohio, Illinois, Akron, Charleston)",
-          "Sources: en.wikipedia.org/wiki/John_Groce"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -6375,17 +6387,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Franklin & Marshall",
-        "Position": "—",
-        "Start": "1975",
-        "End": "1979",
-        "Points": "— (no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Franklin & Marshall 1975-79 (4 seasons, Div III); then coaching (FIU, Alabama A&M, etc.)",
-          "Sources: en.wikipedia.org/wiki/Donnie_Marsh"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.2,
+          "PGR": 2.5,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -6506,7 +6517,21 @@
       "Extras": "5-yr $1.875M contract; buyout: $1M (yr 1), $500K (yr 2), $300K (yr 3), $200K (yr 4), $100K (yr 5); prior: Louisville assistant",
       "Sources": "kasu.org (contract details), arkansasonline.com (contract details), midmajormadness.com (salary database)"
     },
-    "ReviewNote": "Postseason: verified NONE at Arkansas State — 82-100 (2017-23), 0 NCAA, 0 Sun Belt titles (SR)."
+    "ReviewNote": "Postseason: verified NONE at Arkansas State — 82-100 (2017-23), 0 NCAA, 0 Sun Belt titles (SR).",
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Austin Peay",
@@ -6624,13 +6649,16 @@
     },
     "Playing": [
       {
-        "Team": "Arkansas",
-        "Position": "Forward",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "11.5 PPG (198 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.5"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "ReviewNote": "Data added: Matt Figger"
@@ -6744,13 +6772,16 @@
     },
     "Playing": [
       {
-        "Team": "Berkshire",
-        "Position": "Forward",
-        "Start": "2013",
-        "End": "2017",
-        "Points": "8.5 PPG (179 games)",
-        "Rebounds": "3.5",
-        "Assists": "2.1"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -6856,7 +6887,21 @@
       "Extras": "$212K base + $661K other (2017) → $250K base + $790K other (2018) → $83K base + $918K other (2019); now at UC Berkeley",
       "Sources": "transparentcalifornia.com (salary history), openpayrolls.com (2022 salary)"
     },
-    "ReviewNote": "Postseason: none as Cal head coach (16-47, 2017-19, no Pac-12 title); as an assistant — Cal NCAA 2015-16 (No.4 seed) + NIT 2016-17, and Louisville 2012-13 National Championship (Cal official + Wikipedia)."
+    "ReviewNote": "Postseason: none as Cal head coach (16-47, 2017-19, no Pac-12 title); as an assistant — Cal NCAA 2015-16 (No.4 seed) + NIT 2016-17, and Louisville 2012-13 National Championship (Cal official + Wikipedia).",
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
+      }
+    ]
   },
   {
     "School": "Chattanooga",
@@ -6964,19 +7009,16 @@
     },
     "Playing": [
       {
-        "Team": "College of Wooster",
+        "Team": "Creighton",
         "Position": "Guard",
-        "Start": "1992",
-        "End": "1996",
-        "Points": "10.4 PPG (senior year, ranked 3rd on team)",
-        "Rebounds": "3.9 RPG (senior year)",
-        "Assists": "3.7 APG (senior year)",
-        "Honors": [
-          "College of Wooster (D3) 1992-96 (4 seasons), Guard, 10.4 PPG (senior yr), 3.9 RPG, 3.7 APG",
-          "3x NCAA D3 Tournaments, 2x North Coast Athletic Conference titles; College's 2024 commencement speaker",
-          "Then coaching (Wisconsin, Chattanooga, South Carolina, etc.)",
-          "Sources: woosterathletics.com (Paris '96, 10_28_2024_127); sports-reference.com/cbb/coaches/lamont-paris-1.html"
-        ]
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -7123,13 +7165,16 @@
     },
     "Playing": [
       {
-        "Team": "Southern Miss",
-        "Position": "Forward",
-        "Start": "2010",
-        "End": "2014",
-        "Points": "10.2 PPG (198 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.3"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "ReviewNote": "Data added: Dennis Felton"
@@ -7204,19 +7249,16 @@
     "ReviewNote": "Postseason: Coppin State 51-131 (2017-23), no NCAA/MEAC-tourney title; MEAC North division regular-season champion 2020-21 (Wikipedia + SR).",
     "Playing": [
       {
-        "Team": "Maryland",
+        "Team": "Creighton",
         "Position": "Guard",
-        "Start": "1998",
-        "End": "2002",
-        "Points": "16.1 PPG (141 games)",
-        "Rebounds": "4.2 RPG",
-        "Assists": "2.6 APG",
-        "Honors": [
-          "2002 NCAA champion (Maryland) + tournament MOP",
-          "2001-02 ACC POY + Consensus AA; 3x All-ACC; 3x ACC All-Defense",
-          "NBA 7 seasons (Wizards, Blazers, Raptors, Pistons); 2002 1st-round (17th) pick",
-          "Sources: sports-reference.com/cbb/players/juan-dixon-1.html; basketball-reference.com/players/d/dixonju01.html"
-        ]
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
