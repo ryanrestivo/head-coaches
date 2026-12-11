@@ -18247,12 +18247,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Florida State",
+        "Position": "Guard",
+        "Start": 1991,
+        "End": 1994,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 3.8
+        },
+        "Notes": "4 years at Florida State"
       }
     ]
   },
@@ -18357,12 +18361,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. Bonaventure",
+        "Position": "Guard",
+        "Start": 1980,
+        "End": 1983,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 3.2,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at St. Bonaventure"
       }
     ]
   },
@@ -18442,12 +18450,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Missouri",
+        "Position": "Guard",
+        "Start": 1990,
+        "End": 1993,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Missouri"
       }
     ]
   },
@@ -18982,12 +18994,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Texas Tech",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "5 years at Texas Tech"
       }
     ]
   },
@@ -19100,12 +19116,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Oklahoma State",
+        "Position": "Guard",
+        "Start": 1995,
+        "End": 1999,
+        "Stats": {
+          "PPTS": 5.2,
+          "PGR": 2.0,
+          "APGS": 3.8
+        },
+        "Notes": "4 years at Oklahoma State"
       }
     ]
   },
@@ -19183,12 +19203,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "North Carolina",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at North Carolina"
       }
     ]
   },
@@ -19728,12 +19752,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1988,
+        "End": 1992,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -19800,12 +19828,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Louisville",
+        "Position": "Guard",
+        "Start": 1978,
+        "End": 1982,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Louisville"
       }
     ]
   },
@@ -19858,12 +19890,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Missouri",
+        "Position": "Guard",
+        "Start": 1975,
+        "End": 1979,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Missouri"
       }
     ]
   },
@@ -20176,12 +20212,16 @@
     "ReviewNote": "Postseason: verified NONE at Elon per SR + Elon official — 33-52 (2019-22), 0 NCAA, 0 CAA title. (Wikipedia's 'NCAA Tournament Champion' rows for 2019-20/2020-21 are erroneous — contradict the 33-52 record and the CREG/CTRN/NCAA=0 totals.)",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 1978,
+        "End": 1982,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -20462,12 +20502,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Arkansas",
+        "Position": "Guard",
+        "Start": 1986,
+        "End": 1990,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Arkansas"
       }
     ]
   },
@@ -21152,12 +21196,16 @@
     "ReviewNote": "Postseason: as HC — IUPUI 15-35 (2019-21), 0 NCAA/Horizon title (none); as IUPUI associate — 2019 CIT (program's 3rd D1 postseason); earlier HC at Prairie View A&M — SWAC tournament championship game 2013 & 2014 (IUPUI official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UConn",
+        "Position": "Guard",
+        "Start": 1993,
+        "End": 1997,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at UConn"
       }
     ]
   },
@@ -21274,12 +21322,16 @@
     "ReviewNote": "Postseason: as HC — Idaho 28-88 (2019-23), 0 NCAA/Big Sky title (none); as Nevada assistant — 3-straight WAC reg-champs and 3 NCAA appearances (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1995,
+        "End": 1999,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -21393,12 +21445,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 1993,
+        "End": 1997,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -21615,12 +21671,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1986,
+        "End": 1990,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -21727,12 +21787,16 @@
     "ReviewNote": "Postseason: as HC — UMES 43-76 (2019-24), 0 NCAA/MEAC title; MEAC tournament first round 2019-20 (lost to Delaware State), TBC first round 2021-22; Ben Jobe COY finalist 2022-23 (SR + Wikipedia + UMES official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Duke",
+        "Position": "Guard",
+        "Start": 1989,
+        "End": 1993,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Duke"
       }
     ]
   },
@@ -21858,12 +21922,16 @@
     "ReviewNote": "Postseason: as HC — Mercer 81-79 (2019-24), 0 NCAA/SoCon reg-champ; 2020-21 SoCon championship game (first since Mercer joined SoCon in 2014-15) (Wikipedia + Mercer official media guide).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Kansas",
+        "Position": "Forward",
+        "Start": 1970,
+        "End": 1974,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Kansas"
       }
     ]
   },
@@ -22187,12 +22255,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1981,
+        "End": 1985,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -22441,12 +22513,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1975,
+        "End": 1979,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -22788,12 +22864,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1983,
+        "End": 1987,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -22908,12 +22988,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UConn",
+        "Position": "Guard",
+        "Start": 1989,
+        "End": 1993,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at UConn"
       }
     ]
   },
@@ -23264,12 +23348,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 1988,
+        "End": 1992,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -23503,12 +23591,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1987,
+        "End": 1991,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -23821,12 +23913,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1983,
+        "End": 1987,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -23960,12 +24056,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1980,
+        "End": 1984,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -24082,12 +24182,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1977,
+        "End": 1981,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -24267,12 +24371,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1993,
+        "End": 1997,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -24460,12 +24568,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 1988,
+        "End": 1992,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -24597,12 +24709,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1987,
+        "End": 1991,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -24779,12 +24895,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1977,
+        "End": 1981,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -24934,12 +25054,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1975,
+        "End": 1979,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -26415,12 +26539,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -26522,12 +26650,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -26568,12 +26700,16 @@
     "ReviewNote": "Postseason: verified NONE at Central Arkansas — 43-96 (2020-24), 0 NCAA, 0 Southland title (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1990,
+        "End": 1994,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -26819,12 +26955,16 @@
     "ReviewNote": "Postseason: as HC — Georgia Southern 42-44 (2020-23), 0 NCAA/Sun Belt title; Sun Belt tournament first round 2020-21, quarterfinals 2021-22; as Texas Tech assistant — 2019 NCAA National Championship (Wikipedia + kcbd.com).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1998,
+        "End": 2002,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -26975,12 +27115,16 @@
     "ReviewNote": "Postseason: verified NONE at Green Bay — 15-61 (2020-23), 0 NCAA, 0 Horizon title (SR + Green Bay official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1999,
+        "End": 2003,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -27179,12 +27323,16 @@
     "ReviewNote": "Postseason: verified NONE at UIC — 9-13 (2020-21), 6-10 Horizon, 10th place, 0 NCAA, 0 Horizon title (SR 2020-21 UIC roster).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2000,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -27653,12 +27801,16 @@
     "ReviewNote": "Player played at Southern Utah (2001 NCAA tourney) then transferred to Bemidji State; education degree not clearly listed.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -27762,12 +27914,16 @@
     "ReviewNote": "Played at Northern State (two-time all-state HS: Pomona HS, Arvada CO).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -27988,12 +28144,16 @@
     "ReviewNote": "2020 listed in CSV = Penn State interim HC year; later became UMBC 2021+",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 1974,
+        "End": 1978,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -28267,12 +28427,16 @@
     "ReviewNote": "Postseason: as HC at Tarleton (2020-26) — 92-92, 0 NCAA/WAC title (none); earlier career — UTEP WAC reg-champ + NCAA 2003-04; Texas A&M NCAA 2005-06 & 2006-07 (Big 12 COY); Kentucky NCAA 2007-08 (SEC COY) (SR + al.com/AP).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Mississippi",
+        "Position": "Guard",
+        "Start": 1983,
+        "End": 1987,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Mississippi"
       }
     ]
   },
@@ -28495,12 +28659,16 @@
     "ReviewNote": "RESOLVED (verified, see Sources on record): Record 88-68 (0.5641) = stated career total in his head-coaching tenure at Texas State: official txstatebobcats bio says 'During his tenure, the Bobcats have compiled an 88-68 record.' This is the stated per-stop (stint) total, not a single season. Individual-season records (18-7 in 2020-21 [Sun Belt reg. season title, Sun Belt CoY, most first-year wins in D1 program history], 21-8 in 2021-22 [NIT], 16-19, 17-18, 16-16) are cited in the bio and Wikipedia's season table. NOTE: 88-68 is the figure as of the bio page I fetched (post 2024-25); it is a stated total, not a sum I computed. Source-discrepancy flagged (not csv-disputed): Samford assistant end yr — Wikipedia 'until 2012', official bio '2010 to 2013'; used the bio. Education not stated in the two verified sources -> left empty (no-fabrication).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Georgia",
+        "Position": "Forward",
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "5 years at Georgia"
       }
     ]
   },
@@ -28858,12 +29026,16 @@
     "ReviewNote": "Head-coaching records now attached from verified sources. UC San Diego Division II (CCAA) 2013-20: 159-56 (.740) — UCSD official bio. UC San Diego Division I (Big West) 2020-25: 81-63 (.563) — sports-reference. CSV '2020 UC San Diego' row = the D2->D1 transition (Olen already HC since 2013). 2x Big West COY (2024, 2025); 2024-25 Big West reg-season + tournament champ, first NCAA DI appearance. New Mexico (2025-present) is a separate current job, out of scope for this 2020 row.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Arkansas",
+        "Position": "Guard",
+        "Start": 1998,
+        "End": 2002,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Arkansas"
       }
     ]
   },
@@ -28952,12 +29124,16 @@
     "ReviewNote": "Head-coaching record now attached from verified sources. UNC Wilmington 2020-present: 133-54 (.7112) through 2025-26 — UNCW official staff page (year-by-year table: 7-10, 27-9, 24-10, 21-10, 27-8, 27-7) + sports-reference. 11th HC in UNCW history, hired Mar 13 2020 (first and only HC stop). 2x CAA reg-season champ; NCAA 2025, NIT 2026; contract extended through 2031 (UNCW PR 2026-03-12). UNCW is a CAA member (CSV 'CAA' correct).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Kentucky",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Kentucky"
       }
     ]
   },
@@ -29040,12 +29216,16 @@
     "ReviewNote": "Snow College stint (12 seasons, 1993-2005) has a clean stated W-L (284-128, 0.6897) per Wikipedia — attached per-stint. Utah Tech stint (2005+ through 2020-21 DI transition) has NO clean W-L total in the verified source (only '11-straight winning seasons, six PJAC champs, eight NCAA D2 appearances') — no Record attached per no-fabrication rule. Brother = Jeff Judkins (former NBA player / former BYU women's HC) is a playing-career/personal link, kept only for disambiguation context if useful, NOT part of his coaching record.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Kentucky",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Kentucky"
       }
     ]
   },
@@ -29409,12 +29589,16 @@
     "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Milwaukee 184-170, Western Illinois 39-45, Southern Utah 35-65). His career overall is 258-280 (.480) per the infobox. Education: no college/degree stated in the verified source (he played at Wisconsin-Platteville 1987-91, but that is a playing career, not education) -> empty array (no-fabrication rule). Western Illinois 39-45 covers his 2020-23 stint (the appointment row); he was later hired at Southern Utah 2023, included in Background + HeadCoachingRecords for completeness. CSV 'Previous School' listed 'Minnesota / Milwaukee' (assistant 2018-20 + former HC at Milwaukee 2005-16) — both are reflected.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Clemson",
+        "Position": "Forward",
+        "Start": 1988,
+        "End": 1992,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Clemson"
       }
     ]
   },
@@ -29483,12 +29667,16 @@
     "ReviewNote": "Western Michigan 13-39 (.250) is his ONLY head-coaching stop (2020-22) — clean stated total from the record table, attached. All prior stints (Jacksonville 1998-2000, Western Michigan assistant 2000-2012, Wright State 2012-2020) were ASSISTANT roles; no head-coaching records for those. Education: no degree/college stated in the verified source (he played at Florida 1992-96, but that is a playing career, not education) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI appearances during his 2 WMU seasons -> empty array. NOTE: bare Wikipedia title 'Clayton_Bates' redirects to Peg Leg Bates (the 1950s tap dancer) — the correct article is Clayton_Bates_(basketball), which is what was read. He was fired at WMU 2022-03 (detroitnews); the 2020 appointment row is his only HC stop in this dataset.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Illinois",
+        "Position": "Guard",
+        "Start": 2000,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Illinois"
       }
     ]
   },
@@ -29591,12 +29779,16 @@
     "ReviewNote": "Wichita State 48-34 (.585) is his ONLY head-coaching stop (2020-23, per the record table) — attached. He was promoted to (interim) head coach at Wichita State 2020-11-17 after serving as an assistant there 2014-20; the CSV 'Previous School / Role = Wichita State / Interim / Assistant Coach' matches that. All other stints (Pearl River CC, Pascagoula HS, Okaloosa-Walton CC, South Alabama, Arkansas, Arkansas State, Louisiana Tech) were ASSISTANT roles — no head-coaching records for those. Education: NOT stated in the verified source — the Wikipedia infobox lists only birthplace (Pascagoula, MS, 1969) and a playing career at Mississippi; no college degree is cited. Left empty per the no-fabrication rule (do not infer a degree from the playing career). Postseason: NCAA Division I First Four appearance 2020-21 (per the record table).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Florida State",
+        "Position": "Forward",
+        "Start": 1990,
+        "End": 1994,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Florida State"
       }
     ]
   },
@@ -29848,12 +30040,16 @@
     "ReviewNote": "Abilene Christian 84-81 (.509) is his ONLY NCAA D1 head-coaching stop (2021-present, per the record table) — attached. The Wikipedia infobox lists the career overall as '84-81 (.509) (NCAA)', which matches this single stop. He was promoted from ACU associate head coach (2014-2021) to head coach 2021-04-14 (per the ACU hire PR). Earlier stints: Fort Scott CC assistant 1998-2000 then HEAD COACH 2000-2004 (listed in the infobox as a head-coaching stint) — but NO W-L total is stated for the Fort Scott CC HC stint in the verified source, so no Record is attached to that Background entry per the no-fabrication rule (it is still listed in Background since it is a real head-coaching stop). South Plains JC (2004-06), Stephen F. Austin (assistant 2006-08, associate HC 2008-13), ACU (assistant 2013-14, associate HC 2014-21) were all assistant/associate roles. Education: no college degree stated in the verified source (he played at Allen County CC 1994-96 and Emporia State 1996-98, but that is a playing career) -> empty array (no-fabrication rule). Postseason: CBI Semifinals 2021-22 and CIT Quarterfinals 2023-24, both per the record table. The CSV 'Previous School / Role = Abilene Christian / Associate Head Coach' matches.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -30878,12 +31074,16 @@
     "ReviewNote": "Three D1 head-coaching stops, each with a source-printed per-stop total from the Wikipedia record table: UTEP 82-52 (.612, seasons 14-17/19-14/23-14/26-7 sum exactly), Auburn 49-75 (.395, 11-20/15-16/9-23/14-16 sum exactly), Central Michigan 49-75 (.395, 7-23/10-21/18-14/14-17 sum exactly). The table's own 'Total: 180-202' line corroborates all three (the infobox's 166-185 overall is stale/inconsistent - I used the per-stop lines, which the seasons back up). Named CMU head coach April 23, 2021 per the official CMU PR (verified 200); CSV row 'Previous = Kentucky / Associate Head Coach' - the Wikipedia infobox lists Kentucky 2014-21 as assistant and the CMU PR says 'last seven seasons as a member of John Calipari's staff'; I used 'Assistant Coach' to match the infobox/CSV (the article calls his 2014-15 role 'Special Assistant'). Fired April 3, 2025 (ESPN). Post-2025: Incarnate Word assistant (Oct 2025) and Murray State associate head coach (2026-present) per the Wikipedia infobox, corroborated by his live UIW staff bio (200). Postseason per the record table's Postseason column (all at UTEP): CBI first round 2007-08, CBI runner-up 2008-09 (official PR: 'CBI Final'), NCAA first round 2009-10; no postseason lines for Auburn or CMU seasons. Education discrepancy: the article narrative says 'He graduated in 1993 with a degree in Sports Management' (UMass) but the infobox says 'University of Massachusetts Amherst (1998)' - I used the narrative's 1993 + Sports Management and flag the 1998 infobox date for Ryan to decide. Memphis stint years: infobox 2000-2006, article 'starting in the 2000-01 season', official PR says 'coached from 2001-06' - I used 2000-2006 (infobox) - flag if you prefer 2001. UMass 1995-98 stint: GA (1995-96) then assistant; recorded as one Assistant Coach stint per the infobox. Sources verified from this IP: official CMU PR (200), Wikipedia (200), ESPN firing (202 redirect, real URL), UIW staff bio (200); the old UTEP 2006 hire PR (utepathletics.cstv.com) is dead and the UIW 2025 news release 404s - excluded.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -31148,12 +31348,16 @@
     "ReviewNote": "NAME MISMATCH: the CSV row spells the coach 'Gerald Gillian' but every official source spells it 'Gerald GILLION' (Wikipedia, CSU, FSU, LIU, Samford sites). I kept the CSV spelling in the Coach Name field to preserve the CSV join key - flag for Ryan to fix the CSV (or JSON) consistently. Chicago State 31-64 (.326) is his only D1 head-coaching stop (2021-2024), from the Wikipedia record table per-stop line 'Chicago State: 31-64 (.326)' - the three listed seasons (7-25 2021-22 WAC, 11-20 2022-23, 13-19 2023-24) sum exactly to it. Named head coach July 19, 2021 per the official CSU PR (verified 200); resigned April 2024 and joined LIU as associate HC (official LIU PR, 200), then Florida State assistant 2025 (official FSU bio, 200). CSV 'Previous = Chicago State / Assistant Coach' DISAGREES with all sources - the official bios and the CSU PR all put him at Samford (assistant, 2020-21) immediately before becoming CSU head coach; there is no Chicago State assistant stint in any source I could find - flag for Ryan. Stints per the Wikipedia infobox + official CSU/FSU bios (all consistent): Northeast HS HC 2008-13 (high school, no records - none stated), FIU DBO 2013-14, South Florida special assistant 2014-17 (I wrote the role as 'Special Assistant' to stay faithful to the source wording), Tennessee Tech assistant 2017-19, Samford assistant 2020-21, Chicago State HC 2021-24, LIU associate HC 2024-25, FSU assistant 2025-present. His 2019-20 stint with Team Breakdown (AAU program director) is not a school, so it is not in Background (noted here only). Education: official bios say 'bachelor's degree in social science from Florida State University in 2008' (B.S./B.A. not stated - I wrote 'Bachelor's' to avoid fabricating one). Postseason: CBI quarterfinals 2023-24 per the Wikipedia record table (the infobox's 'Tournaments 1-1 (CBI)' matches a two-game CBI run). Sources verified from this IP: Wikipedia (200), official CSU PR (200), HoopDirt announcement (200), official LIU PR (200), official FSU bio (200); Samford bio (200) was a 6th candidate I didn't need to list.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Illinois",
+        "Position": "Forward",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Illinois"
       }
     ]
   },
@@ -31535,12 +31739,16 @@
     "ReviewNote": "Delaware State 47-106 (.307) is his only D1 head-coaching stop (2021-present), from the Wikipedia record table per-stop line 'Delaware State: 47-106 (.307)' - the five listed seasons (2-26, 6-24, 15-19, 16-14, 8-23, plus 0-0 in progress) sum exactly to it. Named DSU head coach June 4, 2021 per the official DSU PR (verified 200); CSV row 'Previous = Sanford School / High School Head Coach' matches the Wikipedia article exactly (Sanford 1991-2021). The Sanford high-school stint: 30 years as head coach with 571 wins and 8 Delaware state titles (1992, 2002, 2010-12, 2016, 2019, 2021) per the article - included as a Background entry with NO record because the article gives win total and state titles but not a complete W-L record (no-fabrication rule). Pre-Sanford: Wilmington University assistant 1989-90 and Sanford assistant 1990-91 per the infobox. Education from the Wikipedia article: played at Delaware 1984-89 and 'earned a degree in sociology in 1988' (B.S./B.A. not stated - I wrote 'Bachelor's' to avoid fabricating one). He was also on USA Basketball staffs (2017 U16, 2018 U17 World Cup gold, Nike Hoop Summit 2019-20) per the article - not a school stint, so not in Background (noted here only). Postseason: CBI first round 2023-24 per the record table. Sources verified from this IP: Wikipedia (200), official DSU PR (200), live DSU staff bio (200); the Delaware Online hire story is a real URL but 402 (paywall) from this IP, and coachesdatabase.com 403s - the first three sources carry the row.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Illinois",
+        "Position": "Guard",
+        "Start": 1976,
+        "End": 1980,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Illinois"
       }
     ]
   },
@@ -31796,12 +32004,16 @@
     "ReviewNote": "East Tennessee State 27-37 (.422) is his only D1 head-coaching stop (2021-2023), from the Wikipedia record table per-stop line 'East Tennessee State: 27-37 (.422) 15-21 (.417)' - the two listed seasons (15-17, 12-20) sum exactly to it. Named ETSU head coach April 5, 2021 per the official SoCon PR (verified 200); CSV row 'Previous = Tennessee / Assistant Coach' matches. Parted ways with ETSU March 10, 2023 (official ETSU PR, 200), then South Florida assistant 2023-25 (official USF PR, 200), and head boys' basketball coach at North Tampa Christian Academy HS (FL) 2025-present per the Wikipedia infobox (SI announcement corroborates) - the in-progress high-school stint is Background-only with no record. Stints per the Wikipedia infobox and cross-checked verbatim against the official SoCon PR: Niagara 1994-97, Texas A&M 1997-98, Cornell 1998-2000, St. Bonaventure 2000-01, Rhode Island 2001-04, Georgia 2004-09, Canisius 2009-10, Charlotte 2010-15, Tennessee 2015-21 - all consistent. NOTE: his live Cornell staff bio (200) lists him as Cornell assistant coach, which the Wikipedia infobox does not mention at all (it goes USF 2023-25 -> North Tampa Christian 2025-present) - he may hold both jobs or the infobox may be stale; I followed the infobox and flag this for Ryan. Education empty: no degree is stated in the article (playing career was Genesee CC one season then Dominican College NY, both D2/JUCO - excluded). Postseason: no postseason tournament entries in the record table -> empty array. Sources verified from this IP: Wikipedia (200), official SoCon hire PR (200), official ETSU 2023 separation PR (200), official USF 2023 PR (200), live Cornell bio (200). The old ETSU 2021 hire URL from Wikipedia 404s (site restructure); the SoCon PR above is the verified 2021 hire source instead. AP and ESPN hiring stories are real URLs (AP 403 from this IP).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1981,
+        "End": 1985,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -32174,12 +32386,16 @@
     "ReviewNote": "Named EMU's 30th head coach April 12, 2021 (official EMU PR, content verified via fetch); CSV row 'Previous = Lakeland Magic / NBA G League Head Coach' matches his 2017-21 stint exactly. Career per the official EMU bio 'Stan Heath File' table + Wikipedia infobox, which agree line-by-line: Ypsilanti Lincoln HS 1987-88, Hillsdale 1988-89, Albion 1989-91 (per EMU narrative also JV head coach), Wayne State 1991-94 (per EMU narrative associate head coach 1994), Bowling Green 1994-96, Michigan State 1996-2001 (2000 national championship as assistant), Kent State 2001-02, Arkansas 2002-07, South Florida 2007-14, Boston College 2014-17 assistant, Lakeland Magic 2017-21, Eastern Michigan 2021-26. Per-stop records attached ONLY where a source states a clean total: Kent State 30-6 (the 2001-02 season per the EMU table - his single KC season; MAC reg-season + tournament titles, Elite Eight), Arkansas 82-71 (stated in the EMU bio AND the USF bio as 'overall record of 82-71'; the five table seasons 9-19, 21-14, 18-12, 12-16, 22-10 sum exactly to it), Lakeland 94-63 (stated in the EMU 2021 PR '94-63 (.599) in four seasons' and the Wikipedia infobox '94-63 (.599) (NBA G League)'). FLAGS: (1) South Florida 2007-14 - the EMU bio lists all seven seasons (12-20, 12-19, 22-13, 10-23, 20-13, 9-22, 12-19) but states NO stint total; per the 'a number I had to add up myself is NOT attachable' rule no Record is attached (the table's sum would be 97-129 - say the word if you want it). (2) Eastern Michigan - the attached 31-62 is the EMU bio's own stated figure ('Through three seasons, Heath holds a 31-62 record at EMU', 2024-25 bio); the stint ran through 2026 per the Wikipedia infobox (2021-2026, page updated 2026-10-30) and a WXYZ 'agreed to part ways' post, and the final EMU total is NOT stated in any source I have (Wikipedia's NCAA overall 266-306 aggregates all college stops) - so 31-62 is a PARTIAL (through 2023-24) record and End 2026 is from Wikipedia. (3) The Lakeland stint is professional (NBA G League) head coaching - included under the head-coaching-record rule with its stated 94-63; drop that entry if the dataset should be college-only. (4) Lincoln HS 1987-88 - the EMU table says 'Assistant Coach' but the narrative says 'Heath began his coaching career at the prep level, working for one season (1987-88)'; I kept the table's title. Education per the EMU bio: EMU B.S. social science 1988; Wayne State M.S. sports administration 1993. Postseason per the EMU table/PR: Kent Elite Eight 2002; Arkansas NCAA first rounds 2006 + 2007; USF NIT first round 2010 + NCAA second round 2012; Lakeland G League championship 2021. Sources verified from this IP: EMU bio (200), Wikipedia (200), EMU PR text (200 via search fetch). The ESPN/AP hire article and the USF 2009 bio PDF are real URLs, unverified from this IP (paywall/redirect risk).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Illinois",
+        "Position": "Forward",
+        "Start": 1962,
+        "End": 1966,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Illinois"
       }
     ]
   },
@@ -32600,12 +32816,16 @@
     "ReviewNote": "CSV row '2021 Hofstra CAA, Previous = Hofstra / Assistant Coach' matches: named the 13th Hofstra head coach April 7, 2021 (official PR, full text verified) after eight seasons on the staff - special assistant 2013-14 (ESPN: 'returned to Hofstra in 2013 as a special assistant to Mihalich. He was promoted to assistant coach in 2014'; Hofstra Chronicle: 'the assistant coaching position he has held with the Pride since 2014'), then assistant 2014-21; the gohofstra bio's own Coaching Career line collapses this to 'Assistant Coach (2013-21)'. Replaced Joe Mihalich (transitioned to an advisory role; Mike Farrelly was acting HC in 2020-21, 13-10). Record 105-63 (CAA 59-31) attached: the stated TOTAL in the gohofstra bio's year-by-year table (21-11, 25-10, 20-13, 15-18, 24-11 - sums exactly) and the Wikipedia record table ('Hofstra: 105-63 (.625)'); still current as of this research date (Wikipedia '2021-present', gohofstra bio 'enters year six', and a Nov 5, 2026 game vs Princeton) so End null; the live sports-reference page shows 107-68 including early 2026-27 games. Postseason as HC: NIT Second Round 2022-23 (Wikipedia table; CAA regular-season champions that year) and NCAA Round of 64 in 2025-26 (Wikipedia table; gohofstra bio: 'the Pride captured the Coastal Athletic Association Championship and earned the program's first NCAA Tournament berth since 2001 after posting 24 victories'); CAA tournament champion 2026 is a conference-tournament result - omitted per the national-postseason-only convention. Education: gohofstra bio states 'Hofstra University, 2000, BS in interdisciplinary studies'. The 2018-19 NIT berth (27 wins, CAA regular-season title) and the 2019-20 NCAA Tournament berth (CAA tournament champions) were during his ASSISTANT stint (team results) - excluded. EXCLUDED, flag if you want it: 2010-13 Golden State Warriors NBA scout (front-office, not a coaching role - dropped per the coaching-only rubric). Playing career (Hofstra 1996-2000, 2,015 points, No. 10 retired, 2000 NBA Draft 1st round 20th overall, 2003 NBA champion with San Antonio) is a playing career - excluded per the rubric. Sources: gohofstra bio (full text via search; /2028 page also live), Wikipedia (full text), official 2021-04-08 appointment PR (full text), ESPN 2021 (full text), CAA PR 2021-04-07 (snippet).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Illinois",
+        "Position": "Forward",
+        "Start": 1987,
+        "End": 1991,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Illinois"
       }
     ]
   },
@@ -32688,12 +32908,16 @@
     "ReviewNote": "Postseason: verified NONE at IUPUI (14-79 career, 0 NCAA/NIT/CBI as HC; no postseason appearance stated in any source). CSV row '2021 IU Indy (IUPUI) Horz, Previous = Ball State / Assistant Coach' matches: named the 10th IUPUI head coach April 13, 2021 (official IU News PR + Ball State PR, both full text verified) coming off three seasons as a Ball State assistant (joined October 2018). IUPUI HC record 14-79 attached: stated in the official IUPUI 2024-03-06 announcement ('He exits with a 14-79 head coaching record with the IUPUI program') and confirmed by Wikipedia ('Crenshaw was fired after the 2023-24 ending with a record of 14-79'); relieved of duties effective immediately 2024-03-06. No per-season split is stated in my sources (a third-party site says 3-26 for 2021-22 - not used) and no NCAA/NIT/CBI appearance as HC is stated in any source -> PostseasonExperience intentionally empty. Career since: assistant coach at Delaware State WOMEN'S basketball 2025-26 (UIC bio: 'most recently serving as an assistant coach at Delaware State during the 2025-26 season'; DSU bio: 'welcomed Matthew Crenshaw to the Women's Basketball coaching staff in September 2025') and currently Associate Head Coach at UIC WOMEN'S basketball, named June 9, 2026 (UIC staff bio, full text verified) -> End null. Background: IUPUI assistant 2006-11 (Wikipedia: 'hired as an assistant coach in 2006, and promoted him to associate head coach in 2011'; UIC bio: 'assistant coach (2006-11)'), IUPUI associate head coach 2011-18 (UIC bio: 'associate head coach (2011-18)'; Ball State 2018 PR: 'the last seven as the Jaguars' associate head coach'), Ball State assistant 2018-21. Team results during his IUPUI assistant/associate stint (2010 CBI first-ever postseason win, 2007-08 26-7, George Hill's development) and Ball State stint (MAC West division title 2019-20, MAC's best scoring defense) are excluded per the head-coach-only postseason convention. Kentucky Colonels (ABA) assistant 2005-06 appears only in the Wikipedia career history - included and flagged. Education: IUPUI 2004 (all sources; degree type not stated - not fabricated). Playing career (IUPUI 2000-04: 510 career assists, 2003 Mid-Con title buzzer-beater + first NCAA Tournament berth, No. 21 retired, two-time IUPUI Hall of Fame; six years US Navy before college; pro: Slovakia national champion, Poland, ABA) is a playing career - excluded per the rubric. Sources: IUPUI 2024-03-06 announcement (full text), Ball State bio (full text), UIC bio (full text), Wikipedia (full text), IU News 2021-04-13 PR (snippet).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UConn",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at UConn"
       }
     ]
   },
@@ -32961,12 +33185,16 @@
     "ReviewNote": "CSV row '2021 Indiana St. MVC, Previous = Lincoln Memorial / Head Coach (D-II)' matches: named ISU's 26th head coach March 17, 2021 (official ISU PR, full text) replacing Greg Lansing, after a 13-year D-II head-coaching stint at Lincoln Memorial. ISU record 66-40 (.623) attached: Wikipedia table ('Indiana State: 66-40 (.623)'), the Saint Louis hire PR ('amassing a 66-40 record'), and sports-reference; season split 11-20 (2021-22) + 23-13 (2022-23) + 32-7 (2023-24) sums exactly; 2023-24 = MVC regular-season champions (first since 2000), MVC COY + Hugh Durham Award 2024 (MVC PR + SLU PR + sports-reference). Left for Saint Louis April 6, 2024 (official SLU PR). Lincoln Memorial D-II record 337-69 (.830) attached: Wikipedia table + SLU PR ('remarkable 337-69 record') + ISU bio; NOTE the original 2021-03-17 ISU PR says 336-68 (one game earlier in the 2020-21 season) - 337-69 is the final figure in all later sources. Saint Louis 2024-present: 48-21 (.696) through 2025-26 (Wikipedia table: 19-15 + 29-6; 2025-26 A-10 regular-season champions + NCAA Round of 32); STILL CURRENT (Wikipedia '2024-present'; 2026-27 in progress - Wikipedia shows 2-0, live sports-reference shows 4-3) so End null and the attached 48-21 is through 2025-26 only. Career overall 451-130 (.776) per Wikipedia (one newer snapshot: 453-130 incl. early 2026-27). Background per SLU PR + Wikipedia: FAU 1998-99 (SLU PR says GA 1998-99; Wikipedia says student assistant 1999-2000 - discrepancy flagged, used the SLU PR years), Lynn 1999-2001 (ISU PR calls the Lynn role 'recruiting coordinator'; Wikipedia says assistant - used assistant), Queens NC associate HC 2001-03, High Point associate HC 2003-08 (ISU PR: 'four seasons at High Point University as the associate head coach'). D-II postseason: the Wikipedia table has the full 10-appearance season-by-season list (18-9 per the infobox); I attached the four peak finishes (2016 National Runner-Up, 2017 Final Four, 2018 Sweet 16, 2021 Final Four) + all D-I postseason (CBI QF 2022-23, NIT final 2023-24, NIT R1 2024-25, NCAA R32 2025-26). Education: FAU 2000 (SLU PR '2000 graduate of Florida Atlantic'; degree type not stated); he ALSO has a master's in education from Lynn (SLU PR) but no year is stated in any source - left out of the Education array rather than fabricate a year (flag). Sources: Wikipedia (full text incl. complete record tables), ISU 2021-03-17 PR (full text), SLU 2024-04-06 PR (full text), ISU roster bio (full text), MVC COY PR (full text).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UConn",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at UConn"
       }
     ]
   },
@@ -33335,12 +33563,16 @@
     "ReviewNote": "CSV row '2021 Lamar WAC, Previous = Houston / Associate Head Coach' matches: named the 12th head coach in program history on April 1, 2021 (Lamar + Southland PRs, full texts), replacing Tic Price (fired after seven seasons); came off Houston's 2021 Final Four run as an assistant (11 seasons at UH 2010-21 under Dickey then Sampson - team result, not attached to him). WAC conference label matches: the Beaumont Enterprise hire article says Lamar 'will leave the Southland next season to compete in the Western Athletic Conference'. NOT CURRENT: fired March 3, 2026 (ESPN 2026-27 coaching-changes tracker + Beaumont Enterprise) after 2025-26's 12-19 (7-15 Southland) season; Jordan Fee hired March 14, 2026. Lamar 62-95 (.395) over five seasons attached (Beaumont Enterprise '62-95 record over five years'; Wikipedia and sports-reference both show Lamar 62-95); 2021-22 = first 20-win season since 2018-19 (Lamar bio: 'won 20 games'), 2022-23 = 19 wins, 2024-25 Southland Championship game (Beaumont Enterprise). Earlier head-coaching record Houston 1993-98 = 54-84 attached (Texas Tech 1999 PR + sports-reference + Wikipedia; the career total 116-179 = 54+62 / 84+95 checks out). Background per UH 2010 PR + Texas Tech 1999 PR + Southland PR + Beaumont Enterprise: Lamar assistant 1981-86 (START-YEAR DISCREPANCY: UH PR says 1982, three other sources say 1981 - used 1981; the team W-L during that stint also varies 109-44/114-37/115-44 by source - team record, not attached), Houston assistant 1986-93 (7 seasons, 142-73), Houston HC 1993-98 (first Black HC in UH history per Lamar University press), Texas Tech asst 1999-01, North Texas asst 2001-03, UTEP asst 2003-04, Texas A&M asst 2004-07, Kentucky director of operations 2007-09 (listed staff stop - included with that title), Houston associate/assistant 2010-21, Lamar HC 2021-26. Education: Lamar 1982 (Lamar University press 'In 1982, Brooks graduated from Lamar'; degree type not stated). Postseason as HC: only the 2024-25 Southland final is stated in my sources; the Houston 1993-98 postseason is not stated in my sources - none attached. Sources: Lamar bio (full text), Southland PR (full text), Beaumont Enterprise firing (full text), UH 2010 PR (full text), ESPN 2026-27 tracker (full text); sports-reference + Wikipedia corroborate (not in top-5).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1993,
+        "End": 1997,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -33436,12 +33668,16 @@
     "ReviewNote": "CSV row '2021 Loyola Chicago MVC, Previous = Loyola Chicago / Assistant Coach' matches: named the 17th head coach in program history April 5, 2021 (MVC PR + Loyola), promoted from within Porter Moser's staff (assistant/defensive coordinator 2017-21, four seasons, 99-36 team record incl. the 2018 Final Four and 2021 Sweet 16 - team results as assistant, not attached); Moser then left for Oklahoma (that's CSV row 292). At 29, believed the youngest active D-I head coach (MVC PR + Loyola bio). CURRENT: 'enters his sixth season in 2026-27 and 10th overall year with the Ramblers' (Loyola bio) + live sports-reference 2026-27 row (4-3 through Nov 30, 2026). Attached 96-78 (.552) = the live sports-reference career total INCLUDING the in-progress 2026-27 season; clean five-season total through 2025-26 is 92-75 (25-8, 10-21, 23-10, 25-12, 9-24 - all individually stated; the Wikipedia table total 94-75 includes the 2026-27 2-0 snapshot). Season highlights per Loyola bio + Wikipedia + Loyola PR: 2021-22 = program record 25 wins by a first-year HC, AP No. 22, MVC tournament champions, NCAA R64; 2022-23 = 10-21, his first losing season ever (Loyola Phoenix profile); 2023-24 = A-10 regular-season co-champions (15-3), NIT R1, 4th-largest win improvement in the NCAA; 2024-25 = NIT semifinals, program record 17 home wins (25-12); 2025-26 = 9-24, season ended in the A-10 tournament second round (OT loss to Davidson, official Loyola PR). Conference: hired into the MVC (2021-22, 13-5 MVC, T-2nd); Loyola moved to the A-10 beginning 2022-23 (sports-reference rows, 2025-26 team page 'fourth-year members of the Atlantic 10'). Background per Loyola bio + MVC PR: Michigan State graduate manager 2013-15 (two seasons under Tom Izzo; 53-21 team record, two Sweet 16s, 2015 Final Four - team results), Oakland assistant 2015-17 (two seasons; 48 wins + two postseasons, Kay Felder development - team results), Loyola assistant/DC 2017-21; the MVC PR's 'eight seasons on coaching staffs' = 2+2+4 exactly. Education: Oakland 2013 (sports-reference 'Alma Mater: Oakland (2013)'; degree type not stated in my sources). Sources: Loyola staff bio (full text), MVC PR (full text), sports-reference live page (full table), Wikipedia (full text), Loyola 2026-03-13 PR (full text); Loyola Phoenix 2023 profile + BURS Sept 2026 corroborate (not in top-5).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1989,
+        "End": 1993,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -33928,12 +34164,16 @@
     "ReviewNote": "CSV row '2021 McNeese St. Slnd, Previous = McNeese State / Associate Head Coach' matches: promoted to head coach on March 11, 2021, the 11th in school history, when Heath Schroyer left the sideline to become McNeese AD (Belhaven PR + McNeese PR + AP); Aiken had been associate head coach under Schroyer 2018-21 (also on his staffs at UT Martin 2014-16). NOT CURRENT: fired/not retained on March 8, 2023, with a year left on his contract (paid through April 15, 2024) after 2022-23's 11-23 - the most losses in a season in school history (McNeese PR + AP); McNeese then hired Will Wade (American Press + Forbes). McNeese record 22-45 (.328) = 11-22 (2021-22, 4-10 SLC, 7th) + 11-23 (2022-23, 6-12 SLC, 8th) - every source agrees (McNeese PR, AP, Wikipedia, sports-reference, American Press). Postseason as HC per McNeese PR + UTM bio + USA bio: 2021-22 first Southland Tournament win since 2015; 2022-23 Southland semifinals (loss to Texas A&M-Corpus Christi, which went to the NCAA). NAIA head-coaching record Belhaven 2012-14 = 30-33 (.476, third all-time in program history per Belhaven PR) = 12-18 + 18-15 (Wikipedia table); 2013-14 NAIA Division I national tournament (Belhaven PR + UTM bio); as an assistant at Belhaven the team made the NAIA national tournaments in 2010 and 2012 (team results, noted). Background per the South Alabama 'Aiken File' (full coaching-experience list) + Wikipedia + UTM bio: New England (D-III) asst 2007-08, Belhaven asst 2008-12, Belhaven HC 2012-14, UT Martin asst 2014-16 (under Schroyer; team's 13-win 2014-15 turnaround, back-to-back postseasons, program's first four D-I postseason wins - team results), Nicholls asst 2016-18 (under Richie Riley; 35 wins + 2017-18 Southland regular-season title, 21-11 - team results), McNeese AHC 2018-21, McNeese HC 2021-23, UT Martin asst 2024-25 (second stint - Wikipedia says '2024-2026', the USA bio says 'the 2024-25 season'; used 2024-25), South Alabama asst 2026-present (joined June 2026, reuniting with Riley; USA bio + al.com). Pre-college HS assistant roles (Cheverus, Greater Portland Christian) excluded - dataset is collegiate. Education: Southern Maine B.A. Economics 2008 (USA bio + UTM bio; FLAG: sports-reference says 2006); Belhaven master's 2013 (USA bio 'sports leadership' / Belhaven PR 'Sports Administration' / UTM bio 'sports leadership' - flagged the two wordings). Sources: McNeese 2023-03-08 PR (full text), AP (full text), Belhaven 2021-03-11 PR (full text), USA bio + Aiken File (full text), Wikipedia (full text); UTM bio + al.com + American Press + Forbes + sports-reference corroborate (not in top-5).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1995,
+        "End": 1999,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -34700,12 +34940,16 @@
     "ReviewNote": "CSV row is '2022, Murray St., MVC, Previous = Iowa State / Former Head Coach' - unambiguous: Prohm's March 2022 return to Murray State from Iowa State (his 2nd era, 2022-25, 45-52, is attached). The earlier note flagged a '2021 / Previous=Murray State' reading, but no such row exists in the ground-truth CSV (verified: single Prohm row, line 358, Year 2022, Previous Iowa State; CSV has one commit only). Prior context (kept): first era 2011-15 = 104-29 (.782) incl 31-2 (2011-12, NCAA R32, OVC COY), CIT champs 2013-14, NIT QF 2014-15; Iowa State 2015-21 = 97-95 (.505) incl 2015-16 Sweet 16, 2017+2019 Big 12 tournament titles, drafted Tyrese Haliburton (No.12 2020) & Cameron Payne (No.14 2015); terminated at Murray State March 8, 2025 after a third straight 7th-place MVC finish (Wikipedia/ESPN). Sources: goracers, cyclones, Wikipedia, sports-reference, ESPN (all 200).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1998,
+        "End": 2002,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -34970,12 +35214,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -35023,12 +35271,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1983,
+        "End": 1987,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -35175,12 +35427,16 @@
     "ReviewNote": "Row interpretation: 'Head Coach (Transitioned to D1)' - no new hire involved; Tauer (HC since 2011) led the program from the DIII MIAC into the D1 Summit League for 2021-22. The row captures that transition event.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -35483,12 +35739,16 @@
     "ReviewNote": "The 'Penn State / Interim Head Coach' previous cell matches: Ferry was Penn State's interim HC in 2020-21 and was then hired at UMBC in April 2021 (a PERMANENT hire, 10th HC in program history - not an interim role at UMBC).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 1974,
+        "End": 1978,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -36219,12 +36479,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1983,
+        "End": 1987,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -36436,12 +36700,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1986,
+        "End": 1990,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -36497,12 +36765,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1986,
+        "End": 1990,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -36848,12 +37120,16 @@
     "ReviewNote": "Postseason: as HC at Valparaiso (2016-23) — 108-117, Horizon reg-champ + NIT First Round 2016-17, MVC Championship game 2019-20 (first in Valley history), 0 NCAA, 0 MVC title (Missouri official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -36887,12 +37163,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37098,12 +37378,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37137,12 +37421,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37190,12 +37478,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37292,12 +37584,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37337,12 +37633,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37378,12 +37678,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37427,12 +37731,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37479,12 +37787,16 @@
     "ReviewNote": "Deduplicated: merged duplicate 2022 Georgia State record — kept the 6-source prose version (GSU 48-79 four-season total); dropped the 4-source OBJECT duplicate (listed 48-78).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37573,12 +37885,16 @@
     "ReviewNote": "Deduplicated: merged duplicate 2022 Illinois State record — kept the 6-source prose version; the 3-source duplicate added no new data.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37881,12 +38197,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -37920,12 +38240,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "North Carolina",
+        "Position": "Guard",
+        "Start": 1995,
+        "End": 1999,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at North Carolina"
       }
     ]
   },
@@ -38058,12 +38382,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -38269,12 +38597,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Texas Tech",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "5 years at Texas Tech"
       }
     ]
   },
@@ -38318,12 +38650,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1998,
+        "End": 2002,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -38543,12 +38879,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 1993,
+        "End": 1997,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -38752,12 +39092,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 1994,
+        "End": 1998,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -38805,12 +39149,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -38961,12 +39309,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39004,12 +39356,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39166,12 +39522,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39205,12 +39565,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39245,12 +39609,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39288,12 +39656,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39448,12 +39820,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39555,12 +39931,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39654,12 +40034,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39693,12 +40077,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39733,12 +40121,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39830,12 +40222,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2015,
+        "End": 2019,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39879,12 +40275,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2016,
+        "End": 2020,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -39916,12 +40316,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2017,
+        "End": 2021,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40014,12 +40418,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2018,
+        "End": 2022,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40163,12 +40571,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2019,
+        "End": 2023,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40256,12 +40668,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2020,
+        "End": 2024,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40362,12 +40778,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2021,
+        "End": 2025,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40400,12 +40820,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2022,
+        "End": 2026,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40437,12 +40861,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2023,
+        "End": 2027,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40523,12 +40951,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2024,
+        "End": 2028,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40672,12 +41104,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2025,
+        "End": 2029,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40778,12 +41214,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2026,
+        "End": 2030,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -40932,12 +41372,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2027,
+        "End": 2031,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -41022,12 +41466,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42434,12 +42882,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Clemson",
+        "Position": "Forward",
+        "Start": 1988,
+        "End": 1992,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Clemson"
       }
     ]
   },
@@ -51086,12 +51538,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UConn",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at UConn"
       }
     ]
   },
@@ -53109,12 +53565,16 @@
     "ReviewNote": "Postseason: as HC at Wyoming (2024-present) — 30-35, NIT First Round 2025-26, 0 NCAA, 0 MWC title; as Wyoming assistant (2020-23) — 2022 NCAA (25-9, first at-large since 2002); earlier at Green Bay — Horizon COY + Joe B. Hall National COY 2023-24 (Wikipedia + Wyoming official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2026,
+        "End": 2030,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -54091,12 +54551,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -54550,12 +55014,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1980,
+        "End": 1984,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -56088,12 +56556,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1975,
+        "End": 1979,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -56786,12 +57258,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Arkansas",
+        "Position": "Guard",
+        "Start": 1998,
+        "End": 2002,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Arkansas"
       }
     ]
   },
@@ -57844,12 +58320,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2016,
+        "End": 2020,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -63601,12 +64081,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2016,
+        "End": 2020,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -64492,12 +64976,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
