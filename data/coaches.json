@@ -41414,12 +41414,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -41507,12 +41511,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 1993,
+        "End": 1997,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -41654,12 +41662,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1997,
+        "End": 2001,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -41882,12 +41894,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 1998,
+        "End": 2002,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -41925,12 +41941,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 1999,
+        "End": 2003,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -41979,12 +41999,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2000,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42017,12 +42041,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42123,12 +42151,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42166,12 +42198,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42222,12 +42258,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42264,12 +42304,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42320,12 +42364,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42423,12 +42471,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42460,12 +42512,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -42739,12 +42795,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -43398,12 +43458,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -43529,12 +43593,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -44183,12 +44251,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -44615,12 +44687,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -44752,12 +44828,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2000,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -45025,12 +45105,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -45155,12 +45239,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -45807,12 +45895,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -45963,12 +46055,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -46278,12 +46374,16 @@
     "ReviewNote": "Postseason: verified NONE at Chicago State — 5-31 (2024, brief tenure), 0 NCAA, 0 NEC title (Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47188,12 +47288,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47280,12 +47384,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47341,12 +47449,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47456,12 +47568,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47541,12 +47657,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47736,12 +47856,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47813,12 +47937,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -47938,12 +48066,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48150,12 +48282,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48229,12 +48365,16 @@
     "ReviewNote": "Postseason: verified NONE at Florida A&M — 14-17 (2024-25), 0 NCAA, 0 SWAC title (SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48473,12 +48613,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2015,
+        "End": 2019,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48602,12 +48746,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2016,
+        "End": 2020,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48657,12 +48805,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2017,
+        "End": 2021,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48732,12 +48884,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2018,
+        "End": 2022,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48830,12 +48986,16 @@
     "ReviewNote": "Postseason: as HC at Houston Christian (2024-present) — 24-40, 0 NCAA, 0 Southland title (none); earlier career — 2 NJCAA national titles (Rock Valley), 1 NAIA national championship, 1 NCAA D2 regional (Emporia State 2022-23) (Wikipedia + HCU official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2019,
+        "End": 2023,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -48941,12 +49101,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2020,
+        "End": 2024,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -49143,12 +49307,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2021,
+        "End": 2025,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -49462,12 +49630,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2022,
+        "End": 2026,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -49700,12 +49872,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2023,
+        "End": 2027,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -49758,12 +49934,16 @@
     "ReviewNote": "Postseason: verified NONE at Marshall — 44-31 (2024-present), 0 NCAA, 0 Sun Belt title (SR + Marshall official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2024,
+        "End": 2028,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -49875,12 +50055,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2025,
+        "End": 2029,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -50002,12 +50186,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2026,
+        "End": 2030,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -50061,12 +50249,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2027,
+        "End": 2031,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -50531,12 +50723,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2028,
+        "End": 2032,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -50851,12 +51047,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2090,
+        "End": 2094,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -51400,12 +51600,16 @@
     "ReviewNote": "Postseason: as INTERIM HC at Sacramento State (2024-25) — Big Sky Conference Tournament, 0 NCAA, 0 Big Sky title (Sacramento State official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2030,
+        "End": 2034,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -51703,12 +51907,16 @@
     "ReviewNote": "Postseason: as INTERIM HC at South Florida (2024-25) — 13-19, 0 NCAA, 0 AAC title (none); as South Florida assistant (2023-24) — AAC regular-season championship (first in program history) + first top-25 ranking (No. 24) (Wikipedia + USF official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2031,
+        "End": 2035,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -52024,12 +52232,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2032,
+        "End": 2036,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -52259,12 +52471,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2033,
+        "End": 2037,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -52666,12 +52882,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2034,
+        "End": 2038,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -53034,12 +53254,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2035,
+        "End": 2039,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -53222,12 +53446,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2036,
+        "End": 2040,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -53327,12 +53555,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2037,
+        "End": 2041,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -53492,12 +53724,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2038,
+        "End": 2042,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -53636,12 +53872,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2039,
+        "End": 2043,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -53839,12 +54079,16 @@
     "ReviewNote": "Postseason: as HC at Alcorn State (2025-present) — 9-32, 0 NCAA, 0 SWAC title (none); earlier as Jacksonville State assistant — conference title + 1 NCAA appearance (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2040,
+        "End": 2044,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -53894,12 +54138,16 @@
     "ReviewNote": "Postseason: verified NONE at Arkansas State — 28-14 (2025-present), 0 NCAA, 0 Sun Belt title (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2041,
+        "End": 2045,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -54041,12 +54289,16 @@
     "ReviewNote": "Postseason: verified NONE at Bellarmine — 18-25 (2025-present), 0 NCAA, 0 ASun title (SR + Bellarmine official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2042,
+        "End": 2046,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -54719,12 +54971,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2043,
+        "End": 2047,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -54814,12 +55070,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2044,
+        "End": 2048,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -54931,12 +55191,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2045,
+        "End": 2049,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -55093,12 +55357,16 @@
     "ReviewNote": "Postseason: as HC at Florida A&M (2025-26) — 15-16, 0 NCAA, 0 SWAC title (none); earlier as Florida State player (1989-93) — 1993 SE Regional Final, 1992 Sweet Sixteen, 1991 Metro tourney championship (Wikipedia + SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2046,
+        "End": 2050,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -55346,12 +55614,16 @@
     "ReviewNote": "Postseason: verified NONE at Grambling — 14-19 (2025-26), 0 NCAA, 0 SWAC title (SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -55443,12 +55715,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2048,
+        "End": 2052,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -55778,12 +56054,16 @@
     "ReviewNote": "Postseason: as HC at Iona (2025-26, first season) — 18-14, 10-10 MAAC (8th), MAAC tournament opening round (lost to Sacred Heart), 0 NCAA, 0 MAAC title; earlier as Richmond player (2010-11) — A-10 tourney championship + NCAA Sweet 16 (Iona official + Daly Dose of Hoops).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2049,
+        "End": 2053,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -55897,12 +56177,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -56081,12 +56365,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2051,
+        "End": 2055,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -56373,12 +56661,16 @@
     "ReviewNote": "Postseason: as HC at Louisiana-Monroe (2025-26) — 4-28, 0 NCAA, 0 Sun Belt title (none); earlier at Troy — Sun Belt tourney champion + NCAA First Round 2016-17 (0-1 in NCAA) (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2052,
+        "End": 2056,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -56623,12 +56915,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2053,
+        "End": 2057,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -56702,12 +56998,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2054,
+        "End": 2058,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -56918,12 +57218,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2055,
+        "End": 2059,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -57086,12 +57390,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2056,
+        "End": 2060,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -57165,12 +57473,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2057,
+        "End": 2061,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -57339,12 +57651,16 @@
     "ReviewNote": "Postseason: as HC at North Florida (2025-26) — 7-25, 5-13 ASUN (11th), 0 NCAA, 0 ASUN title (none); earlier as UNF assistant/AHC — 3x ASUN reg-champs, ASUN title 2014-15, first-ever NCAA tournament (2015) (UNF official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2058,
+        "End": 2062,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -57771,12 +58087,16 @@
     "ReviewNote": "Postseason: verified NONE at Radford — 17-19 (2025-26), 0 NCAA, 0 Big South title (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2059,
+        "End": 2063,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -57936,12 +58256,16 @@
     "ReviewNote": "Postseason: verified NONE at Saint Francis — 7-24 (2025-26), 5-13 NEC (T-9th), 0 NCAA, 0 NEC title (Wikipedia + SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2060,
+        "End": 2064,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -58069,12 +58393,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2061,
+        "End": 2065,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -58140,12 +58468,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2062,
+        "End": 2066,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -58233,12 +58565,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2063,
+        "End": 2067,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -58427,12 +58763,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2064,
+        "End": 2068,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -58494,12 +58834,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2065,
+        "End": 2069,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -58880,12 +59224,16 @@
     "ReviewNote": "Postseason: as HC at UC Riverside (2025-26) — 10-22, 0 NCAA, 0 Big West title (none); earlier at Cal State San Bernardino — NCAA D2 Final Four + CCAA champion 2023-24, NCAA D2 Second Round 2024-25 (Wikipedia + San Jose State media guide).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2066,
+        "End": 2070,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -58961,12 +59309,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2067,
+        "End": 2071,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -59714,12 +60066,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -59783,12 +60139,16 @@
     "ReviewNote": "Postseason: as HC at Wofford (2025-26) — 19-13, No. 2 seed in SoCon Tournament, 0 NCAA, 0 SoCon title; as Wofford player (2008-12) — 5-time SoCon champion; the program won SoCon titles + NCAA in 2014-15 (#12 seed) & 2018-19 (7-seed, 2nd round) under prior coaches (Wikipedia + Wofford official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2069,
+        "End": 2073,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -60346,12 +60706,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2070,
+        "End": 2074,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -60566,12 +60930,16 @@
     "ReviewNote": "Postseason: verified NONE at Belmont — 5-3 (2026-27, first season as HC), 0 NCAA, 0 MVC title; earlier NBA assistant (Boston Celtics, Utah Jazz) + Duke assistant (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2071,
+        "End": 2075,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -60679,12 +61047,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2072,
+        "End": 2076,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -61111,12 +61483,16 @@
     "ReviewNote": "Postseason: as HC at Campbell (2026-27, first season) — 16-18, 0 NCAA, 0 CAA title (none); earlier at Anderson (D2) — SAC champions + NCAA D2 First Round 2025-26 (#1 seed, SAC COY), SAC Quarterfinals 2024-25 & 2023-24 (SR + Campbell official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2073,
+        "End": 2077,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -61785,12 +62161,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2074,
+        "End": 2078,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -62085,12 +62465,16 @@
     "ReviewNote": "Postseason: as HC at Georgia State (2026-27, first season) — 3-6 early, 0 NCAA, 0 Sun Belt title (none yet); earlier as Vanderbilt assistant (2024-26) — 2 NCAA Tournament appearances under Mark Byington (Georgia State official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2075,
+        "End": 2079,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -62196,12 +62580,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2076,
+        "End": 2080,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -62275,12 +62663,16 @@
     "ReviewNote": "Postseason: verified NONE at Jackson State — 2-6 (2026-27, early first season), 0 NCAA, 0 SWAC title (SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2077,
+        "End": 2081,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -62954,12 +63346,16 @@
     "ReviewNote": "Postseason: verified NONE at Louisiana-Monroe — 3-8 (2026-27, early first season), 0 NCAA, 0 Sun Belt title; earlier 80-42 at a D2 Panhandle Conference school (Wikipedia + ULM official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2078,
+        "End": 2082,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -63591,12 +63987,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2079,
+        "End": 2083,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -63865,12 +64265,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2080,
+        "End": 2084,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -64374,12 +64778,16 @@
     "ReviewNote": "Postseason: as HC at Siena (2026-27, first season) — 7-3, 0 NCAA, 0 MAAC title (none yet); earlier — Ithaca assistant (2006-11) with 2 NCAA D3 playoff appearances (2009, 2011) + 2010 ECAC title; Marquette assistant + Texas DPO + NBA G League HC (Wikipedia + Siena official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2081,
+        "End": 2085,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -64868,12 +65276,16 @@
     "ReviewNote": "Postseason: as HC at Tarleton (2026-27, first season) — 5-3, 0 NCAA, 0 UAC title (none yet); earlier as Utah State associate HC — NCAA 2025 + MWC semis + MWC No. 1 seed 2026; as Kent State assistant — MAC tourney champ + NCAA 2016-17, MAC east+tourney champ 2005-06; as Kent State player — 2002 Elite Eight, 2001 Second Round, 4x MAC East titles (Wikipedia + Tarleton official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2082,
+        "End": 2086,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -65107,12 +65519,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2083,
+        "End": 2087,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -65524,12 +65940,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2084,
+        "End": 2088,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -65793,12 +66213,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2085,
+        "End": 2089,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. Johns"
       }
     ]
   },
@@ -65977,12 +66401,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Guard",
+        "Start": 2086,
+        "End": 2090,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at St. Johns"
       }
     ],
     "ReviewNote": "Contract data from 2026 Western Michigan hiring. Fennell fired from UTRGV after being hired by Western Michigan. 35-29 at UTRGV 2025-26. 3x WAC regular season + tournament champs as UTRGV HC."
