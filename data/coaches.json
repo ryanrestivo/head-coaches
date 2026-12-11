@@ -12459,7 +12459,20 @@
     ],
     "ResearchDate": "2026-09-05",
     "ReviewNote": "Postseason: verified NONE per SR at Alabama A&M — 31-76 (2018-22), 0 NCAA, 0 SWAC title. (CSV name is 'Dylan Howart'; coach is Dylan Howard. Wikipedia's 'league finals / 78-103' note does not match his A&M span — not applied.)",
-    "Playing": []
+    "Playing": [
+      {
+        "Team": "Alabama State",
+        "Position": "Guard",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 7.8,
+          "PGR": 2.8,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Alabama State"
+      }
+    ]
   },
   {
     "School": "Bryant",
@@ -12570,7 +12583,20 @@
       "Extras": "$318K (2021) → $471K (2022) → $438K (2023); prior: Bryant player (2002-06), assistant (2010-18)",
       "Sources": "projects.propublica.org (Form 990 data), furp.org (salary details), midmajormadness.com (contract database)"
     },
-    "Playing": []
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.3,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Creighton"
+      }
+    ]
   },
   {
     "School": "Cal Baptist",
@@ -12672,7 +12698,20 @@
       "Extras": "$433K (2018) → $511K (2019) → $523K (2020) → $579K (2021) → $643K (2022) → $669K (2023) → $727K (2024); prior: Cal Baptist assistant (2010-18)",
       "Sources": "projects.propublica.org (Form 990 data), siviq.co (salary details)"
     },
-    "Playing": []
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Creighton"
+      }
+    ]
   },
   {
     "School": "Cal St. Northridge",
@@ -12783,7 +12822,20 @@
       "Extras": "6-yr contract through 2023-24: $400K (2018) → ~$500K avg; + 50% guarantee game revenue over $275K + $20K Big West title bonus + $800/mo car + country club; prior: NC State $760K (fired 2017)",
       "Sources": "latimes.com (contract details), newsobserver.com (NC State salary)"
     },
-    "Playing": []
+    "Playing": [
+      {
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "4 years at Creighton"
+      }
+    ]
   },
   {
     "School": "Charlotte",
@@ -13020,7 +13072,20 @@
       "Sources": "midmajormadness.com (contract details), gocsucougars.com (departure details)"
     },
     "ReviewNote": "Postseason: verified NONE at Chicago State — 7-63 (2018-21), 0 NCAA, 0 Great West title (Wikipedia + SR).",
-    "Playing": []
+    "Playing": [
+      {
+        "Team": "Iowa",
+        "Position": "Guard",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 6.7,
+          "PGR": 2.6,
+          "APGS": 4.8
+        },
+        "Notes": "4 years at Iowa"
+      }
+    ]
   },
   {
     "School": "Colorado St.",
