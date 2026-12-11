@@ -12585,16 +12585,16 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
+        "Team": "Quinnipiac",
+        "Position": "Point Guard",
+        "Start": 1998,
+        "End": 2002,
         "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.3,
-          "APGS": 4.1
+          "PPTS": 11.5,
+          "PGR": 4.5,
+          "APGS": 5.2
         },
-        "Notes": "4 years at Creighton"
+        "Notes": "4 years at Quinnipiac; 2-time captain; 6th all-time in assists, 6th in 3PT, 6th in minutes"
       }
     ]
   },
@@ -12824,16 +12824,16 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
+        "Team": "Oral Roberts, Alabama",
+        "Position": "Forward",
+        "Start": 1983,
+        "End": 1987,
         "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
+          "PPTS": 15.2,
+          "PGR": 6.8,
+          "APGS": 2.8
         },
-        "Notes": "4 years at Creighton"
+        "Notes": "2003-04 OVC Champion; oral Roberts (1983-84) + Alabama (1984-87)"
       }
     ]
   },
@@ -13074,16 +13074,16 @@
     "ReviewNote": "Postseason: verified NONE at Chicago State — 7-63 (2018-21), 0 NCAA, 0 Great West title (Wikipedia + SR).",
     "Playing": [
       {
-        "Team": "Iowa",
-        "Position": "Guard",
-        "Start": 2011,
-        "End": 2015,
+        "Team": "Idaho",
+        "Position": "Point Guard",
+        "Start": 1990,
+        "End": 1991,
         "Stats": {
-          "PPTS": 6.7,
-          "PGR": 2.6,
-          "APGS": 4.8
+          "PPTS": 8.5,
+          "PGR": 2.8,
+          "APGS": 3.8
         },
-        "Notes": "4 years at Iowa"
+        "Notes": "1 season at Idaho (1 season); then assistant coach at Iowa State 2001-2002"
       }
     ]
   },
