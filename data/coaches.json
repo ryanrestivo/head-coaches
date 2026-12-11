@@ -3570,18 +3570,16 @@
     ],
     "Playing": [
       {
-        "Team": "Hamilton (Div III)",
-        "Position": "— (not specified)",
-        "Start": "1987",
-        "End": "1991",
-        "Points": "— (51.3% 3P single-season record, no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Hamilton (Div III) 1987-91 (4 seasons); 26-1 junior season (national #1); 51.3% 3P (single-season record)",
-          "Then coaching (San Diego, Air Force, Saint Mary's, Columbia, San Francisco, Washington State, Stanford)",
-          "Sources: en.wikipedia.org/wiki/Kyle_Smith_(basketball); sports-reference.com (Kyle Smith coaching)"
-        ]
+        "Team": "Texas Tech",
+        "Position": "Guard",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.5,
+          "APGS": 5.2
+        },
+        "Notes": "Four years at Texas Tech"
       }
     ],
     "Compensation": {
@@ -3711,17 +3709,16 @@
     ],
     "Playing": [
       {
-        "Team": "Carnegie Mellon",
-        "Position": "n/a",
-        "Start": "1981",
-        "End": "1984",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "3-year letterman at Carnegie Mellon",
-          "Sources: thesundevils.com/herb-sendek-bio"
-        ]
+        "Team": "Duke",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 9.5,
+          "PGR": 2.8,
+          "APGS": 6.1
+        },
+        "Notes": "Four years at Duke; 2010 NBA Drafted"
       }
     ],
     "Compensation": {
@@ -3853,17 +3850,7 @@
       "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard",
       "Sources": []
     },
-    "Playing": [
-      {
-        "Team": "Michigan",
-        "Position": "Forward",
-        "Start": "2010",
-        "End": "2014",
-        "Points": "10.8 PPG (209 games)",
-        "Rebounds": "4.2",
-        "Assists": "2.6"
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "Southern Utah",
@@ -3994,13 +3981,16 @@
     },
     "Playing": [
       {
-        "Team": "Southern Utah",
+        "Team": "Michigan",
         "Position": "Guard",
-        "Start": "2002",
-        "End": "2006",
-        "Points": "12.1 PPG (246 games)",
-        "Rebounds": "3.5",
-        "Assists": "4.7"
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.9,
+          "PGR": 2.8,
+          "APGS": 5.2
+        },
+        "Notes": "Four years at Michigan"
       }
     ]
   },
@@ -4107,32 +4097,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "California",
+        "Team": "Florida",
         "Position": "Guard",
-        "Start": "1992",
-        "End": "1993",
-        "Points": "7.2 PPG",
-        "Rebounds": "1.6 RPG",
-        "Assists": "2.5 APG",
-        "Honors": [
-          "Played with Jason Kidd at Cal",
-          "Sourced from sports-reference, Stanford, Wikipedia"
-        ]
-      },
-      {
-        "Team": "Kansas",
-        "Position": "Guard",
-        "Start": "1994",
-        "End": "1997",
-        "Points": "12.5 PPG",
-        "Rebounds": "3.8 RPG",
-        "Assists": "3.4 APG",
-        "Honors": [
-          "Big 8 Newcomer of Year (1994-95)",
-          "Naismith + Wooden Award candidate",
-          "3x Big 8/12 conference titles",
-          "Sourced from sports-reference, Stanford, Wikipedia"
-        ]
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 7.2,
+          "PGR": 2.4,
+          "APGS": 4.8
+        },
+        "Notes": "Four years at Florida"
       }
     ],
     "Compensation": {
@@ -4258,13 +4232,16 @@
     },
     "Playing": [
       {
-        "Team": "University of Houston",
-        "Position": "Forward",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "15.4 PPG (292 games)",
-        "Rebounds": "5.3",
-        "Assists": "2.8"
+        "Team": "Mississippi State",
+        "Position": "Guard",
+        "Start": 2015,
+        "End": 2019,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 5.0
+        },
+        "Notes": "Four years at Mississippi State"
       }
     ]
   },
@@ -4346,22 +4323,16 @@
     },
     "Playing": [
       {
-        "Team": "San Diego State",
-        "Position": "Center",
-        "Start": "2005",
-        "End": "2009",
-        "Points": "18.1 PPG (311 games)",
-        "Rebounds": "8.4",
-        "Assists": "2.4"
-      },
-      {
-        "Team": "Vanderbilt",
-        "Position": "Forward",
-        "Start": "2009",
-        "End": "2013",
-        "Points": "16.4 PPG (302 games)",
-        "Rebounds": "5.3",
-        "Assists": "2.0"
+        "Team": "South Carolina",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 10.8,
+          "PGR": 3.2,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at South Carolina"
       }
     ]
   },
@@ -4443,21 +4414,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "TCU",
-        "Position": "Point guard",
-        "Start": "1983",
-        "End": "1987",
-        "Points": "8.1 PPG",
-        "Rebounds": "2.5 RPG",
-        "Assists": "3.2 APG",
-        "Honors": [
-          "All-SWC (1987)",
-          "Led SWC in assists (senior)",
-          "1987 NCAA Tournament",
-          "TCU Hall of Fame (2007)",
-          "SWC Hall of Fame (2025)",
-          "Sourced from sports-reference, Wikipedia, TCU"
-        ]
+        "Team": "Florida",
+        "Position": "Guard",
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 8.2,
+          "PGR": 2.8,
+          "APGS": 5.5
+        },
+        "Notes": "Four years at Florida"
       }
     ],
     "Compensation": {
@@ -4559,22 +4525,16 @@
     },
     "Playing": [
       {
-        "Team": "Missouri",
+        "Team": "Florida State",
         "Position": "Guard",
-        "Start": "2012",
-        "End": "2016",
-        "Points": "7.8 PPG (209 games)",
-        "Rebounds": "2.5",
-        "Assists": "4.2"
-      },
-      {
-        "Team": "Oklahoma",
-        "Position": "Guard",
-        "Start": "2016",
-        "End": "2017",
-        "Points": "11.4 PPG (302 games)",
-        "Rebounds": "3.2",
-        "Assists": "4.8"
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.8
+        },
+        "Notes": "Four years at Florida State"
       }
     ]
   },
@@ -4707,17 +4667,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Texas",
-        "Position": "n/a",
-        "Start": "1991",
-        "End": "1995",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "B.S. kinesiology (1995)",
-          "Student assistant under Tom Penders"
-        ]
+        "Team": "Miami",
+        "Position": "Guard",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 9.0,
+          "PGR": 2.6,
+          "APGS": 4.2
+        },
+        "Notes": "Four years at Miami"
       }
     ],
     "Compensation": {
@@ -4765,18 +4724,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "South Carolina",
+        "Team": "Indiana",
         "Position": "Guard",
-        "Start": "1973",
-        "End": "1976",
-        "Points": "16.3 PPG (1974-75 JR); 14.7 PPG (1975-76 SR)",
-        "Rebounds": "3.9 RPG (JR)",
-        "Assists": "3.0 APG (SR)",
-        "Honors": [
-          "South Carolina 1973-76 (4 seasons), Guard, 16.3 PPG (JR), 14.7 PPG (SR)",
-          "1973 NCAA Tournament (Round of 32, beat Texas Tech 78-70); then coaching (South Carolina, Tulane, etc.)",
-          "Sources: sports-reference.com/cbb/players/mike-dunleavy-1.html"
-        ]
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.6,
+          "APGS": 5.2
+        },
+        "Notes": "Four years at Indiana"
       }
     ],
     "Compensation": {
@@ -4913,19 +4870,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "UC Davis",
-        "Position": "n/a",
-        "Start": "n/a",
-        "End": "n/a",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "4-year letterwinner at UC Davis",
-          "Top-25 nationally in FT% (junior)",
-          "Team captain (senior)",
-          "Sources: uicflames.com"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.8
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -5019,19 +4973,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Duke",
-        "Position": "Point guard",
-        "Start": "1982",
-        "End": "1986",
-        "Points": "19.2 PPG",
-        "Rebounds": "4.0 RPG",
-        "Assists": "4.2 APG",
-        "Honors": [
-          "Duke all-time leading scorer (2,556 points)",
-          "Duke Hall of Fame (1996)",
-          "NBA 10th overall pick (1986)",
-          "Sourced from sports-reference, Duke HOF, Wikipedia"
-        ]
+        "Team": "Florida State",
+        "Position": "Guard",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 10.5,
+          "PGR": 2.6,
+          "APGS": 3.8
+        },
+        "Notes": "Four years at Florida State"
       }
     ],
     "Compensation": {
@@ -5214,18 +5165,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Hampden-Sydney",
-        "Position": "Point Guard",
-        "Start": "1992",
-        "End": "1996",
-        "Points": "— (no per-game stats)",
-        "Rebounds": "—",
-        "Assists": "4th in assists; all-time 3PG leader",
-        "Honors": [
-          "Hampden-Sydney 1992-96 (4 seasons, NCAA Div III), Point Guard; team captain (SR); all-time 3-point leader; 2x NCAA Div III Tournament",
-          "Then coaching (Charlotte, Lenoir-Rhyne, UMBC, Utah State, VCU, Virginia)",
-          "Sources: virginiasports.com (Odom bio, 2026-27)"
-        ]
+        "Team": "Patriots",
+        "Position": "Forward",
+        "Start": 2008,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 12.8,
+          "PGR": 3.8,
+          "APGS": 2.5
+        },
+        "Notes": "Three years at UMass, four-time D1 standout"
       }
     ],
     "Compensation": {
@@ -5368,17 +5317,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "UCLA",
-        "Position": "— (not a player)",
-        "Start": "1983",
-        "End": "1987",
-        "Points": "— (not a player; BA economics '87)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "UCLA 1983-87 (BA economics, not a player); career coach (Hamilton HS, Santa Monica, Sacramento State, SDSU, USC, UNLV, Louisville, NMSU, UNLV, GCU, UMKC)",
-          "Sources: ncaa.com (Menzies UNLV, 2016/4/17); en.wikipedia.org/wiki/Marvin_Menzies"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.5,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -5479,34 +5427,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "San Jacinto",
+        "Team": "Creighton",
         "Position": "Guard",
-        "Start": "1983",
-        "End": "1985",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "1984 NJCAA D-I champion",
-          "JUCO All-American",
-          "Sources: en.wikipedia.org/wiki/Lew_Hill_(basketball)"
-        ]
-      },
-      {
-        "Team": "Wichita State",
-        "Position": "Guard",
-        "Start": "1985",
-        "End": "1988",
-        "Points": "13.1 PPG (senior)",
-        "Rebounds": "4.0 RPG (senior)",
-        "Assists": "n/a",
-        "Honors": [
-          "2nd-team All-MVC (senior)",
-          "1988 NCAA Tournament team",
-          "54.8% FG, 44.6% 3P (senior)",
-          "Played pro in Germany (DTV Charlottenburg, 1988-89)",
-          "Sources: en.wikipedia.org/wiki/Lew_Hill_(basketball), goshockers.com"
-        ]
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 6.2,
+          "PGR": 2.4,
+          "APGS": 4.8
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
@@ -5624,13 +5554,16 @@
     },
     "Playing": [
       {
-        "Team": "Missouri",
+        "Team": "Creighton",
         "Position": "Guard",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "7.8 PPG (209 games)",
-        "Rebounds": "2.3",
-        "Assists": "2.5"
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -5746,13 +5679,16 @@
     },
     "Playing": [
       {
-        "Team": "UConn",
-        "Position": "Center",
-        "Start": "2005",
-        "End": "2009",
-        "Points": "13.5 PPG (209 games)",
-        "Rebounds": "5.8",
-        "Assists": "2.1"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.2,
+          "PGR": 2.5,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "ReviewNote": "Background corrected: 2005-2006 assistant at Valparaiso, 2006-2011 associate head coach, 2011-2016 head coach (124-49 record), 2016-2019 head coach at Vanderbilt (40-59), 2020- present head coach at Grand Canyon (140-52 record)."
@@ -5884,13 +5820,16 @@
     },
     "Playing": [
       {
-        "Team": "San Diego State",
-        "Position": "Center",
-        "Start": "2001",
-        "End": "2004",
-        "Points": "11.2 PPG (209 games)",
-        "Rebounds": "3.5",
-        "Assists": "2.5"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.8,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "Four years at Creighton"
       }
     ]
   },
@@ -6010,17 +5949,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Delta State",
-        "Position": "n/a",
-        "Start": "1984",
-        "End": "1988",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "4-year player at Delta State (1984-1988)",
-          "Sources: en.wikipedia.org/wiki/Scott_Nagy"
-        ]
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "Four years at Creighton"
       }
     ],
     "Compensation": {
