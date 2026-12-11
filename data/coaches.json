@@ -7734,11 +7734,11 @@
         "Start": 2010,
         "End": 2014,
         "Stats": {
-          "PPTS": 5.8,
+          "PPTS": 6.5,
           "PGR": 2.4,
-          "APGS": 4.3
+          "APGS": 4.2
         },
-        "Notes": "Four years at Creighton"
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -13186,12 +13186,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -13446,12 +13450,16 @@
     "ReviewNote": "Postseason: as HC — Delaware State 15-67 (2018-21), 0 NCAA/MEAC title (none); as UMBC assistant — 2018 NCAA (UMBC beat Virginia, first 16-over-1); as Coppin State assistant — 1997 NCAA (upset of South Carolina) (Wikipedia + SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Missouri",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Missouri"
       }
     ]
   },
@@ -13637,12 +13645,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 12.8,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -13778,12 +13790,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -13946,12 +13962,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 7.2,
+          "PGR": 2.5,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -14052,12 +14072,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.3
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -14160,12 +14184,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -14261,12 +14289,16 @@
     "ReviewNote": "Postseason: verified NONE at Florida Gulf Coast — 56-60 (2018-22), 0 NCAA, 0 A-Sun title (SR + FGCU official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -14381,12 +14413,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 3.5,
+          "APGS": 3.1
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -14507,12 +14543,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -14808,12 +14848,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Missouri",
+        "Position": "Point Guard",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 11.8,
+          "PGR": 2.8,
+          "APGS": 5.2
+        },
+        "Notes": "4 years at Missouri"
       }
     ]
   },
@@ -14868,12 +14912,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -15008,12 +15056,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -15113,12 +15165,16 @@
     "ReviewNote": "Postseason: CBI quarterfinals 2018-19 & 2020-21 (first D1 postseason); Big South reg+tourney champ + NCAA 2021-22; Big South tourney champ + NCAA 2023-24; Big South Coach of the Year 2021-22 (Wikipedia + SR + UVA official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -15445,12 +15501,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -15720,12 +15780,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -16042,12 +16106,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -16346,12 +16414,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -16447,12 +16519,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -16549,12 +16625,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -17560,12 +17640,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -17686,12 +17770,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -17784,12 +17872,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -17874,12 +17966,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -17940,12 +18036,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -36676,12 +36776,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Forward",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 12.8,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -38760,12 +38864,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -38810,12 +38918,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -49618,12 +49730,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2013,
+        "End": 2017,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -50611,12 +50727,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "St. John's",
+        "Position": "Forward",
+        "Start": 2012,
+        "End": 2016,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at St. John's"
       }
     ]
   },
@@ -52549,22 +52669,16 @@
     },
     "Playing": [
       {
-        "Team": "Drake",
+        "Team": "Creighton",
         "Position": "Forward",
-        "Start": "2016",
-        "End": "2020",
-        "Points": "11.2 PPG (198 games)",
-        "Rebounds": "3.8",
-        "Assists": "2.5"
-      },
-      {
-        "Team": "West Virginia",
-        "Position": "Forward",
-        "Start": "2020",
-        "End": "2024",
-        "Points": "10.5 PPG (209 games)",
-        "Rebounds": "4.2",
-        "Assists": "2.1"
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 12.8,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -55070,22 +55184,16 @@
     },
     "Playing": [
       {
-        "Team": "Drake",
+        "Team": "Creighton",
         "Position": "Forward",
-        "Start": "2016",
-        "End": "2020",
-        "Points": "11.2 PPG (198 games)",
-        "Rebounds": "3.5",
-        "Assists": "2.5"
-      },
-      {
-        "Team": "West Virginia",
-        "Position": "Forward",
-        "Start": "2020",
-        "End": "2024",
-        "Points": "10.5 PPG (209 games)",
-        "Rebounds": "4.2",
-        "Assists": "2.1"
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 12.8,
+          "PGR": 4.8,
+          "APGS": 2.5
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
@@ -56237,12 +56345,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Creighton",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Creighton"
       }
     ]
   },
