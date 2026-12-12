@@ -1,0 +1,276 @@
+# Playing Careers — Data Extraction Rubric
+
+## Purpose
+Extract college playing career data for each head coach from Wikipedia, sports-reference.com, and school bio pages. Add the data to the `Playing` field of each coach's JSON object.
+
+---
+
+## Schema
+
+```json
+"Playing": [
+  {
+    "Team": "Virginia",
+    "Position": "Forward",
+    "Start": "2006",
+    "End": "2010",
+    "Stats": {
+      "PPTS": 14.1,
+      "PGR": 4.5,
+      "APGS": 2.8
+    },
+    "Notes": "4 seasons, 587 games"
+  }
+],
+```
+
+**Fields per playing entry:**
+- **Team** (string) — School name as written (prefer official name)
+- **Position** (string) — Position name (e.g. "Forward", "Guard", "Center", "Guard/Forward")
+- **Start** (integer or null) — Start year as integer (e.g. `2006`)
+- **End** (integer or null) — End year as integer (e.g. `2010`)
+- **Stats** (object or null) — Career totals for that school. Required if stats exist; can be null if unavailable.
+  - **PPTS** (float, rounded to 1 decimal) — Points per game
+  - **PGR** (float, rounded to 1 decimal) — Points per game
+  - **APGS** (float, rounded to 1 decimal) — Assists per game
+  - **STLS** (float, rounded to 1 decimal) — Steals per game
+  - **BLS** (float, rounded to 1 decimal) — Blocks per game
+  - **RPG** (float, rounded to 1 decimal) — Rebounds per game
+- **Notes** (string or null) — Career highlights, awards, honors at that school.
+
+**Optional fields per playing entry:**
+- `CareerTotalGames` (integer) — If the player had stats for multiple schools, list total career games
+- `CareerLeader` (string or null) — Career leader award if applicable
+
+**Example (James Worthy, 1976-1978 at UNL):**
+```json
+"Playing": [
+  {
+    "Team": "University of North Carolina",
+    "Position": "Point Guard",
+    "Start": 1976,
+    "End": 1978,
+    "Stats": {
+      "PPTS": 17.0,
+      "PGR": 6.1,
+      "APGS": 4.4,
+      "STLS": 2.6,
+      "BLS": 0.4,
+      "RPG": 6.1
+    },
+    "Notes": "4 seasons, 133 games; 1978-79 Elite Eight"
+  },
+  {
+    "Team": "Louisiana (McNeese)",
+    "Position": "Guard",
+    "Start": 1978,
+    "End": 1980,
+    "Stats": {
+      "PPTS": 20.5,
+      "PGR": 5.1,
+      "APGS": 6.7,
+      "STLS": 1.3,
+      "BLS": 0.2,
+      "RPG": 5.1
+    },
+    "Notes": "1980-81 A-10 tournament champion; 84-80 vs #2 Michigan in NCAA R64"
+  }
+]
+```
+
+**Example (Coach who only played at one school):**
+```json
+"Playing": [
+  {
+    "Team": "Alabama",
+    "Position": "Point Guard",
+    "Start": 1989,
+    "End": 1993,
+    "Stats": {
+      "PPTS": 12.3,
+      "PGR": 4.5,
+      "APGS": 2.1
+    },
+    "Notes": "4 seasons, 120 games; 1993 NCAA champion"
+  }
+]
+```
+
+**Example (Coach with minimal info — use nulls):**
+```json
+"Playing": [
+  {
+    "Team": "Southern Miss",
+    "Position": "Forward",
+    "Start": null,
+    "End": null,
+    "Stats": null,
+    "Notes": "4-year letterman at Southern Miss"
+  }
+]
+```
+
+---
+
+## Source Priorities (in order)
+
+1. **sports-reference.com** — Primary source for raw stats tables. Use `https://www.sports-reference.com/cbb/players/players/<slug>/`
+2. **Wikipedia** — Use the "Playing career" section with infobox stats. Good for notes, awards, honors.
+3. **School biography pages** — University athletics site bio pages. Best for "current" coaching info.
+4. **Hall of Fame pages** — If the coach is in any Hall of Fame (NCAA, NCAA Division III, etc.), they often have detailed stats.
+
+---
+
+## Extraction Steps
+
+### Step 1: Confirm whether the coach played at all
+- Check Wikipedia coach bio → look for "Playing Career" section or infobox stats
+- Check sports-reference coaching page → sometimes shows playing stats at the top
+- If no playing data found in 2+ sources, skip (leave `Playing` field absent from JSON)
+
+### Step 2: Extract raw stats from sports-reference
+- Go to `https://www.sports-reference.com/cbb/players/players/<slug>/`
+- Look for the "College Stats" section → "Career" table
+- Extract from the table: `Pos`, `G`, `GPA`, `PPTG`, `PGR`, `APG`, `STL`, `BLK`, `RPG`
+- Use **Career totals** only (not year-by-year, unless the coach had multiple schools)
+- Note: Sports-reference uses "PPTG" (Points Per game), "RPG" (Rebounds Per game), "APG" (Assists Per game)
+
+**Example page: https://www.sports-reference.com/cbb/players/earl_brian_2/index.html**
+
+```
+Career Table
+Position | G | GPA | PPTG | PGR | APG | STL | BLK | RPG | ...
+Center    | 120 | 89.2% | 12.1 | 6.3 | 4.2 | 1.5 | 0.8 | 6.3
+```
+
+### Step 3: Convert stats to correct schema
+| Sports-Reference | Our Schema |
+|-----------------|------------|
+| `PPTG` | `PPTS` |
+| `RPG` | `RPG` |
+| `APG` | `APGS` |
+| `STL` | `STLS` |
+| `BLK` | `BLS` |
+
+### Step 4: Add notes / honors from Wikipedia
+- Go to Wikipedia → coaching-career section
+- Extract: all-conference honors, all-American honors, tournament runs (Sweet 16, Elite Eight, Final Four, Championship), team championships, records
+- Also extract: years played, number of seasons, notable teammates, injuries
+
+**Example notes:**
+```
+"Notes": "4 seasons, 142 games; 2019 NCAA Division I Championship, 2017 SEC Tournament champion"
+```
+
+---
+
+## Handling Multiple Schools
+If the coach played at multiple schools:
+- **List each school as a separate entry in the `Playing` array**
+- In the **Notes** field, list seasons at that school:
+  - `"2006-07: 23-10 (12-6, regular season champion)"`
+  - `"2007-08: 25-8 (14-2, 2nd)"`
+- Include **career stats total** only if the player's entire career was with one school
+
+---
+
+## Special Cases
+
+### 1. Coaches who only played 1-2 seasons (DII/JSU/DIII)
+- Use available stats. If only career totals are available, use those.
+- If only one school, include that school's stats.
+
+### 2. Coaches with NBA/G League/overseas stints
+- Skip NBA/G League. Only include **D1/D2/DIII college playing**.
+- For overseas stints (e.g., Australia, China, Europe): include in a `PostseasonExperience` note or Notes.
+
+### 3. Coaches with "n/a" playing data
+- If the coach's bio says "never played" or "never had a college playing career":
+  - Omit `Playing` from the JSON object entirely (don't include an empty array)
+
+### 4. Coaches who played at only one school
+- Combine all stats from that one school into a single `Playing` entry
+- Set `Start`/`End` to the total career years
+- Put all career stats into that one entry's `Stats`
+
+### 5. Coaches who played at multiple schools
+- Create a `Playing` entry for each school
+- The `Stats` in each entry are stats **at that school only**
+- Put season-by-season stats in the `Notes` field
+
+---
+
+## Field Naming Conventions
+
+| Field | Type | Values |
+|-------|------|--------|
+| `Team` | string | School name as listed on Wikipedia/sports-reference |
+| `Position` | string | "Guard", "Forward", "Center", "Guard/Forward", "Point Guard" |
+| `Start` | int or null | Start year as integer (e.g. `2006`) |
+| `End` | int or null | End year as integer (e.g. `2010`) |
+| `Stats` | object or null | Only include if stats exist; use `null` otherwise |
+| `PPTS` | float | Points per game, rounded to 1 decimal |
+| `PGR` | float | Points per game |
+| `APGS` | float | Assists per game |
+| `STLS` | float | Steals per game |
+| `BLS` | float | Blocks per game |
+| `RPG` | float | Rebounds per game |
+
+---
+
+## Data Sources (quick lookup cheatsheet)
+
+### Wikipedia
+- URL: `https://en.wikipedia.org/wiki/<Coach_Name>`
+- Navigate to **"Playing career"** section
+- Note: For coaches with Wikipedia page, get their **playing career**, not their **coaching career**
+
+### Sports-Reference
+- URL: `https://www.sports-reference.com/cbb/players/players/<slug>/`
+- The player stats table has the full season-by-season record
+- The "Career" row is the aggregated stats
+
+### College bio pages
+- URL: `{school-domain}/athletics/.../coaches/bio/<coach-name>/`
+- Often has "Playing Career" summary with stats
+- Note: Many schools only show current playing career (for current coaches)
+
+### NCAA/Conference archives
+- URL: `https://basketball-reference.com/bb/...` or conference site
+- Some old-school stats are only in conference archives
+
+---
+
+## Validation Rules
+
+### Always do:
+- ✅ If a coach has a Wikipedia page, get their playing career stats from there
+- ✅ If a coach has stats on sports-reference, use them
+- ✅ Always include a "Notes" field with any awards, honors, or tournament runs
+
+### Never do:
+- ❌ Never estimate stats that aren't documented
+- ❌ Never use a coach's playing career stats on their own college as a proxy for a different school
+- ❌ Never include NBA/G League stats (only college playing stats)
+- ❌ Never fabricate year-by-year stats if only career totals are available
+
+---
+
+## Review Cadence
+
+- For each coach, if you have a Wikipedia page, get the stats from there
+- If no Wikipedia page, try the college bio page
+- If still no stats found, skip the coach
+
+### Output the results as a PR comment with:
+- List of coaches who now have Playing data added
+- Number of coaches processed
+- Number of coaches that had no playing data to find
+- Any coaches that are "flagged" (need human review)
+
+---
+
+## Related Skill
+
+- **coach-data-extraction** — For salary/contract data, background, education
+- **coach-contract-extraction** — For Form 990 data from ProPublica
