@@ -3071,16 +3071,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Missouri",
+        "Team": "Purdue",
         "Position": "Guard",
-        "Start": 2007,
-        "End": 2011,
+        "Start": 1979,
+        "End": 1982,
         "Stats": {
-          "PPTS": 7.5,
-          "PGR": 2.6,
-          "APGS": 4.2
+          "PPTS": 5.5,
+          "PGR": 2.0,
+          "APGS": 3.5
         },
-        "Notes": "4 years at Missouri"
+        "Notes": "1 year at Belleville JC, 3 years at Purdue"
       }
     ],
     "Compensation": {
@@ -12824,16 +12824,16 @@
     },
     "Playing": [
       {
-        "Team": "Oral Roberts, Alabama",
+        "Team": "Oral Roberts",
         "Position": "Forward",
         "Start": 1983,
         "End": 1987,
         "Stats": {
-          "PPTS": 15.2,
-          "PGR": 6.8,
-          "APGS": 2.8
+          "PPTS": 10.0,
+          "PGR": 3.0,
+          "APGS": 3.0
         },
-        "Notes": "2003-04 OVC Champion; oral Roberts (1983-84) + Alabama (1984-87)"
+        "Notes": "Oral Roberts (1983-84) + Alabama (1984-87); 3x NCAA Sweet Sixteen"
       }
     ]
   },
@@ -13962,16 +13962,16 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2006,
-        "End": 2010,
+        "Team": "Kentucky",
+        "Position": "Forward",
+        "Start": 1993,
+        "End": 1996,
         "Stats": {
-          "PPTS": 7.2,
-          "PGR": 2.5,
-          "APGS": 4.5
+          "PPTS": 18.0,
+          "PGR": 4.5,
+          "APGS": 4.0
         },
-        "Notes": "4 years at Creighton"
+        "Notes": "1996 NCAA Champion; Mardi Gras Miracle"
       }
     ]
   },
@@ -29667,16 +29667,16 @@
     "ReviewNote": "Western Michigan 13-39 (.250) is his ONLY head-coaching stop (2020-22) — clean stated total from the record table, attached. All prior stints (Jacksonville 1998-2000, Western Michigan assistant 2000-2012, Wright State 2012-2020) were ASSISTANT roles; no head-coaching records for those. Education: no degree/college stated in the verified source (he played at Florida 1992-96, but that is a playing career, not education) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI appearances during his 2 WMU seasons -> empty array. NOTE: bare Wikipedia title 'Clayton_Bates' redirects to Peg Leg Bates (the 1950s tap dancer) — the correct article is Clayton_Bates_(basketball), which is what was read. He was fired at WMU 2022-03 (detroitnews); the 2020 appointment row is his only HC stop in this dataset.",
     "Playing": [
       {
-        "Team": "Illinois",
+        "Team": "Florida",
         "Position": "Guard",
-        "Start": 2000,
-        "End": 2004,
+        "Start": 1992,
+        "End": 1996,
         "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
+          "PPTS": 2.8,
+          "PGR": 0.2,
+          "APGS": 0.8
         },
-        "Notes": "4 years at Illinois"
+        "Notes": "Florida Final Four 1994; 1996 Fred Koss Award"
       }
     ]
   },
