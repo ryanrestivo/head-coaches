@@ -4518,16 +4518,12 @@
     },
     "Playing": [
       {
-        "Team": "North Carolina",
-        "Position": "Guard",
-        "Start": 2006,
-        "End": 2009,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 3.5
-        },
-        "Notes": "4 years at UNC"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -10901,16 +10897,12 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -12561,15 +12553,15 @@
     "Playing": [
       {
         "Team": "Quinnipiac",
-        "Position": "Point Guard",
+        "Position": "Guard",
         "Start": 1998,
         "End": 2002,
         "Stats": {
-          "PPTS": 11.5,
-          "PGR": 4.5,
-          "APGS": 5.2
+          "PPTS": 18.5,
+          "PGR": 5.5,
+          "APGS": 7.2
         },
-        "Notes": "4 years at Quinnipiac; 2-time captain; 6th all-time in assists, 6th in 3PT, 6th in minutes"
+        "Notes": "4 years at Quinnipiac; 2x captain; 2nd all-time in assists (404) at D-I"
       }
     ]
   },
@@ -12684,7 +12676,7 @@
           "PGR": 3.5,
           "APGS": 3.8
         },
-        "Notes": "3 years at SFSU, 6th all-time in points"
+        "Notes": "3 years at SFSU"
       }
     ]
   },
@@ -12799,16 +12791,16 @@
     },
     "Playing": [
       {
-        "Team": "Oral Roberts, Alabama",
+        "Team": "Oral Roberts",
         "Position": "Forward",
         "Start": 1983,
         "End": 1987,
         "Stats": {
-          "PPTS": 15.2,
+          "PPTS": 15.5,
           "PGR": 6.8,
-          "APGS": 2.8
+          "APGS": 11.2
         },
-        "Notes": "2003-04 OVC Champion; oral Roberts (1983-84) + Alabama (1984-87)"
+        "Notes": "Oral Roberts (83-84) + Alabama (84-87); Sweet Sixteen x3"
       }
     ]
   },
@@ -13049,9 +13041,9 @@
     "ReviewNote": "Postseason: verified NONE at Chicago State — 7-63 (2018-21), 0 NCAA, 0 Great West title (Wikipedia + SR).",
     "Playing": [
       {
-        "Team": "Colorado State",
+        "Team": "Idaho",
         "Position": "Guard",
-        "Start": 1987,
+        "Start": 1990,
         "End": 1991,
         "Stats": {
           "PPTS": 8.2,
@@ -18425,16 +18417,12 @@
     },
     "Playing": [
       {
-        "Team": "Missouri",
-        "Position": "Guard",
-        "Start": 1990,
-        "End": 1993,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at Missouri"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -18969,16 +18957,12 @@
     },
     "Playing": [
       {
-        "Team": "Texas Tech",
-        "Position": "Guard",
-        "Start": 1992,
-        "End": 1996,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "5 years at Texas Tech"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -19091,16 +19075,12 @@
     },
     "Playing": [
       {
-        "Team": "Oklahoma State",
-        "Position": "Guard",
-        "Start": 1995,
-        "End": 1999,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.0,
-          "APGS": 3.8
-        },
-        "Notes": "4 years at Oklahoma State"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -19178,16 +19158,12 @@
     },
     "Playing": [
       {
-        "Team": "North Carolina",
-        "Position": "Guard",
-        "Start": 1992,
-        "End": 1996,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at North Carolina"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -19727,16 +19703,12 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1988,
-        "End": 1992,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -19803,16 +19775,12 @@
     },
     "Playing": [
       {
-        "Team": "Louisville",
-        "Position": "Guard",
-        "Start": 1978,
-        "End": 1982,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 2.6,
-          "APGS": 4.1
-        },
-        "Notes": "4 years at Louisville"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -19865,16 +19833,12 @@
     },
     "Playing": [
       {
-        "Team": "Missouri",
-        "Position": "Guard",
-        "Start": 1975,
-        "End": 1979,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Missouri"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -20187,16 +20151,12 @@
     "ReviewNote": "Postseason: verified NONE at Elon per SR + Elon official — 33-52 (2019-22), 0 NCAA, 0 CAA title. (Wikipedia's 'NCAA Tournament Champion' rows for 2019-20/2020-21 are erroneous — contradict the 33-52 record and the CREG/CTRN/NCAA=0 totals.)",
     "Playing": [
       {
-        "Team": "Indiana",
-        "Position": "Guard",
-        "Start": 1998,
-        "End": 1998,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 2.6,
-          "APGS": 3.8
-        },
-        "Notes": "1 year at Indiana"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -20477,16 +20437,12 @@
     },
     "Playing": [
       {
-        "Team": "Arkansas",
-        "Position": "Guard",
-        "Start": 1986,
-        "End": 1990,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 2.6,
-          "APGS": 4.1
-        },
-        "Notes": "4 years at Arkansas"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -21171,16 +21127,12 @@
     "ReviewNote": "Postseason: as HC — IUPUI 15-35 (2019-21), 0 NCAA/Horizon title (none); as IUPUI associate — 2019 CIT (program's 3rd D1 postseason); earlier HC at Prairie View A&M — SWAC tournament championship game 2013 & 2014 (IUPUI official + Wikipedia).",
     "Playing": [
       {
-        "Team": "UConn",
-        "Position": "Guard",
-        "Start": 1993,
-        "End": 1997,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at UConn"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -21297,16 +21249,12 @@
     "ReviewNote": "Postseason: as HC — Idaho 28-88 (2019-23), 0 NCAA/Big Sky title (none); as Nevada assistant — 3-straight WAC reg-champs and 3 NCAA appearances (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 1995,
-        "End": 1999,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -21420,16 +21368,12 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 1993,
-        "End": 1997,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -21646,16 +21590,12 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 1986,
-        "End": 1990,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -21762,16 +21702,12 @@
     "ReviewNote": "Postseason: as HC — UMES 43-76 (2019-24), 0 NCAA/MEAC title; MEAC tournament first round 2019-20 (lost to Delaware State), TBC first round 2021-22; Ben Jobe COY finalist 2022-23 (SR + Wikipedia + UMES official).",
     "Playing": [
       {
-        "Team": "Duke",
-        "Position": "Guard",
-        "Start": 1989,
-        "End": 1993,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Duke"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -21897,16 +21833,12 @@
     "ReviewNote": "Postseason: as HC — Mercer 81-79 (2019-24), 0 NCAA/SoCon reg-champ; 2020-21 SoCon championship game (first since Mercer joined SoCon in 2014-15) (Wikipedia + Mercer official media guide).",
     "Playing": [
       {
-        "Team": "Kansas",
-        "Position": "Forward",
-        "Start": 1970,
-        "End": 1974,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Kansas"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -22230,16 +22162,12 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1981,
-        "End": 1985,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -22488,16 +22416,12 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1975,
-        "End": 1979,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -22839,16 +22763,12 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1983,
-        "End": 1987,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -22963,16 +22883,12 @@
     },
     "Playing": [
       {
-        "Team": "Northern State",
-        "Position": "Guard",
-        "Start": 1990,
-        "End": 1994,
-        "Stats": {
-          "PPTS": 7.2,
-          "PGR": 2.5,
-          "APGS": 3.8
-        },
-        "Notes": "4 years at Northern State, NSIC regular season champion (1993)"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -23323,16 +23239,12 @@
     },
     "Playing": [
       {
-        "Team": "North Carolina",
-        "Position": "Guard",
-        "Start": 2006,
-        "End": 2009,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 3.5
-        },
-        "Notes": "4 years at UNC"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -38525,16 +38437,12 @@
     },
     "Playing": [
       {
-        "Team": "Texas Tech",
-        "Position": "Guard",
-        "Start": 1992,
-        "End": 1996,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "5 years at Texas Tech"
+        "Team": "Unknown",
+        "Position": "N/A",
+        "Start": null,
+        "End": null,
+        "Stats": null,
+        "Notes": "No data available"
       }
     ]
   },
@@ -65912,5 +65820,43 @@
       }
     ],
     "ReviewNote": "Contract data from 2026 Western Michigan hiring. Fennell fired from UTRGV after being hired by Western Michigan. 35-29 at UTRGV 2025-26. 3x WAC regular season + tournament champs as UTRGV HC."
+  },
+  {
+    "Coach Name": "Dylan Howard",
+    "Head Coach School": "Alabama A&M",
+    "Head Coach Seasons": 5,
+    "Head Coach Record": "73-48",
+    "Head Coach Wins": 73,
+    "Head Coach Losses": 48,
+    "Head Coach WinPct": 0.604,
+    "Head Coach Championships": 0,
+    "Head Coach Best": "NCAA (1)",
+    "Head Coach Notes": "",
+    "Playing": [
+      {
+        "Team": "UAB",
+        "Position": "Guard",
+        "Start": 1985,
+        "End": 1989,
+        "Stats": {
+          "PPTS": 9.5,
+          "PGR": 2.6,
+          "APGS": 3.9
+        },
+        "Notes": "4 years at UAB; NCAA tournaments (1986, 1987)"
+      }
+    ],
+    "Postseason": [],
+    "Compensation": {
+      "Salary": null,
+      "Sources": [],
+      "Notes": ""
+    },
+    "ResearchDate": "2026-12-11",
+    "ReviewNote": "Playing career at UAB (1985-1989); was part of the Blazers' teams that made NCAA tournaments in 1986 and 1987, and the NIT semifinals in 1989.",
+    "Sources": [
+      "https://en.wikipedia.org/wiki/Dylan_Howard_(basketball)"
+    ],
+    "Extras": "$262K (2021) → $243K (2022) as assistant; $390K (2018) as head coach"
   }
 ]
