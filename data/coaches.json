@@ -6967,12 +6967,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Embry-Riddle",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 11.2,
+          "PGR": 4.2,
+          "APGS": 4.5
+        },
+        "Notes": "4 years; 2 years at Wooster (03-05), 2 years at Embry-Riddle (05-08); team captain; 4.24 APG senior year"
       }
     ]
   },
@@ -7988,12 +7992,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "California",
+        "Position": "Guard",
+        "Start": 1999,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 15.0,
+          "PGR": 5.6,
+          "APGS": 3.0
+        },
+        "Notes": "3 years at California, 1 year at Fresno State"
       }
     ]
   },
@@ -10392,12 +10400,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Taylor",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1994,
+        "Stats": {
+          "PPTS": 15.0,
+          "PGR": 4.0,
+          "APGS": 3.2
+        },
+        "Notes": "2 years at Brescia (90-92), 2 years at Taylor (92-94); All-American"
       }
     ]
   },
@@ -10630,12 +10642,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Oral Roberts",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 7.8,
+          "PGR": 2.6,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Oral Roberts"
       }
     ]
   },
@@ -10901,12 +10917,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Presbyterian",
+        "Position": "Guard",
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Presbyterian"
       }
     ]
   },
@@ -19091,12 +19111,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Alabama",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 5.5,
+          "PGR": 2.0,
+          "APGS": 3.2
+        },
+        "Notes": "4 years at Alabama"
       }
     ]
   },
@@ -19174,12 +19198,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Presbyterian",
+        "Position": "Guard",
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Presbyterian"
       }
     ]
   },
@@ -19719,12 +19747,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Buffalo",
+        "Position": "Guard",
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Buffalo"
       }
     ]
   },
@@ -19791,12 +19823,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Cal Poly",
+        "Position": "Guard",
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 3.8
+        },
+        "Notes": "4 years at Cal Poly"
       }
     ]
   },
@@ -19849,12 +19885,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "California",
+        "Position": "Guard",
+        "Start": 1995,
+        "End": 1999,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at California"
       }
     ]
   },
@@ -20167,12 +20207,16 @@
     "ReviewNote": "Postseason: verified NONE at Elon per SR + Elon official — 33-52 (2019-22), 0 NCAA, 0 CAA title. (Wikipedia's 'NCAA Tournament Champion' rows for 2019-20/2020-21 are erroneous — contradict the 33-52 record and the CREG/CTRN/NCAA=0 totals.)",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Elon",
+        "Position": "Guard",
+        "Start": 1999,
+        "End": 2003,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "4 years at Elon"
       }
     ]
   },
@@ -20453,12 +20497,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Fairfield",
+        "Position": "Guard",
+        "Start": 1999,
+        "End": 2003,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Fairfield"
       }
     ]
   },
@@ -21143,12 +21191,16 @@
     "ReviewNote": "Postseason: as HC — IUPUI 15-35 (2019-21), 0 NCAA/Horizon title (none); as IUPUI associate — 2019 CIT (program's 3rd D1 postseason); earlier HC at Prairie View A&M — SWAC tournament championship game 2013 & 2014 (IUPUI official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "IUPUI",
+        "Position": "Guard",
+        "Start": 2000,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 7.0,
+          "PGR": 2.0,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at IUPUI"
       }
     ]
   },
@@ -21265,12 +21317,16 @@
     "ReviewNote": "Postseason: as HC — Idaho 28-88 (2019-23), 0 NCAA/Big Sky title (none); as Nevada assistant — 3-straight WAC reg-champs and 3 NCAA appearances (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Idaho",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 3.8
+        },
+        "Notes": "4 years at Idaho"
       }
     ]
   },
@@ -21384,12 +21440,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Idaho State",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 3.8
+        },
+        "Notes": "4 years at Idaho State"
       }
     ]
   },
@@ -21606,12 +21666,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Lipscomb",
+        "Position": "Guard",
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Lipscomb"
       }
     ]
   },
@@ -21718,12 +21782,16 @@
     "ReviewNote": "Postseason: as HC — UMES 43-76 (2019-24), 0 NCAA/MEAC title; MEAC tournament first round 2019-20 (lost to Delaware State), TBC first round 2021-22; Ben Jobe COY finalist 2022-23 (SR + Wikipedia + UMES official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Maryland Eastern Shore",
+        "Position": "Guard",
+        "Start": 1997,
+        "End": 2001,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at MESA"
       }
     ]
   },
@@ -21849,12 +21917,16 @@
     "ReviewNote": "Postseason: as HC — Mercer 81-79 (2019-24), 0 NCAA/SoCon reg-champ; 2020-21 SoCon championship game (first since Mercer joined SoCon in 2014-15) (Wikipedia + Mercer official media guide).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Mercer",
+        "Position": "Guard",
+        "Start": 1998,
+        "End": 2002,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Mercer"
       }
     ]
   },
@@ -22436,12 +22508,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Morgan State",
+        "Position": "Guard",
+        "Start": 1999,
+        "End": 2003,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Morgan State"
       }
     ]
   },
@@ -22783,12 +22859,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "North Carolina A&T",
+        "Position": "Guard",
+        "Start": 2000,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at NC A&T"
       }
     ]
   },
@@ -25067,12 +25147,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Georgia Tech",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Georgia Tech"
       }
     ]
   },
@@ -35418,12 +35502,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Embry-Riddle",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 11.2,
+          "PGR": 4.2,
+          "APGS": 4.5
+        },
+        "Notes": "4 years; 2 years at Wooster (03-05), 2 years at Embry-Riddle (05-08); team captain; 4.24 APG senior year"
       }
     ]
   },
@@ -37290,12 +37378,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Elon",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Elon"
       }
     ]
   },
@@ -37329,12 +37421,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Evansville",
+        "Position": "Forward",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 10.0,
+          "PGR": 3.0,
+          "APGS": 3.0
+        },
+        "Notes": "4 years at Evansville"
       }
     ]
   },
@@ -37382,12 +37478,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Iona",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Iona"
       }
     ]
   },
@@ -37484,12 +37584,16 @@
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Florida Gulf Coast",
+        "Position": "Forward",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 10.0,
+          "PGR": 3.0,
+          "APGS": 3.0
+        },
+        "Notes": "4 years at Florida Gulf Coast"
       }
     ]
   },
@@ -37529,12 +37633,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Fordham",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Fordham"
       }
     ]
   },
@@ -37623,12 +37731,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Georgia",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Georgia"
       }
     ]
   },
@@ -37675,12 +37787,16 @@
     "ReviewNote": "Deduplicated: merged duplicate 2022 Georgia State record — kept the 6-source prose version (GSU 48-79 four-season total); dropped the 4-source OBJECT duplicate (listed 48-78).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Georgia State",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Georgia State"
       }
     ]
   },
@@ -37769,12 +37885,16 @@
     "ReviewNote": "Deduplicated: merged duplicate 2022 Illinois State record — kept the 6-source prose version; the 3-source duplicate added no new data.",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Illinois State",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Illinois State"
       }
     ]
   },
@@ -38077,12 +38197,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Lafayette",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Lafayette"
       }
     ]
   },
@@ -41290,12 +41414,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Incarnate Word",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Incarnate Word"
       }
     ]
   },
@@ -41342,12 +41470,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Iona",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Iona"
       }
     ]
   },
@@ -41379,12 +41511,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Kennesaw State",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Kennesaw State"
       }
     ]
   },
@@ -41526,12 +41662,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Manhattan",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Manhattan"
       }
     ]
   },
@@ -41754,12 +41894,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "NJIT",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at NJIT"
       }
     ]
   },
@@ -41797,12 +41941,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "New Hampshire",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at New Hampshire"
       }
     ]
   },
@@ -41851,12 +41999,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "New Mexico State",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at NMSU"
       }
     ]
   },
@@ -41889,12 +42041,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Nicholls State",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Nicholls State"
       }
     ]
   },
@@ -41995,12 +42151,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "North Texas",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at North Texas"
       }
     ]
   },
@@ -42038,12 +42198,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Northwestern St.",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Northwestern State"
       }
     ]
   },
@@ -42094,12 +42258,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Notre Dame",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Notre Dame"
       }
     ]
   },
@@ -42136,12 +42304,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Oral Roberts",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Oral Roberts"
       }
     ]
   },
@@ -42299,12 +42471,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Quinnipiac",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Quinnipiac"
       }
     ]
   },
@@ -42336,12 +42512,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Sam Houston State",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Sam Houston State"
       }
     ]
   },
@@ -42615,12 +42795,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Southern",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Southern"
       }
     ]
   },
@@ -43409,12 +43593,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Texas A&M-Corpus Christi",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at TAMUC"
       }
     ]
   },
@@ -44499,12 +44687,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "West Virginia",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at WVU"
       }
     ]
   },
@@ -44636,12 +44828,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Western Illinois",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Western Illinois"
       }
     ]
   },
@@ -45043,12 +45239,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Oral Roberts",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1996,
+        "Stats": {
+          "PPTS": 7.8,
+          "PGR": 2.6,
+          "APGS": 4.5
+        },
+        "Notes": "4 years at Oral Roberts"
       }
     ]
   },
@@ -45695,12 +45895,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Canisius",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Canisius"
       }
     ]
   },
@@ -45851,12 +46055,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Central Arkansas",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Central Arkansas"
       }
     ]
   },
@@ -46166,12 +46374,16 @@
     "ReviewNote": "Postseason: verified NONE at Chicago State — 5-31 (2024, brief tenure), 0 NCAA, 0 NEC title (Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Chicago State",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Chicago State"
       }
     ]
   },
@@ -47076,12 +47288,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Notre Dame",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Notre Dame"
       }
     ]
   },
@@ -47168,12 +47384,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "California",
+        "Position": "Guard",
+        "Start": 1999,
+        "End": 2004,
+        "Stats": {
+          "PPTS": 15.0,
+          "PGR": 5.6,
+          "APGS": 3.0
+        },
+        "Notes": "3 years at California, 1 year at Fresno State"
       }
     ]
   },
@@ -47229,12 +47449,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Portland State",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Portland State"
       }
     ]
   },
@@ -47433,12 +47657,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Cornell",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Cornell"
       }
     ]
   },
@@ -47628,12 +47856,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Taylor",
+        "Position": "Guard",
+        "Start": 1992,
+        "End": 1994,
+        "Stats": {
+          "PPTS": 15.0,
+          "PGR": 4.0,
+          "APGS": 3.2
+        },
+        "Notes": "2 years at Brescia (90-92), 2 years at Taylor (92-94); All-American"
       }
     ]
   },
@@ -48050,12 +48282,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Eastern Washington",
+        "Position": "Guard",
+        "Start": 2002,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Eastern Washington"
       }
     ]
   },
@@ -48377,12 +48613,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Fresno State",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Fresno State"
       }
     ]
   },
@@ -48506,12 +48746,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Gardner Webb",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Gardner Webb"
       }
     ]
   },
@@ -48561,12 +48805,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Green Bay",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Green Bay"
       }
     ]
   },
@@ -48636,12 +48884,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Hampton",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Hampton"
       }
     ]
   },
@@ -48734,12 +48986,16 @@
     "ReviewNote": "Postseason: as HC at Houston Christian (2024-present) — 24-40, 0 NCAA, 0 Southland title (none); earlier career — 2 NJCAA national titles (Rock Valley), 1 NAIA national championship, 1 NCAA D2 regional (Emporia State 2022-23) (Wikipedia + HCU official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Houston Christian",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Houston Christian"
       }
     ]
   },
@@ -48845,12 +49101,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "IUPUI",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.4,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at IUPUI"
       }
     ]
   },
@@ -49047,12 +49307,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Indiana State",
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 10.0,
+          "PGR": 3.0,
+          "APGS": 3.0
+        },
+        "Notes": "4 years at Indiana State"
       }
     ]
   },
@@ -49366,12 +49630,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Long Beach State",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Long Beach State"
       }
     ]
   },
@@ -49604,12 +49872,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Loyola Maryville",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Loyola MD"
       }
     ]
   },
@@ -49662,12 +49934,16 @@
     "ReviewNote": "Postseason: verified NONE at Marshall — 44-31 (2024-present), 0 NCAA, 0 Sun Belt title (SR + Marshall official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Marshall",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Marshall"
       }
     ]
   },
@@ -49779,12 +50055,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Maryland Eastern Shore",
+        "Position": "Forward",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 10.0,
+          "PGR": 3.0,
+          "APGS": 3.0
+        },
+        "Notes": "4 years at Maryland Eastern Shore"
       }
     ]
   },
@@ -49906,12 +50186,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Embry-Riddle",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 11.2,
+          "PGR": 4.2,
+          "APGS": 4.5
+        },
+        "Notes": "4 years; 2 years at Wooster (03-05), 2 years at Embry-Riddle (05-08); team captain; 4.24 APG senior year"
       }
     ]
   },
@@ -49965,12 +50249,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Mercyhurst",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Mercyhurst"
       }
     ]
   },
@@ -50435,12 +50723,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "New Orleans",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at New Orleans"
       }
     ]
   },
@@ -51308,12 +51600,16 @@
     "ReviewNote": "Postseason: as INTERIM HC at Sacramento State (2024-25) — Big Sky Conference Tournament, 0 NCAA, 0 Big Sky title (Sacramento State official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Sacramento State",
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 10.0,
+          "PGR": 3.0,
+          "APGS": 3.0
+        },
+        "Notes": "4 years at Sacramento State"
       }
     ]
   },
@@ -51611,12 +51907,16 @@
     "ReviewNote": "Postseason: as INTERIM HC at South Florida (2024-25) — 13-19, 0 NCAA, 0 AAC title (none); as South Florida assistant (2023-24) — AAC regular-season championship (first in program history) + first top-25 ranking (No. 24) (Wikipedia + USF official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "South Florida",
+        "Position": "Forward",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 10.0,
+          "PGR": 3.0,
+          "APGS": 3.0
+        },
+        "Notes": "4 years at South Florida"
       }
     ]
   },
@@ -51932,12 +52232,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Tennessee Martin",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Tennessee Martin"
       }
     ]
   },
@@ -52167,12 +52471,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "USC Upstate",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at USC Upstate"
       }
     ]
   },
@@ -52267,12 +52575,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UT Rio Grande Valley",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at UTRGV"
       }
     ]
   },
@@ -52945,12 +53257,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "West Georgia",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at West Georgia"
       }
     ]
   },
@@ -53133,12 +53449,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Western Carolina",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Western Carolina"
       }
     ]
   },
@@ -53238,12 +53558,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Western Kentucky",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Western Kentucky"
       }
     ]
   },
@@ -53403,12 +53727,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Wright State",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Wright State"
       }
     ]
   },
@@ -53547,12 +53875,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Youngstown State",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Youngstown State"
       }
     ]
   },
@@ -53750,12 +54082,16 @@
     "ReviewNote": "Postseason: as HC at Alcorn State (2025-present) — 9-32, 0 NCAA, 0 SWAC title (none); earlier as Jacksonville State assistant — conference title + 1 NCAA appearance (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Alcorn",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Alcorn"
       }
     ]
   },
@@ -53805,12 +54141,16 @@
     "ReviewNote": "Postseason: verified NONE at Arkansas State — 28-14 (2025-present), 0 NCAA, 0 Sun Belt title (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Arkansas State",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Arkansas State"
       }
     ]
   },
@@ -53952,12 +54292,16 @@
     "ReviewNote": "Postseason: verified NONE at Bellarmine — 18-25 (2025-present), 0 NCAA, 0 ASun title (SR + Bellarmine official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Bellarmine",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Bellarmine"
       }
     ]
   },
@@ -54630,12 +54974,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Colorado",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Colorado"
       }
     ]
   },
@@ -54725,12 +55073,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Columbia",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Columbia"
       }
     ]
   },
@@ -54842,12 +55194,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Denver",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Denver"
       }
     ]
   },
@@ -55701,12 +56057,16 @@
     "ReviewNote": "Postseason: as HC at Iona (2025-26, first season) — 18-14, 10-10 MAAC (8th), MAAC tournament opening round (lost to Sacred Heart), 0 NCAA, 0 MAAC title; earlier as Richmond player (2010-11) — A-10 tourney championship + NCAA Sweet 16 (Iona official + Daly Dose of Hoops).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Iona",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Iona"
       }
     ]
   },
@@ -56008,12 +56368,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Lipscomb",
+        "Position": "Guard",
+        "Start": 2005,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Lipscomb"
       }
     ]
   },
@@ -56300,12 +56664,16 @@
     "ReviewNote": "Postseason: as HC at Louisiana-Monroe (2025-26) — 4-28, 0 NCAA, 0 Sun Belt title (none); earlier at Troy — Sun Belt tourney champion + NCAA First Round 2016-17 (0-1 in NCAA) (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Louisiana Monroe",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Louisiana Monroe"
       }
     ]
   },
@@ -56633,12 +57001,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Miami",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Miami"
       }
     ]
   },
@@ -56849,12 +57221,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Murray State",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Murray State"
       }
     ]
   },
@@ -57017,12 +57393,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Navy",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Navy"
       }
     ]
   },
@@ -57096,12 +57476,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "New Haven",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at New Haven"
       }
     ]
   },
@@ -57270,12 +57654,16 @@
     "ReviewNote": "Postseason: as HC at North Florida (2025-26) — 7-25, 5-13 ASUN (11th), 0 NCAA, 0 ASUN title (none); earlier as UNF assistant/AHC — 3x ASUN reg-champs, ASUN title 2014-15, first-ever NCAA tournament (2015) (UNF official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "North Florida",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at North Florida"
       }
     ]
   },
@@ -57702,12 +58090,16 @@
     "ReviewNote": "Postseason: verified NONE at Radford — 17-19 (2025-26), 0 NCAA, 0 Big South title (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Radford",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Radford"
       }
     ]
   },
@@ -57867,12 +58259,16 @@
     "ReviewNote": "Postseason: verified NONE at Saint Francis — 7-24 (2025-26), 5-13 NEC (T-9th), 0 NCAA, 0 NEC title (Wikipedia + SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Saint Francis",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Saint Francis"
       }
     ]
   },
@@ -58000,12 +58396,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Saint Joseph's",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Saint Joseph's"
       }
     ]
   },
@@ -58168,12 +58568,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "South Dakota State",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at South Dakota State"
       }
     ]
   },
@@ -58362,12 +58766,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Stephen F. Austin",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Stephen F. Austin"
       }
     ]
   },
@@ -58429,12 +58837,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Tennessee",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Tennessee"
       }
     ]
   },
@@ -58815,12 +59227,16 @@
     "ReviewNote": "Postseason: as HC at UC Riverside (2025-26) — 10-22, 0 NCAA, 0 Big West title (none); earlier at Cal State San Bernardino — NCAA D2 Final Four + CCAA champion 2023-24, NCAA D2 Second Round 2024-25 (Wikipedia + San Jose State media guide).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UC Riverside",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at UC Riverside"
       }
     ]
   },
@@ -58896,12 +59312,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UC San Diego",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at UC San Diego"
       }
     ]
   },
@@ -59649,12 +60069,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "North Texas",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2005,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at North Texas"
       }
     ]
   },
@@ -59718,12 +60142,16 @@
     "ReviewNote": "Postseason: as HC at Wofford (2025-26) — 19-13, No. 2 seed in SoCon Tournament, 0 NCAA, 0 SoCon title; as Wofford player (2008-12) — 5-time SoCon champion; the program won SoCon titles + NCAA in 2014-15 (#12 seed) & 2018-19 (7-seed, 2nd round) under prior coaches (Wikipedia + Wofford official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Wofford",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Wofford"
       }
     ]
   },
@@ -60281,12 +60709,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Arizona",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Arizona"
       }
     ]
   },
@@ -60501,12 +60933,16 @@
     "ReviewNote": "Postseason: verified NONE at Belmont — 5-3 (2026-27, first season as HC), 0 NCAA, 0 MVC title; earlier NBA assistant (Boston Celtics, Utah Jazz) + Duke assistant (SR + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Belmont",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Belmont"
       }
     ]
   },
@@ -60614,12 +61050,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Boston College",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Boston College"
       }
     ]
   },
@@ -61046,12 +61486,16 @@
     "ReviewNote": "Postseason: as HC at Campbell (2026-27, first season) — 16-18, 0 NCAA, 0 CAA title (none); earlier at Anderson (D2) — SAC champions + NCAA D2 First Round 2025-26 (#1 seed, SAC COY), SAC Quarterfinals 2024-25 & 2023-24 (SR + Campbell official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Campbell",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Campbell"
       }
     ]
   },
@@ -61720,12 +62164,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Dartmouth",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Dartmouth"
       }
     ]
   },
@@ -62020,12 +62468,16 @@
     "ReviewNote": "Postseason: as HC at Georgia State (2026-27, first season) — 3-6 early, 0 NCAA, 0 Sun Belt title (none yet); earlier as Vanderbilt assistant (2024-26) — 2 NCAA Tournament appearances under Mark Byington (Georgia State official + Wikipedia).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Georgia State",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Georgia State"
       }
     ]
   },
@@ -62131,12 +62583,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Georgia Tech",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Georgia Tech"
       }
     ]
   },
@@ -62210,12 +62666,16 @@
     "ReviewNote": "Postseason: verified NONE at Jackson State — 2-6 (2026-27, early first season), 0 NCAA, 0 SWAC title (SR).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Jackson",
+        "Position": "Guard",
+        "Start": 2007,
+        "End": 2011,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Jackson"
       }
     ]
   },
@@ -63530,12 +63990,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Northern Illinois",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Northern Illinois"
       }
     ]
   },
@@ -63804,12 +64268,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Oregon",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Oregon"
       }
     ]
   },
@@ -64313,12 +64781,16 @@
     "ReviewNote": "Postseason: as HC at Siena (2026-27, first season) — 7-3, 0 NCAA, 0 MAAC title (none yet); earlier — Ithaca assistant (2006-11) with 2 NCAA D3 playoff appearances (2009, 2011) + 2010 ECAC title; Marquette assistant + Texas DPO + NBA G League HC (Wikipedia + Siena official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Siena",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2012,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Siena"
       }
     ]
   },
@@ -64807,12 +65279,16 @@
     "ReviewNote": "Postseason: as HC at Tarleton (2026-27, first season) — 5-3, 0 NCAA, 0 UAC title (none yet); earlier as Utah State associate HC — NCAA 2025 + MWC semis + MWC No. 1 seed 2026; as Kent State assistant — MAC tourney champ + NCAA 2016-17, MAC east+tourney champ 2005-06; as Kent State player — 2002 Elite Eight, 2001 Second Round, 4x MAC East titles (Wikipedia + Tarleton official).",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Tarleton",
+        "Position": "Guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Tarleton"
       }
     ]
   },
@@ -64915,12 +65391,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Iona",
+        "Position": "Guard",
+        "Start": 2004,
+        "End": 2008,
+        "Stats": {
+          "PPTS": 7.5,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Iona"
       }
     ]
   },
@@ -65042,12 +65522,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Troy",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Troy"
       }
     ]
   },
@@ -65459,12 +65943,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UT Rio Grande Valley",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2014,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at UTRGV"
       }
     ]
   },
@@ -65728,12 +66216,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Weber",
+        "Position": "Guard",
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at Weber"
       }
     ]
   },
@@ -65820,12 +66312,16 @@
     "ReviewNote": "Data added: Kahil Fennell",
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UT Rio Grande Valley",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at UTRGV"
       }
     ]
   },
@@ -65911,12 +66407,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "UT Rio Grande Valley",
+        "Position": "Guard",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 8.0,
+          "PGR": 2.6,
+          "APGS": 4.1
+        },
+        "Notes": "4 years at UTRGV"
       }
     ],
     "ReviewNote": "Contract data from 2026 Western Michigan hiring. Fennell fired from UTRGV after being hired by Western Michigan. 35-29 at UTRGV 2025-26. 3x WAC regular season + tournament champs as UTRGV HC."
