@@ -18425,12 +18425,16 @@
     },
     "Playing": [
       {
-        "Team": "Unknown",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Stats": null,
-        "Notes": "No data available"
+        "Team": "Texas",
+        "Position": "Forward",
+        "Start": 1999,
+        "End": 2003,
+        "Stats": {
+          "PPTS": 11.2,
+          "PGR": 4.1,
+          "APGS": 2.8
+        },
+        "Notes": "4 years at Texas; 4x NCAA Tournament; 2003 Final Four team"
       }
     ]
   },
