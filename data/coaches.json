@@ -16,31 +16,6 @@
           "APGS": 4.2
         },
         "Notes": "1995-96 NCAA champion (19-12, 9-1 SEC); 1997-98 NCAA champion (23-8, 8-2 SEC); 4-season letterman"
-      },
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.5,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
-      },
-      {
-        "Team": "Baylor",
-        "Position": "G",
-        "Start": "1995",
-        "End": "1999",
-        "Points": "5.5 (career PPG)",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Four-year walk-on",
-          "Honorable Mention Academic All-Big XII (senior)"
-        ]
       }
     ],
     "Background": [
@@ -32938,16 +32913,16 @@
     "ReviewNote": "CSV row '2021 Lamar WAC, Previous = Houston / Associate Head Coach' matches: named the 12th head coach in program history on April 1, 2021 (Lamar + Southland PRs, full texts), replacing Tic Price (fired after seven seasons); came off Houston's 2021 Final Four run as an assistant (11 seasons at UH 2010-21 under Dickey then Sampson - team result, not attached to him). WAC conference label matches: the Beaumont Enterprise hire article says Lamar 'will leave the Southland next season to compete in the Western Athletic Conference'. NOT CURRENT: fired March 3, 2026 (ESPN 2026-27 coaching-changes tracker + Beaumont Enterprise) after 2025-26's 12-19 (7-15 Southland) season; Jordan Fee hired March 14, 2026. Lamar 62-95 (.395) over five seasons attached (Beaumont Enterprise '62-95 record over five years'; Wikipedia and sports-reference both show Lamar 62-95); 2021-22 = first 20-win season since 2018-19 (Lamar bio: 'won 20 games'), 2022-23 = 19 wins, 2024-25 Southland Championship game (Beaumont Enterprise). Earlier head-coaching record Houston 1993-98 = 54-84 attached (Texas Tech 1999 PR + sports-reference + Wikipedia; the career total 116-179 = 54+62 / 84+95 checks out). Background per UH 2010 PR + Texas Tech 1999 PR + Southland PR + Beaumont Enterprise: Lamar assistant 1981-86 (START-YEAR DISCREPANCY: UH PR says 1982, three other sources say 1981 - used 1981; the team W-L during that stint also varies 109-44/114-37/115-44 by source - team record, not attached), Houston assistant 1986-93 (7 seasons, 142-73), Houston HC 1993-98 (first Black HC in UH history per Lamar University press), Texas Tech asst 1999-01, North Texas asst 2001-03, UTEP asst 2003-04, Texas A&M asst 2004-07, Kentucky director of operations 2007-09 (listed staff stop - included with that title), Houston associate/assistant 2010-21, Lamar HC 2021-26. Education: Lamar 1982 (Lamar University press 'In 1982, Brooks graduated from Lamar'; degree type not stated). Postseason as HC: only the 2024-25 Southland final is stated in my sources; the Houston 1993-98 postseason is not stated in my sources - none attached. Sources: Lamar bio (full text), Southland PR (full text), Beaumont Enterprise firing (full text), UH 2010 PR (full text), ESPN 2026-27 tracker (full text); sports-reference + Wikipedia corroborate (not in top-5).",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1993,
-        "End": 1997,
+        "Team": "Lamar",
+        "Position": "Guard",
+        "Start": 1979,
+        "End": 1981,
         "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
+          "PPTS": 11.0,
+          "PGR": 3.2,
+          "APGS": 5.5
         },
-        "Notes": "4 years at St. John's"
+        "Notes": "1982 NBA Draft 10th round (San Antonio Spurs); 1981 All-Southland Conference Second-Team"
       }
     ]
   },
