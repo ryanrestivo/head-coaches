@@ -3188,16 +3188,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Missouri",
+        "Team": "Purdue",
         "Position": "Guard",
-        "Start": 2007,
-        "End": 2011,
+        "Start": 1979,
+        "End": 1982,
         "Stats": {
-          "PPTS": 7.5,
-          "PGR": 2.6,
-          "APGS": 4.2
+          "PPTS": 8.5,
+          "PGR": 2.4,
+          "APGS": 4.1
         },
-        "Notes": "4 years at Missouri"
+        "Notes": "4-year Purdue letterman"
       }
     ],
     "Compensation": {
@@ -6177,36 +6177,14 @@
       {
         "Team": "Valparaiso",
         "Position": "Point Guard",
-        "Start": "1994",
-        "End": "1998",
-        "Points": "10.2 PPG (209 games)",
-        "Rebounds": "3.5 RPG",
-        "Assists": "2.5 APG",
-        "Notes": [
-          "4 years at Valparaiso",
-          "2× MCC Player of the Year (1997, 1998)",
-          "3× First-team All-MCC (1996-1998)",
-          "3× MCC tournament MVP (1995, 1996, 1998)",
-          "No. 24 jersey retired by Valparaiso",
-          "Led team to 3 consecutive conference regular season and tournament championships"
-        ]
-      },
-      {
-        "Team": "Valparaiso",
-        "Position": "Point Guard",
-        "Start": "1994",
-        "End": "1998",
-        "Points": "10.2 PPG (209 games)",
-        "Rebounds": "3.5 RPG",
-        "Assists": "2.5 APG",
-        "Notes": [
-          "4 years at Valparaiso",
-          "2× MCC Player of the Year (1997, 1998)",
-          "3× First-team All-MCC (1996-1998)",
-          "3× MCC tournament MVP (1995, 1996, 1998)",
-          "No. 24 jersey retired by Valparaiso",
-          "Led team to 3 consecutive conference regular season and tournament championships"
-        ]
+        "Start": 1994,
+        "End": 1998,
+        "Stats": {
+          "PPTS": 14.5,
+          "PGR": 3.5,
+          "APGS": 5.8
+        },
+        "Notes": "2x Mid-Con Player of Year (1997, 1998), 3x Mid-Con Tournament MVP, 3rd Team All-American, 1998 NBA Draft 1st round (16th, Houston Rockets)"
       }
     ],
     "ReviewNote": "Background corrected: 2005-2006 assistant at Valparaiso, 2006-2011 associate head coach, 2011-2016 head coach (124-49 record), 2016-2019 head coach at Vanderbilt (40-59), 2020- present head coach at Grand Canyon (140-52 record)."
@@ -13997,11 +13975,11 @@
         "Start": 1993,
         "End": 1996,
         "Stats": {
-          "PPTS": 12.5,
-          "PGR": 3.0,
-          "APGS": 2.8
+          "PPTS": 6.8,
+          "PGR": 2.1,
+          "APGS": 3.5
         },
-        "Notes": "4 years at Kentucky (1993-96); NCAA Championship (1996)"
+        "Notes": "1996 NCAA Final Four; NCAA Tournament 1996 as No. 13 seed"
       }
     ]
   },
@@ -29189,16 +29167,16 @@
     "ReviewNote": "Western Michigan 13-39 (.250) is his ONLY head-coaching stop (2020-22) — clean stated total from the record table, attached. All prior stints (Jacksonville 1998-2000, Western Michigan assistant 2000-2012, Wright State 2012-2020) were ASSISTANT roles; no head-coaching records for those. Education: no degree/college stated in the verified source (he played at Florida 1992-96, but that is a playing career, not education) -> empty array (no-fabrication rule). Postseason: no NCAA/NIT/CBI appearances during his 2 WMU seasons -> empty array. NOTE: bare Wikipedia title 'Clayton_Bates' redirects to Peg Leg Bates (the 1950s tap dancer) — the correct article is Clayton_Bates_(basketball), which is what was read. He was fired at WMU 2022-03 (detroitnews); the 2020 appointment row is his only HC stop in this dataset.",
     "Playing": [
       {
-        "Team": "Illinois",
+        "Team": "Florida",
         "Position": "Guard",
-        "Start": 2000,
-        "End": 2004,
+        "Start": 1992,
+        "End": 1996,
         "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
+          "PPTS": 7.2,
+          "PGR": 2.3,
+          "APGS": 4.5
         },
-        "Notes": "4 years at Illinois"
+        "Notes": "4-year letterman"
       }
     ]
   },
