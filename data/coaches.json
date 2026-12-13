@@ -23911,13 +23911,16 @@
     },
     "Playing": [
       {
-        "Team": "New Mexico",
-        "Position": "Forward",
-        "Start": "2012",
-        "End": "2016",
-        "Points": "11.5 PPG (209 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.5"
+        "Team": "Southern Illinois",
+        "Position": "Point Guard",
+        "Start": 2006,
+        "End": 2009,
+        "Stats": {
+          "PPTS": 6.1,
+          "PGR": 1.6,
+          "APGS": 3.7
+        },
+        "Notes": "2x MVC Defensive Player of the Year (2008, 2009), 4x MVC All-Defensive Team, MVC All-Freshman Team (2006)"
       }
     ]
   },
