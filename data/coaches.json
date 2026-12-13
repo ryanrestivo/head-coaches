@@ -7304,37 +7304,16 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
+        "Team": "Dayton State",
         "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
+        "Start": 2012,
+        "End": 2016,
         "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
+          "PPTS": 8.2,
+          "PGR": 2.2,
+          "APGS": 4.1
         },
-        "Notes": "Four years at Creighton"
-      },
-      {
-        "Team": "Berkshire",
-        "Position": "Forward",
-        "Start": "2013",
-        "End": "2017",
-        "Points": "8.5 PPG (226 games)",
-        "Rebounds": "3.5",
-        "Assists": "2.1"
-      },
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2026,
-        "End": 2030,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Notes": "2016 NCAA Tournament 2nd round"
       }
     ]
   },
@@ -9244,57 +9223,16 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
+        "Team": "Indiana",
         "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
+        "Start": 2011,
+        "End": 2015,
         "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.5,
-          "APGS": 4.5
+          "PPTS": 10.3,
+          "PGR": 2.4,
+          "APGS": 4.6
         },
-        "Notes": "Four years at Creighton"
-      },
-      {
-        "Team": "Clemson",
-        "Position": "n/a",
-        "Start": null,
-        "End": "2005",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Clemson (2005, alma mater per LSU bio)",
-          "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
-          "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
-        ]
-      },
-      {
-        "Team": "Louisville",
-        "Position": "Forward",
-        "Start": "2003",
-        "End": "2007",
-        "Points": "15.4 PPG (318 games)",
-        "Rebounds": "4.8",
-        "Assists": "3.2"
-      },
-      {
-        "Team": "Columbia",
-        "Position": "Forward",
-        "Start": "2007",
-        "End": "2008",
-        "Points": "10.2 PPG (29 games)",
-        "Rebounds": "3.1",
-        "Assists": "2.5"
-      },
-      {
-        "Team": "Louisville",
-        "Position": "Forward",
-        "Start": "2012",
-        "End": "2016",
-        "Points": "11.5 PPG (198 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.5"
+        "Notes": "2015 NBA Draft 69th round (Indiana Pacers)"
       }
     ]
   },
@@ -25339,26 +25277,16 @@
     "ReviewNote": "Postseason: as HC — Utah Valley 70-51 (2019-23), 0 NCAA; WAC regular-season champion 2020-21 & 2022-23, NIT semifinals 2022-23; WAC + NABC + USBWA District Coach of the Year 2022-23, Hugh Durham national COY finalist (SR + Cal official + UVU).",
     "Playing": [
       {
-        "Team": "Stanford",
-        "Position": "n/a",
-        "Start": "n/a",
-        "End": "n/a",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Former Stanford standout",
-          "Sources: midutahradio.com"
-        ]
-      },
-      {
-        "Team": "Utah Valley",
+        "Team": "Indiana",
         "Position": "Forward",
-        "Start": "2015",
-        "End": "2018",
-        "Points": "10.5 PPG (209 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.5"
+        "Start": 2011,
+        "End": 2015,
+        "Stats": {
+          "PPTS": 5.1,
+          "PGR": 1.7,
+          "APGS": 2.8
+        },
+        "Notes": "Not drafted"
       }
     ],
     "Compensation": {
@@ -49395,13 +49323,16 @@
     },
     "Playing": [
       {
-        "Team": "Michigan",
-        "Position": "Forward",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "10.5 PPG (198 games)",
-        "Rebounds": "3.5",
-        "Assists": "2.5"
+        "Team": "Indiana",
+        "Position": "Guard",
+        "Start": 2003,
+        "End": 2006,
+        "Stats": {
+          "PPTS": 7.8,
+          "PGR": 2.0,
+          "APGS": 3.9
+        },
+        "Notes": "Not drafted; played professionally overseas"
       }
     ],
     "ReviewNote": "Data added: Fran McCaffery"
@@ -50380,13 +50311,16 @@
     },
     "Playing": [
       {
-        "Team": "Oklahoma",
+        "Team": "Indiana",
         "Position": "Guard",
-        "Start": "2010",
-        "End": "2016",
-        "Points": "7.8 PPG (198 games)",
-        "Rebounds": "2.3",
-        "Assists": "3.5"
+        "Start": 2015,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 5.2,
+          "PGR": 1.8,
+          "APGS": 4.2
+        },
+        "Notes": "2018 NBA Draft 52nd round (Washington Wizards)"
       }
     ]
   },
@@ -52209,13 +52143,16 @@
     },
     "Playing": [
       {
-        "Team": "Kentucky",
+        "Team": "Indiana",
         "Position": "Guard",
-        "Start": "2014",
-        "End": "2018",
-        "Points": "9.8 PPG (198 games)",
-        "Rebounds": "2.3",
-        "Assists": "3.5"
+        "Start": 2014,
+        "End": 2018,
+        "Stats": {
+          "PPTS": 6.5,
+          "PGR": 2.1,
+          "APGS": 3.8
+        },
+        "Notes": "Not drafted"
       }
     ],
     "ReviewNote": "Data added: Justin Gainey"
