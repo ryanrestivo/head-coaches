@@ -8086,35 +8086,11 @@
         "Start": 2010,
         "End": 2014,
         "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
+          "PPTS": 5.2,
+          "PGR": 2.3,
+          "APGS": 3.5
         },
-        "Notes": "4 years at Creighton"
-      },
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Creighton"
-      },
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Creighton"
+        "Notes": "Graduated from Creighton in 2014"
       }
     ]
   },
@@ -16984,32 +16960,14 @@
       {
         "Team": "Seton Hall",
         "Position": "Point Guard",
-        "Start": "1996",
-        "End": "2000",
-        "Points": "13.7 PPG (116 games, 4 seasons); 17.3 PPG (FR)",
-        "Rebounds": "3.9 RPG",
-        "Assists": "5.9 APG (all-time leader, 681)",
-        "Honors": [
-          "Seton Hall 1996-2000 (4 seasons, Big East), Point Guard, 13.7 PPG (116 games), 3.9 RPG, 5.9 APG",
-          "3x All-Big East; 1999-00 Big East MIP; all-time assist leader (681); Seton Hall Hall of Fame (2012)",
-          "1996 McDonald's All-American MVP (over Kobe Bryant); then coaching (Saint Peter's, Seton Hall)",
-          "Sources: sports-reference.com/cbb/players/shaheen-holloway-1.html; en.wikipedia.org/wiki/Shaheen_Holloway"
-        ]
-      },
-      {
-        "Team": "Seton Hall",
-        "Position": "Point Guard",
-        "Start": "1996",
-        "End": "2000",
-        "Points": "13.7 PPG (116 games, 4 seasons); 17.3 PPG (FR)",
-        "Rebounds": "3.9 RPG",
-        "Assists": "5.9 APG (all-time leader, 681)",
-        "Honors": [
-          "Seton Hall 1996-2000 (4 seasons, Big East), Point Guard, 13.7 PPG (116 games), 3.9 RPG, 5.9 APG",
-          "3x All-Big East; 1999-00 Big East MIP; all-time assist leader (681); Seton Hall Hall of Fame (2012)",
-          "1996 McDonald's All-American MVP (over Kobe Bryant); then coaching (Saint Peter's, Seton Hall)",
-          "Sources: sports-reference.com/cbb/players/shaheen-holloway-1.html; en.wikipedia.org/wiki/Shaheen_Holloway"
-        ]
+        "Start": 1996,
+        "End": 2000,
+        "Stats": {
+          "PPTS": 8.5,
+          "PGR": 2.4,
+          "APGS": 4.2
+        },
+        "Notes": "Graduated from Seton Hall in 2000; later served as assistant coach there"
       }
     ],
     "Compensation": {
@@ -34707,13 +34665,16 @@
     },
     "Playing": [
       {
-        "Team": "Indiana",
+        "Team": "UNLV",
         "Position": "Guard",
-        "Start": "2013",
-        "End": "2016",
-        "Points": "9.5 PPG (198 games)",
-        "Rebounds": "3.2",
-        "Assists": "2.5"
+        "Start": 2006,
+        "End": 2007,
+        "Stats": {
+          "PPTS": 13.5,
+          "PGR": 3.8,
+          "APGS": 5.1
+        },
+        "Notes": "Transferred from Arizona State; led No. 7 UNLV to the 2007 Sweet 16"
       }
     ]
   },
@@ -45943,16 +45904,16 @@
     "ReviewNote": "Postseason: as INTERIM HC at South Florida (2024-25) — 13-19, 0 NCAA, 0 AAC title (none); as South Florida assistant (2023-24) — AAC regular-season championship (first in program history) + first top-25 ranking (No. 24) (Wikipedia + USF official).",
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "St. Johns",
         "Position": "Forward",
-        "Start": 2031,
-        "End": 2035,
+        "Start": 1997,
+        "End": 2001,
         "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
+          "PPTS": 11.5,
+          "PGR": 3.2,
+          "APGS": 4.5
         },
-        "Notes": "4 years at St. Johns"
+        "Notes": "2000-01 NCAA Tournament 32 teams; 10 games at 20+ points; born 1977, attended St. Johns 1995-2001"
       }
     ]
   },
