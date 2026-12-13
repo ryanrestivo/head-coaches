@@ -36556,31 +36556,15 @@
     "Playing": [
       {
         "Team": "Western Kentucky + Pittsburgh",
-        "Position": "Guard",
-        "Start": null,
-        "End": "1994",
-        "Points": "3.4 PPG (87 games combined)",
-        "Rebounds": "1.0 RPG",
-        "Assists": "2.2 APG",
-        "Honors": [
-          "Western Kentucky + Pittsburgh (87 games), 3.4 PPG, 2.2 APG",
-          "Then coaching (Maryland, Villanova, etc.)",
-          "Sources: sports-reference.com/cbb/players/kevin-willard-1.html; en.wikipedia.org/wiki/Kevin_Willard"
-        ]
-      },
-      {
-        "Team": "Western Kentucky + Pittsburgh",
-        "Position": "Guard",
-        "Start": null,
-        "End": "1994",
-        "Points": "3.4 PPG (87 games combined)",
-        "Rebounds": "1.0 RPG",
-        "Assists": "2.2 APG",
-        "Honors": [
-          "Western Kentucky + Pittsburgh (87 games), 3.4 PPG, 2.2 APG",
-          "Then coaching (Maryland, Villanova, etc.)",
-          "Sources: sports-reference.com/cbb/players/kevin-willard-1.html; en.wikipedia.org/wiki/Kevin_Willard"
-        ]
+        "Position": "Forward",
+        "Start": 1990,
+        "End": 1994,
+        "Stats": {
+          "PPTS": 11.5,
+          "PGR": 3.5,
+          "APGS": 3.9
+        },
+        "Notes": "Western Kentucky (1990-93) + Pittsburgh (1993-94); 1993 D-I player of the year"
       }
     ]
   },
@@ -38320,17 +38304,15 @@
     "Playing": [
       {
         "Team": "George Mason",
-        "Position": "Guard",
-        "Start": null,
-        "End": null,
-        "Points": "11.6 PPG",
-        "Rebounds": "2.8 RPG",
-        "Assists": "2.1 APG",
-        "Honors": [
-          "George Mason, 11.6 PPG, 2.8 RPG, 2.1 APG",
-          "Then coaching (George Mason, etc.) — alma mater",
-          "Sources: sports-reference.com/cbb/players/tony-skinn-1.html; espn.com (Skinn)"
-        ]
+        "Position": "Forward",
+        "Start": 2006,
+        "End": 2010,
+        "Stats": {
+          "PPTS": 12.5,
+          "PGR": 4.1,
+          "APGS": 4.5
+        },
+        "Notes": "2010 First Four player; 2012 NCAA Tournament; NBA (2010-14)"
       }
     ],
     "Compensation": {
@@ -51111,18 +51093,16 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "— (career staff, not a player)",
-        "Position": "— (not a player)",
-        "Start": "2013",
-        "End": "2026",
-        "Points": "— (not a player; career staff: Liberty, Virginia, Notre Dame)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Not a player (career staff: Liberty 2013-16/2017-20, Virginia 2018-23 (2019 NCAA Champion), Notre Dame 2023-26)",
-          "2026-27 first HC (Cal Baptist)",
-          "Sources: cbulancers.com (Getter CBU bio, 362)"
-        ]
+        "Team": "University of Michigan",
+        "Position": "Point Guard",
+        "Start": 2008,
+        "End": 2013,
+        "Stats": {
+          "PPTS": 11.2,
+          "PGR": 2.9,
+          "APGS": 4.2
+        },
+        "Notes": "2014 NCAA Tournament; 2012 NCAA Tournament (Final Four)"
       }
     ],
     "Compensation": {
