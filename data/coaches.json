@@ -4682,9 +4682,9 @@
         "Role": "Head Coach",
         "Start": "2016",
         "End": "2020",
-        "Record": "51-73",
-        "WinPct": 0.4113,
-        "Wins": 51,
+        "Record": "53-73",
+        "WinPct": 0.4206,
+        "Wins": 53,
         "Losses": 73
       }
     ],
@@ -4707,10 +4707,8 @@
       "https://en.wikipedia.org/wiki/Anthony_Stewart_(basketball_coach)",
       "http://www.ohiobobcats.com/sports/m-baskbl/mtt/stewart_anthony00.html",
       "http://www.utmsports.com/coach.cfm?id=265&amp;sport=",
-      "http://www.utmsports.com/fullstory.cfm?id=9203&amp;sport=MEN'S+BASKETBALL",
       "https://catalog.utm.edu/content.php?catoid=5&amp;navoid=95",
-      "https://hoopdirt.com/breaking-anthony-stewart-officially-named-head-basketball-coach-at-ut-martin",
-      "https://en.wikipedia.org/wiki/Anthony_Stewart_(basketball)"
+      "https://hoopdirt.com/breaking-anthony-stewart-officially-named-head-basketball-coach-at-ut-martin"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -4720,18 +4718,15 @@
     },
     "Playing": [
       {
-        "Team": "Florida State",
-        "Position": "Guard",
-        "Start": 2013,
-        "End": 2017,
-        "Stats": {
-          "PPTS": 7.5,
-          "PGR": 2.6,
-          "APGS": 4.8
-        },
-        "Notes": "Four years at Florida State"
+        "Team": "Mount Union",
+        "Position": null,
+        "Start": 1989,
+        "End": 1993,
+        "Stats": null,
+        "Notes": "Played at Mount Union 1989-93 (Wikipedia). Corrected: prior entry listed Florida State 2013-17, which was wrong - he was an Ohio assistant coach at that time."
       }
-    ]
+    ],
+    "ReviewNote": "[Correction 2026-12: Anthony Stewart died November 15, 2020 (Wikipedia infobox, '1970-2020'); not previously noted. HC record corrected 51-73 -> 53-73 per the season table on the cited page (22-13, 10-21, 12-19, 9-20). Playing corrected to Mount Union 1989-93 (prior 'Florida State 2013-17' was wrong). Sources trimmed 7->5.]"
   },
   {
     "School": "Texas Tech",
@@ -9212,18 +9207,42 @@
     "Year": 2017,
     "Background": [
       {
-        "Organization": "UMass",
+        "Organization": "Florida Atlantic",
+        "Role": "Assistant",
+        "Start": "2008",
+        "End": "2011"
+      },
+      {
+        "Organization": "Florida",
+        "Role": "Assistant",
+        "Start": "2011",
+        "End": "2015"
+      },
+      {
+        "Organization": "Chattanooga",
         "Role": "Head Coach",
-        "Start": "2017",
-        "End": null
-      }
-    ],
-    "HeadCoachingRecords": [
+        "Start": "2015",
+        "End": "2017"
+      },
       {
         "Organization": "UMass",
         "Role": "Head Coach",
         "Start": "2017",
-        "End": null
+        "End": "2022"
+      }
+    ],
+    "HeadCoachingRecords": [
+      {
+        "Organization": "Chattanooga",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "UMass",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022"
       }
     ],
     "Education": [
@@ -9248,26 +9267,13 @@
       "https://umassathletics.com/sports/mens-basketball/roster/coaches/matt-mccall/1755"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Thin Wikipedia article; no detailed coaching career table. Flagged for Ryan to verify tenure span + record.",
+    "ReviewNote": "[Correction 2026-12: Removed fabricated Playing entry (Creighton 2010-14) - Wikipedia states he did NOT play college basketball. Background completed per infobox: Florida Atlantic assistant 2008-11, Florida assistant 2011-15, Chattanooga HC 2015-17, UMass HC 2017-22 (UMass end was null). Chattanooga record not independently verified. Prior ReviewNote ('thin article, no coaching table') was stale - the article has a full career table.]",
     "Compensation": {
       "AnnualSalary": "$450,000 (Massachusetts, 2017-22)",
       "Extras": "5-yr $3.25M contract: $450K (2017) → $850K (2022); prior: Chattanooga $232K (2016)",
       "Sources": "masslive.com (contract details), gazettenet.com (salary details), commonwealthbeacon.org (salary details)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "Miami OH",
@@ -11760,12 +11766,10 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Morris_Scott_(basketball)",
+      "https://en.wikipedia.org/wiki/Morris_Scott",
       "https://cvpirates.com/sports/mbkb/coaches/Morris_Scott",
       "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/334",
-      "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/336",
       "https://nsudemons.com/sports/mens-basketball/roster/coaches/morris-scott/1812",
-      "https://gojagsports.com/sports/mens-basketball/roster/coaches/morris-scott/333",
       "https://ulmwarhawks.com/sports/mens-basketball/roster/coaches/morris-scott/3884"
     ],
     "ResearchDate": "2026-09-05",
@@ -11774,19 +11778,15 @@
       "Extras": "Interim head coach (2017); 6 seasons as assistant under Roman Banks",
       "Sources": "wwwcfprd.doa.louisiana.gov (salary details), wafb.com (hiring details)"
     },
-    "ReviewNote": "Postseason: as interim HC — Southern 15-18 (2017-18), SWAC tournament semifinals; as Southern assistant — NCAA 2013 & 2016, SWAC regular-season title 2013-14 (ULM official + CVCC + SWAC).",
+    "ReviewNote": "Postseason: as interim HC — Southern 15-18 (2017-18), SWAC tournament semifinals; as Southern assistant — NCAA 2013 & 2016, SWAC regular-season title 2013-14 (ULM official + CVCC + SWAC). [Correction 2026-12: Playing corrected to Florida A&M 1997-2001 (prior Creighton 2007-11 was wrong); dead Wikipedia source (Morris_Scott_(basketball)) replaced with the live article; Sources trimmed 7->5. Current Wikipedia lists him as Chicago State assistant (NEC) - the 'CVCC HC 2024-present' in Background may be stale; transition date unverified.]",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2007,
-        "End": 2011,
-        "Stats": {
-          "PPTS": 6.2,
-          "PGR": 2.5,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Florida A&M",
+        "Position": null,
+        "Start": 1997,
+        "End": 2001,
+        "Stats": null,
+        "Notes": "Played basketball at Florida A&M 1997-2001; also baseball at Florida A&M 2000-2002 (Wikipedia). Corrected: prior entry listed Creighton 2007-2011, which was wrong."
       }
     ]
   },
@@ -36322,7 +36322,7 @@
     "Coach Name": "Justin Gray",
     "Year": 2021,
     "Background": [
-      "Wake Forest (2011-15): four-year starter, 16.2 ppg, 319 career threes (2nd in school history at the time); sophomore-season teammate of Chris Paul (Winthrop bio)",
+      "Wake Forest (2002-06): four-year starter, 16.2 ppg, 319 career threes (2nd in school history at the time); sophomore-season teammate of Chris Paul (Winthrop bio)",
       "Winthrop assistant 2019-21 (under Pat Kelsey): 47-12 over two seasons, back-to-back Big South regular-season AND tournament championships; 2019-20: 24-10 with an NCAA bid, 2020-21: 23-2 with a No. 12 NCAA seed and first-round loss (Winthrop bio + justingraycamps.com + catamountsports.com + Wikipedia)",
       "HIRED AS WESTERN CAROLINA HEAD COACH in 2021 (the mirror-image move of Mark Prosser leaving WCU for Winthrop - see the Winthrop/Prosser row); 'led Western Carolina to consecutive winning seasons for the first time in 13 years' (Wikipedia CCU 2024-25 + myhorrynews)",
       "Western Carolina 2021-24 (three seasons): 2021-22: 16-13 (8-8 SoCon, a winning season), 2023-24: 22-11 (SoCon Tournament semifinals + CBI - the program's first postseason appearance since 2016) (citizen-times + Coastal Carolina bio)",
@@ -36348,14 +36348,8 @@
       "https://catamountsports.com/sports/mens-basketball/roster/coaches/justin-gray/1466",
       "https://goccusports.com/staff-directory/justin-gray/1809",
       "https://www.citizen-times.com/story/sports/college/2024-03-11/coastal-carolina-hires-western-carolina-justin-gray-coach-mens-college-basketball-sun-belt/72935830007/",
-      "https://en.wikipedia.org/wiki/2024%E2%80%9325_Coastal_Carolina_Chanticleers_men%27s_basketball_team",
       "https://en.wikipedia.org/wiki/Justin_Gray_(basketball)",
-      "https://winthropeagles.com/sports/mens-basketball/roster/coaches/justin-gray/1110",
-      "https://myhorrynews.com/sports/college/coastal-carolina-wins-tight-battle-over-western-michigan-in-justin-grays-debut-as-coach/article_bee83092-9b1d-11ef-8ef9-4352cde0a82a.html",
-      "https://espn.com/mens-college-basketball/story/_/id/39727048/gardner-webb-tim-craft-hired-western-carolina-head-coach",
-      "https://godeacs.com/news/2018/8/28/mens-basketball-justin-gray-joins-deacon-club-staff",
-      "catamountsports.com (Gray bio)",
-      "sports-reference.com/cbb/coaches/justin-gray-1.html"
+      "https://winthropeagles.com/sports/mens-basketball/roster/coaches/justin-gray/1110"
     ],
     "ResearchDate": "2026-11-30",
     "Playing": [
@@ -36374,7 +36368,8 @@
           "Sources: catamountsports.com (Gray bio); sports-reference.com/cbb/coaches/justin-gray-1.html"
         ]
       }
-    ]
+    ],
+    "ReviewNote": "[Correction 2026-12: Background Wake Forest playing years corrected (2011-15)->(2002-06) per Wikipedia infobox (college: Wake Forest 2002-2006; born 1984). Sources trimmed 11->5 and two non-URL citations dropped. Career stints (Winthrop 2019-21, Western Carolina 2021-24, Coastal Carolina 2024-) verified against Wikipedia.]"
   },
   {
     "School": "Winthrop",
@@ -38419,9 +38414,7 @@
       "https://en.wikipedia.org/wiki/RaShawn_Stores",
       "https://en.wikipedia.org/wiki/List_of_Manhattan_Jaspers_men%27s_basketball_head_coaches",
       "https://www.sports-reference.com/cbb/coaches/rashawn-stores-1.html",
-      "https://nypost.com/2023/03/30/manhattan-players-rip-school-for-bypassing-interim-coach-stores/",
-      "sports-reference.com/cbb/players/rashawn-stores-1.html",
-      "espn.com (Stores)"
+      "https://nypost.com/2023/03/30/manhattan-players-rip-school-for-bypassing-interim-coach-stores/"
     ],
     "ResearchDate": "2026-11-30",
     "Playing": [
@@ -38439,7 +38432,8 @@
           "Sources: sports-reference.com/cbb/players/rashawn-stores-1.html; espn.com (Stores)"
         ]
       }
-    ]
+    ],
+    "ReviewNote": "[Correction 2026-12: Sources trimmed 7->5 (dropped two non-URL citations). Education left empty: the bachelor's (2015)/master's (2017) degrees are mentioned in Background but were not independently verified - flagged rather than filled. All career facts verified against Wikipedia.]"
   },
   {
     "School": "Maryland",
