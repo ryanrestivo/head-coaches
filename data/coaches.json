@@ -58608,24 +58608,19 @@
       "https://samfordsports.com/sports/mens-basketball/roster/coaches/lennie-acuff/2065",
       "https://www.sports-reference.com/cbb/coaches/lennie-acuff-1.html",
       "https://samfordsports.com/staff-directory/lennie-acuff/751",
-      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2025/10/27/mbb_fact_book_updated.pdf",
-      "https://al.com/sports/2025/04/samford-hires-ncaa-tournament-coach-with-in-state-ties-to-replace-bucky-mcmillan.html"
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2025/10/27/mbb_fact_book_updated.pdf"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2062,
-        "End": 2066,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Shorter College",
+        "Position": null,
+        "Start": 1985,
+        "End": 1988,
+        "Notes": "set the school's single-game, single-season and career assist records, which still stand"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2062-2066') had impossible years - replaced with the article's infobox playing career (Shorter College 1985-1988; school assist records). Identity note: the entry says 'Lenny Acuff' but the cited article is 'Lennie_Acuff' - same person (Shorter College, Lipscomb 2019, Samford 2025 all match). The entry's Background is INCOMPLETE - it lists only Lipscomb + Samford, but the article describes three earlier head-coaching stops (Belhaven College 49-50, Berry College 65-64, Alabama-Huntsville 22 seasons); left as-is (years not stated) - flagged for a dedicated rebuild. Sources trimmed 6->5."
   },
   {
     "School": "South Dakota St.",
