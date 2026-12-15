@@ -5494,30 +5494,16 @@
       "http://nevadasportsnet.com/news/reporters/making-sense-of-unlv-replacing-marvin-menzies-with-tj-otzelberger",
       "http://nmstatesports.com/coaches.aspx?rc=312",
       "https://kcroos.com/documents/2022/4/26/MBB_Head_Coach_Hiring.pdf",
-      "https://kcroos.com/news/2026/1/12/mens-basketball-program-to-undergo-leadership-change-in-2026-27",
-      "ncaa.com (Menzies UNLV, 2016/4/17)",
-      "en.wikipedia.org/wiki/Marvin_Menzies"
+      "https://kcroos.com/news/2026/1/12/mens-basketball-program-to-undergo-leadership-change-in-2026-27"
     ],
     "ResearchDate": "2026-09-05",
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.5,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$700,000 (2016-19, UNLV)",
       "Extras": "5-yr $3.7M contract (2016-2021): $350K base + $350K media (2016-19), $400K base + $400K media (2019-21); bonuses for MW regular season/tournament/NCAA/NIT",
       "Sources": "rgj.com (contract details), system.nevada.edu (Nevada Board of Regents filing)"
-    }
+    },
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was impossible (Menzies was already a head coach at that time), and the cited Wikipedia article states no playing career (no playing text; the coaching-career section did not extract) - the block is removed rather than replaced with a guess (Playing left empty). Background/HeadCoachingRecords could not be re-verified this round (the article's career sections did not extract); left as-is. Sources trimmed 7->5 (dropped a non-URL cite + a duplicate Wikipedia cite)."
   },
   {
     "School": "UT Rio Grande Valley",
