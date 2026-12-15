@@ -43392,28 +43392,15 @@
     "Sources": [
       "https://owlsports.com/sports/mens-basketball/roster/coaches/adam-fisher/5329",
       "https://www.sports-reference.com/cbb/coaches/adam-fisher-1.html",
-      "https://en.wikipedia.org/wiki/Adam_Fisher_(basketball)",
-      "247sports.com (Temple salary docs, 250435186)"
+      "https://en.wikipedia.org/wiki/Adam_Fisher_(basketball)"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
       "AnnualSalary": "$820,156 (2023, first 9 months at Temple)",
       "Extras": "Temple salary disclosure (PA Right-to-Know Laws)"
     },
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2010-2014') was fabricated (fake Stats - Fisher was a Penn State student manager/coach at that time) - the article describes no college playing career (Fisher was a Penn State student manager; his playing was high school (Central Bucks East) + the 2000 Junior Maccabiah Games), so Playing is left empty rather than replaced with a guess. The Background could not be fully re-verified (the article's Coaching career section did not extract); the Early career section states Fisher moved to Miami in 2013 as director of operations, while the entry lists Miami as assistant 2015-21 - flagged. Education (Penn State 2006 B.S. Kinesiology, Villanova 2009 M.S.) verified against the article. Sources trimmed 4->3 (dropped a non-URL cite)."
   },
   {
     "School": "Texas A&M–Corpus Christi",
