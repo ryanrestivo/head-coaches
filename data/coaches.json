@@ -7432,25 +7432,17 @@
       "http://network.nationalpost.com/np/blogs/postedsports/archive/2008/02/21/nba-raptors-deal-juan-dixon.aspx",
       "http://pittsburghpanthers.cstv.com/sports/m-baskbl/mtt/dixon_jermaine00.html",
       "http://play.hbogo.com/feature/urn:hbo:feature:GWIjITwqLHqmywwEAAAIn",
-      "http://washingtontimes.com/metro/20070117-101644-9729r.htm",
-      "https://sports-reference.com/cbb/coaches/juan-dixon-1.html",
-      "sports-reference.com/cbb/players/juan-dixon-1.html",
-      "basketball-reference.com/players/d/dixonju01.html"
+      "http://washingtontimes.com/metro/20070117-101644-9729r.htm"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: Coppin State 51-131 (2017-23), no NCAA/MEAC-tourney title; MEAC North division regular-season champion 2020-21 (Wikipedia + SR).",
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was fabricated (impossible years + fake Stats - Dixon was in the NBA at that time) - replaced with the college career the article states (Maryland; 1999-2000 All-ACC; drafted 17th overall by the Washington Wizards in the 2002 NBA draft; Education: Maryland 2002; years left null as the article does not state them). The Background omits earlier/later stints the article describes (Maryland special assistant 2013-16; Maryland alumni Shell Shock team summer 2025); left as-is - flagged. Sources trimmed 8->5 (dropped non-URL cites).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Maryland",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "played at Maryland; 1999-2000 All-ACC team; drafted 17th overall by the Washington Wizards in the 2002 NBA draft (Education: Maryland 2002). Years left null - the article does not state them"
       }
     ]
   },
