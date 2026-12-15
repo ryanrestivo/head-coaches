@@ -52068,22 +52068,40 @@
     "Year": 2024,
     "Background": [
       {
+        "Organization": "San Diego",
+        "Role": "Assistant",
+        "Start": "1992",
+        "End": "2000"
+      },
+      {
+        "Organization": "Air Force",
+        "Role": "Assistant",
+        "Start": "2000",
+        "End": "2001"
+      },
+      {
+        "Organization": "Saint Mary's",
+        "Role": "Assistant",
+        "Start": "2001",
+        "End": "2010"
+      },
+      {
         "Organization": "Columbia",
         "Role": "Head Coach",
-        "Start": null,
-        "End": null
+        "Start": "2010",
+        "End": "2016"
       },
       {
         "Organization": "San Francisco",
         "Role": "Head Coach",
-        "Start": null,
-        "End": null
+        "Start": "2016",
+        "End": "2019"
       },
       {
         "Organization": "Washington State",
         "Role": "Head Coach",
-        "Start": null,
-        "End": null
+        "Start": "2019",
+        "End": "2024"
       },
       {
         "Organization": "Stanford",
@@ -52096,36 +52114,45 @@
       {
         "Undergraduate College": "Hamilton College",
         "Undergraduate Year": 1992
+      },
+      {
+        "Graduate College": "University of San Diego",
+        "Graduate Year": null,
+        "Graduate Degree": "Master's (Educational Leadership)"
       }
     ],
     "HeadCoachingRecords": [
       {
         "Organization": "Columbia",
         "Role": "Head Coach",
-        "Start": null,
-        "End": null
+        "Start": "2010",
+        "End": "2016",
+        "Record": "101-82",
+        "WinPct": 0.5519
       },
       {
         "Organization": "San Francisco",
         "Role": "Head Coach",
-        "Start": null,
-        "End": null
+        "Start": "2016",
+        "End": "2019",
+        "Record": "63-40",
+        "WinPct": 0.6117
       },
       {
         "Organization": "Washington State",
         "Role": "Head Coach",
-        "Start": null,
-        "End": null,
-        "Record": "63-40",
-        "WinPct": 0.6117
+        "Start": "2019",
+        "End": "2024",
+        "Record": "94-71",
+        "WinPct": 0.5697
       },
       {
         "Organization": "Stanford",
         "Role": "Head Coach",
         "Start": "2024",
         "End": null,
-        "Record": "44-28",
-        "WinPct": 0.6111
+        "Record": "48-31",
+        "WinPct": 0.6076
       }
     ],
     "PostseasonExperience": [
@@ -52140,11 +52167,7 @@
       "https://en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
       "https://gostanford.com/staff/kyle-smith",
       "https://www.sports-reference.com/cbb/coaches/kyle-smith-2.html",
-      "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420",
-      "en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
-      "sports-reference.com (Kyle Smith coaching)",
-      "sportsdata.usatoday.com (Smith Stanford, 5903)",
-      "spokesman.com (Smith Stanford, 2024/3/27)"
+      "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
@@ -52166,7 +52189,8 @@
     "Compensation": {
       "AnnualSalary": "(not public — Stanford is private)",
       "Extras": "Stanford HC 2024-; 21-14 (2024-25), 20-13 (2025-26)"
-    }
+    },
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): Background had None years for the Columbia/USF/WSU stints and was missing the three assistant stops - filled from the Wikipedia infobox (San Diego 1992-2000, Air Force 2000-01, Saint Mary's 2001-10 assistants; Columbia 2010-16, USF 2016-19, WSU 2019-24, Stanford 2024- HCs). HeadCoachingRecords were misattributed - the article's record table gives Columbia 101-82, San Francisco 63-40, Washington State 94-71, Stanford 48-31 (the entry had WSU '63-40' [the USF number] and Stanford '44-28' [not in the article]); corrected + WinPct recomputed. Added the University of San Diego master's per the article. Sources 8->4 (dropped 4 non-URL cites). Playing (Hamilton 1987-91) verified correct against the infobox."
   },
   {
     "School": "Tennessee Martin",
