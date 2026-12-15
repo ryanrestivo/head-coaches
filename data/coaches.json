@@ -42013,18 +42013,21 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2001,
-        "End": 2005,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "UNC Greensboro",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "Southern Conference Freshman of the Year + All-Freshman team; a year later a third-team all-conference selection"
+      },
+      {
+        "Team": "Nicholls",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "transferred here for his final season of eligibility; second-team all-Southland Conference; led the team in rebounding. Career: 92 games (88 starts), 13.8 ppg, 5 rpg, 3.2 apg"
       }
-    ]
+    ],
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2001-2005') was fabricated (impossible years - Saddler was born in 1995) - replaced with the college career the article states (UNC Greensboro: Southern Conference Freshman of the Year; then Nicholls: final season, second-team all-Southland, led the team in rebounding; career 92 games, 13.8 ppg). Years left null (the article does not state them). The Background (prose) is consistent with the article; the Education field is empty (the article does not state a degree) - left as-is. Sources already <=5."
   },
   {
     "School": "North Carolina A&T",
