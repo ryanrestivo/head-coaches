@@ -52845,7 +52845,9 @@
         "Organization": "Georgia Southern",
         "Role": "Head Coach",
         "Start": "2013",
-        "End": "2020"
+        "End": "2020",
+        "Record": "131-97",
+        "WinPct": 0.5746
       },
       {
         "Organization": "James Madison",
@@ -52888,8 +52890,7 @@
       "https://news.vanderbilt.edu/2024/03/27/vanderbilt-names-mark-byington-as-head-coach-for-mens-basketball",
       "https://en.wikipedia.org/wiki/Mark_Byington",
       "https://vucommodores.com/staff/mbb-coach",
-      "https://jmusports.com/sports/mens-basketball/roster/coaches/mark-byington/3392",
-      "sports.yahoo.com (Byington pay, 100324458)"
+      "https://jmusports.com/sports/mens-basketball/roster/coaches/mark-byington/3392"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -52898,18 +52899,14 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2034,
-        "End": 2038,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "UNC Wilmington",
+        "Position": null,
+        "Start": 1994,
+        "End": 1998,
+        "Notes": "played for the UNC Wilmington Seahawks (1994-1998)"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2034-2038') had impossible years - replaced with the article's infobox playing career (UNC Wilmington 1994-1998). The entry's Background is INCOMPLETE - it omits Byington's nine-season assistant stint at the College of Charleston (seven as Bobby Cremins' top assistant), which precedes the Virginia Tech stop; left as-is (years not stated) - flagged for a dedicated rebuild. Filled the blank Georgia Southern head-coaching record (the article states 131-97 over seven seasons). Sources trimmed 5->4 (dropped a non-URL cite)."
   },
   {
     "School": "Virginia",
