@@ -61629,19 +61629,14 @@
       "https://news.campbell.edu/articles/campbell-mens-basketball-names-jimmie-williams-head-coach"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Campbell (2026-27, first season) — 16-18, 0 NCAA, 0 CAA title (none); earlier at Anderson (D2) — SAC champions + NCAA D2 First Round 2025-26 (#1 seed, SAC COY), SAC Quarterfinals 2024-25 & 2023-24 (SR + Campbell official).",
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2073-2077') had impossible years - replaced with the article's infobox playing career (MidAmerica Nazarene 1998-2002; twice all-conference; then briefly pro). The entry's Background is INCOMPLETE - it lists only Anderson (HC) + Campbell, but the article describes ~7 earlier stops (alma-mater assistant, Stoutland HS, Texas Wesleyan, Southwestern, North Greenville assistant 2011-15, William Jewell associate HC 2015, Furman assistant 2018-22) and the 'Campbell Associate Head Coach' row is not supported by the article. Background left as-is (years for the earlier stops are not stated) - flagged for a dedicated rebuild. Sources already <=5.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2073,
-        "End": 2077,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "MidAmerica Nazarene",
+        "Position": null,
+        "Start": 1998,
+        "End": 2002,
+        "Notes": "twice named to the all-conference team; then played professionally briefly before working in business"
       }
     ]
   },
