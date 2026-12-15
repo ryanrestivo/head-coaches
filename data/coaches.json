@@ -54862,15 +54862,45 @@
     "Year": 2025,
     "Background": [
       {
-        "Organization": "Missouri",
+        "Organization": "Glenville State",
+        "Role": "Associate Head Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "James Madison",
+        "Role": "Director of Basketball Operations",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Urbana",
+        "Role": "Head Coach",
+        "Start": "2014",
+        "End": "2017"
+      },
+      {
+        "Organization": "James Madison",
         "Role": "Assistant Coach",
-        "Start": "2024",
-        "End": "2025"
+        "Start": null,
+        "End": null
       },
       {
         "Organization": "Cleveland State",
+        "Role": "Assistant Coach",
+        "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Miami",
         "Role": "Associate Head Coach",
         "Start": null,
+        "End": null
+      },
+      {
+        "Organization": "Missouri",
+        "Role": "Assistant Coach",
+        "Start": "2024",
         "End": "2025"
       },
       {
@@ -54907,30 +54937,26 @@
     "Sources": [
       "https://horizoneroundtable.com/2025/04/12/new-head-coach-rob-summers-ready-to-b-u-i-l-d-on-vikings-recent-success/",
       "https://fieldlevelmedia.com/ncaab/head-coaches-reunite-as-cleveland-state-visits-missouri/",
-      "https://hoopdirt.com/cleveland-state-finalists/",
-      "http://csuvikings.com/sports/mens-basketball/roster/coaches/rob-summers/507",
       "https://www.csuohio.edu/news/rob-summers-named-cleveland-state-head-mens-basketball-coach",
       "https://en.wikipedia.org/wiki/Rob_Summers_(basketball)",
-      "https://mutigers.com/sports/mens-basketball/roster/coaches/rob-summers/2692",
-      "wvustats.com (Summers WVU, 60449)",
-      "espn.com (Summers WVU, 11127)"
+      "https://mutigers.com/sports/mens-basketball/roster/coaches/rob-summers/2692"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Cleveland State — 11-22 (2025-26), 6-14 Horizon (10th), 0 NCAA, 0 Horizon title (SR + Wikipedia).",
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): Background was missing ~5 stops and had the wrong role for the Cleveland State stint ('Associate Head Coach' - the article says he was a Cleveland State ASSISTANT for three seasons; the associate-head-coach role was at Miami). Rebuilt from the article's coaching-career narrative (Glenville State AHC; James Madison director of ops; Urbana HC 2014-2017; James Madison assistant; Cleveland State assistant; Miami AHC; Missouri assistant 2024-2025; Cleveland St. HC 2025-); years the article does not state are null. Playing: the article confirms Penn State + West Virginia (the entry listed WVU only) - both schools set, years null (the article states none; the previous '2003-2008 West Virginia' was unverified and the entry's own Education says 2007 undergrad). Sources 9->5 (dropped 2 non-URL cites + 2 redundant).",
     "Playing": [
       {
+        "Team": "Penn State",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "played college basketball at Penn State and West Virginia (Wikipedia); years not stated"
+      },
+      {
         "Team": "West Virginia",
-        "Position": "Center",
-        "Start": "2003",
-        "End": "2008",
-        "Points": "3.1 PPG (4 seasons); 4.4 PPG (SR)",
-        "Rebounds": "3.3 RPG",
-        "Assists": "0.5 APG",
-        "Honors": [
-          "West Virginia 2003-08 (4 seasons, Big East), Center, 3.1 PPG (4 seasons), 4.4 PPG (SR), 3.3 RPG, 50.5 FG%",
-          "Then coaching (Cleveland State)",
-          "Sources: wvustats.com (Summers WVU, 60449); espn.com (Summers WVU, 11127)"
-        ]
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "years not stated (Wikipedia); the previous '2003-2008 West Virginia' block was unverified"
       }
     ]
   },
