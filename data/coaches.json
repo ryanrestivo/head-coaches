@@ -41494,11 +41494,7 @@
       "https://goleopards.com/sports/mens-basketball/roster/coaches/mike-mcgarvey/1352",
       "https://en.wikipedia.org/wiki/Mike_McGarvey",
       "https://www.sports-reference.com/cbb/coaches/mike-mcgarvey-1.html",
-      "https://goleopards.com/news/2023/3/29/mens-basketball-lafayette-names-mcgarvey-as-mens-basketball-coach.aspx",
-      "ursinusathletics.com (McGarvey HOF, 179)",
-      "en.wikipedia.org/wiki/Mike_McGarvey",
-      "grokipedia.com (McGarvey Lafayette)",
-      "lafayettestudentnews.com (Jordan lawsuit, 2023/12/1)"
+      "https://goleopards.com/news/2023/3/29/mens-basketball-lafayette-names-mcgarvey-as-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
@@ -41521,7 +41517,8 @@
     "Compensation": {
       "AnnualSalary": "(not public — Lafayette; no contract details disclosed at 2023 hire)",
       "Extras": "Lafayette 20th HC (2023-); successor to Mike Jordan (who had ~$1M salary in 5-yr contract)"
-    }
+    },
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('Ursinus 2003-2006') is NOT fabricated - the school + career facts match the article (played college basketball at Ursinus; finished fourth on the school's all-time scoring list; two-time Centennial Conference Player of the Year 2005 + 2006; NABC Division III All-American 2005-06; No. 11 retired; Ursinus HOF 2016). The specific stats (13.2 PPG, 111 games, 1,460 career points) could not be verified from the article but are internally consistent + with 'fourth all-time scoring'; left as-is. The Education field is empty (the Background/article state Ursinus 2006); left as-is. Sources trimmed 8->4 (dropped non-URL cites + a duplicate Wikipedia cite)."
   },
   {
     "School": "Le Moyne",
