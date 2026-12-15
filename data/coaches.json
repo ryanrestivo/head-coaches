@@ -55642,21 +55642,8 @@
       "https://gsutigers.com/staff-directory/patrick-crarey/413"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Grambling — 14-19 (2025-26), 0 NCAA, 0 SWAC title (SR).",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2014-2018') was fabricated, and the cited Wikipedia article states no playing career (infobox player fields empty; no playing section) - the block is removed rather than replaced with a guess (Playing left empty). The entry's Background is INCOMPLETE - it lists only Florida A&M + Grambling, but the article describes earlier stops (La Sierra assistant/recruiting coordinator 2005-08, Takoma Academy head coach, Washington Adventist head coach/AD 10 seasons 163-129, St. Thomas head coach 2021-24 61-27); left as-is - flagged for a dedicated rebuild. Sources already <=5.",
+    "Playing": []
   },
   {
     "School": "High Point",
