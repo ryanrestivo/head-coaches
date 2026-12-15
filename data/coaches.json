@@ -39045,18 +39045,14 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 1994,
-        "End": 1998,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "William Penn",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "played for the William Penn Statesmen (Iowa): point guard/shooting guard; made over 40% of his three-pointers; academic all-conference twice + two-time academic all-region; graduated 2004 cum laude (B.A. psychology). Years left null - the article does not state them"
       }
-    ]
+    ],
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('Creighton 1994-1998') was fabricated (fake Stats - Leonard played college basketball at William Penn (Iowa), graduating 2004) - replaced with the college career the article states (William Penn Statesmen: point guard/shooting guard; over 40% from three; academic all-conference twice; graduated 2004 cum laude, B.A. psychology). Years left null (the article does not state them). The Education field is empty (the article states William Penn 2004); left as-is - flagged. The Background (prose) + Sources were left as-is (<=5)."
   },
   {
     "School": "Rhode Island",
