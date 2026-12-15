@@ -56924,9 +56924,57 @@
     "Year": 2025,
     "Background": [
       {
-        "Organization": "McNeese State",
+        "Organization": "UAB",
+        "Role": "Graduate Assistant",
+        "Start": "2001",
+        "End": "2002"
+      },
+      {
+        "Organization": "Chipola College",
+        "Role": "Assistant Coach",
+        "Start": "2002",
+        "End": "2003"
+      },
+      {
+        "Organization": "Birmingham-Southern",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2006"
+      },
+      {
+        "Organization": "Ole Miss",
+        "Role": "Coordinator of Basketball Operations",
+        "Start": "2006",
+        "End": "2011"
+      },
+      {
+        "Organization": "Ole Miss",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2017"
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Assistant Coach",
+        "Start": "2017",
+        "End": "2020"
+      },
+      {
+        "Organization": "LSU",
         "Role": "Associate Head Coach",
-        "Start": null,
+        "Start": "2020",
+        "End": "2022"
+      },
+      {
+        "Organization": "Link Academy",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2024"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Assistant Coach",
+        "Start": "2024",
         "End": "2025"
       },
       {
@@ -56944,6 +56992,15 @@
       }
     ],
     "HeadCoachingRecords": [
+      {
+        "Organization": "Link Academy",
+        "Role": "Head Coach",
+        "Start": "2022",
+        "End": "2024",
+        "Record": null,
+        "WinPct": null,
+        "Note": "2023 national championship (Link Academy prep; record total not stated in the article)"
+      },
       {
         "Organization": "McNeese St.",
         "Role": "Head Coach",
@@ -56971,18 +57028,14 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2053,
-        "End": 2057,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "UAB",
+        "Position": null,
+        "Start": 1998,
+        "End": 2001,
+        "Notes": "played at UAB 1998-2001; helped the Blazers reach the NIT (1998) + NCAA Tournament (1999); team captain as a senior; graduated 2001 with a degree in justice sciences (Wikipedia). The previous '2053-2057 St. John's' block was impossible and is removed"
       }
-    ]
+    ],
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): Playing had impossible years ('St. John's 2053-2057') - replaced with the Wikipedia playing career (UAB 1998-2001; NIT 1998 + NCAA 1999; team captain as a senior; graduated 2001, justice sciences). Background was missing ~8 stops and had the wrong role ('McNeese State Associate Head Coach' - the article says the associate-head-coach role was at LSU 2020-2022; he was never McNeese's AHC). Rebuilt from the article's coaching-career section (UAB GA 2001-02; Chipola 2002-03; Birmingham-Southern 2003-06; Ole Miss coordinator 2006-11 + assistant 2011-17; LSU assistant 2017-20 + associate HC 2020-22; Link Academy HC 2022-24 [2023 national championship]; Baylor assistant 2024-25; McNeese HC 2025-). Added the Link Academy HeadCoachingRecords row. The McNeese '28-6' record could not be verified from the article's record section and was left as-is."
   },
   {
     "School": "Miami FL",
