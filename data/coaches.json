@@ -56116,19 +56116,14 @@
       "http://dalydoseofhoops.blogspot.com/2026/03/ionas-early-maac-tourney-exit-is-bitter.html"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Iona (2025-26, first season) — 18-14, 10-10 MAAC (8th), MAAC tournament opening round (lost to Sacred Heart), 0 NCAA, 0 MAAC title; earlier as Richmond player (2010-11) — A-10 tourney championship + NCAA Sweet 16 (Iona official + Daly Dose of Hoops).",
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): Playing had impossible years ('St. John's 2049-2053') - the cited Iona program page confirms the March 2025 hire + the 18-14 record but does not cover Geriot's playing career. Replaced with Richmond (the school per the entry's own Education [Richmond 2011 undergrad] + PostseasonExperience [2010-11 'as Richmond player']); years left null - the cited source states none. The previous '2049-2053 St. John's' block was impossible and is removed.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2049,
-        "End": 2053,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Richmond",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "the cited Iona program page does not cover Geriot's playing career; school per the entry's own Education (Richmond 2011 undergrad) + PostseasonExperience (2010-11 'as Richmond player'); the previous '2049-2053 St. John's' block was impossible and is removed"
       }
     ]
   },
