@@ -55002,9 +55002,7 @@
     "Sources": [
       "https://csurams.com/documents/download/2026/1/30/GM22-Wyoming.pdf",
       "https://en.wikipedia.org/wiki/Ali_Farokhmanesh",
-      "https://www.sports-reference.com/cbb/coaches/ali-farokhmanesh-1.html",
-      "coloradoan.com (Farokhmanesh contract, 82682148007)",
-      "sportsdata.usatoday.com (Farokhmanesh salary)"
+      "https://www.sports-reference.com/cbb/coaches/ali-farokhmanesh-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -55013,18 +55011,21 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2043,
-        "End": 2047,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Indian Hills Community College",
+        "Position": null,
+        "Start": 2006,
+        "End": 2007,
+        "Notes": "enrolled 2006; left after one season in hopes of a walk-on position at Iowa"
+      },
+      {
+        "Team": "Kirkwood Community College",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "led the team in scoring and assists; 35-point performance against Indian Hills"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2043-2047') had impossible years - replaced with the junior-college career the article states (Indian Hills Community College 2006-07, Kirkwood Community College). Northern Iowa is his alma mater (Education 2010), but the article's playing details ('69 college games in two years'; the 2010 game-winner against UNLV) could not be fully reconciled, so no Northern Iowa playing years are asserted. Sources trimmed 5->3 (dropped two non-URL cites)."
   },
   {
     "School": "Columbia",
