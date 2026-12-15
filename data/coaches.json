@@ -8440,19 +8440,14 @@
       "https://hoyabasketball.com/features/40for40/p_ewing.htm"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia article is heavily player-biased; no dedicated coaching-career table. Record/seasons not extracted — flagged for Ryan to verify.",
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was impossible - Ewing was an NBA player (Knicks, 1985-2000) at that time - replaced with the article's stated college career (Georgetown Hoyas; played center for four seasons; exact years not stated in the article, so left null). The entry's Background carries errors NOT rebuilt this round (too risky for a career this complex from a partial extract): the '2006-2012 Brooklyn Nets (NBA) (Coach/Staff)' line is unsupported - Ewing was a Knicks player, never an NBA coach for Brooklyn - and the Georgetown head-coaching years are 2017-2021 (four seasons), not 2017-2018. Flagged for a dedicated rebuild.\n\n[prior ReviewNote]\nWikipedia article is heavily player-biased; no dedicated coaching-career table. Record/seasons not extracted — flagged for Ryan to verify.",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Georgetown",
+        "Position": "Center",
+        "Start": null,
+        "End": null,
+        "Notes": "played center for the Georgetown Hoyas for four seasons (Wikipedia); graduated 1985 per the entry's Education. The previous '2010-2014 Creighton' block was impossible (Ewing was an NBA player at the time) and is removed"
       }
     ],
     "Compensation": {
