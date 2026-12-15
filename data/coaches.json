@@ -51356,9 +51356,7 @@
     "Sources": [
       "https://riceowls.com/sports/mens-basketball/roster/coaches/rob-lanier/3299",
       "https://en.wikipedia.org/wiki/Rob_Lanier",
-      "https://news.rice.edu/news/2024/were-going-win-rice-welcomes-rob-lanier-new-head-coach-mens-basketball",
-      "ajc.com (Lanier SMU hire)",
-      "collegefootballbusiness.com (SMU 990)"
+      "https://news.rice.edu/news/2024/were-going-win-rice-welcomes-rob-lanier-new-head-coach-mens-basketball"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -51368,18 +51366,14 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "St. Bonaventure",
+        "Position": null,
+        "Start": 1986,
+        "End": 1990,
+        "Notes": "scored 868 career points; named to the Atlantic 10 Conference All-Freshman Team"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2012-2016') was fabricated - replaced with the article's infobox playing career (St. Bonaventure 1986-1990; 868 career points; A-10 All-Freshman). The entry's Background is INCOMPLETE - it lists only the head-coaching stops (Siena, Georgia State, SMU, Rice), but the article describes ~7 earlier assistant stops (Niagara, St. Bonaventure, Rutgers, Texas, Virginia, Florida, Tennessee); left as-is (years not stated) - flagged for a dedicated rebuild. Sources trimmed 5->3 (dropped two non-URL cites)."
   },
   {
     "School": "SMU",
