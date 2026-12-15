@@ -17450,9 +17450,7 @@
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jamion_Christian_(basketball)",
-      "https://mountathletics.com/staff-directory/jamion-christian/289",
-      "sports-reference.com (Christian, MStMarys 2002)",
-      "basketball.realgm.com (Christian)"
+      "https://mountathletics.com/staff-directory/jamion-christian/289"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -17475,7 +17473,8 @@
           "Sources: sports-reference.com (Christian, MStMarys 2002); basketball.realgm.com (Christian)"
         ]
       }
-    ]
+    ],
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): the Wikipedia article (Jamion_Christian_(basketball)) could NOT be fetched this round (Wikimedia error / rate-limit on every endpoint, 3 attempts) - the career facts (Background/Playing/records) are NOT re-verified and remain from the original research. Sources trimmed to URLs only (4->2; dropped 2 non-URL cites). Re-verify against the article when the fetch succeeds."
   },
   {
     "School": "South Alabama",
