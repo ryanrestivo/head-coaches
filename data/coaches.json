@@ -6951,8 +6951,7 @@
       "http://bcuathletics.com/news/2017/3/31/ryan-ridder-named-head-coach-for-mens-basketball.aspx",
       "http://www.news-journalonline.com/sports/20170331/ryan-ridder-officially-introduced-as-b-cu-mens-basketball-coach",
       "https://utmsports.com/news/2021/3/30/mens-basketball-ryan-ridder-named-12th-head-coach-in-skyhawk-mens-basketball-history.aspx",
-      "https://www.news-journalonline.com/story/sports/college/basketball/2021/03/30/bethune-cookman-basketball-coach-ryan-ridder-leaving-ut-martin/7058775002/",
-      "https://en.wikipedia.org/wiki/Ryan_Ridder_(basketball)"
+      "https://www.news-journalonline.com/story/sports/college/basketball/2021/03/30/bethune-cookman-basketball-coach-ryan-ridder-leaving-ut-martin/7058775002/"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -6962,18 +6961,21 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "College of Wooster",
+        "Position": null,
+        "Start": 2003,
+        "End": 2005,
+        "Notes": "2003-2005"
+      },
+      {
+        "Team": "Embry-Riddle",
+        "Position": null,
+        "Start": 2005,
+        "End": 2008,
+        "Notes": "2005-2008; completed his playing career here under his father, Steve"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was impossible - Ridder was a Daytona State / Bethune-Cookman coach at that time - replaced with the article's infobox playing career (College of Wooster 2003-2005, Embry-Riddle 2005-2008; completed his playing career at Embry-Riddle under his father Steve). Background and HeadCoachingRecords are consistent with the article (North Raleigh Christian, Embry-Riddle, Campbell, Daytona State 95-28, Bethune-Cookman, UT Martin, Mercer). Sources trimmed 6->5 (dropped a duplicate Wikipedia cite)."
   },
   {
     "School": "California",
