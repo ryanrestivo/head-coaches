@@ -43906,33 +43906,30 @@
     "Sources": [
       "https://utamavs.com/staff-directory/kt-turner/3454",
       "https://en.wikipedia.org/wiki/K._T._Turner",
-      "https://www.sports-reference.com/cbb/coaches/kt-turner-1.html",
-      "themercury.com (Turner UTA, 2023/12/14)",
-      "en.wikipedia.org/wiki/K._T._Turner",
-      "texascollegesalaries.com (Turner UTA salary)"
+      "https://www.sports-reference.com/cbb/coaches/kt-turner-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Manhattan HS / Hutchinson CC / UT-Arlington / Oklahoma City",
-        "Position": "— (not specified)",
-        "Start": "1994",
-        "End": "2004",
-        "Points": "16.7 PPG (43 games at Manhattan HS, 2 seasons); 5th-best in school history",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Manhattan HS 1994-96 (2 seasons); 716 pts (11th all-time), 16.7 PPG; All-I-70 League twice",
-          "Hutchinson CC 1996-98; UT-Arlington 2000-01 (missed season, ankle); Oklahoma City (NAIA); Italy (brief pro)",
-          "Then coaching (UT-Arlington)",
-          "Sources: themercury.com (Turner UTA, 2023/12/14); en.wikipedia.org/wiki/K._T._Turner"
-        ]
+        "Team": "Hutchinson Community College",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "two seasons under Tim Jankovich"
+      },
+      {
+        "Team": "Oklahoma City",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "completed his playing career here (Education: Oklahoma City 2003); then briefly played professionally in Italy"
       }
     ],
     "Compensation": {
       "AnnualSalary": "$325,000 (Texas public records, 2026)",
       "Extras": "UT Arlington HC 2023-; 51-46 record (3 seasons)"
-    }
+    },
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block was a messy/unsupported composite ('1994-2004 Manhattan HS / Hutchinson CC / UT-Arlington / Oklahoma City') - the article states he played two seasons at Hutchinson Community College then completed his career at Oklahoma City (Education: Oklahoma City 2003), then briefly played professionally in Italy; replaced with the article's stated career. The Background is broadly consistent with the article (Panola, Redlands CC, Cowley, Hutchinson, Texas A&M-CC, Wichita State, SMU, Texas, Oklahoma, Kentucky, UT Arlington) but carries specific years + a 'Northern Arizona' stint the article does not state; left as-is - flagged. Sources trimmed 6->3 (dropped non-URL cites + a duplicate Wikipedia cite)."
   },
   {
     "School": "Utah State",
