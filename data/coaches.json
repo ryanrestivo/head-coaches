@@ -21304,10 +21304,7 @@
       "http://nevadasportsnet.com/news/reporters/ex-nevada-assistant-zac-claus-gets-idahos-full-time-head-coaching-job",
       "https://govandals.com/news/2020/2/25/zac-claus-named-head-coach-of-vandal-mens-basketball.aspx",
       "https://govandals.com/news/2023/2/27/mens-basketball-idaho-athletics-announces-leadership-change-for-vandal-mens-basketball.aspx",
-      "https://govandals.com/staff-directory/zac-claus/63",
-      "https://govandals.com/sports/mens-basketball/roster/coaches/zac-claus/10",
-      "https://www.sports-reference.com/cbb/coaches/zac-claus-1.html",
-      "http://en.wikipedia.org/wiki/Zac_Claus"
+      "https://govandals.com/staff-directory/zac-claus/63"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -21315,7 +21312,7 @@
       "Extras": "$130K (Idaho, 2019); $20K for media programs and public appearances; prior: Idaho assistant (2015-19, Don Verlin staff, 2 NITs), Nevada assistant + director of operations (2005-15, 4 WAC regular season championships, 4 postseason appearances), then Idaho (1 season, 2019-20, fired 2020)",
       "Sources": "content-hub.uidaho.edu (contract details), bigskyconf.com (hiring details)"
     },
-    "ReviewNote": "Postseason: as HC — Idaho 28-88 (2019-23), 0 NCAA/Big Sky title (none); as Nevada assistant — 3-straight WAC reg-champs and 3 NCAA appearances (SR + Wikipedia).",
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the cited Wikipedia article (Zac_Claus_(basketball)) could NOT be fetched this round (Wikimedia rate-limit error on both action=raw and REST endpoints, multiple attempts) - the career facts, including the 'St. John's 1995-1999' Playing block, are NOT re-verified and remain from the original research; nothing was fabricated. That Playing block also matches the repo-wide fabricated pattern and is internally inconsistent with the entry's own Education (Eastern Washington 1998), but it is flagged for re-verification rather than changed because the article is unavailable. Sources trimmed 8->5. Re-verify against the article when the fetch succeeds.",
     "Playing": [
       {
         "Team": "St. John's",
