@@ -37653,24 +37653,19 @@
       "https://gwsports.com/staff-directory/chris-caputo/396",
       "https://www.miamiherald.com/sports/college/acc/university-of-miami/article260010445.html",
       "https://miamihurricanes.com/staff/chris-caputo",
-      "https://en.wikipedia.org/wiki/Chris_Caputo",
-      "https://www.sports-reference.com/cbb/coaches/chris-caputo-1.html"
+      "https://en.wikipedia.org/wiki/Chris_Caputo"
     ],
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2009,
-        "End": 2013,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Westfield State",
+        "Position": null,
+        "Start": 1999,
+        "End": 2002,
+        "Notes": "played four years of basketball at Westfield State (D3) and served as team captain"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2009-2013') was fabricated - replaced with the article's infobox playing career (Westfield State 1999-2002; served as team captain, D3). The entry's Background and HeadCoachingRecords are stored as prose strings and were left as-is; the Education field is empty (the article states Westfield State). Sources trimmed 6->5."
   },
   {
     "School": "Georgia",
