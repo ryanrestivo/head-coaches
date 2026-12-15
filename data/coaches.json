@@ -9772,23 +9772,19 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Ferrum College",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "played point guard; averaged 13.3 points per game by his senior year (Wikipedia). Years left null - the article does not state them"
       }
     ],
     "Compensation": {
       "AnnualSalary": "$3,668,265 (2024-25, NC State)",
       "Extras": "$1.35M base + $1.95M supplemental; up to $1.15M incentives; contract through 2030 (2-yr auto extensions after 2024 Final Four); buyout $6.75M",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1538, wral.com (contract details), axios.com (salary ranking)"
-    }
+    },
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was fabricated (impossible years + fake Stats - Keatts was a Hargrave/Louisville coach at that time) - replaced with the college playing career the article states (Ferrum College: point guard; averaged 13.3 ppg by his senior year; years not stated). The Background is consistent with the article (Southwestern Michigan, Hargrave two stints, Marshall, Louisville, UNC Wilmington, N.C. State); the article notes his Hargrave record was 262-17 over two stints (the entry's Hargrave stint records are blank) + a January 2014 promotion to Louisville associate head coach - both flagged, not changed. The N.C. State '223-141 combined college career' record could not be verified from the article's record section; left as-is. Sources already <=5."
   },
   {
     "School": "New Mexico",
