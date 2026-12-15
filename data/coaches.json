@@ -15678,18 +15678,18 @@
         "Organization": "Mainland HS (JV)",
         "Role": "Head Coach",
         "Start": "1992",
-        "End": "1995"
+        "End": "1994"
       },
       {
         "Organization": "Atlantic HS",
         "Role": "Head Coach",
-        "Start": "1995",
-        "End": "1998"
+        "Start": "1994",
+        "End": "1997"
       },
       {
         "Organization": "Bethune-Cookman",
         "Role": "Assistant",
-        "Start": "1998",
+        "Start": "1997",
         "End": "2002"
       },
       {
@@ -15728,13 +15728,13 @@
         "Organization": "Mainland HS (JV)",
         "Role": "Head Coach",
         "Start": "1992",
-        "End": "1995"
+        "End": "1994"
       },
       {
         "Organization": "Atlantic HS",
         "Role": "Head Coach",
-        "Start": "1995",
-        "End": "1998"
+        "Start": "1994",
+        "End": "1997"
       },
       {
         "Organization": "Bethune-Cookman",
@@ -15773,25 +15773,34 @@
       "https://en.wikipedia.org/wiki/Clifford_Reed",
       "http://b-cuathletics.com/sports/m-baskbl/mtt/reed_headcoachcliff00.html",
       "http://www.easternshorehawks.com/sports/m-baskbl/mtt/clifford_reed_918866.html",
-      "http://www.news-journalonline.com/article/LK/20110922/News/605072754/DN/",
       "http://www.news-journalonline.com/news/20110629/daytona-chief-fired-b-cu-coach-refused-to-aid-in-rape-case-involving-son",
       "https://umeshawksports.com/sports/mens-basketball/roster/coaches/clifford-reed/1276"
     ],
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "St. Johns Community College",
+        "Position": null,
+        "Start": 1983,
+        "End": 1985,
+        "Notes": "juco; played 1983-85 (Wikipedia)"
+      },
+      {
+        "Team": "Daytona Beach Community College",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "transferred here to finish his associate degree; years not stated (Wikipedia)"
+      },
+      {
+        "Team": "Bethune-Cookman",
+        "Position": null,
+        "Start": 1989,
+        "End": 1991,
+        "Notes": "enrolled 1989, graduated 1991 (Wikipedia)"
       }
-    ]
+    ],
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): Playing was fabricated ('Creighton 2010-2014') - replaced with the Wikipedia career (St. Johns CC 1983-85; Daytona Beach CC, years not stated; Bethune-Cookman 1989-91). Background + HeadCoachingRecords years fixed per the article: Mainland HS (JV) two-year stint 1992-1994 (was 1992-1995); Atlantic HS 1994-1997 (was 1995-1998); Bethune-Cookman assistant 1997-2002 (was 1998-2002). Sources 6->5 (dropped the redundant news-journal lawsuit link). The UMES '132-192 college career' record could not be verified from the article's record section and was left as-is."
   },
   {
     "School": "McNeese St.",
