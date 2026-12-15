@@ -48728,18 +48728,28 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "Robert Morris",
         "Position": "Guard",
-        "Start": 2016,
-        "End": 2020,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 1992,
+        "End": 1993,
+        "Notes": "began college basketball here (1992-93 season)"
+      },
+      {
+        "Team": "Liberty",
+        "Position": "Guard",
+        "Start": 1993,
+        "End": 1995,
+        "Notes": "transferred here; played 1993-95"
+      },
+      {
+        "Team": "Covenant",
+        "Position": "Guard",
+        "Start": 1995,
+        "End": 1997,
+        "Notes": "transferred here; played 1995-97; NAIA DII All-American as a senior (26.0 ppg; 1,300 points across two seasons). Then one season of semi-professional basketball in South Dakota (c.1997) + a year with Athletes in Action (Australia/New Zealand, c.1998)"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2016-2020') was fabricated - replaced with the article's infobox playing career (Robert Morris 1992-93, Liberty 1993-95, Covenant 1995-97; NAIA DII All-American as a senior). Background, HeadCoachingRecords and Education verified correct against the article (North Greenville assistant 1998-2000; Windsor Academy; Mercer; Newberry 33-24; Armstrong Atlantic 51-56; Gardner-Webb). Sources already <=5."
   },
   {
     "School": "Green Bay",
