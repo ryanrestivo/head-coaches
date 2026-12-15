@@ -58663,18 +58663,21 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2063,
-        "End": 2067,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Kirkwood Community College",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "first team All-American at Kirkwood CC (Wikipedia); years not stated"
+      },
+      {
+        "Team": "Iowa State",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "walked on at Iowa State; averaged 6.2 ppg / 2.9 rpg / 2.8 apg in 64 straight starts; finished 18th all-time in 3-pointers (Wikipedia); years not stated. The previous '2063-2067 St. John's' block was impossible and is removed"
       }
-    ]
+    ],
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): Playing had impossible years ('St. John's 2063-2067') - replaced with the Wikipedia playing career (Kirkwood Community College, first team All-American; then walked on at Iowa State, 6.2 ppg / 2.9 rpg / 2.8 apg in 64 straight starts, 18th all-time in 3-pointers). Years left null - the cited article states none; the previous '2063-2067 St. John's' block was impossible and is removed. Background (all five stints) + the two NJCAA national championships (2016, 2019) verified correct against the article; the Kirkwood '157-38' / SDSU '14-18' records could not be verified from the article's record section and were left as-is."
   },
   {
     "School": "South Florida",
