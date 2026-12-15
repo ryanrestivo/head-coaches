@@ -57331,6 +57331,42 @@
     "Year": 2025,
     "Background": [
       {
+        "Organization": "Clemson",
+        "Role": "Graduate Assistant",
+        "Start": "2005",
+        "End": "2007"
+      },
+      {
+        "Organization": "Harvard",
+        "Role": "Assistant Coach",
+        "Start": "2007",
+        "End": "2009"
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Assistant Coach",
+        "Start": "2009",
+        "End": "2013"
+      },
+      {
+        "Organization": "Chattanooga",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2015"
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2017"
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022"
+      },
+      {
         "Organization": "McNeese State",
         "Role": "Head Coach",
         "Start": "2023",
@@ -57340,6 +57376,12 @@
         "Organization": "N.C. State",
         "Role": "Head Coach",
         "Start": "2025",
+        "End": "2026"
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2026",
         "End": null
       }
     ],
@@ -57350,6 +57392,31 @@
       }
     ],
     "HeadCoachingRecords": [
+      {
+        "Organization": "Chattanooga",
+        "Role": "Head Coach",
+        "Start": "2013",
+        "End": "2015",
+        "Record": "40-25",
+        "WinPct": 0.6154
+      },
+      {
+        "Organization": "VCU",
+        "Role": "Head Coach",
+        "Start": "2015",
+        "End": "2017",
+        "Record": "51-20",
+        "WinPct": 0.7183
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2017",
+        "End": "2022",
+        "Record": null,
+        "WinPct": null,
+        "Note": "article marks the 2018-19 (25-5*) + 2021-22 (22-11**) seasons with asterisks; record total not computed here - see the article"
+      },
       {
         "Organization": "McNeese State",
         "Role": "Head Coach",
@@ -57362,16 +57429,25 @@
         "Organization": "N.C. State",
         "Role": "Head Coach",
         "Start": "2025",
-        "End": null,
+        "End": "2026",
         "Record": "20-14",
         "WinPct": 0.5882
+      },
+      {
+        "Organization": "LSU",
+        "Role": "Head Coach",
+        "Start": "2026",
+        "End": null,
+        "Record": "11-0",
+        "WinPct": null,
+        "Note": "2026-27 in progress (article record table)"
       }
     ],
     "PostseasonExperience": [
       {
         "Season": "2025-26",
         "Tournament": "NCAA",
-        "Result": "Tournament",
+        "Result": "First Four (eliminated)",
         "School": "NC State"
       }
     ],
@@ -57379,36 +57455,16 @@
       "https://www.sports-reference.com/cbb/coaches/will-wade-1.html",
       "https://en.wikipedia.org/wiki/Will_Wade",
       "https://www.si.com/college/ncstate/looking-at-will-wade-s-record-in-the-ncaa-tournament",
-      "https://lsusports.net/roster/coach/will-wade",
-      "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')",
-      "https://en.wikipedia.org/wiki/Will_Wade"
+      "https://lsusports.net/roster/coach/will-wade"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "Louisville",
-        "Position": "Forward",
-        "Start": "2003",
-        "End": "2007",
-        "Points": "15.4 PPG (318 games)",
-        "Rebounds": "4.8",
-        "Assists": "3.2"
-      },
-      {
-        "Team": "Columbia",
-        "Position": "Forward",
-        "Start": "2007",
-        "End": "2008",
-        "Points": "10.2 PPG (29 games)",
-        "Rebounds": "3.1",
-        "Assists": "2.5"
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$4,000,000 (2026-27, LSU)",
       "Extras": "7-yr contract (2026-2033): $400K base + $3.6M supplemental (2026-27), escalating to $4.5M (2032-33); + bonuses: $50K (SEC), $50K (SEC tournament), $50K (NCAA bid), $100K (R32), $150K (S16), $200K (E8), $300K (F4), $500K (Finals), $800K (National Title); buyout $5M (decreasing $1M/yr)",
       "Sources": "louisianasports.net (contract details), boydsbets.com (2026-27 salary)"
-    }
+    },
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): Playing was fabricated ('Louisville 2003-2007 + Columbia 2007-2008') - the Wikipedia infobox has no player fields and the body describes Wade as Clemson's student manager (2002-2005), then GA (2005-06) + director of basketball operations (2006-07); no documented playing career. The block is removed. Background was missing 6 earlier stints - rebuilt from the infobox (Clemson GA 2005-07; Harvard 2007-09; VCU assistant 2009-13; Chattanooga HC 2013-15; VCU HC 2015-17; LSU HC 2017-22; McNeese HC 2023-25; NC State HC 2025-26 [resigned March 2026]; LSU HC 2026-). HeadCoachingRecords: the existing McNeese '50-9' + NC State '20-14' verified correct against the article's record table; added the missing stints (Chattanooga 40-25, VCU 51-20, LSU 2017-22 [2 seasons asterisked in the article - total not computed], LSU 2026- [11-0 in progress]) + fixed the NC State end year (2026). Sources 6->4 (dropped a non-URL cite + a duplicate). PostseasonExperience: the vague 'Result: Tournament' replaced with the article's fact (eliminated in the First Four, 2026)."
   },
   {
     "School": "Navy",
