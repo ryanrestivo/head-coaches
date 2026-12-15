@@ -28586,7 +28586,7 @@
         "Organization": "Samford",
         "Role": "Assistant",
         "Start": "2010",
-        "End": "2013"
+        "End": "2012"
       },
       {
         "Organization": "Texas PRO 17-U (AAU)",
@@ -28597,7 +28597,7 @@
       {
         "Organization": "Texas State (Danny Kaspar's staff)",
         "Role": "Assistant",
-        "Start": "2016",
+        "Start": "2015",
         "End": "2020"
       },
       {
@@ -28660,25 +28660,11 @@
       "https://txstatebobcats.com/sports/mens-basketball/roster/coaches/terrence-tj-johnson/1241",
       "https://www.statesman.com/story/sports/college/basketball/2021/03/11/texas-states-terrence-johnson-named-schools-head-coach/4654888001/",
       "https://www.sanmarcosrecord.com/sports/kaspar-resigns-johnson-named-new-head-coach",
-      "https://txstatebobcats.com/news/2015/6/23/MBB_0623152003",
-      "https://txst.com/sports/mens-basketball/roster/coaches/terrence-johnson/1625"
+      "https://txstatebobcats.com/news/2015/6/23/MBB_0623152003"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "RESOLVED (verified, see Sources on record): Record 88-68 (0.5641) = stated career total in his head-coaching tenure at Texas State: official txstatebobcats bio says 'During his tenure, the Bobcats have compiled an 88-68 record.' This is the stated per-stop (stint) total, not a single season. Individual-season records (18-7 in 2020-21 [Sun Belt reg. season title, Sun Belt CoY, most first-year wins in D1 program history], 21-8 in 2021-22 [NIT], 16-19, 17-18, 16-16) are cited in the bio and Wikipedia's season table. NOTE: 88-68 is the figure as of the bio page I fetched (post 2024-25); it is a stated total, not a sum I computed. Source-discrepancy flagged (not csv-disputed): Samford assistant end yr — Wikipedia 'until 2012', official bio '2010 to 2013'; used the bio. Education not stated in the two verified sources -> left empty (no-fabrication).",
-    "Playing": [
-      {
-        "Team": "Georgia",
-        "Position": "Forward",
-        "Start": 1996,
-        "End": 2000,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "5 years at Georgia"
-      }
-    ]
+    "ReviewNote": "Round-2 accuracy cross-check (2026-12-15): fixed two Background years per the Wikipedia infobox - Samford assistant ended 2012 (was 2013; infobox coach_years1 = 2010-2012) and the Texas State assistant stint began 2015 (was 2016; infobox coach_years2 = 2015-2020). Playing: the 'Georgia 1996-2000' block is unsupported - the article's infobox has no player fields and the entry's own Education notes he 'never played' at Southern (Ben Jobe retired before his freshman year); the block is removed. Sources 6->5 (dropped the redundant txst.com bio). The Texas State '88-68' record and the two AAU rows could not be verified from the article and were left as-is.",
+    "Playing": []
   },
   {
     "School": "UAB",
