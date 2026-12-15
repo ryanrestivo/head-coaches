@@ -39489,18 +39489,28 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2006,
-        "End": 2010,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "TCU",
+        "Position": null,
+        "Start": 1988,
+        "End": 1990,
+        "Notes": "redshirted the true freshman season 1988-89; limited playing time in 1989-90 (6.9 ppg, 4.3 rpg as a freshman)"
+      },
+      {
+        "Team": "Santa Ana College",
+        "Position": null,
+        "Start": 1990,
+        "End": 1991,
+        "Notes": "junior college"
+      },
+      {
+        "Team": "Cincinnati",
+        "Position": null,
+        "Start": 1991,
+        "End": 1993,
+        "Notes": "transferred in 1991; senior season 1992-93 (13.5 ppg, started all 31); then a pro career in the CBA + overseas (Taiwan, Japan, Korea)"
       }
-    ]
+    ],
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2006-2010') was fabricated (impossible years + fake Stats) and contradicted the entry's OWN Background - replaced with the college career the article states (TCU 1988-90 redshirt, Santa Ana College 1990-91, Cincinnati 1991-93; then a pro career in the CBA + overseas). The entry's Background/HeadCoachingRecords are stored as prose strings and were left as-is; the Education field is empty (the article states Cincinnati 1993). Sources already <=5."
   },
   {
     "School": "South Dakota",
