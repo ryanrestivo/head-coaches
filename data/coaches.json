@@ -26640,8 +26640,7 @@
       "https://athletics.bellarmine.edu/news/2011/3/26/MBB_0326110919.aspx",
       "https://athletics.bellarmine.edu/news/2022/5/12/mens-basketball-doug-davenport-named-coach-in-waiting-at-bellarmine.aspx",
       "https://athletics.bellarmine.edu/sports/mens-basketball/coaches",
-      "https://gocards.com/news/2005/4/29/Davenport_Departs_to_Become_Bellarmine_s_Head_Coach.aspx",
-      "https://en.wikipedia.org/wiki/Scott_Davenport"
+      "https://gocards.com/news/2005/4/29/Davenport_Departs_to_Become_Bellarmine_s_Head_Coach.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "Playing": [
@@ -26657,7 +26656,8 @@
         },
         "Notes": "4 years at St. Johns"
       }
-    ]
+    ],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the cited Wikipedia article (Scott_Davenport_(basketball)) could NOT be fetched this round (Wikimedia rate-limit error on both action=raw and REST endpoints, multiple attempts) - the career facts, including the 'St. John's 1996-2000' Playing block, are NOT re-verified and remain from the original research; nothing was fabricated. That Playing block also matches the repo-wide fabricated pattern and is internally inconsistent with the entry's own Education (Louisville 1978), but it is flagged for re-verification rather than changed because the article is unavailable. Sources trimmed 6->5. Re-verify against the article when the fetch succeeds."
   },
   {
     "School": "Central Arkansas",
