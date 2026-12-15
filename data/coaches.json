@@ -10641,8 +10641,7 @@
       "http://www.baylorbears.com/sports/m-baskbl/mtt/paul_mills_95177.html",
       "http://www.coachesdatabase.com/paul-mills-oral-roberts-head-coach/",
       "http://www.riceowls.com:80/sports/mbball/bio.asp?PLAYER_ID=592",
-      "https://goshockers.com/news/2023/3/22/mens-basketball-mills-selected-to-lead-shocker-hoops-program.aspx",
-      "https://goshockers.com/sports/mens-basketball/roster/coaches/paul-mills/1372"
+      "https://goshockers.com/news/2023/3/22/mens-basketball-mills-selected-to-lead-shocker-hoops-program.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -10650,20 +10649,8 @@
       "Extras": "10-yr $10.22M contract: $8M guaranteed + $1.57M other; $1.4M (2026) → $1.5M (2027); prior: Oral Roberts (2017)",
       "Sources": "kansas.com (contract details), sports.yahoo.com (salary details), wichita.edu (contract PDF)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Round-3 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was impossible - Mills was a Baylor assistant coach (2003-2017) at that time - and the cited Wikipedia article states no playing career (no infobox player fields, no playing section). The block is removed rather than replaced with a guess (Playing left empty). Background/HeadCoachingRecords could not be re-verified this round (the article's coaching-career section did not extract cleanly); left as-is. Sources trimmed 6->5."
   },
   {
     "School": "Portland St.",
