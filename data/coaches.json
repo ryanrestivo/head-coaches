@@ -38540,9 +38540,7 @@
       "https://apnews.com/article/business-sports-charlotte-milwaukee-north-carolina-b52ea460bd739f0c711ca1bf8233ffbf",
       "https://en.wikipedia.org/wiki/Bart_Lundy",
       "https://queensathletics.com/news/2022/3/19/mens-basketball-bart-lundy-accepts-head-coaching-position-at-university-of-wisconsin-milwaukee",
-      "https://www.sports-reference.com/cbb/coaches/bart-lundy-1.html",
-      "hoopdirt.com (Lundy 5-yr extension)",
-      "hoopcoach.org (Milwaukee salaries)"
+      "https://www.sports-reference.com/cbb/coaches/bart-lundy-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -38551,18 +38549,21 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 1998,
-        "End": 2002,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "UNC Pembroke",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Stats": null
+      },
+      {
+        "Team": "Lenoir–Rhyne",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Stats": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-7 verification 2026-12-17] Playing corrected: the prior St. John's 1998-2002 entry with Stats was the fabricated template; the article infobox states UNC Pembroke + Lenoir-Rhyne with years unknown (player_years = ?) — schools kept, years left null, never invented. Sources trimmed 7 -> 5 real URLs (dropped two non-URL strings)."
   },
   {
     "School": "Mississippi St.",
