@@ -310,3 +310,11 @@ If the coach played at multiple schools:
   the 101-game count are in the article and stayed); unverified stat VALUES
   not stated in the article (1.2/1.1/0.5) were removed, not kept "because
   they look right".
+- Scheme-duplicate sources count once (round 8, Boynton): the same article
+  listed as both `http://` and `https://` is ONE source — dedupe before
+  trimming to the ≤5 cap.
+- A tiny Wikipedia page is not proof of "no data" (round 8, Howlett): the
+  bare title `Ben Howlett` is a 233-byte DISAMBIGUATION page; the real
+  article is `Ben Howlett (basketball)` and it states the playing facts
+  (23 PPG senior year, 1,663 career points). Always refetch with the
+  `(basketball)` disambiguator before flagging an entry unfetchable.
