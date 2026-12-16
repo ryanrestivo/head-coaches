@@ -3289,23 +3289,20 @@
     ],
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1986,
-        "End": 1989,
-        "Stats": {
-          "PPTS": 14.2,
-          "PGR": 4.5,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. John's; 1989-1990 NBA (Lakers)"
+        "Team": "UConn",
+        "Position": null,
+        "Start": "1987",
+        "End": "1991",
+        "Stats": null,
+        "Notes": "infobox player_years1 1987-1991, player_team1 UConn; no stats stated in the article"
       }
     ],
     "Compensation": {
       "AnnualSalary": "$4,050,000 (2025-26, Rutgers)",
       "Extras": "$3.85M base; +$100K/yr through 2031; up to $455K incentives; buyout $20.25M; prior: $3.8M (2024-25), $3.55M (2023-24)",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2700, nj.com (contract details)"
-    }
+    },
+    "ReviewNote": "[round-6 verification 2026-12-17] Playing corrected: prior entry (St. John's 1986-1989 with Stats, \"1989-1990 NBA (Lakers)\") contradicted the article — infobox states UConn 1987-1991 and education = Connecticut; no stats or NBA stint stated, none invented."
   },
   {
     "School": "SMU",
