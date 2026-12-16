@@ -300,3 +300,13 @@ If the coach played at multiple schools:
 - A category-only sport mention (e.g. a "…BASEBALL players" category on a
   basketball coach's page) is NOT a basketball `Playing` career — note it in
   the ReviewNote, never fill the field from it.
+- An infobox `player_years = ?` means the school IS stated but the years are
+  unknown (round 7, Lundy): keep the school entries with `Start`/`End` null —
+  that is neither fabrication nor a blank to fill.
+- Source trims must also drop articles about a DIFFERENT person with the same
+  surname (round 7, Ingelsby: an inquirer.com piece about screenwriter Brad
+  Ingelsby) — a real URL is not a source for THIS coach.
+- Verified facts survive a correction (round 7, Pearl: Tennessee 2007-2011 and
+  the 101-game count are in the article and stayed); unverified stat VALUES
+  not stated in the article (1.2/1.1/0.5) were removed, not kept "because
+  they look right".
