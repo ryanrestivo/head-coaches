@@ -274,3 +274,17 @@ If the coach played at multiple schools:
 
 - **coach-data-extraction** — For salary/contract data, background, education
 - **coach-contract-extraction** — For Form 990 data from ProPublica
+## Fabrication signature (detection — accuracy rounds 2-5)
+
+- A `Playing` entry carrying a `Stats:{PPTS,PGR,APGS}` sub-object plus years that
+  are impossible for the coach (far-future spans such as 2031-2035 or 2049-2053,
+  or a school that contradicts the entry's OWN Education/Background) is a
+  fabricated template, not data. Stat VALUES differ per entry — match on the
+  STRUCTURE, never on exact figures.
+- Where the cited article states NO playing career (no "Playing career" section
+  and no `player_years`/`player_team` infobox params), set `Playing` to `[]` and
+  add a ReviewNote; where it states years but no stats, keep the years and omit
+  `Stats`. Never invent either.
+- `Sources` entries must be real URLs actually read, capped at 5. Bare-domain
+  annotation strings ("sports-reference.com (Magpayo coaching)") and duplicate
+  wiki links are NOT sources — trim them.
