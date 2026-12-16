@@ -63459,19 +63459,21 @@
       "https://en.wikipedia.org/wiki/Mike_Boynton",
       "https://mgoblue.com/sports/mens-basketball/roster/coaches/mike-boynton-jr/6723",
       "https://bigten.org/news/2026/7/11/boynton-jr-named-head-coach-of-men-s-basketball-program-071126-60163.aspx",
-      "https://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach",
-      "http://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach.aspx"
+      "https://okstate.com/news/2017/3/24/mens-basketball-mike-boynton-named-cowboy-basketball-head-coach"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Duke",
-        "Position": "Forward",
-        "Start": "2014",
-        "End": "2018",
-        "Points": "12.5 PPG (209 games)",
-        "Rebounds": "5.2",
-        "Assists": "2.3"
+        "Team": "South Carolina",
+        "Position": null,
+        "Start": "2000",
+        "End": "2004",
+        "Stats": null,
+        "Honors": [
+          "129 three-pointers in 125 career games — top ten all-time and fourth in career games played (article)",
+          "made the 2004 NCAA Tournament with South Carolina",
+          "Bishop Loughlin Memorial HS: first team All-New York City (15 pts, 4 reb, 11 ast per game)"
+        ]
       }
     ],
     "Compensation": {
@@ -63479,7 +63481,7 @@
       "Extras": "2-yr contract: $3.6M (2026-27) → $4M (2027-28); up to $200K bonuses (Big Ten regular season, tournament, NCAA)",
       "Sources": "maizenbrew.com (contract details), freep.com (contract details)"
     },
-    "ReviewNote": "Data added: Mike Boynton"
+    "ReviewNote": "Data added: Mike Boynton [round-8 verification 2026-12-17] Playing corrected: the prior Duke 2014-2018 entry (12.5 PPG, 209 games) contradicted the article — infobox + Playing career section state South Carolina 2000-2004 (129 threes in 125 games, top ten all-time / fourth in games played, 2004 NCAA Tournament). Sources deduped 5 -> 4 (the okstate article was listed as both http and https)."
   },
   {
     "School": "Mississippi Valley St.",
