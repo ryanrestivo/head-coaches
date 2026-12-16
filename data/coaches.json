@@ -40236,20 +40236,8 @@
       "https://armymensbasketball.totalcamps.com/Staff"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2017,
-        "End": 2021,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-6 verification 2026-12-17] Playing set to []: the cited article states NO playing career (no Playing career section, no player infobox params); the prior St. John's 2017-2021 entry with Stats was the fabricated template and is removed."
   },
   {
     "School": "Austin Peay",
