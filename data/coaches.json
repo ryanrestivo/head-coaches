@@ -41992,11 +41992,7 @@
       "https://en.wikipedia.org/wiki/Mont%C3%A9_Ross",
       "https://www.sports-reference.com/cbb/coaches/monte-ross-1.html",
       "https://ncataggies.com/news/2023/4/10/ross-named-a-t-mens-basketball-coach.aspx",
-      "https://www.sports-reference.com/cbb/schools/delaware/men/coaches.html",
-      "en.wikipedia.org/wiki/Mont%C3%A9_Ross",
-      "ncataggies.com (Ross NC A&T bio, 662)",
-      "sports.yahoo.com (CAA coach salaries, 2024/11/7)",
-      "ncataggies.com (Ross NC A&T staff)"
+      "https://www.sports-reference.com/cbb/schools/delaware/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
@@ -42018,7 +42014,8 @@
     "Compensation": {
       "AnnualSalary": "$340,000 (2023, per 990 / CAA comparison)",
       "Extras": "NC A&T 14th HC (2023-); previously Delaware (10 yrs, 2006-16), Temple (3 yrs)"
-    }
+    },
+    "ReviewNote": "[round-6 verification 2026-12-17] Playing verified against the article (Winston-Salem State 1988-1992, infobox agrees) — no change. Sources trimmed 8 -> 4 real URLs: dropped three non-URL annotation strings and a duplicate wiki link."
   },
   {
     "School": "North Texas",
