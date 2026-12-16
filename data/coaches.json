@@ -40889,33 +40889,24 @@
       "https://gomason.com/sports/mens-basketball/roster/coaches/tony-skinn/1638",
       "https://en.wikipedia.org/wiki/Tony_Skinn",
       "https://www.sports-reference.com/cbb/coaches/tony-skinn-1.html",
-      "https://atlantic10.com/news/2023/3/30/george-mason-selects-tony-skinn-to-lead-mens-basketball-program.aspx",
-      "sports-reference.com/cbb/players/tony-skinn-1.html",
-      "espn.com (Skinn)",
-      "augustafreepress.com (Skinn raise)",
-      "augustafreepress.com (Skinn contract PDF, 2025/04)"
+      "https://atlantic10.com/news/2023/3/30/george-mason-selects-tony-skinn-to-lead-mens-basketball-program.aspx"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "George Mason",
         "Position": "Guard",
-        "Start": null,
-        "End": null,
-        "Points": "11.6 PPG",
-        "Rebounds": "2.8 RPG",
-        "Assists": "2.1 APG",
-        "Honors": [
-          "George Mason, 11.6 PPG, 2.8 RPG, 2.1 APG",
-          "Then coaching (George Mason, etc.) — alma mater",
-          "Sources: sports-reference.com/cbb/players/tony-skinn-1.html; espn.com (Skinn)"
-        ]
+        "Start": "2003",
+        "End": "2006",
+        "Stats": null,
+        "Notes": "played six years professionally (Croatia Split; French Pro A Gravelines 16.6 PPG; Nigeria 2012 Olympic qualifiers 10.0 PPG as starting point guard) (article)"
       }
     ],
     "Compensation": {
       "AnnualSalary": "$1.7M (2025-26) -> $1.8M (2026-27) -> $2.1M (2029-30); actual $1.95M (2026-27)",
       "Extras": "Extension through 2031-32; $150K raise; buyout $1.5M (now-2028) -> $1M (2030+); retention bonus $25-50K/yr"
-    }
+    },
+    "ReviewNote": "[round-8 verification 2026-12-17] Playing years FILLED from the article (guard at George Mason 2003-2006 — the prior entry had the school with null years); the prior 11.6/2.8/2.1 college PPG/RPG/APG values are not stated in the article and were removed; article-stated pro career added. Sources trimmed 8 -> 4 real URLs (dropped four non-URL strings)."
   },
   {
     "School": "Georgetown",
