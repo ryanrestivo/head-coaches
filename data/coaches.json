@@ -843,14 +843,9 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Martin_Ingelsby",
       "http://collegebasketball.nbcsports.com/2016/05/24/delaware-hires-martin-inglesby-as-head-coach/",
-      "http://www.bluehens.com/ViewArticle.dbml?DB_OEM_ID=29100&amp;ATCLID=210976489",
-      "https://www.inquirer.com/philly/entertainment/movies/20150825_Screenwriter_Brad_Ingelsby__Out_of_Philadelphia_to__Out_of_the_Furnace_.html",
+      "http://www.bluehens.com/ViewArticle.dbml?DB_OEM_ID=29100&ATCLID=210976489",
       "https://www.philly.com/philly/sports/colleges/20160325_Jensen__Homeboy_Martin_Ingelsby_back_in_Philly_with_his_Notre_Dame_team.html",
-      "https://fightingirish.com/news/2016/05/23/ingelsby-accepts-delaware-head-coach-position",
-      "sports-reference.com/cbb/players/martin-ingelsby-1.html",
-      "udel.edu (Ingelsby Delaware, 2016/5/25)",
-      "newarkpostonline.com (Ingelsby salary, 2026/5/22)",
-      "bluehens.com (Ingelsby extension, 2022/8/29)"
+      "https://fightingirish.com/news/2016/05/23/ingelsby-accepts-delaware-head-coach-position"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -862,22 +857,18 @@
     ],
     "Playing": [
       {
-        "Team": "Loyola Marymount",
-        "Position": "Guard",
-        "Start": 2005,
-        "End": 2009,
-        "Stats": {
-          "PPTS": 10.5,
-          "PGR": 3.5,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at LMU; then assistant coach in Europe"
+        "Team": "Notre Dame",
+        "Position": "Point guard",
+        "Start": "1997",
+        "End": "2001",
+        "Stats": null
       }
     ],
     "Compensation": {
       "AnnualSalary": "$662,249 (FY24-25, per 990 filing)",
       "Extras": "Contract through 2028-29 (extension 2022); 10th season at Delaware"
-    }
+    },
+    "ReviewNote": "[round-7 verification 2026-12-17] Playing corrected: the prior Loyola Marymount 2005-2009 entry with Stats contradicted the article — infobox states Notre Dame 1997-2001, point guard; no stats stated, none invented. Sources trimmed 10 -> 5 real URLs: dropped four non-URL annotation strings and an inquirer.com article about a DIFFERENT person (screenwriter Brad Ingelsby)."
   },
   {
     "School": "Denver",
