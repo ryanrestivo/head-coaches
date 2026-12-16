@@ -55706,10 +55706,7 @@
     "Sources": [
       "https://iuindyjags.com/news/2025/5/27/mens-basketball-howlett-named-iu-indianapolis-head-mens-basketball-coach.aspx",
       "https://en.wikipedia.org/wiki/Ben_Howlett_(basketball)",
-      "https://www.sports-reference.com/cbb/coaches/ben-howlett-1.html",
-      "en.wikipedia.org/wiki/Ben_Howlett_(basketball)",
-      "iuindyjags.com (Howlett bio, 440)",
-      "hoopcoach.org (IU Indy salary, unconfirmed)"
+      "https://www.sports-reference.com/cbb/coaches/ben-howlett-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
@@ -55718,7 +55715,7 @@
         "Position": "—",
         "Start": "2005",
         "End": "2009",
-        "Points": "23 PPG (SR); 1,663 career points (No. 18 all-time)",
+        "Points": "23 PPG (SR); 1,663 career points (article)",
         "Rebounds": "—",
         "Assists": "—",
         "Honors": [
@@ -55731,7 +55728,8 @@
     "Compensation": {
       "AnnualSalary": "~$265,000 (estimated, unconfirmed)",
       "Extras": "Hired May 2025 (from Div II West Liberty, 217-37); no pay or contract length officially reported"
-    }
+    },
+    "ReviewNote": "[round-8 verification 2026-12-17] Playing VERIFIED: the bare Wikipedia title is a DISAMBIGUATION page — the (basketball) article states West Liberty with 23 PPG as a senior and 1,663 career points, so those stay; the unverified \"No. 18 all-time\" rank was removed. Sources trimmed 6 -> 3 real URLs (dropped a duplicate scheme-less wiki link and two non-URL strings). NOTE: the prior bare-title fetch would have looked like a stub — always refetch with the (basketball) disambiguator."
   },
   {
     "School": "Indiana",
