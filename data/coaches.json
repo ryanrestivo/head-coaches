@@ -55335,11 +55335,7 @@
     "Sources": [
       "https://seminoles.com/sports/mens-basketball/roster/coaches/luke-loucks/975",
       "https://en.wikipedia.org/wiki/Luke_Loucks",
-      "https://sports-reference.com/cbb/coaches/luke-loucks-1.html",
-      "sports-reference.com/cbb/players/luke-loucks-1.html",
-      "espn.com (Loucks)",
-      "on3.com (Loucks FSU contract, 2025-03-11)",
-      "si.com (Loucks salary terms)"
+      "https://sports-reference.com/cbb/coaches/luke-loucks-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
@@ -55348,20 +55344,15 @@
         "Position": "Guard",
         "Start": "2008",
         "End": "2012",
-        "Points": "4.4 PPG (136 games, 4 seasons); 7.1 PPG (SR)",
-        "Rebounds": "2.2 RPG",
-        "Assists": "2.9 APG",
-        "Honors": [
-          "Florida State 2008-12 (4 seasons, ACC), Guard, 4.4 PPG (136 games), 2.2 RPG, 2.9 APG",
-          "2012 All-ACC Tournament; then coaching (Coppin St., Florida St., etc.)",
-          "Sources: sports-reference.com/cbb/players/luke-loucks-1.html; espn.com (Loucks)"
-        ]
+        "Stats": null,
+        "Notes": "played professionally in Latvia, Cyprus, Belgium, Germany and the NBA Development League (article)"
       }
     ],
     "Compensation": {
       "AnnualSalary": "$2.0M (2025-26) -> $2.175M -> $2.35M -> $2.55M -> $2.75M (2029-30)",
       "Extras": "5-yr (through April 30, 2030); $1.7M staff pool; retention $50K (2027) + $100K (2029); buyout: 85% remaining salary (leaving before 2026-04-01: $2.5M, 2027-04-01: $1.75M); bonuses: ACC title $100K, NCAA appearance $150K, S16 $175K, E8 $200K, F4 $275K"
-    }
+    },
+    "ReviewNote": "[round-8 verification 2026-12-17] Playing school/years VERIFIED (Florida State 2008-2012, article body); the prior 4.4/2.2/2.9 PPG/RPG/APG values are not stated in the article and were removed; the article-stated pro career (Latvia, Cyprus, Belgium, Germany, NBA D-League) added. Sources trimmed 7 -> 3 real URLs (dropped four non-URL strings)."
   },
   {
     "School": "Fordham",
