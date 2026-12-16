@@ -44750,20 +44750,8 @@
       "https://www.sports-reference.com/cbb/coaches/chad-boudreau-1.html"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2000,
-        "End": 2004,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-5 verification 2026-12-16] Playing set to []: the article states NO playing career (no Playing career section, no player infobox params); the prior St. John's 2000-2004 entry with Stats was fabricated and is removed."
   },
   {
     "School": "Western Kentucky",
