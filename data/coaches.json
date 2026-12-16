@@ -51605,20 +51605,8 @@
       "https://www.sports-reference.com/cbb/coaches/josh-schertz-1.html"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "UConn",
-        "Position": "Guard",
-        "Start": 2004,
-        "End": 2008,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at UConn"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-8 verification 2026-12-17] Playing set to []: the cited article states NO playing career (no Playing career section, no player infobox params); the prior UConn 2004-2008 entry with Stats was the fabricated template and is removed. Sources already 3 real URLs — untouched."
   },
   {
     "School": "Siena",
