@@ -53090,20 +53090,19 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Northwest Conference (Pirates)",
+        "Team": "Whitworth",
         "Position": null,
-        "Start": null,
-        "End": null,
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
+        "Start": "2007",
+        "End": "2011",
+        "Stats": null,
         "Honors": [
-          "Northwest Conference (Pirates), 3x All-Northwest Conference first-team, 4th all-time in points (per Wikipedia; specific school unconfirmed)",
-          "Then coaching (Eastern Washington, Washington State)",
-          "Sources: en.wikipedia.org/wiki/David_Riley_(basketball)"
+          "3x All-Northwest Conference first team",
+          "4th all-time in points (1,664)",
+          "4 NCAA Division III tournament appearances, incl. two Sweet Sixteens and an Elite Eight"
         ]
       }
-    ]
+    ],
+    "ReviewNote": "[round-6 verification 2026-12-17] Playing completed from the article: infobox + Playing career section state Whitworth 2007-2011 (three-time All-Northwest Conference first team; 1,664 points, 4th all-time; four NCAA DIII appearances incl. two Sweet Sixteens and an Elite Eight). The prior entry had the conference nickname but null years; years and school filled, no stats invented."
   },
   {
     "School": "West Georgia",
