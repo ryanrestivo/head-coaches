@@ -28851,13 +28851,10 @@
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Mike_Magpayo",
-      "https://www.sports-reference.com/cbb/coaches/mike-magpayo-1.html",
-      "sports-reference.com (Magpayo coaching)",
-      "fordhamsports.com (Magpayo Fordham, 3030)",
-      "espn.com (Magpayo Fordham, 44445478); news.ucr.edu (Magpayo extension, 210521)"
+      "https://www.sports-reference.com/cbb/coaches/mike-magpayo-1.html"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "THIN-SOURCE FLAG: Only 1 of up-to-5 sources verified (Wikipedia, 200). UCR official bio URL not resolvable from this IP. Coach moved on to Fordham in 2025; UCR may no longer carry his bio, or it's on a JS-shell site not fetchable here. If Ryan can open the UCR athletics site in his browser and confirm his career W-L as UCR HC, the 89-63 (0.5855) figure should be double-checked — it's the sum of the five per-season records (20-21 through 24-25) stated in the Wikipedia season table. San Francisco stint role = Director of Operations (source says so); 22-7 that season is the TEAM record while he was ODOL, not his own head-coaching stint — intentionally NOT attached. Fordham (started 2025) has no stated record — omitted. Education (UC Santa Barbara B.S. Business Economics 2001) sourced from Wikipedia.",
+    "ReviewNote": "THIN-SOURCE FLAG: Only 1 of up-to-5 sources verified (Wikipedia, 200). UCR official bio URL not resolvable from this IP. Coach moved on to Fordham in 2025; UCR may no longer carry his bio, or it's on a JS-shell site not fetchable here. If Ryan can open the UCR athletics site in his browser and confirm his career W-L as UCR HC, the 89-63 (0.5855) figure should be double-checked — it's the sum of the five per-season records (20-21 through 24-25) stated in the Wikipedia season table. San Francisco stint role = Director of Operations (source says so); 22-7 that season is the TEAM record while he was ODOL, not his own head-coaching stint — intentionally NOT attached. Fordham (started 2025) has no stated record — omitted. Education (UC Santa Barbara B.S. Business Economics 2001) sourced from Wikipedia. [round-5 verification 2026-12-16] Sources trimmed 5 -> 2 real URLs: three entries were non-URL annotation strings (bare-domain notes), not sources. Playing annotation re-verified against the article (infobox player_years empty — no playing career; the UCSB staff annotation stays).",
     "Playing": [
       {
         "Team": "UC Santa Barbara",
