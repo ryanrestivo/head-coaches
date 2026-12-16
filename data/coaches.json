@@ -64386,14 +64386,12 @@
     "Sources": [
       "https://pepperdinewaves.com/staff-directory/griff-aldrich/490",
       "https://www.pepperdine.edu/newsroom/articles/griff-aldrich-named-pepperdine-head-mens-basketball-coach-2026.htm",
-      "https://en.wikipedia.org/wiki/Griff_Aldrich",
       "https://virginiasports.com/news/2025/04/01/aldrich-joins-uva-as-associate-head-coach",
       "https://www.sports-reference.com/cbb/coaches/griff-aldrich-1.html",
-      "https://pepperdinewaves.com/documents/download/2026-12-5/PEPP-FGCU-Program.pdf",
       "https://en.wikipedia.org/wiki/Griff_Aldrich"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Pepperdine (2026-27, first season) — 6-4, 0 NCAA, 0 WCC title (none yet); earlier at Longwood (2018-25) — Big South reg+tourney champ + NCAA 2021-22 (0-2), Big South tourney champ + NCAA 2023-24 (SR + Pepperdine official).",
+    "ReviewNote": "Postseason: as HC at Pepperdine (2026-27, first season) — 6-4, 0 NCAA, 0 WCC title (none yet); earlier at Longwood (2018-25) — Big South reg+tourney champ + NCAA 2021-22 (0-2), Big South tourney champ + NCAA 2023-24 (SR + Pepperdine official). [round-5 verification 2026-12-16] Playing corrected: prior entry (New Mexico 2013-2017, 8.7 PPG) contradicted the article — infobox + Playing career section state Hampden-Sydney 1992-1996 (captain senior year, two NCAA squads), no stats stated. Sources trimmed 7 -> 5 (dropped a program PDF and a duplicate wiki link). Prior ReviewNote retained.",
     "Compensation": {
       "AnnualSalary": "~$32,000-150,000 (Longwood, 2018)",
       "Extras": "Prior: $800K/yr as CFO of private equity firm; took $32K job at Longwood (~2016); now earns $150K; led Longwood to first-ever NCAA D-I tournament appearance (2022)",
@@ -64401,13 +64399,11 @@
     },
     "Playing": [
       {
-        "Team": "New Mexico",
-        "Position": "Guard",
-        "Start": "2013",
-        "End": "2017",
-        "Points": "8.7 PPG (198 games)",
-        "Rebounds": "2.3",
-        "Assists": "3.5"
+        "Team": "Hampden–Sydney",
+        "Position": null,
+        "Start": "1992",
+        "End": "1996",
+        "Notes": "team captain as a senior; part of two NCAA Tournament squads"
       }
     ]
   },
