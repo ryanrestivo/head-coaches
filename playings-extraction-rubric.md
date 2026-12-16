@@ -288,3 +288,15 @@ If the coach played at multiple schools:
 - `Sources` entries must be real URLs actually read, capped at 5. Bare-domain
   annotation strings ("sports-reference.com (Magpayo coaching)") and duplicate
   wiki links are NOT sources — trim them.
+- Fabrication is not only the `Stats:{PPTS,PGR,APGS}` shape (round 6): a
+  `Playing` entry whose string fields ("9.3 PPG (241 games)") are unsupported
+  by ANY cited source is equally fabricated — the test is always "does the
+  cited article/infobox state this?", not "does it look like the other
+  entries?"
+- Check the infobox `player_years1/player_team1` BEFORE deciding an entry is
+  blank or fake (round 6): it can FILL null years the entry left empty
+  (school + span stated, stats not), and it can contradict a wrong school
+  (entry said St. John's, infobox said UConn).
+- A category-only sport mention (e.g. a "…BASEBALL players" category on a
+  basketball coach's page) is NOT a basketball `Playing` career — note it in
+  the ReviewNote, never fill the field from it.
