@@ -54112,9 +54112,7 @@
     "Sources": [
       "https://auburntigers.com/news/2025/09/24/auburn-introduces-head-coach-steven-pearl-rise-to-the-moment",
       "https://en.wikipedia.org/wiki/Steven_Pearl",
-      "https://www.sports-reference.com/cbb/coaches/steven-pearl-1.html",
-      "sports-reference.com/cbb/players/steven-pearl-1.html",
-      "espn.com (Pearl)"
+      "https://www.sports-reference.com/cbb/coaches/steven-pearl-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -54125,19 +54123,14 @@
     "Playing": [
       {
         "Team": "Tennessee",
-        "Position": "Forward",
+        "Position": null,
         "Start": "2007",
         "End": "2011",
-        "Points": "1.2 PPG (101 games)",
-        "Rebounds": "1.1 RPG",
-        "Assists": "0.5 APG",
-        "Honors": [
-          "Tennessee 2007-11 (4 seasons), 1.2 PPG, 1.1 RPG",
-          "Then coaching (Auburn, etc.)",
-          "Sources: sports-reference.com/cbb/players/steven-pearl-1.html; espn.com (Pearl)"
-        ]
+        "Stats": null,
+        "Notes": "played in 101 games over four seasons after redshirting his true freshman season (article); per-season PPG/RPG/APG not stated — removed"
       }
-    ]
+    ],
+    "ReviewNote": "[round-7 verification 2026-12-17] Playing VERIFIED for school, years and game count (Tennessee 2007-2011, 101 games over four seasons after redshirting — infobox + body agree); the unverified per-season 1.2/1.1/0.5 PPG/RPG/APG values are not stated in the article and were removed. Sources trimmed 5 -> 3 real URLs (dropped two non-URL strings)."
   },
   {
     "School": "Bellarmine",
