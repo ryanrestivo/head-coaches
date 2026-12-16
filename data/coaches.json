@@ -36352,11 +36352,7 @@
       "https://apnews.com/winthrop-hires-late-skip-prossers-son-mark-as-new-coach-85fc7b0c211306cbb1aae930d02ef537",
       "https://www.sports-reference.com/cbb/coaches/mark-prosser-1.html",
       "https://catamountsports.com/sports/mens-basketball/roster/coaches/mark-prosser/1209",
-      "https://en.wikipedia.org/wiki/Western_Carolina_Catamounts_men%27s_basketball",
-      "https://everycollegecoach.com/coaches/mark-prosser/",
-      "en.wikipedia.org/wiki/Mark_Prosser",
-      "heraldonline.com (Prosser Winthrop contract, 2021/8/12)",
-      "winthrop.edu (Prosser extension, 2025/5/19)"
+      "https://everycollegecoach.com/coaches/mark-prosser/"
     ],
     "ResearchDate": "2026-11-30",
     "Playing": [
@@ -36378,7 +36374,8 @@
     "Compensation": {
       "AnnualSalary": "$210K base + $500/mo car allowance (5-yr, 2021); extension through 2028-29",
       "Extras": "5-yr contract (July 2021-June 2026, $210K base); extension through 2028-29 (May 2025); 2nd-highest paid at Winthrop"
-    }
+    },
+    "ReviewNote": "[round-5 verification 2026-12-16] Playing verified against the article (Marist 1998-99, one season, injuries ended the career) — no change. Sources trimmed 9 -> 5 real URLs: dropped three non-URL annotation strings (heraldonline/winthrop bare-domain notes) and a duplicate wiki link."
   },
   {
     "School": "Alabama A&M",
