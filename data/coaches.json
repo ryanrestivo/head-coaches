@@ -29358,27 +29358,15 @@
       "http://www.etsubucs.com/mbasketball/news/2014-15/11566/steve-forbes-named-to-lead-etsu-mens-basketball/",
       "https://www.cbssports.com/collegebasketball/eye-on-college-basketball/25267435/candid-coaches-the-best-college-basketball-coaching-hire-of-the-2015-offseason/",
       "https://soconsports.com/news/2020/3/4/all-socons-mens-basketball-teams-announced.aspx",
-      "https://en.wikipedia.org/wiki/Steve_Forbes_(basketball)",
-      "sportsdata.usatoday.com (Forbes Wake Forest salary)",
       "https://en.wikipedia.org/wiki/Steve_Forbes_(basketball)"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Barton County CC 68-28, Northwest Florida State 62-6, East Tennessee State 130-43, Wake Forest 116-84). Southwestern CC HC stint (1991-93) has NO stated W-L total in the verified source -> no Record attached (no-fabrication rule). 'Wichita State' (2013-15) is an ASSISTANT stint (listed in the article's coaching-career TOC between Northwest Florida State and East Tennessee State), not a head-coaching stop. Education: Southern Arkansas 1988 stated; degree not specified -> null (not fabricated). Wake Forest 116-84 is his cumulative record through the 2025-26 season (he is the incumbent HC on this 2020 appointment row).",
+    "ReviewNote": "Records attached are the clean per-stop totals from the Wikipedia record tables (Barton County CC 68-28, Northwest Florida State 62-6, East Tennessee State 130-43, Wake Forest 116-84). Southwestern CC HC stint (1991-93) has NO stated W-L total in the verified source -> no Record attached (no-fabrication rule). 'Wichita State' (2013-15) is an ASSISTANT stint (listed in the article's coaching-career TOC between Northwest Florida State and East Tennessee State), not a head-coaching stop. Education: Southern Arkansas 1988 stated; degree not specified -> null (not fabricated). Wake Forest 116-84 is his cumulative record through the 2025-26 season (he is the incumbent HC on this 2020 appointment row). [round-6 verification 2026-12-17] Playing set to []: the cited article states NO basketball playing career (no Playing career section, no player infobox params); the prior Vanderbilt 2008-2012 entry (9.3 PPG, 241 games) is unsupported by any cited source and is removed. The article does categorize him under Southern Arkansas Muleriders BASEBALL players (a different sport, no details in the article) — noted, not fabricated into the Playing field. Sources trimmed 7 -> 5 real URLs (dropped a non-URL salary note + duplicate wiki link).",
     "Compensation": {
       "AnnualSalary": "$1.11M (2023, partial); $1.65M (2024); $3.11M (2025); $2.34M (2026)",
       "Extras": "Hired April 30, 2020; Wake Forest is private (990 filings)"
     },
-    "Playing": [
-      {
-        "Team": "Vanderbilt",
-        "Position": "Guard",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "9.3 PPG (241 games)",
-        "Rebounds": "2.1",
-        "Assists": "3.4"
-      }
-    ]
+    "Playing": []
   },
   {
     "School": "Western Illinois",
