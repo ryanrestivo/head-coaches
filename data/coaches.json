@@ -41893,28 +41893,29 @@
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jason_Hooten",
-      "https://sports-reference.com/cbb/coaches/jason-hooten-1.html",
       "https://www.hoopsipedia.com/coaches/jason-hooten",
       "https://espn.com.au/mens-college-basketball/story/_/id/35960605/new-mexico-state-jason-hooten-new-culture-needs-built",
-      "https://nmstatesports.com/news/2023/11/6/mens-basketball-hooten-era-begins-as-16-kentucky-pulls-away-in-second-half.aspx",
       "https://nmstatesports.com/news/2023/3/24/nm-state-names-jason-hooten-as-next-head-coach-of-the-mens-basketball-program.aspx",
       "https://nmstatesports.com/sports/mens-basketball/roster/coaches/jason-hooten/3737"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2000,
-        "End": 2004,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "McLennan CC",
+        "Position": null,
+        "Start": "1987",
+        "End": "1989",
+        "Stats": null
+      },
+      {
+        "Team": "Tarleton State",
+        "Position": null,
+        "Start": "1989",
+        "End": "1991",
+        "Stats": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-7 verification 2026-12-17] Playing corrected: the prior St. John's 2000-2004 entry with Stats was the fabricated template; the article infobox states McLennan CC 1987-1989 + Tarleton State 1989-1991, no stats stated, none invented. Sources trimmed 7 -> 5 real URLs (dropped a scheme-less sports-reference string and a game recap)."
   },
   {
     "School": "Nicholls St.",
