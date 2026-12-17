@@ -59887,10 +59887,7 @@
       "https://en.wikipedia.org/wiki/Ryan_Odom",
       "https://virginiasports.com/sports/mbball/roster/season/2026-27/staff/ryan-odom",
       "https://sports-reference.com/cbb/coaches/ryan-odom-1.html",
-      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach",
-      "augustafreepress.com (Odom MOU PDF)",
-      "cavalierdaily.com (Odom extension)",
-      "virginiasports.com (Odom bio, 2026-27)"
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -59899,20 +59896,23 @@
     },
     "Playing": [
       {
-        "Team": "Hampden-Sydney",
-        "Position": "Point Guard",
+        "Team": "Hampden–Sydney",
+        "Position": "Point guard",
         "Start": "1992",
         "End": "1996",
-        "Points": "— (no per-game stats)",
-        "Rebounds": "—",
-        "Assists": "4th in assists; all-time 3PG leader",
+        "Points": null,
+        "Rebounds": null,
+        "Assists": null,
         "Honors": [
-          "Hampden-Sydney 1992-96 (4 seasons, NCAA Div III), Point Guard; team captain (SR); all-time 3-point leader; 2x NCAA Div III Tournament",
-          "Then coaching (Charlotte, Lenoir-Rhyne, UMBC, Utah State, VCU, Virginia)",
-          "Sources: virginiasports.com (Odom bio, 2026-27)"
-        ]
+          "Four-year starting point guard under Tony Shaver; team captain his senior year",
+          "Led the Tigers to the 1995 NCAA Division III Elite Eight",
+          "All-time school leader in three-point field goals; fourth in assists",
+          "As of 2025 holds the school season record for three-point field goals (82 in 1994-95) and most consecutive games with a three (24 in 1995-96)"
+        ],
+        "Notes": "Span and position per the infobox player_years1 + player_positions and the Playing career section; the em-dash stat placeholders are replaced with nulls and the prose moved into Honors where the article states it."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 14] Playing VERIFIED and completed — the infobox + Playing career section state Hampden-Sydney 1992-96, point guard, four-year starter under Tony Shaver, senior captain, 1995 D-III Elite Eight, all-time 3-point leader and fourth in assists, plus the 82-three season and 24-consecutive-game records as of 2025; em-dash placeholders replaced with nulls. Sources trimmed 7 -> 4 real URLs (annotation strings dropped)."
   },
   {
     "School": "West Virginia",
