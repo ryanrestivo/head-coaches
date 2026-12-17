@@ -38113,20 +38113,8 @@
       "https://stltoday.com/sports/college/article_f496ac09-fa81-58e6-bf08-c38d4bb00180.html"
     ],
     "ResearchDate": "2026-11-30",
-    "Playing": [
-      {
-        "Team": "North Carolina",
-        "Position": "Guard",
-        "Start": 1995,
-        "End": 1999,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at North Carolina"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[Round 18] Playing set to [] — the cited article states no playing career at all (no player fields, no playing section, no 'played' mention); the prior North Carolina 1995-1999 block with Stats is not stated and was removed. Education [] stays [] — nothing is stated. Sources already 5 real URLs — untouched."
   },
   {
     "School": "Louisiana Tech",
