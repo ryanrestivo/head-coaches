@@ -9212,7 +9212,18 @@
       {
         "Undergraduate College": "Florida",
         "Undergraduate Year": 2004,
-        "Undergraduate Degree": "Exercise and Sports Science"
+        "Undergraduate Degree": "Exercise and Sports Science",
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
+      },
+      {
+        "Undergraduate College": null,
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": "Florida",
+        "Graduate Year": 2006,
+        "Graduate Degree": "Secondary Education"
       }
     ],
     "PostseasonExperience": [
@@ -9226,11 +9237,11 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Matt_McCall",
+      "https://en.wikipedia.org/wiki/Matt_McCall_(basketball)",
       "https://umassathletics.com/sports/mens-basketball/roster/coaches/matt-mccall/1755"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "[Correction 2026-12: Removed fabricated Playing entry (Creighton 2010-14) - Wikipedia states he did NOT play college basketball. Background completed per infobox: Florida Atlantic assistant 2008-11, Florida assistant 2011-15, Chattanooga HC 2015-17, UMass HC 2017-22 (UMass end was null). Chattanooga record not independently verified. Prior ReviewNote ('thin article, no coaching table') was stale - the article has a full career table.]",
+    "ReviewNote": "[Correction 2026-12: Removed fabricated Playing entry (Creighton 2010-14) - Wikipedia states he did NOT play college basketball. Background completed per infobox: Florida Atlantic assistant 2008-11, Florida assistant 2011-15, Chattanooga HC 2015-17, UMass HC 2017-22 (UMass end was null). Chattanooga record not independently verified. Prior ReviewNote ('thin article, no coaching table') was stale - the article has a full career table.]\n\n[Round 13] Playing [] VERIFIED — the article states he did not play college basketball (infobox comment + category comment). The cited bare 'Matt_McCall' URL is a DISAMBIGUATION page (round-8 rule) and is replaced with the (basketball) article that was read; Sources 2 real URLs. Education completed from the article: bachelor's 2004 exercise and sports science + master's 2006 secondary education (grad-school shape).",
     "Compensation": {
       "AnnualSalary": "$450,000 (Massachusetts, 2017-22)",
       "Extras": "5-yr $3.25M contract: $450K (2017) → $850K (2022); prior: Chattanooga $232K (2016)",
