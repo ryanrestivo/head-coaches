@@ -61008,20 +61008,8 @@
       "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/bceagles.com/documents/2026/11/3/2026-27_MEDIA_GUIDE.pdf"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2072,
-        "End": 2076,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[Round 16] Playing set to [] — the cited article states no college playing career (no player fields; he played high-school basketball and football at St. Luke's School and began coaching in 2007 as director of basketball operations at Quinnipiac). The prior St. John's 2072-2076 entry is an impossible future year and is not stated; removed. Sources already 3 real URLs — untouched."
   },
   {
     "School": "Butler",
