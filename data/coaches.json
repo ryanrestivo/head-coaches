@@ -12303,7 +12303,10 @@
       {
         "Undergraduate College": "Cincinnati",
         "Undergraduate Year": 2004,
-        "Undergraduate Degree": "Criminal Justice"
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "PostseasonExperience": [
@@ -12328,35 +12331,27 @@
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Jerrod_Calhoun",
-      "http://www.fightingfalcons.com/coaches.aspx?rc=2",
       "http://www.msnsportsnet.com/page.cfm?section=13040",
       "https://gobearcats.com/news/2026/3/24/jerrod-calhoun-named-cincinnati-mens-basketball-head-coach",
       "https://www.ncnewsonline.com/sports/local_sports/youngstown-state-names-calhoun-its-new-coach/article_cb30e158-ad8b-59c9-a0e5-42201a7f6f51.html",
-      "https://ysusports.com/sports/mens-basketball/roster/coaches/jerrod-calhoun/1142",
-      "sports-reference.com/cbb/players/jerrod-calhoun-1.html"
+      "https://ysusports.com/sports/mens-basketball/roster/coaches/jerrod-calhoun/1142"
     ],
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
         "Team": "Cleveland State",
-        "Position": "—",
-        "Start": "2000",
-        "End": "2002",
-        "Points": "3.0 PPG (40 games, 2 seasons); 9.0 PPG (2001-02)",
-        "Rebounds": "—",
-        "Assists": "0.4 APG",
-        "Honors": [
-          "Cleveland State 2000-02 (2 seasons, ECAC/Horizon), 3.0 PPG (40 games), 9.0 PPG (2001-02)",
-          "Then coaching (UC Santa Barbara, UConn, Youngstown St., Utah St., Cincinnati)",
-          "Sources: sports-reference.com/cbb/players/jerrod-calhoun-1.html"
-        ]
+        "Position": "Guard",
+        "Start": "2001",
+        "End": "2003",
+        "Notes": "Played two seasons under Rollie Massimino per the infobox player_years1 (2001-2003), then transferred to Cincinnati as a student assistant until his 2004 graduation. The prior 2000-02 span and the 3.0 / 9.0 PPG values are not stated in the article and were removed."
       }
     ],
     "Compensation": {
       "AnnualSalary": "$3.7M (first year) -> $4.2M (Year 6); 6-yr contract (2026)",
       "Extras": "Buyout 70% of remaining salary (~$4M+); annual raise $100K",
       "Sources": []
-    }
+    },
+    "ReviewNote": "[Round 12] Playing years corrected 2000-02 -> 2001-03 per the infobox (player_years1), with the stated guard position and the Massimino/Cincinnati-transferred notes; the prior 3.0 / 9.0 PPG values are not stated and were removed. Education degree 'Criminal Justice' is not stated in the article and was set to null (the 2004 graduation year is stated and stays). Sources trimmed 7 -> 5 real URLs."
   },
   {
     "School": "Alabama A&M",
