@@ -42634,8 +42634,11 @@
     "Education": [
       {
         "Undergraduate College": "Texas-Pan American (UT Rio Grande Valley)",
-        "Undergraduate Year": 1988,
-        "Undergraduate Degree": "B.S."
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "HeadCoachingRecords": [
@@ -42684,18 +42687,14 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2009,
-        "End": 2013,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Texas–Pan American (UT Rio Grande Valley)",
+        "Position": null,
+        "Start": null,
+        "End": null,
+        "Notes": "Two seasons under Lon Kruger per the article; senior year 16.2 PPG with American South Conference First-Team honors; professional career in England (one season Leicester Riders, two with the Oldham Celtics as player/coach). The prior St. John's 2009-2013 entry with Stats contradicted the entry's own Education (Texas-Pan American 1988) and the cited article; removed. Years are not stated — left null, never invented."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 12] Playing corrected — the prior St. John's 2009-2013 entry with Stats contradicted the entry's own Education and the cited article; the article states Texas Pan-American (now UT Rio Grande Valley), two seasons under Lon Kruger, senior 16.2 PPG + ASC First-Team, and the England pro career — years not stated, left null. Education year/degree are not stated in the article and were set to null (the school is stated and stays). Sources already 3 real URLs — untouched."
   },
   {
     "School": "Southern Utah",
