@@ -59540,7 +59540,16 @@
         "End": null
       }
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Saint Joseph's",
+        "Undergraduate Year": 2003,
+        "Undergraduate Degree": "Bachelor's in marketing",
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
+      }
+    ],
     "HeadCoachingRecords": [
       {
         "Organization": "Bryant",
@@ -59572,25 +59581,20 @@
       "https://vcuathletics.com/staff-directory/phil-martelli-jr-/783",
       "https://www.sports-reference.com/cbb/coaches/phil-martelli-2.html",
       "https://bryantbulldogs.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/14",
-      "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315",
-      "sports-reference.com/cbb/players/phil-martelli-2.html",
-      "augustafreepress.com (Martelli VCU extension); vcuathletics.com (Martelli extension, 260323)"
+      "https://vcuathletics.com/sports/mens-basketball/roster/coaches/phil-martelli-jr-/1315"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "Saint Joseph's",
-        "Position": "Guard",
+        "Position": null,
         "Start": "1999",
         "End": "2003",
-        "Points": "0.2 PPG (34 games, 4 seasons)",
-        "Rebounds": "0.1 RPG",
-        "Assists": "0.1 APG",
         "Honors": [
-          "Saint Joseph's 1999-2003 (4 seasons, A-10), Guard, 34 games, 0.2 PPG, 0.1 APG, 0.1 RPG",
-          "Then coaching (Bryant, VCU)",
-          "Sources: sports-reference.com/cbb/players/phil-martelli-2.html"
-        ]
+          "NCAA tournament appearances in 2001 and 2003",
+          "Team co-captain alongside Jameer Nelson in 2002-03"
+        ],
+        "Notes": "Four-year player per the article; the prior 0.2 PPG / 34 games / 0.1 RPG / 0.1 APG are not stated in the article and were removed; the playing position is not stated and was set to null."
       }
     ],
     "Compensation": {
@@ -59599,7 +59603,8 @@
       "Sources": [
         "augustafreepress.com (Martelli VCU extension); vcuathletics.com (Martelli extension, 260323)"
       ]
-    }
+    },
+    "ReviewNote": "[Round 11] Playing VERIFIED for school and years (Saint Joseph's 1999-2003, four-year player per the infobox and body); the prior 0.2 PPG / 34 games / 0.1 RPG / 0.1 APG are not stated in the article and were removed; the stated honors (2001 + 2003 NCAA appearances, co-captain with Jameer Nelson 2002-03) are added; position not stated -> null. Education FILLED from the article (SJU class of 2003, bachelor's in marketing). Sources trimmed 7 -> 5 real URLs."
   },
   {
     "School": "Villanova",
