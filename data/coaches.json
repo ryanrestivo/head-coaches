@@ -62938,16 +62938,20 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Detroit Mercy; West Liberty",
-        "Undergraduate Year": 2013
+        "Undergraduate College": "Detroit Mercy",
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       },
       {
-        "Graduate College": "Detroit Mercy",
-        "Graduate Year": 2015,
-        "Graduate Degree": "Master's",
-        "Undergraduate College": null,
+        "Undergraduate College": "West Liberty",
         "Undergraduate Year": null,
-        "Undergraduate Degree": null
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "HeadCoachingRecords": [
@@ -62987,27 +62991,26 @@
       "https://lamarcardinals.com/news/2026/3/31/mens-basketball-lu-holds-introductory-press-conference-for-jordan-fee.aspx",
       "https://www.lamaruniversitypress.com/2026/03/fee-named-mens-hoops-coach.php",
       "https://en.wikipedia.org/wiki/Jordan_Fee",
-      "https://lamarcardinals.com/news/2026/3/14/mens-basketball-jordan-fee-tabbed-to-lead-cardinals-basketball-program.aspx",
-      "en.wikipedia.org/wiki/Jordan_Fee",
-      "lamarcardinals.com (Fee bio)"
+      "https://lamarcardinals.com/news/2026/3/14/mens-basketball-jordan-fee-tabbed-to-lead-cardinals-basketball-program.aspx"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Detroit Mercy + Lamar",
+        "Team": "Detroit Mercy",
         "Position": null,
         "Start": "2008",
+        "End": "2010",
+        "Notes": "Walk-on per the Early life and playing career section; the prior composite 'Detroit Mercy + Lamar' team string is wrong — Lamar is his coaching alma mater, not a playing stop."
+      },
+      {
+        "Team": "West Liberty",
+        "Position": null,
+        "Start": "2010",
         "End": "2012",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Detroit Mercy (2 yrs) + Lamar (2 yrs)",
-          "Then coaching at Lamar (D2) — alma mater",
-          "Sources: en.wikipedia.org/wiki/Jordan_Fee; lamarcardinals.com (Fee bio)"
-        ]
+        "Notes": "Transferred after his sophomore year per the body."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 18] Playing corrected — the prior composite 'Detroit Mercy + Lamar' team string is wrong; the infobox states Detroit Mercy 2008-2010 (walk-on) then West Liberty 2010-2012 (transferred after his sophomore year). Education: the composite 'Detroit Mercy; West Liberty' string split into two rows with year/degree null (nothing about his own graduation is stated); the unstated graduate row dropped. Sources deduped 7 -> 5 (bare wiki duplicate + annotation dropped)."
   },
   {
     "School": "Little Rock",
