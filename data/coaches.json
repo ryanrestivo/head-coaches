@@ -23477,8 +23477,11 @@
     "Education": [
       {
         "Undergraduate College": "Marquette",
-        "Undergraduate Year": 2000,
-        "Undergraduate Degree": "Communications"
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "PostseasonExperience": [
@@ -23490,12 +23493,11 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Brian_Barone_(basketball)",
+      "https://en.wikipedia.org/wiki/Brian_Barone",
       "https://advantagenews.com/sports/college-basketball-brian-barone-named-siue-interim-head-coac/",
       "https://hoopdirt.com/siue-extends-barone-through-2023-24-season/",
       "https://iuhoosiers.com/sports/mens-basketball/roster/coaches/brian-barone/1590",
-      "https://web.archive.org/web/20190411214624/https://www.siuecougars.com/sports/m-baskbl/2018-19/releases/20190312o7ljb4",
-      "https://siuecougars.com/sports/mens-basketball/roster/coaches/brian-barone/1380"
+      "https://web.archive.org/web/20190411214624/https://www.siuecougars.com/sports/m-baskbl/2018-19/releases/20190312o7ljb4"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -23505,18 +23507,29 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1987,
-        "End": 1991,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Texas A&M",
+        "Position": "Guard",
+        "Start": "1996",
+        "End": "1998",
+        "Honors": [
+          "Honorable mention All-Big XII (sophomore)",
+          "Big XII Academic All-Conference"
+        ],
+        "Notes": "College playing career per the infobox player_years1 and the Early life and playing career section. The prior St. John's 1987-1991 block is impossible (born December 1977) and is not stated; removed."
+      },
+      {
+        "Team": "Marquette",
+        "Position": "Guard",
+        "Start": "1998",
+        "End": "2000",
+        "Honors": [
+          "Team captain",
+          "Conference USA All-Academic Team"
+        ],
+        "Notes": "Second stint per the infobox player_years2; redshirted under NCAA transfer rules."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 17] Playing corrected — the prior St. John's 1987-1991 block is impossible (born December 1977) and is not stated; the infobox states Texas A&M 1996-98 then Marquette 1998-2000 (Guard). The cited 'Brian_Barone_(basketball)' URL returned a Wikimedia error this round and the BARE title is the real article — Sources swapped to the bare URL and trimmed to 5. Education year/degree not stated -> null."
   },
   {
     "School": "Saint Joseph's",
