@@ -41542,22 +41542,8 @@
       "Extras": "$200K-250K (2023-25) → $700K (2026); now at NC State: $2.5M (2026) → $3.25M (2032), 6-yr contract; buyout $1.25M (McNeese)",
       "Sources": "espn.com (extension details), on3.com (NC State contract), packinsider.com (McNeese contract details)"
     },
-    "Playing": [
-      {
-        "Team": "Clemson",
-        "Position": "n/a",
-        "Start": null,
-        "End": "2005",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "Clemson (2005, alma mater per LSU bio)",
-          "Then coaching (LSU 2017-22 + 2025, McNeese, N.C. State)",
-          "Sources: lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
-        ]
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Round 21 (2026-12-24): the Playing block claimed 'Clemson ... End 2005' — the cited article (Will_Wade) states NO playing career: the infobox carries no player_years field and the body is silent about playing; the LSU bio in Sources states only his ALMA MATTER (Clemson '05), which the Education row already carries → Playing left []; an alma mater is not a playing career."
   },
   {
     "School": "Mississippi",
