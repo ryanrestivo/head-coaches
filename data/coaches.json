@@ -65718,20 +65718,28 @@
       "https://www.sports-reference.com/cbb/coaches/jerod-haase-1.html",
       "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1118",
       "https://gostanford.com/news/2016/03/25/haase-named-head-coach",
-      "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1085",
-      "https://en.wikipedia.org/wiki/Jerod_Haase"
+      "https://uncgspartans.com/sports/mens-basketball/roster/coaches/jerod-haase/1085"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Data added: Jerod Haase",
+    "ReviewNote": "Data added: Jerod Haase\n\n[Round 13] Playing corrected — the prior Texas Tech 2018-2022 entry with 8.5 PPG (198 games) is impossible (the article has him head coach at Stanford 2016-2024) and is not stated; the infobox states California 1992-93 then Kansas 1994-97 (12.5 PPG, 1,246 points, Big Eight all-defensive, 1995 World University Games). Sources deduped 6 -> 5 (the Wikipedia article was listed twice).",
     "Playing": [
       {
-        "Team": "Texas Tech",
-        "Position": "Guard",
-        "Start": "2018",
-        "End": "2022",
-        "Points": "8.5 PPG (198 games)",
-        "Rebounds": "2.3",
-        "Assists": "3.5"
+        "Team": "California",
+        "Position": null,
+        "Start": "1992",
+        "End": "1993",
+        "Notes": "One season per the infobox player_years1, before transferring."
+      },
+      {
+        "Team": "Kansas",
+        "Position": null,
+        "Start": "1994",
+        "End": "1997",
+        "Honors": [
+          "Big Eight all-defensive team as a junior",
+          "Played at the 1995 World University Games"
+        ],
+        "Notes": "Transferred to Kansas under Roy Williams per the infobox and body; missed only two of 101 games, averaged 12.5 PPG and scored 1,246 points per the article. The prior Texas Tech 2018-2022 entry with 8.5 PPG is impossible (the article has him head coach at Stanford 2016-2024) and is not stated; removed."
       }
     ],
     "Compensation": {
