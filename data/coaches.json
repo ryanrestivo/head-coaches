@@ -42253,18 +42253,22 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2006,
-        "End": 2010,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Lebanon Valley",
+        "Position": "Shooting guard",
+        "Start": "1991",
+        "End": "1995",
+        "Honors": [
+          "1994 Division III national champion team",
+          "Two-time All-American",
+          "1995 Division III national player of the year",
+          "All-time leading scorer at Lebanon Valley",
+          "Holds school records for assists, steals and free-throw percentage",
+          "No. 5 jersey retired"
+        ],
+        "Notes": "The prior St. John's 2006-2010 entry with stats contradicted the entry's own Education (Lebanon Valley 1995) and the cited article; removed."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 9] Playing corrected — the prior St. John's 2006-2010 entry with stats contradicted the entry's own Education (Lebanon Valley 1995) and the cited article; the infobox and Playing career section state Lebanon Valley 1991-1995 (shooting guard, 1994 D-III national champion team, two-time All-American, 1995 D-III national player of the year, all-time leading scorer, school records for assists/steals/free-throw percentage, No. 5 retired). Stats values are not stated — none invented."
   },
   {
     "School": "Providence",
