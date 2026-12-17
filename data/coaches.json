@@ -34993,7 +34993,9 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Clemson; Marquette"
+        "Undergraduate College": "Elon",
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null
       }
     ],
     "HeadCoachingRecords": [
@@ -35009,31 +35011,18 @@
       "https://en.wikipedia.org/wiki/Frank_Haith",
       "https://12thman.com/staff/frank-haith",
       "https://texaslonghorns.com/sports/mens-basketball/roster/coaches/frank-haith/3556",
-      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Tulsa_Golden_Hurricane_men%27s_basketball_team",
-      "https://soonersports.com/news/2021/4/2/porter-moser-to-lead-mens-basketball-program",
-      "https://en.wikipedia.org/wiki/Oklahoma_Sooners_men%27s_basketball",
-      "https://collegebasketball.nbcsports.com/2022/03/13/tulsa-basketball-coach-frank-haith-resigns-after-8-years",
-      "https://espn.com/mens-college-basketball/story/_/id/14967272/ranking-ncaa-tournament-coaches-players-1-68",
-      "tulsahurricane.com (Haith bio, 1798)",
-      "en.wikipedia.org/wiki/Frank_Haith",
-      "espn.com (Haith Tulsa deal)"
+      "https://collegebasketball.nbcsports.com/2022-03-13/tulsa-basketball-coach-frank-haith-resigns-after-8-years",
+      "https://en.wikipedia.org/wiki/2021%E2%80%9322_Tulsa_Golden_Hurricane_men%27s_basketball_team"
     ],
     "ResearchDate": "2026-11-30",
-    "ReviewNote": "School corrected Oklahoma->Tulsa: Haith was Tulsa HC 2014-22 (named 30th HC April 2014). 'Oklahoma' did not match any Haith move. | Source: https://tulsahurricane.com/news/2022/3/12/mens-basketball-frank-haith-announces-resignation-as-tulsa-basketball-coach",
+    "ReviewNote": "School corrected Oklahoma->Tulsa: Haith was Tulsa HC 2014-22 (named 30th HC April 2014). 'Oklahoma' did not match any Haith move. | Source: https://tulsahurricane.com/news/2022/3/12/mens-basketball-frank-haith-announces-resignation-as-tulsa-basketball-coach\n\n[Round 10] Education corrected — the prior 'Clemson; Marquette' is not in the cited article; the infobox states Elon (year and degree unstated, left null). Playing span corrected 1984-1988 -> 1985-1989 per infobox coach_years1 (Elon assistant; 'did not play college basketball'); the 'student assistant 1986' clause is not stated and was removed. Sources trimmed 11 -> 5 real URLs (annotation strings and a different-person/irrelevant piece dropped).",
     "Playing": [
       {
         "Team": "Elon",
-        "Position": "Student Assistant (not a player)",
-        "Start": "1984",
-        "End": "1988",
-        "Points": "— (paid own way, not a player)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Elon 1984-88 (paid own way, not a player); student assistant 1986",
-          "Then coaching (Wake Forest, UNC Wilmington, Texas A&M, Penn State, Texas, Miami, Missouri, Tulsa)",
-          "Sources: tulsahurricane.com (Haith bio, 1798); en.wikipedia.org/wiki/Frank_Haith"
-        ]
+        "Position": "Assistant (not a player)",
+        "Start": "1985",
+        "End": "1989",
+        "Notes": "Infobox education = Elon with the editor comment 'Did not play college basketball'; infobox coach_years1 = 1985-1989 Elon (assistant). The prior 1984-1988 span and the 'student assistant 1986' clause are not stated in the article and were corrected/removed."
       }
     ],
     "Compensation": {
