@@ -481,3 +481,17 @@ If the coach played at multiple schools:
     the school and leave years null — never extrapolate.
   - Bare-domain annotation strings inside Sources ("sports-reference.com/
     cbb/players/...") get trimmed to real URLs in the same commit.
+- Round 21 (Kennedy, Wade, Doty, Thomas, Mattox):
+  - Read EVERY player_years field: Kennedy's infobox carries THREE
+    stints (NC State 1986-87, UAB 1988-91, Valencia 1992-93) and the
+    entry carried only one — the overseas stint counts (round 16b).
+  - An ALMA MATTER is not a playing career (Wade: the LSU bio in Sources
+    states "Alma Mater Clemson (2005)", the article states no playing
+    career) — `Playing` [] while the Education row keeps the school.
+  - A composite school string can ALSO be impossible on its own years
+    (Thomas "Duquesne / Wright State 2005-2010" vs born 1992) — the
+    infobox's Bridgewater 2010-2014 + Ulster Elks 2014-2015 matched the
+    entry's own Education rows, which is the tell.
+  - When the entry's stats are placeholder em-dash strings ("— (no
+    stats)"), the split fix omits the stat keys entirely — never leave
+    the placeholders behind.
