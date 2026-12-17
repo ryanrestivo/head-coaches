@@ -63626,35 +63626,18 @@
     "Sources": [
       "https://www.sports-reference.com/cbb/coaches/mike-davis-6.html",
       "https://mvsusports.com/sports/mens-basketball/roster/coaches/mike-davis/700",
-      "https://mvsusports.com/news/2026/4/29/general-mississippi-valley-state-names-mike-davis-head-mens-basketball-coach.aspx",
-      "sports-reference.com/cbb/players/mike-davis-2.html",
-      "espn.com (Davis MVSU)",
-      "mvsusports.com (Davis hire, 429); espn.com (Davis MVSU)"
+      "https://mvsusports.com/news/2026/4/29/general-mississippi-valley-state-names-mike-davis-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "Mississippi Valley State",
-        "Position": "Guard",
-        "Start": "2005",
-        "End": "2008",
-        "Points": "2.4 PPG (67 games, 2 seasons)",
-        "Rebounds": "1.1 RPG",
-        "Assists": "2.0 APG",
-        "Honors": [
-          "Mississippi Valley State 2005-08 (at least 2 seasons, SWAC), Guard, 2.4 PPG (67 games), 2.0 APG, 1.1 RPG",
-          "Then coaching (MVSU)",
-          "Sources: sports-reference.com/cbb/players/mike-davis-2.html; espn.com (Davis MVSU)"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "Not public (MVSU, hired 2026; 35 years coaching experience)",
       "Context": "Hired April 29, 2026; 35 years coaching experience, 24 seasons as HC, 14 postseason appearances; 9 20-win seasons, winning records in 15 of 24 campaigns; most recently assistant at Memphis 2024-26; before: Detroit Mercy (HC 2018-24), Texas Southern (HC 2012-18), UAB (HC 2006-12), Indiana (HC 2000-06)",
       "Sources": [
         "mvsusports.com (Davis hire, 429); espn.com (Davis MVSU)"
       ]
-    }
+    },
+    "ReviewNote": "[Round 9] Playing set to [] — the cited MVSU hire release states no playing career, and its own coaching timeline (head coach at Indiana 2000-06, UAB 2006-12) contradicts the prior MVSU 2005-2008 \"Guard, 2.4 PPG\" entry; that entry and its unverified stats are removed. Sources trimmed 6 -> 3 real URLs (bare-domain and parenthetical annotation strings are not URLs)."
   },
   {
     "School": "N.C. State",
