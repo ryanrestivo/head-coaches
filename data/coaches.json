@@ -16636,12 +16636,10 @@
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Tony_Pujol",
-      "http://gowyo.com/coaches.aspx?rc=195&amp;path=mbball",
-      "http://rolltide.com/coaches.aspx?rc=90&amp;path=mbball",
+      "http://gowyo.com/coaches.aspx?rc=195&path=mbball",
+      "http://rolltide.com/coaches.aspx?rc=90&path=mbball",
       "http://trib.com/sports/college/wyoming/mbb/north-alabama-hires-wyoming-men-s-basketball-assistant-tony-pujol/article_b91b56db-27c2-5d18-86a2-175f8866d428.html",
-      "http://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx",
-      "https://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx",
-      "https://en.wikipedia.org/wiki/Tony_Pujol"
+      "https://www.roarlions.com/news/2018/4/2/tony-pujol-named-una-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -16651,16 +16649,17 @@
     },
     "Playing": [
       {
-        "Team": "Clemson",
-        "Position": "Forward",
-        "Start": "2010",
-        "End": "2014",
-        "Points": "10.5 PPG (198 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.5"
+        "Team": "Sterling (KS)",
+        "Position": null,
+        "Start": "1986",
+        "End": "1989",
+        "Honors": [
+          "All-conference in baseball three straight seasons"
+        ],
+        "Notes": "Played both basketball and baseball at Sterling College per the infobox player_years1 and the Playing career section. The prior Clemson 2010-2014 block contradicted the entry's own Education (Sterling 1989) and the article; removed."
       }
     ],
-    "ReviewNote": "Data added: Tony Pujol"
+    "ReviewNote": "Data added: Tony Pujol\n\n[Round 16] Playing corrected — the prior Clemson 2010-2014 block contradicted the entry's own Education (Sterling 1989) and the article; the infobox + body state Sterling (KS) 1986-1989 (basketball AND baseball, all-conference in baseball three straight seasons). Sources deduped 7 -> 5 (the Wikipedia article was listed twice and the roarlions http/https pair is one page)."
   },
   {
     "School": "Pepperdine",
