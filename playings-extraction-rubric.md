@@ -390,3 +390,20 @@ If the coach played at multiple schools:
   when the article's infobox AND category comments state "did not play,"
   the existing `[]` is confirmed and the commit swaps the disambig-page
   citation URL for the real article instead of touching the field.
+- An impossible FUTURE year (round 14, Miller: "St. John's 2055-2059") is
+  a fabrication signal as strong as a wrong school — check the years
+  against the entry's own birth/education timeline before anything else.
+- A bare title that is an ambiguous `#REDIRECT` (round 14, Cronin:
+  "Mick_Cronin" → Michael Cronin) is dropped from Sources like a
+  disambig page — only the disambiguated article counts.
+- Prose strings inside `Honors` ("Then coaching (Alabama, etc.)",
+  "Sources: sports-reference…") are not honors (round 14, McMillan) —
+  move them to `Notes` or drop them; Honors holds only awards/records.
+- An Education year can be wrong even when the school is right (round 14,
+  McMillan: 2006 vs the article's 2007 graduation) — re-read the
+  graduation year, not just the school name.
+- Silence about a playing career PLUS a contradiction with the entry's own
+  education/coaching timeline is proof enough for `[]` (round 14, Medved:
+  no player fields, no playing section, and the entry's own Education puts
+  him at Minnesota in 1997 while the fabricated block had him playing
+  2010-2014) — same rule as round 9's Davis fix.
