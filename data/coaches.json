@@ -36570,7 +36570,16 @@
       "INTERIM TAG REMOVED: officially named CSUN's SEVENTH HEAD COACH IN PROGRAM HISTORY on March 17, 2022 (AD Mike Izzi) (HoopDirt + CSUN bio + LA Focus)",
       "2022-23: 7-25 (4-16 Big West, 10th); OUT after two seasons (late 2023), with his lead assistant (son Terry Johnson) becoming interim coach for 2023-24 (sports-reference + LA Focus + tapatalk Big West Boards)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Boise State",
+        "Undergraduate Year": 1983,
+        "Undergraduate Degree": "physical education",
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
+      }
+    ],
     "HeadCoachingRecords": [
       "Nevada (WAC): tenure including 2002-03 WAC Coach of the Year (scvnews + LA Times)",
       "Stanford (Pac-10): tenure including 2007-08 Pac-10 Coach of the Year (scvnews + LA Times)",
@@ -36583,30 +36592,23 @@
       "Named conference Coach of the Year in three different leagues (WAC 2003, Pac-10 2008, SEC 2009) - evidence of sustained top-level success at Nevada, Stanford, and LSU (scvnews + LA Times)"
     ],
     "Sources": [
+      "https://en.wikipedia.org/wiki/Trent_Johnson",
       "https://hoopdirt.com/interim-tag-removed-johnson-named-head-coach-at-csun",
-      "https://scvnews.com/csun-names-trent-johnson-interim-head-mens-basketball-coach",
       "https://latimes.com/sports/story/2021-07-20/csun-names-trent-johnson-interim-coach-mark-gottfried-investigation",
       "https://gomatadors.com/sports/mens-basketball/roster/coaches/trent-johnson/1171",
-      "https://www.sports-reference.com/cbb/schools/cal-state-northridge/men/2023.html",
-      "https://lafocusnews.com/news/trent-johnson-out-as-cal-state-northridges-mens-basketball-coach-after-two-seasons-5e6a6fa7",
-      "https://www.espn.co.uk/mens-college-basketball/story/_/id/14967751/tcu-horned-frogs-fire-coach-trent-johnson",
-      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/govandals.com/documents/2022-12-18/MBB_Release9.pdf"
+      "https://lafocusnews.com/news/trent-johnson-out-as-cal-state-northridges-mens-basketball-coach-after-two-seasons-5e6a6fa7"
     ],
     "ResearchDate": "2026-11-30",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 1986,
-        "End": 1990,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Boise State",
+        "Position": null,
+        "Start": "1974",
+        "End": "1978",
+        "Notes": "Played at Boise State 1974-1978 per the infobox and the body. The prior St. John's 1986-1990 entry with Stats is not stated in the article and was removed."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 12] Playing corrected — the prior St. John's 1986-1990 entry with Stats is not stated in the article; the infobox + body state Boise State 1974-1978. Education FILLED from the article (bachelor's in physical education, Boise State 1983). Sources trimmed 8 -> 5 and the Wikipedia article (read this round) is added — the entry had cited none."
   },
   {
     "School": "Chattanooga",
