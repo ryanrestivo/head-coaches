@@ -381,3 +381,12 @@ If the coach played at multiple schools:
 - An Education year/degree the article does not state becomes `null` while
   the stated school stays (round 12, Calhoun's degree, Kevin Johnson's
   year/degree) — same honesty rule as unstated playing years.
+- The SAME fabricated block can sit under several (name, year) entries for
+  one person (round 13: Groce's 2017 Akron AND Spradlin's 2017 Morehead
+  both carried "Creighton 2010-2014 Stats{5.8,…}"): fixing one entry does
+  NOT fix its siblings — when verifying a (name, year), sweep every other
+  entry carrying the same Coach Name for the same impossible block.
+- A verified-empty `Playing` is a result, not a miss (round 13, McCall):
+  when the article's infobox AND category comments state "did not play,"
+  the existing `[]` is confirmed and the commit swaps the disambig-page
+  citation URL for the real article instead of touching the field.
