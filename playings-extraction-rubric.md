@@ -318,3 +318,23 @@ If the coach played at multiple schools:
   article is `Ben Howlett (basketball)` and it states the playing facts
   (23 PPG senior year, 1,663 career points). Always refetch with the
   `(basketball)` disambiguator before flagging an entry unfetchable.
+- A hire release that states no playing career is itself the proof (round 9,
+  Davis): when the cited source is the school's hire release and it never
+  mentions a playing career — AND its own coaching timeline (HC at Indiana
+  2000-06, UAB 2006-12) cannot contain the claimed playing span — the prior
+  playing entry is removed and `Playing` set to `[]` with a ReviewNote.
+  Absence of the fact in the cited source, plus a contradiction from the
+  same source, is stronger evidence than silence alone.
+- Blank infobox player fields plus an editor comment are a stated fact
+  (round 9, Dutcher): `player_years1 =` / `player_team1 =` left blank AND a
+  wikitext category comment like `<!--no indication he played basketball-->`
+  means the article states there was no playing career — `Playing` becomes
+  `[]`; bullets in a prior ReviewNote that the article never states
+  (high-school stops, front-office work) are removed, and any degree year
+  in the note that contradicts the infobox (`'82` vs a claimed 1985) is
+  corrected to the infobox.
+- Graduate education shape (round 9, Ivory): the Education list carries a
+  second dict for grad school — `Graduate College` / `Graduate Year` /
+  `Graduate Degree` set, with the undergraduate keys present and `null`
+  (match `Grant McCasland`'s existing shape) — so filling a master's stated
+  in the article never overwrites the undergrad row.
