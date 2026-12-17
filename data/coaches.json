@@ -12847,8 +12847,11 @@
     "Education": [
       {
         "Undergraduate College": "SUNY Oneonta",
-        "Undergraduate Year": 1997,
-        "Undergraduate Degree": "B.S. Education"
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "PostseasonExperience": [
@@ -12860,13 +12863,11 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Ron_Sanchez_(basketball)",
-      "http://grfx.cstv.com/photos/schools/va/sports/m-baskbl/auto_pdf/2012-13/misc_non_event/2012-13mbbfactbook.pdf",
-      "http://wsucougars.com/sports/2013/4/18/208185435.aspx",
-      "http://www.charlotteobserver.com/sports/college/article205850739.html",
+      "https://en.wikipedia.org/wiki/Ron_Sanchez",
       "http://www.oneontaathletics.com/hof.aspx?hof=79",
       "https://charlotte49ers.com/sports/mens-basketball/roster/coaches/ron-sanchez/973",
-      "charlotte49ers.com (Sanchez bio, 973)"
+      "http://www.charlotteobserver.com/sports/college/article205850739.html",
+      "http://wsucougars.com/sports/2013/4/18/208185435.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -12877,20 +12878,18 @@
     "Playing": [
       {
         "Team": "SUNY Oneonta",
-        "Position": "— (not specified)",
+        "Position": null,
         "Start": "1993",
-        "End": "1997",
-        "Points": "621 pts (SR); 1,264 career pts",
-        "Rebounds": "518 career reb",
-        "Assists": "—",
+        "End": "1996",
         "Honors": [
-          "SUNY Oneonta 1993-97 (4 seasons, ECAC), 621 pts (SR), 1,264 career pts, 518 career reb",
-          "ECAC POY; ECAC Championship MVP; 2x All-Conference; ECAC Upstate NY title (SR); 2007 SUNY Oneonta HOF",
-          "Then coaching (Charlotte)",
-          "Sources: charlotte49ers.com (Sanchez bio, 973)"
-        ]
+          "Two-time SUNYAC all-conference selection",
+          "SUNYAC Player of the Year (1995-96)",
+          "Inducted into the Red Dragons' athletic hall of fame (2007)"
+        ],
+        "Notes": "Span per the infobox player_years1 (1993-1996); the prior 1993-1997 span and the 621 / 1,264 / 518 stat values are not stated in the article and were removed."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 17] Playing corrected — the prior 1993-1997 span and the 621 / 1,264 / 518 stat values are not stated; the infobox states SUNY Oneonta 1993-1996 and the body states two-time SUNYAC all-conference, SUNYAC Player of the Year 1995-96 and the 2007 hall-of-fame induction. The cited 'Ron_Sanchez_(basketball)' URL returned a Wikimedia error this round and the BARE title is the real article — Sources swapped to the bare URL and trimmed to 5. Education year/degree not stated -> null."
   },
   {
     "School": "Chicago St.",
