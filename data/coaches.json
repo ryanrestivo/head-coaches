@@ -50247,21 +50247,17 @@
       "hoopcoach.org (OVC coach salaries)"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Morehead State (2024-present) — OVC reg-champ + OVC COY 2025-26, 0 NCAA, 0 OVC tournament title (SR + Wikipedia).",
+    "ReviewNote": "Round 21 (2026-12-24): the composite Playing string ('Anderson (SC) / Emmanuel (GA) 2007-2011') is wrong per the rubric — one row per school; the infobox states player_years1 2007-2009 (Anderson) and player_years2 2009-2011 (Emmanuel) → split into the two stated rows. The 'SSAC title (2011)' honor is not stated in the cited article and was removed; the stats were placeholder em-dash strings and are now omitted (never invented).",
     "Playing": [
       {
-        "Team": "Anderson (SC) / Emmanuel (GA)",
-        "Position": "Guard",
+        "Team": "Anderson (SC)",
         "Start": "2007",
-        "End": "2011",
-        "Points": "— (no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Anderson (SC) 2007-09 (2 seasons, NAIA), Guard; Emmanuel (GA) 2009-11 (2 seasons, SSAC), Guard; SSAC title (2011)",
-          "Then coaching (Emmanuel, Murray State, Morehead State)",
-          "Sources: en.wikipedia.org/wiki/Jonathan_Mattox; espn.com (Mattox bio)"
-        ]
+        "End": "2009"
+      },
+      {
+        "Team": "Emmanuel (GA)",
+        "Start": "2009",
+        "End": "2011"
       }
     ],
     "Compensation": {
