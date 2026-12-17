@@ -57111,18 +57111,28 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2055,
-        "End": 2059,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Northern State",
+        "Position": null,
+        "Start": "1994",
+        "End": "1998",
+        "Notes": "College playing career per the infobox player_years1; the prior St. John's 2055-2059 entry with Stats is an impossible year and is not stated; removed."
+      },
+      {
+        "Team": "Fargo-Moorhead Beez",
+        "Position": null,
+        "Start": "1999",
+        "End": "2000",
+        "Notes": "Second stint per the infobox player_years2."
+      },
+      {
+        "Team": "South Dakota Gold",
+        "Position": null,
+        "Start": "2000",
+        "End": "2001",
+        "Notes": "Third stint per the infobox player_years3."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 14] Playing corrected — the prior St. John's 2055-2059 entry with Stats is an impossible year and is not stated; the infobox states Northern State 1994-98, then Fargo-Moorhead Beez 1999-2000, then South Dakota Gold 2000-01. Sources already 3 real URLs — untouched."
   },
   {
     "School": "N.C. State",
