@@ -14739,11 +14739,10 @@
       "http://406mtsports.com/college/frontier-conference/carroll-college/carroll-college-coach-pens-book-to-honor-athletes-who-died/article_e7cb0260-9a94-56bd-a025-adb3f265685f.html",
       "http://carrollathletics.com/coaches.aspx?rc=35",
       "http://frontierconference.com/news/2018/3/6/basketball-carroll-men-capture-second-straight-frontier-conference-tournament-crown.aspx?path=mbball",
-      "http://www.diversionbooks.com/authors/carson-cunningham/",
       "https://missouristatebears.com/sports/mens-basketball/roster/coaches/dr-carson-cunningham/1410"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: verified NONE at Incarnate Word (D1) — 42-105 (2018-23), 0 NCAA/Southland title; earlier at NAIA Carroll College — 2 Frontier Conf reg+tourney titles, 3 NAIA appearances, 2 quarterfinals (Wikipedia + SR).",
+    "ReviewNote": "Postseason: verified NONE at Incarnate Word (D1) — 42-105 (2018-23), 0 NCAA/Southland title; earlier at NAIA Carroll College — 2 Frontier Conf reg+tourney titles, 3 NAIA appearances, 2 quarterfinals (Wikipedia + SR).\n\n[Round 15] Playing corrected — the prior Missouri 2012-2016 entry with Stats contradicted the entry's own Education (Purdue 2001) and the article; the infobox states Oregon State 1996-97, Purdue 1998-2001, then Gary Steelheads 2001-02. Sources trimmed 6 -> 5 (the diversionbooks author page dropped).",
     "Compensation": {
       "AnnualSalary": "~$546,000 (Incarnate Word, 2024)",
       "Extras": "~$546K/yr (UIW, 2024); prior: Carroll College NAIA (5 seasons, 107-52, 4 winning seasons, 2 conf titles, 3 NAIA tournament appearances)",
@@ -14751,16 +14750,25 @@
     },
     "Playing": [
       {
-        "Team": "Missouri",
-        "Position": "Point Guard",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 11.8,
-          "PGR": 2.8,
-          "APGS": 5.2
-        },
-        "Notes": "4 years at Missouri"
+        "Team": "Oregon State",
+        "Position": null,
+        "Start": "1996",
+        "End": "1997",
+        "Notes": "College playing career per the infobox player_years1; the prior Missouri 2012-2016 entry with Stats contradicted the entry's own Education (Purdue 2001) and the article; removed."
+      },
+      {
+        "Team": "Purdue",
+        "Position": null,
+        "Start": "1998",
+        "End": "2001",
+        "Notes": "Second stint per the infobox player_years2."
+      },
+      {
+        "Team": "Gary Steelheads",
+        "Position": null,
+        "Start": "2001",
+        "End": "2002",
+        "Notes": "Third stint per the infobox player_years3."
       }
     ]
   },
