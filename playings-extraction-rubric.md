@@ -354,3 +354,15 @@ If the coach played at multiple schools:
   (round 10, Ferry): keep the entry's own real-URL Sources untouched and
   name the verification article in the ReviewNote — Sources must be pages
   actually read, not every page read.
+- A school that MATCHES is not a verified span (round 11, Payne): the
+  entry said Louisville 1985-1989 while the article's Playing career
+  section says 1986 to 1989 — re-read the years even when the school and
+  the stat shape look right; plausible stats do not validate a span.
+- Post-college pro lines (NBA/CBA/overseas stints) belong in `Notes`, not
+  in `Honors` (round 11, Payne) — Honors stays college-only.
+- Em-dash placeholder strings ("— (not specified)", "— (no stats)") are
+  replaced with `null` (round 11, Groce) — they are annotation noise, not
+  data.
+- The same URL listed twice inside one entry's Sources (with or without a
+  scheme/`www` difference) is ONE source (round 11, McCaffery and Groce
+  both listed their Wikipedia article twice) — dedupe before the ≤5 trim.
