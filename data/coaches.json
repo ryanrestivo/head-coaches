@@ -51060,13 +51060,7 @@
         "End": null
       }
     ],
-    "Education": [
-      {
-        "Undergraduate College": "Miami (OH)",
-        "Undergraduate Year": 1988,
-        "Undergraduate Degree": null
-      }
-    ],
+    "Education": [],
     "HeadCoachingRecords": [
       {
         "Organization": "Wright State",
@@ -51114,34 +51108,15 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Ed_Schilling",
       "https://pepperdinewaves.com/sports/mens-basketball/roster/coaches/ed-schilling/910",
-      "https://www.sports-reference.com/cbb/coaches/ed-schilling-1.html",
-      "pepperdinewaves.com (Schilling bio, 910)",
-      "pepperdine.edu (Schilling hire, 2024/4/3)",
-      "furp.org (Pepperdine 990, Schilling)",
-      "pepperdinewaves.com (Schilling departure, 2026/3/9)"
+      "https://www.sports-reference.com/cbb/coaches/ed-schilling-1.html"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "Miami (OH)",
-        "Position": "Point Guard",
-        "Start": "1985",
-        "End": "1988",
-        "Points": "— (no per-game stats)",
-        "Rebounds": "—",
-        "Assists": "single-game, season, career assist records (all still standing)",
-        "Honors": [
-          "Miami (OH) 1985-88 (4 seasons, MAC/Horizon), Point Guard; 4-year starter; 2x captain; 3x academic all-conference",
-          "2x NCAA Tournament; single-game/season/career assist records (still standing)",
-          "Then coaching (UMass, Memphis, UCLA, Indiana, GCU, Pepperdine)",
-          "Sources: pepperdinewaves.com (Schilling bio, 910); pepperdine.edu (Schilling hire, 2024/4/3)"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$558,269 (base, from Pepperdine 990 filing)",
       "Extras": "Base $474,464 + bonus $25,000 + other $58,805 + nontaxable $21,022 = $579,291 total (990); not returning 2026-27 (22-45 in 2 yrs)"
-    }
+    },
+    "ReviewNote": "[Round 18] Playing set to [] — the cited article states no college playing career for Ed Schilling (the only player mention is his FATHER Ed Sr. at Butler, HOF 2002); the prior Miami (OH) 1985-1988 block with em-dash placeholders and assist-record claims is not stated and was removed, as was the Education Miami (OH) 1988 row (nothing about his own college is stated). Sources trimmed 7 -> 3 real URLs (four annotation strings dropped)."
   },
   {
     "School": "Rice",
