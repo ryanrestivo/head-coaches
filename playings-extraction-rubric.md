@@ -338,3 +338,19 @@ If the coach played at multiple schools:
   `Graduate Degree` set, with the undergraduate keys present and `null`
   (match `Grant McCasland`'s existing shape) — so filling a master's stated
   in the article never overwrites the undergrad row.
+- The infobox `birth_date` is the impossibility check (round 10): a playing
+  span the coach's age cannot contain is fabricated regardless of shape —
+  Ferry's "Creighton 1974-1978" against a 1967 birth and Canales's
+  "St. John's 2085-2089" against a 2026 hire at 47 both fail this test
+  before any stat values are considered.
+- Basketball-biography infoboxes state playing years in the `college` field,
+  not `player_years` (round 10, Saddler): `college = [[UNC Greensboro…]]
+  (2013–2015) <br> [[Nicholls…]] (2017–2018)` FILLS schools stored with
+  null years — read `college` before declaring a block unfillable.
+- An Education value that is a bare string of schools ("Clemson; Marquette")
+  is not evidence (round 10, Haith): when the infobox `education` says
+  otherwise (Elon), the infobox wins and unstated year/degree stay `null`.
+- When the entry cites NO Wikipedia article but verification needs one
+  (round 10, Ferry): keep the entry's own real-URL Sources untouched and
+  name the verification article in the ReviewNote — Sources must be pages
+  actually read, not every page read.
