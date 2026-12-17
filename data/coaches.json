@@ -22417,12 +22417,11 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Kevin_Broadus_(basketball)",
+      "https://en.wikipedia.org/wiki/Kevin_Broadus",
       "http://www.espn.com/mens-college-basketball/news/story?id=4526851",
       "http://www.guhoyas.com/news/2011/6/22/Kevin_Broadus_Joins_Men_s_Basketball_Staff_at_Georgetown.aspx",
-      "http://www.umterps.com/ViewArticle.dbml?DB_OEM_ID=29700&amp;ATCLID=211567415",
-      "https://gwsports.com/roster.aspx?path=mbball",
-      "https://en.wikipedia.org/wiki/Kevin_Broadus"
+      "http://www.umterps.com/ViewArticle.dbml?DB_OEM_ID=29700&ATCLID=211567415",
+      "https://gwsports.com/roster.aspx?path=mbball"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -22432,18 +22431,25 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1975,
-        "End": 1979,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. John's"
+        "Team": "Grambling State",
+        "Position": null,
+        "Start": "1982",
+        "End": "1983",
+        "Notes": "First season per the infobox player_years1 and the Playing career section; the prior St. John's 1975-1979 block with Stats is not stated and was removed."
+      },
+      {
+        "Team": "Bowie State",
+        "Position": null,
+        "Start": "1983",
+        "End": "1986",
+        "Honors": [
+          "Conference all-rookie honors (1984)",
+          "Team captain and leading scorer as a senior"
+        ],
+        "Notes": "Transferred after his first season per the body."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 18] Playing corrected — the prior St. John's 1975-1979 block with Stats is not stated; the BARE article (the cited 'Kevin_Broadus_(basketball)' URL returned a Wikimedia error this round) states Grambling State 1982-83 then Bowie State 1983-86 (all-rookie 1984, captain + leading scorer as a senior, graduated 1990 in business administration). Sources swapped to the bare URL and trimmed to 5. Education Bowie State 1990 business administration VERIFIED against the body — untouched."
   },
   {
     "School": "Nebraska",
