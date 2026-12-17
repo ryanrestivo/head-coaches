@@ -28698,26 +28698,30 @@
       "sports-reference.com/cbb/schools/alabama-birmingham/men/leaders-and-records-career.html"
     ],
     "ResearchDate": "2026-10-11",
-    "ReviewNote": "Coaching-experience only (playing career omitted per rubric — his player stats/play are in the Wikipedia source). Record attached: Cincinnati interim 2005-06 = 21-13 (0.6176), a clean stated total. UAB and Ole Miss: the sources give season-by-season W-L (UAB: 22-7, 27-8, 29-10, 23-12, 24-13, 20-12) and tenure stats but NO single stated career W-L total — per the no-fabrication rule I did not sum seasons into a total, so no Record is attached to those stints. If Ryan wants a per-stop figure for either, say which (and whether 'per-season' entries are acceptable). Education not stated in the verified sources -> left empty.",
+    "ReviewNote": "Round 21 (2026-12-24): the infobox states three playing stints — player_years1 1986-1987 (NC State), player_years2 1988-1991 (UAB), player_years3 1992-1993 (Valencia, the overseas stint) — the entry carried only UAB with unstated figures (15.4 PPG / 120 games / 18.8 PPG / 1787 pts / 3.0 RPG / 2.1 APG) which the article does not state; the article DOES state 21.8 PPG in 1991 (led the Sun Belt in scoring) and two-time all-conference → stints replaced with the three stated ones, stated figures kept, unstated figures removed.",
     "Compensation": {
       "AnnualSalary": "$1.0M (2023-24, per 2023 extension) -> $1.4M (2025-26, new deal) -> $1.5M (2026-27+)",
       "Extras": "6-yr extension (through 2030-31); NCAA tourney win bonuses up to $250K (nat'l title) + win/KenPom incentives (up to $100K)"
     },
     "Playing": [
       {
+        "Team": "NC State",
+        "Start": "1986",
+        "End": "1987"
+      },
+      {
         "Team": "UAB",
-        "Position": "Forward",
         "Start": "1988",
         "End": "1991",
-        "Points": "15.4 PPG (120 games, 4 seasons); 18.8 PPG at UAB (1787 pts, 2nd all-time)",
-        "Rebounds": "3.0 RPG",
-        "Assists": "2.1 APG",
+        "Points": "21.8 PPG (1991 — led the Sun Belt in scoring, as stated)",
         "Honors": [
-          "UAB 1988-91 (3 seasons, Sun Belt) + NC State 1986-87 (1 season), Forward, 15.4 PPG (120 games)",
-          "UAB 2nd all-time scorer (1787 pts), 4th all-time PPG (18.8); 2x All-Sun Belt",
-          "Then coaching (UAB, etc.)",
-          "Sources: sports-reference.com/cbb/players/andy-kennedy-1.html; sports-reference.com/cbb/schools/alabama-birmingham/men/leaders-and-records-career.html"
+          "Two-time all-conference performer (Sun Belt, 1988-91)"
         ]
+      },
+      {
+        "Team": "Valencia",
+        "Start": "1992",
+        "End": "1993"
       }
     ]
   },
