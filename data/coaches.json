@@ -4794,6 +4794,14 @@
         "Undergraduate College": "Texas",
         "Undergraduate Year": 1995,
         "Undergraduate Degree": "Kinesiology"
+      },
+      {
+        "Undergraduate College": null,
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": "Abilene Christian University",
+        "Graduate Year": 1998,
+        "Graduate Degree": "Master of Education"
       }
     ],
     "PostseasonExperience": [
@@ -4843,24 +4851,12 @@
       "sportsdata.usatoday.com (Beard salary, /992)"
     ],
     "ResearchDate": "2026-09-05",
-    "Playing": [
-      {
-        "Team": "Miami",
-        "Position": "Guard",
-        "Start": 2013,
-        "End": 2017,
-        "Stats": {
-          "PPTS": 9.0,
-          "PGR": 2.6,
-          "APGS": 4.2
-        },
-        "Notes": "Four years at Miami"
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$4.87M (Texas Tech, 2021, USA Today)",
       "Extras": "Texas Tech 2016-2021 (4th HC)"
-    }
+    },
+    "ReviewNote": "Round 20 (2026-12-23): sibling sweep of the round-19 fix for the same man at Texas (2021) — this entry's Playing block ('Miami 2013-17, Stats{PPTS 9.0, PGR 2.6, APGS 4.2}') is fabricated: the article states he turned down offers to play college basketball and was a student MANAGER under Tom Penders, and the infobox carries '<!-- Did not play college basketball -->' → Playing []. Education filled with the stated graduate row (Abilene Christian MED '98); undergrad UT Austin BS '95 kinesiology kept."
   },
   {
     "School": "Tulane",
