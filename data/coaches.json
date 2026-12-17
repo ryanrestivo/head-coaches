@@ -57989,7 +57989,6 @@
       "https://pennathletics.com/sports/mens-basketball/roster/coaches/fran-mccaffery/4880",
       "https://www.sports-reference.com/cbb/coaches/fran-mccaffery-1.html",
       "https://pennathletics.com/news/2025/3/27/fran-mccaffery-named-john-r-rockwell-head-mens-basketball-coach.aspx",
-      "https://en.wikipedia.org/wiki/Fran_McCaffery",
       "https://en.wikipedia.org/wiki/Fran_McCaffery"
     ],
     "ResearchDate": "2026-12-01",
@@ -58000,16 +57999,21 @@
     },
     "Playing": [
       {
-        "Team": "Michigan",
-        "Position": "Forward",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "10.5 PPG (198 games)",
-        "Rebounds": "3.5",
-        "Assists": "2.5"
+        "Team": "Wake Forest",
+        "Position": "Point guard",
+        "Start": "1977",
+        "End": "1978",
+        "Notes": "One season per the infobox player_years1, before transferring."
+      },
+      {
+        "Team": "Penn",
+        "Position": "Point guard",
+        "Start": "1979",
+        "End": "1982",
+        "Notes": "Transferred to Penn per the infobox player_years2; the prior 'Michigan Forward 2008-2012, 10.5 PPG (198 games)' is impossible for a coach born May 23, 1959 and is removed."
       }
     ],
-    "ReviewNote": "Data added: Fran McCaffery"
+    "ReviewNote": "Data added: Fran McCaffery\n\n[Round 11] Playing corrected — the prior 'Michigan Forward 2008-2012, 10.5 PPG (198 games)' is impossible for a coach born May 23, 1959; the infobox states Wake Forest 1977-1978 then Penn 1979-1982 (point guard). Education 'Penn 1982' is consistent with the infobox (player_years2 ends 1982) and stays. Sources deduped 5 -> 4 (the Wikipedia article was listed twice)."
   },
   {
     "School": "Radford",
