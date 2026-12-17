@@ -445,3 +445,23 @@ If the coach played at multiple schools:
 - A family member's playing career is not the subject's (round 18,
   Schilling: the only player mention is his FATHER Ed Sr. at Butler, HOF
   2002) — never attribute it; the subject's own silence means `[]`.
+- Round 19 (Crarey II, Aiken, Marsh, Kelsey, Beard):
+  - The fabricated `Stats:{PPTS,PGR,APGS}` template also sits on entries
+    whose years are NOT age-impossible (Crarey 2014-18 vs born 1983) —
+    the STRUCTURE (Stats sub-object + a "4 years at X" note) is the
+    detection signal, not year impossibility alone.
+  - A bare wiki title can be a NO-ARTICLE page while the article exists
+    under a suffix (Patrick_Crarey -> no article; the article is
+    Patrick_Crarey_II) — resolve titles with the opensearch API before
+    declaring an entry unfetchable; a Wikimedia error page on
+    `action=raw` is not proof of absence either (the rendered
+    en.m.wikipedia HTML and the API both worked when raw failed).
+  - A staff/manager role listed inside a `Playing` block's Honors
+    ("Student assistant under Tom Penders") is a mislabel signal: Beard's
+    article states he turned down offers to play and was a student
+    MANAGER — the infobox even carries
+    `<!-- Did not play college basketball -->`.
+  - Process: applying every edit in memory BEFORE a per-coach commit
+    loop bundles all fixes into the first commit (round 19 hit this:
+    488210d carried all five under one label, reverted by 9f80895 and
+    redone one-commit-per-coach). Write + commit + push INSIDE the loop.
