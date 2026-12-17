@@ -12989,7 +12989,6 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Lance_Irvin",
       "http://cyclones.com/news/2001/8/30/850023.aspx?path=mbball",
-      "http://news.medill.northwestern.edu/chicago/meet-the-irvins-the-south-sides-basketball-dynasty/",
       "http://www.chicagotribune.com/sports/college/ct-spt-chicago-state-hires-basketball-coaches-20180807-story.html",
       "http://www.cstv.com/sports/m-baskbl/stories/071006aai.html",
       "https://siusalukis.com/sports/mens-basketball/roster/coaches/lance-irvin/1256"
@@ -13000,19 +12999,21 @@
       "Extras": "$110K/yr (Chicago St., 2018-21) + $1.5K winning record bonus + $1K WAC winning record; 3 seasons: 7-54 (0-30 WAC); mutually parted ways 2021",
       "Sources": "midmajormadness.com (contract details), gocsucougars.com (departure details)"
     },
-    "ReviewNote": "Postseason: verified NONE at Chicago State — 7-63 (2018-21), 0 NCAA, 0 Great West title (Wikipedia + SR).",
+    "ReviewNote": "Postseason: verified NONE at Chicago State — 7-63 (2018-21), 0 NCAA, 0 Great West title (Wikipedia + SR).\n\n[Round 12] Playing corrected — the prior single Idaho entry with Stats omitted the infobox's first stint (Colorado State 1987-1988) and the stat values are not stated in the article; the infobox + Playing career section state Colorado State 1987-88 then Idaho 1990-91. Sources already 6 real URLs but over the cap: trimmed 6 -> 5 (the northwestern medill feature dropped).",
     "Playing": [
       {
+        "Team": "Colorado State",
+        "Position": null,
+        "Start": "1987",
+        "End": "1988",
+        "Notes": "One season per the infobox player_years1, before transferring."
+      },
+      {
         "Team": "Idaho",
-        "Position": "Point Guard",
-        "Start": 1990,
-        "End": 1991,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 2.8,
-          "APGS": 3.8
-        },
-        "Notes": "1 season at Idaho (1 season); then assistant coach at Iowa State 2001-2002"
+        "Position": null,
+        "Start": "1990",
+        "End": "1991",
+        "Notes": "Played under Larry Eustachy per the article. The prior single Idaho entry with Stats {8.5/2.8/3.8} omitted the Colorado State stint and the stats are not stated in the article; removed."
       }
     ]
   },
