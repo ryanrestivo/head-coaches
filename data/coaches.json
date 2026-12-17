@@ -14448,8 +14448,7 @@
       "http://aol.sportingnews.com/ncaa-basketball/story/2012-03-05/tyler-zeller-north-carolina-draymond-green-michigan-state-jae-crowder-marquette-",
       "http://btn.com/2012/03/02/big-ten-race-is-sprint-to-the-finish/",
       "http://indiana.scout.com/2/752034.html",
-      "http://iuhoosiers.cstv.com/sports/m-baskbl/mtt/crean_tom00.html",
-      "https://en.wikipedia.org/wiki/Tom_Crean_(basketball_coach)"
+      "http://iuhoosiers.cstv.com/sports/m-baskbl/mtt/crean_tom00.html"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -14457,20 +14456,8 @@
       "Extras": "6-yr $19.2M contract; $400K base + $2.8M supplemental (radio/TV, endorsements); + bonuses: $50K (SEC reg season), $25K (SEC tournament), $50K (NCAA bid), $50K (S16), $75K (E8), $100K (F4); buyout: $16M (yr 1), $9.6M (yr 2), $7.2M (yr 3), $3.2M (yr 4), $1.6M (yr 5)",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/842, 247sports.com (contract details), onlineathens.com (contract details)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 2008,
-        "End": 2012,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[Round 15] Playing set to [] — the cited article states he played high-school basketball (\"I didn't play a lot\") and was a college assistant coach while a student at Central Michigan; no college playing career is stated. The prior Creighton 2008-2012 entry with Stats contradicted the entry's own Education (Central Michigan 1989) and the article; removed. The bare 'Tom_Crean_(basketball_coach)' URL is a #REDIRECT to the (basketball) article and is dropped; Sources 5 real URLs."
   },
   {
     "School": "High Point",
