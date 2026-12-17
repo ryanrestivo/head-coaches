@@ -35164,16 +35164,12 @@
     ],
     "Education": [
       {
-        "Undergraduate College": "Concordia-Irvine",
-        "Undergraduate Year": 2004,
-        "Undergraduate Degree": "B.A. Business Marketing"
-      },
-      {
-        "Graduate College": "Concordia-Irvine",
-        "Graduate Degree": "Master's (Coaching & Athletic Administration)",
-        "Undergraduate College": null,
+        "Undergraduate College": "Concordia–Irvine",
         "Undergraduate Year": null,
-        "Undergraduate Degree": null
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "HeadCoachingRecords": [
@@ -35185,25 +35181,25 @@
       "2024 College Basketball Invitational (goseattleu staff page)"
     ],
     "Sources": [
-      "https://goseattleu.com/staff/chris-victor",
       "https://en.wikipedia.org/wiki/Chris_Victor",
-      "https://www.sports-reference.com/cbb/coaches/chris-victor-1.html",
-      "https://cascadiasports.net/2022-03-04/chris-victor-parlays-historic-season-into-full-time-position/",
-      "https://www.seattlemensbasketballcamps.com/coaching-staff.cfm",
       "https://goseattleu.com/news/2022/03/01/chris-victor-named-mens-basketball-head-coach-interim-tag-removed",
-      "https://cuigoldeneagles.com/news/2022/3/8/mens-basketball-cui-alum-former-assistant-chris-victor-named-seattle-university-head-coach.aspx"
+      "https://cuigoldeneagles.com/news/2022/3/8/mens-basketball-cui-alum-former-assistant-chris-victor-named-seattle-university-head-coach.aspx",
+      "https://cascadiasports.net/2022-03-04/chris-victor-parlays-historic-season-into-full-time-position/",
+      "https://goseattleu.com/staff/chris-victor"
     ],
     "ResearchDate": "2026-11-30",
-    "ReviewNote": "Data added: Chris Victor",
+    "ReviewNote": "Data added: Chris Victor\n\n[Round 17] Playing corrected — the prior Clemson 2012-2016 block is impossible (he was coaching by 2005) and is not stated; the infobox + body state Concordia-Irvine 2001-2004 (NAIA title 2003, 26 points + 9 assists in the title game, senior-season championship game). Education year/degree not stated -> null. Sources trimmed 7 -> 5.",
     "Playing": [
       {
-        "Team": "Clemson",
-        "Position": "Forward",
-        "Start": "2012",
-        "End": "2016",
-        "Points": "10.5 PPG (198 games)",
-        "Rebounds": "4.5",
-        "Assists": "2.5"
+        "Team": "Concordia–Irvine",
+        "Position": null,
+        "Start": "2001",
+        "End": "2004",
+        "Honors": [
+          "NAIA title in 2003 (season-high 26 points and 9 assists in the title game)",
+          "NAIA championship game in his senior season"
+        ],
+        "Notes": "Attended Concordia-Irvine 2001-2004 per the infobox player_years1 and the Playing career section. The prior Clemson 2012-2016 block is impossible (he was coaching by 2005) and is not stated; removed."
       }
     ]
   },
