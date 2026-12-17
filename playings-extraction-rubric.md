@@ -407,3 +407,10 @@ If the coach played at multiple schools:
   no player fields, no playing section, and the entry's own Education puts
   him at Minnesota in 1997 while the fabricated block had him playing
   2010-2014) — same rule as round 9's Davis fix.
+- A prior "years left null — the article does not state them" note can
+  itself be wrong (round 15, Keatts: the infobox player_years1 states
+  Ferrum 1991-1995) — re-read the infobox before trusting any earlier
+  null-years justification, in ANY round's note.
+- A sentence carrying a `{{cn}}` (citation needed) tag in the article is
+  NOT a verified source (round 15, Anderson's master's-degree sentence) —
+  uncited claims never enter the entry, however plausible.
