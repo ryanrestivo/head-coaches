@@ -1712,16 +1712,22 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2008,
-        "End": 2012,
-        "Stats": {
-          "PPTS": 6.2,
-          "PGR": 2.5,
-          "APGS": 4.8
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Florida",
+        "Position": null,
+        "Start": "1990",
+        "End": "1992",
+        "Notes": "First two seasons per the infobox player_years1."
+      },
+      {
+        "Team": "James Madison",
+        "Position": null,
+        "Start": "1993",
+        "End": "1995",
+        "Honors": [
+          "First-team All-CAA (1995)",
+          "Fifth on James Madison's career scoring average list"
+        ],
+        "Notes": "Transferred from Florida per the infobox; played professionally in Europe after college (New Wave Sweden, Go Pass Pepinster, Antwerp Giants, Melco Ieper, Spirou Charleroi, Roanne). The prior Creighton 2008-2012 entry with stats contradicted the entry's own Education (James Madison 1995) and the cited article; removed."
       }
     ],
     "Compensation": {
@@ -1730,7 +1736,7 @@
       "Sources": "breezejmu.org (contract details), dnronline.com (salary details)"
     },
     "PostseasonExperience": [],
-    "ReviewNote": "Postseason: verified NONE at James Madison — 43-85 (2016-20), 0 NCAA, 0 CAA titles (Wikipedia + SR + Fanstake)."
+    "ReviewNote": "Postseason: verified NONE at James Madison — 43-85 (2016-20), 0 NCAA, 0 CAA titles (Wikipedia + SR + Fanstake).\n\n[Round 10] Playing corrected — the prior Creighton 2008-2012 entry with stats contradicted the entry's own Education (James Madison 1995) and the cited article; the infobox states Florida 1990-1992 then James Madison 1993-1995 (first-team All-CAA 1995, fifth on JMU career scoring average list, pro in Europe after college). Sources already 5 real URLs — untouched."
   },
   {
     "School": "Little Rock",
