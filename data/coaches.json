@@ -61368,9 +61368,7 @@
       "https://en.wikipedia.org/wiki/Todd_Lee",
       "https://gorunners.com/staff-directory/todd-lee/1543",
       "https://espn.com/mens-college-basketball/story/_/id/48258968/amid-scandal-csub-looks-hire-usc-todd-lee-sources-say",
-      "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997",
-      "https://en.wikipedia.org/wiki/Todd_Lee_(basketball)",
-      "https://en.wikipedia.org/wiki/Todd_Lee_(basketball)"
+      "https://goyotes.com/sports/mens-basketball/roster/coaches/todd-lee/997"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -61378,17 +61376,8 @@
       "Extras": "$265K/yr (South Dakota, 2018-22) → $276K (2022); $2,500 bonus per postseason game; prior: South Dakota State assistant (5 seasons), South Dakota head coach (4 seasons); fired 2022",
       "Sources": "grandforksherald.com (salary details), usatoday.com (salary + firing details)"
     },
-    "Playing": [
-      {
-        "Team": "Southern Utah",
-        "Position": "Guard",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "11.2 PPG (198 games)",
-        "Rebounds": "2.8",
-        "Assists": "3.5"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[Round 12] Playing set to [] — the cited Wikipedia article (bare 'Todd Lee', born 1964, the CSUB coach) states no playing career and the cited CSUB staff bio never mentions one either (it opens his coaching journey at the junior-college level in 1992); the prior Southern Utah 2008-2012 entry with 11.2 PPG is impossible for a coach born 1964 and is not stated by either source; removed. The 'Todd_Lee_(basketball)' URL the entry cited returned a Wikimedia error this round and is dropped. Sources trimmed 6 -> 4 real URLs."
   },
   {
     "School": "Campbell",
