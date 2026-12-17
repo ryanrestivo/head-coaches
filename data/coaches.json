@@ -49581,8 +49581,7 @@
     "Sources": [
       "https://gocards.com/sports/mens-basketball/roster/coaches/pat-kelsey/3218",
       "https://en.wikipedia.org/wiki/Pat_Kelsey",
-      "https://www.sports-reference.com/cbb/coaches/pat-kelsey-1.html",
-      "sports-reference.com/cbb/players/pat-kelsey-1.html"
+      "https://www.sports-reference.com/cbb/coaches/pat-kelsey-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -49592,20 +49591,17 @@
     },
     "Playing": [
       {
+        "Team": "Wyoming",
+        "Start": "1993",
+        "End": "1994"
+      },
+      {
         "Team": "Xavier",
-        "Position": "—",
         "Start": "1995",
-        "End": "1997",
-        "Points": "1.5 PPG (83 games, 2 seasons)",
-        "Rebounds": "2.3 RPG",
-        "Assists": "0.4 APG",
-        "Honors": [
-          "Xavier 1995-97 (2 seasons, AAC), 1.5 PPG (83 games), 2.3 RPG",
-          "Then coaching (Charleston, Louisville, UCLA)",
-          "Sources: sports-reference.com/cbb/players/pat-kelsey-1.html"
-        ]
+        "End": "1998"
       }
-    ]
+    ],
+    "ReviewNote": "Round 19 (2026-12-22): the infobox states player_years1 1993-1994 (Wyoming) and player_years2 1995-1998 (Xavier); the entry carried only 'Xavier 1995-97' with unstated figures (1.5 PPG / 83 games / 2.3 RPG / 0.4 APG) and annotation-string Honors ('Then coaching...', 'Sources: sports-reference.com/...') → spans replaced with the stated ones, unstated figures and the bare-domain Sources string removed."
   },
   {
     "School": "Loyola MD",
