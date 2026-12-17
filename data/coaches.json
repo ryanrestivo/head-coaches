@@ -38628,7 +38628,24 @@
       "Mississippi Valley State (SWAC): 2022-23: 5-27 (4-14, 12th), 2023-24: 1-30 (1-17, 12th), 2024-25: 3-28 (1-17, 12th), 2025-26: 3-30 (2-16, 12th); 12-118 (.092) (Wikipedia; SR: 12-115)",
       "Also served as MVSU INTERIM ATHLETIC DIRECTOR (2024-25); left the MVSU head coaching post in March 2026 after 12-118 in four seasons; now (per Wikipedia) head coach of Friendship Aspire Southeast (Wikipedia + hoopdirt + HBCU GameDay)"
     ],
-    "Education": [],
+    "Education": [
+      {
+        "Undergraduate College": "Mississippi Valley State",
+        "Undergraduate Year": 1988,
+        "Undergraduate Degree": "Bachelor's",
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
+      },
+      {
+        "Undergraduate College": null,
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": "Jackson State",
+        "Graduate Year": 1996,
+        "Graduate Degree": "Master's"
+      }
+    ],
     "HeadCoachingRecords": [
       "Arkansas-Pine Bluff (SWAC) 2008-21: 140-269 (.342) in 13 seasons; 2010 SWAC Tournament champions; 2010 HSRN National COY (MVSU official + Wikipedia + SR)",
       "Mississippi Valley State (SWAC) 2022-26: 2022-23: 5-27, 2023-24: 1-30, 2024-25: 3-28, 2025-26: 3-30; 12-118 (.092) (Wikipedia; SR: 12-115)"
@@ -38641,32 +38658,28 @@
       "https://mvsusports.com/sports/mens-basketball/roster/coaches/george-ivory/569",
       "https://en.wikipedia.org/wiki/George_Ivory_(basketball)",
       "https://www.sports-reference.com/cbb/coaches/george-ivory-1.html",
-      "https://hoopdirt.com/ivory-out-as-head-basketball-coach-at-mississippi-valley-state/",
-      "sports-reference.com/cbb/players/george-ivory-1.html",
-      "mvsusports.com (Ivory departure, 2026/3/31)",
-      "en.wikipedia.org/wiki/George_Ivory_(basketball)"
+      "https://hoopdirt.com/ivory-out-as-head-basketball-coach-at-mississippi-valley-state/"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "Mississippi Valley State",
-        "Position": "Guard",
-        "Start": "1983",
-        "End": "1987",
-        "Points": "14.6 PPG (115 games, 4 seasons); 21.8 PPG (SR)",
-        "Rebounds": "2.3 RPG",
-        "Assists": "4.9 APG",
+        "Position": null,
+        "Start": "1984",
+        "End": "1988",
         "Honors": [
-          "Mississippi Valley State 1983-87 (4 seasons, SWAC), Guard, 14.6 PPG (115 games), 4.9 APG; 21.8 PPG (SR)",
-          "Then coaching (MVSU)",
-          "Sources: sports-reference.com/cbb/players/george-ivory-1.html"
-        ]
+          "1987 SWAC Player of the Year",
+          "Led the conference with 21.8 PPG as a senior",
+          "Started all four years at Mississippi Valley State"
+        ],
+        "Notes": "Drafted by the Wyoming Wildcatters (CBA) after graduating; the article states no career PPG/game counts — none invented."
       }
     ],
     "Compensation": {
       "AnnualSalary": "(not public — HBCU, no salary found in search)",
       "Extras": "Hired March 2022 (from Arkansas-Pine Bluff, 13 seasons); fired March 31, 2026 (12-118 record)"
-    }
+    },
+    "ReviewNote": "[Round 9] Playing years corrected 1983-1987 -> 1984-1988 per the infobox; the prior 14.6 PPG / 115 games / 2.3 RPG / 4.9 APG values are not stated in the article and were removed (the article's 21.8 PPG as a senior is kept); Education filled from the article (MVSU bachelor's 1988, Jackson State master's 1996); Sources trimmed 7 -> 4 real URLs."
   },
   {
     "School": "Missouri",
