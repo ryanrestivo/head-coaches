@@ -59031,7 +59031,11 @@
     "Education": [
       {
         "Undergraduate College": "Birmingham-Southern",
-        "Undergraduate Year": 2006
+        "Undergraduate Year": 2007,
+        "Undergraduate Degree": "education services",
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "HeadCoachingRecords": [
@@ -59089,27 +59093,22 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Bucky_McMillan",
       "https://12thman.com/news/2025/04/05/alberts-tabs-mcmillan-as-mens-basketball-head-coach",
-      "https://www.sports-reference.com/cbb/coaches/bucky-mcmillan-1.html",
-      "sports-reference.com/cbb/players/bucky-mcmillan-1.html",
-      "espn.com (McMillan)"
+      "https://www.sports-reference.com/cbb/coaches/bucky-mcmillan-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Birmingham-Southern",
-        "Position": "Guard",
-        "Start": "2003",
+        "Team": "Birmingham–Southern",
+        "Position": null,
+        "Start": "2002",
         "End": "2006",
-        "Points": "5.1 PPG (84 games, 3 seasons)",
-        "Rebounds": "1.8 RPG",
-        "Assists": "2.5 APG",
         "Honors": [
-          "Birmingham-Southern (D2) 2003-06 (3 seasons), 5.1 PPG, 1.8 RPG, 2.5 APG",
-          "Then coaching (Alabama, etc.)",
-          "Sources: sports-reference.com/cbb/players/bucky-mcmillan-1.html; espn.com (McMillan)"
-        ]
+          "League All-Academic team as a senior"
+        ],
+        "Notes": "College playing career per the infobox player_years1 and the body (2002-2006). The prior 2003-2006 span and the 5.1 / 1.8 / 2.5 stat values are not stated in the article and were removed, as were the garbage Honors strings ('Then coaching (Alabama, etc.)', 'Sources: sports-reference…'). Same correction as his 2020 Samford entry in round 14 — the same fabricated block sat under both of his entries."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 15] Playing years corrected 2003-2006 -> 2002-2006 per the infobox; unsourced 5.1 / 1.8 / 2.5 values and the non-honors strings removed; All-Academic senior honor added; Education corrected to the article's 2007 graduation with a degree in education services. Same correction as his 2020 Samford entry (round 14) — the same fabricated block sat under both entries. Sources trimmed 5 -> 3 real URLs (bare SR string + espn annotation dropped)."
   },
   {
     "School": "UC Riverside",
