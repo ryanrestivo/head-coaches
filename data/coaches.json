@@ -6546,18 +6546,12 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.5,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Franklin & Marshall",
+        "Start": "1975",
+        "End": "1979"
       }
-    ]
+    ],
+    "ReviewNote": "Round 19 (2026-12-22): the Playing block ('Creighton 2010-14, Stats{PPTS 5.2, PGR 2.5, APGS 4.5}') is fabricated — born 1956-03-21, a 2010-14 span is impossible. The infobox states player_years1 1975-1979 at Franklin & Marshall (matching the Education row) → replaced with the stated span; the stat values are not stated in the article and were removed."
   },
   {
     "School": "Arkansas St.",
