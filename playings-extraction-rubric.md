@@ -366,3 +366,18 @@ If the coach played at multiple schools:
 - The same URL listed twice inside one entry's Sources (with or without a
   scheme/`www` difference) is ONE source (round 11, McCaffery and Groce
   both listed their Wikipedia article twice) — dedupe before the ≤5 trim.
+- Read `player_years1` AND `player_years2` (round 12, Irvin): a single-stint
+  playing entry that omits the infobox's FIRST stint (Irvin: Idaho only
+  while the infobox carries Colorado State 1987-88 then Idaho 1990-91) is
+  incomplete even when the listed span itself is right.
+- When the entry cites NO Wikipedia article but verification needs one, the
+  wiki URL that was read is ADDED to Sources (round 12, Trent Johnson) —
+  Sources are pages actually read, and the verification page qualifies; the
+  round-10 Ferry rule (keep the entry's own Sources) applies only when the
+  entry's own Sources already carry a real article.
+- A cited URL that returns a Wikimedia error on fetch is DROPPED from
+  Sources (round 12, Todd Lee's `Todd_Lee_(basketball)`); the bare title
+  may be the real article — check the bare page before trusting either.
+- An Education year/degree the article does not state becomes `null` while
+  the stated school stays (round 12, Calhoun's degree, Kevin Johnson's
+  year/degree) — same honesty rule as unstated playing years.
