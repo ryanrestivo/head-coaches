@@ -45723,18 +45723,28 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2003,
-        "End": 2007,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Boston University",
+        "Position": null,
+        "Start": "1983",
+        "End": "1985",
+        "Notes": "Two seasons per the infobox player_years1 and the Playing career section (recruited by Rick Pitino); the prior St. John's 2003-2007 block contradicted the entry's own Education (Rhode Island 1988) and the article; removed."
+      },
+      {
+        "Team": "Rhode Island",
+        "Position": null,
+        "Start": "1986",
+        "End": "1988",
+        "Notes": "Second stint per the infobox player_years2."
+      },
+      {
+        "Team": "Sydney City Comets",
+        "Position": null,
+        "Start": "1988",
+        "End": "1989",
+        "Notes": "Third stint per the infobox player_years3."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 16] Playing corrected — the prior St. John's 2003-2007 block contradicted the entry's own Education (Rhode Island 1988) and the article; the infobox states Boston University 1983-85, Rhode Island 1986-88, then Sydney City Comets 1988-89. Sources already 3 real URLs — untouched."
   },
   {
     "School": "Central Arkansas",
