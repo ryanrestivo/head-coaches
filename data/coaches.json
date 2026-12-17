@@ -25289,8 +25289,7 @@
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Mick_Cronin_(basketball)",
-      "https://uclabruins.com/staff/mick-cronin",
-      "https://en.wikipedia.org/wiki/Mick_Cronin"
+      "https://uclabruins.com/staff/mick-cronin"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -25298,17 +25297,8 @@
       "Extras": "up to $395K incentives; buyout $18M (2026); prior: $6.1M (2024-25), $4.1M (2023-24)",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/1485, boydsbets.com (2026-27 salary)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": "2008",
-        "End": "2012",
-        "Points": "11.3 PPG (287 games)",
-        "Rebounds": "2.4",
-        "Assists": "2.8"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[Round 14] Playing set to [] — the cited article states his playing career ended with a high-school ACL injury near the end of his junior season; he never played college basketball. The prior Creighton 2008-2012 entry with 11.3 PPG (287 games) is impossible and is not stated; removed. The bare 'Mick_Cronin' URL the entry cited is an ambiguous #REDIRECT (Michael Cronin) and is dropped; Sources 2 real URLs."
   },
   {
     "School": "UMKC",
