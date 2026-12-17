@@ -66143,12 +66143,18 @@
       {
         "Undergraduate College": "UT Arlington",
         "Undergraduate Year": 2001,
-        "Undergraduate Degree": null
+        "Undergraduate Degree": "B.S. Kinesiology",
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       },
       {
-        "Undergraduate College": "Virginia Commonwealth",
-        "Undergraduate Year": 2005,
-        "Undergraduate Degree": null
+        "Undergraduate College": null,
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": "Virginia Commonwealth",
+        "Graduate Year": 2005,
+        "Graduate Degree": "M.A. Sports Leadership"
       }
     ],
     "HeadCoachingRecords": [
@@ -66175,20 +66181,8 @@
       "https://www.basketball-reference.com/coaches/canalka99c.html"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2085,
-        "End": 2089,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[Round 10] Playing set to [] — the cited Weber State hire release states no playing career, and the prior St. John's 2085-2089 entry with stats is an impossible span (the release has him at 47 in 2026); removed. Education filled from the release: UT Arlington bachelor's in Kinesiology 2001, Virginia Commonwealth master's in Sports Leadership 2005. Sources already 3 real URLs — untouched."
   },
   {
     "School": "Western Michigan",
