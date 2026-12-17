@@ -49446,18 +49446,17 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2022,
-        "End": 2026,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Howard College",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Team": "Chaminade",
+        "Start": "2003",
+        "End": "2004"
       }
-    ]
+    ],
+    "ReviewNote": "Round 20 (2026-12-23): the Playing block ('St. John's 2022-26, Stats{PPTS 6.5, PGR 2.4, APGS 4.2}') is fabricated — born 1980-05-01 makes a 2022-26 span impossible and it straddles the 2024 hire. The infobox states player_years1 2001-2003 (Howard College) and player_years2 2003-2004 (Chaminade) → replaced with the stated spans; no stat values are stated in the article."
   },
   {
     "School": "Louisville",
