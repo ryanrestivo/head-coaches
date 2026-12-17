@@ -56188,26 +56188,20 @@
       "https://en.wikipedia.org/wiki/Ronnie_Thomas_(basketball)",
       "https://bigsouthsports.com/news/2025/3/24/longwood-announces-ronnie-thomas-as-new-mens-basketball-head-coach.aspx",
       "https://longwoodlancers.com/sports/mens-basketball/roster/coaches/ronnie-thomas/1338",
-      "https://bridgewatereagles.com/news/2025/4/3/ronnie-thomas-14-named-longwood-mens-basketball-head-coach.aspx",
-      "sport-reference.com/cbb/players/ronnie-thomas-2.html",
-      "espn.com (Thomas, 27236)"
+      "https://bridgewatereagles.com/news/2025/4/3/ronnie-thomas-14-named-longwood-mens-basketball-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Longwood (2025-26) — 16-16, 0 NCAA, 0 Big South title (none); earlier at Guilford (associate HC) — ODAC championships 2017 & 2019 + 2 NCAA D3 tournament appearances (Longwood official + Wikipedia).",
+    "ReviewNote": "Round 21 (2026-12-24): the Playing block ('Duquesne / Wright State 2005-2010' with 4.0/5.3/3.5 PPG figures) is fabricated — born 1992-06-06 makes a 2005-2010 college span impossible, and the composite team string is wrong per the rubric. The infobox states player_years1 2010-2014 (Bridgewater) and player_years2 2014-2015 (Ulster Elks, the overseas stint) — matching the Education rows — → replaced with the two stated stints; the unstated figures and the bare-domain Sources string removed.",
     "Playing": [
       {
-        "Team": "Duquesne / Wright State",
-        "Position": "Forward",
-        "Start": "2005",
-        "End": "2010",
-        "Points": "4.0 PPG (FR, Duquesne); 5.3 PPG (SR, Wright St.); 3.5 PPG (4 seasons)",
-        "Rebounds": "2.1 RPG",
-        "Assists": "0.4 APG",
-        "Honors": [
-          "Duquesne 2005-06 (FR, A-10), F, 4.0 PPG (24 games); Wright State 2007-10 (3 seasons, Horizon), F, 5.3 PPG (SR)",
-          "Then coaching (Longwood)",
-          "Sources: sport-reference.com/cbb/players/ronnie-thomas-2.html; espn.com (Thomas, 27236)"
-        ]
+        "Team": "Bridgewater",
+        "Start": "2010",
+        "End": "2014"
+      },
+      {
+        "Team": "Ulster Elks",
+        "Start": "2014",
+        "End": "2015"
       }
     ]
   },
