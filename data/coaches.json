@@ -9612,16 +9612,12 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Preston_Spradlin",
       "http://collegebasketball.ap.org/article/sean-woods-resigns-morehead-state-mens-basketball-coach",
-      "http://www.msueagles.com/coaches.aspx?rc=494",
       "http://www.msueagles.com/news/2017/3/28/preston-spradlin-formally-introduced-as-mens-basketball-head-coach.aspx",
       "https://msueagles.com/sports/mens-basketball/roster/coaches/preston-spradlin/1039",
-      "https://jmusports.com/staff-directory/preston-spradlin/6023",
-      "en.wikipedia.org/wiki/Preston_Spradlin",
-      "sports-reference.com/cbb/coaches/preston-spradlin-1.html",
-      "jmusports.com (Spradlin hire, 240329); jmusports.com (Spradlin bio, 4720)"
+      "https://jmusports.com/staff-directory/preston-spradlin/6023"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "CSV lists 2017 hire; wiki shows Morehead HC 2016-24. Discrepancy noted.",
+    "ReviewNote": "CSV lists 2017 hire; wiki shows Morehead HC 2016-24. Discrepancy noted.\n\n[Round 13] Playing corrected — the prior Creighton 2010-2014 entry with Stats contradicted the entry's own Education (Alice Lloyd 2009) and the cited article; the infobox states Alice Lloyd 2005-2009 (NAIA). Sources trimmed 9 -> 5 real URLs (bare wiki duplicate, bare SR string and two annotation strings dropped).",
     "Compensation": {
       "AnnualSalary": "Not public (JMU, 6-year deal, hired March 2024)",
       "Extras": "Assistant: $43K (2017); Head coach: $260K (reworked 2023); then JMU: $600K (2024-2030); buyout: $275K (Morehead State)",
@@ -9632,16 +9628,12 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Alice Lloyd College",
+        "Position": null,
+        "Start": "2005",
+        "End": "2009",
+        "Honors": [],
+        "Notes": "NAIA playing career per the infobox player_years1 and the body. The prior Creighton 2010-2014 entry with Stats contradicted the entry's own Education (Alice Lloyd 2009) and the cited article; removed."
       }
     ]
   },
