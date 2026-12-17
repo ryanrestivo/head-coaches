@@ -65307,18 +65307,17 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2006,
-        "End": 2010,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Wesleyan",
+        "Position": null,
+        "Start": "1991",
+        "End": "1995",
+        "Honors": [
+          "11th all-time in career scoring (as of 2022)"
+        ],
+        "Notes": "College playing career per the infobox player_years1 and the body (1991-1995). The prior St. John's 2006-2010 entry with Stats contradicted the entry's own Education (Wesleyan 1995) and the article; removed. The article's master's-degree sentence carries a {{cn}} tag (uncited) and is NOT used."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 15] Playing corrected — the prior St. John's 2006-2010 entry with Stats contradicted the entry's own Education (Wesleyan 1995) and the article; the infobox + body state Wesleyan 1991-1995 (11th all-time in career scoring as of 2022). The master's-degree sentence in the article is tagged {{cn}} (uncited) and was not used. Sources already 4 real URLs — untouched."
   },
   {
     "School": "Troy",
