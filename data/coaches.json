@@ -48200,24 +48200,12 @@
     "Sources": [
       "https://www.sports-reference.com/cbb/coaches/patrick-crarey-1.html",
       "https://famuathletics.com/sports/mens-basketball/roster/coaches/patrick-crarey-ii/636",
-      "https://gsutigers.com/staff-directory/patrick-crarey/413"
+      "https://gsutigers.com/staff-directory/patrick-crarey/413",
+      "https://en.wikipedia.org/wiki/Patrick_Crarey_II"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Florida A&M — 14-17 (2024-25), 0 NCAA, 0 SWAC title (SR).",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "ReviewNote": "[prior ReviewNote] Postseason: verified NONE at Florida A&M — 14-17 (2024-25), 0 NCAA, 0 SWAC title (SR).\nRound 19 (2026-12-22): the Playing block ('St. John's 2014-18, Stats{PPTS 6.5, PGR 2.4, APGS 4.2}') matched the fabricated template seen on entries proven fabricated elsewhere. The article is Patrick_Crarey_II (the bare title is not the article) and states NO playing career: infobox player_years1/player_team1 are blank and the body is silent; birth 1983-10-08. Playing set to [] and the read wiki added to Sources.",
+    "Playing": []
   },
   {
     "School": "Florida Atlantic",
