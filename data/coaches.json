@@ -38215,11 +38215,7 @@
       "https://www.sports-reference.com/cbb/coaches/kenny-payne-1.html",
       "https://en.wikipedia.org/wiki/Kenny_Payne",
       "https://gocards.com/news/2024/3/13/general-louisville-announces-change-in-leadership-in-mens-basketball-program",
-      "https://www.kentucky.com/sports/college/acc/university-of-louisville/article283084553.html",
-      "gatorsports.com (Payne firing, 71416542007)",
-      "sportsdata.usatoday.com (Louisville salaries, /1472)",
-      "sports-reference.com/cbb/players/kenny-payne-1.html",
-      "basketball-reference.com (Payne)"
+      "https://www.kentucky.com/sports/college/acc/university-of-louisville/article283084553.html"
     ],
     "ResearchDate": "2026-11-30",
     "Compensation": {
@@ -38229,19 +38225,18 @@
     "Playing": [
       {
         "Team": "Louisville",
-        "Position": "Forward",
-        "Start": "1985",
+        "Position": "Small forward",
+        "Start": "1986",
         "End": "1989",
-        "Points": "8.5 PPG (128 games, 4 seasons); 14.5 PPG (SR)",
-        "Rebounds": "3.7 RPG",
-        "Assists": "1.1 APG",
         "Honors": [
-          "Louisville 1985-89 (4 seasons, Metro), Forward, 8.5 PPG (128 games), 3.7 RPG, 1.1 APG",
-          "1985-86 NCAA Champion; 1989 NBA 1st round (76ers); then coaching (Cleveland, Louisville)",
-          "Sources: sports-reference.com/cbb/players/kenny-payne-1.html; basketball-reference.com (Payne)"
-        ]
+          "Member of the 1986 NCAA championship squad (freshman year)",
+          "Junior year: 10.7 points and 5 rebounds as a starter",
+          "Senior year: 14.5 points and 5.7 rebounds, 51% FG / 43% 3PT"
+        ],
+        "Notes": "Years corrected 1985-1989 -> 1986-1989 per the article's Playing career section; the prior 8.5 PPG / 128 games / 3.7 RPG / 1.1 APG are not stated in the article and were removed. The prior 14.5 PPG (SR) is stated and kept. Post-college per the article: NBA Philadelphia 76ers 1989-1992 (3.5 PPG / 1.2 RPG), CBA Tri-City Chinook 1993-94 (16.3 PPG / 6.3 RPG), and professional stints in Italy, Japan, Brazil, the Philippines, Cyprus, China, Argentina and Australia."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 11] Playing years corrected 1985-1989 -> 1986-1989 per the article's Playing career section ('played for the University of Louisville from 1986 to 1989'); the prior 8.5 PPG / 128 games / 3.7 RPG / 1.1 APG are not stated in the article and were removed; the stated 14.5 PPG senior year is kept plus the stated junior-year line, the 1986 NCAA championship membership, the NBA/CBA/overseas lines. Sources trimmed 9 -> 5 real URLs (annotation strings dropped)."
   },
   {
     "School": "Maine",
