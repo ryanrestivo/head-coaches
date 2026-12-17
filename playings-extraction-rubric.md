@@ -425,3 +425,17 @@ If the coach played at multiple schools:
   Indiana 2009-2012 is right, but "Sweet 16 (2012)" / "3x Academic
   All-Big Ten" are not stated) — drop the honors, keep the span, cite the
   stated figures (49 games, 0.2/0.2/0.1).
+- A `{{cn}}` tag can sit on ONE sentence of a sourced paragraph (round 17,
+  Gray: "ranks 8th all-time in points scored…{{citation needed}}") — the
+  tag covers that sentence only; per-school averages and honors from the
+  cited sections of the same paragraph are still usable. Scope the cn,
+  don't blanket-reject the paragraph.
+- The bare title can be the real article while the cited `(basketball)`
+  variant errors on fetch (round 17, Sanchez + Barone) — check BOTH before
+  dropping either; swap Sources to whichever title actually resolves.
+- The article may state an Education the entry left `[]` (round 17,
+  Martin: FIU 1993 bachelor's in physical education) — fill it in; an
+  empty Education is not automatically "nothing stated".
+- Honor years can be mislabeled even when the honor is real (round 17,
+  Gray: "2004-05 All-ACC First Team" vs the article's sophomore-year
+  2003-04 First-Team) — re-read which season each honor belongs to.
