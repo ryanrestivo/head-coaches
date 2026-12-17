@@ -60819,19 +60819,16 @@
       "https://bustingbrackets.com/evan-bradds-coached-in-the-nba-and-at-duke-before-turning-32-and-now-belmont-s-future-is-in-his-hands-basketball"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Belmont — 5-3 (2026-27, first season as HC), 0 NCAA, 0 MVC title; earlier NBA assistant (Boston Celtics, Utah Jazz) + Duke assistant (SR + Wikipedia).",
+    "ReviewNote": "Round 20 (2026-12-23): the Playing block ('St. John's 2071-75, Stats{PPTS 12.5, PGR 4.8, APGS 2.5}') is fabricated — born 1994-04-17 makes a 2071-75 span impossible. The article states he played at Belmont (OVC Freshman of the Week four occasions; sophomore 14.2 PPG / 7.2 RPG, led the nation in FG% at .688) but states NO calendar years (no player_years in the infobox) → school filled, years left null per the never-invent rule; stated honors kept.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2071,
-        "End": 2075,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Belmont",
+        "Start": null,
+        "End": null,
+        "Honors": [
+          "Ohio Valley Conference Freshman of the Week (four occasions)",
+          "Sophomore: 14.2 points and 7.2 rebounds per game; led the nation in field goal percentage (.688)"
+        ]
       }
     ]
   },
