@@ -39883,34 +39883,27 @@
       "https://fordhamsports.com/news/2022/4/20/mens-basketball-kyle-neptune-steps-down-as-fordham-head-mens-basketball-coach.aspx",
       "https://en.wikipedia.org/wiki/Kyle_Neptune",
       "https://www.sports-reference.com/cbb/coaches/kyle-neptune-1.html",
-      "https://www.sports-reference.com/cbb/schools/villanova/men/coaches.html",
       "https://fordhamsports.com/staff-directory/kyle-neptune/1479",
-      "sports-reference.com/cbb/players/kyle-neptune-1.html",
-      "sports-reference.com/cbb/coaches/kyle-neptune-1.html",
-      "sportsdata.usatoday.com (Neptune salary, /5427)",
-      "philanthropy.org (Villanova 990)"
+      "https://www.sports-reference.com/cbb/schools/villanova/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "Lehigh",
         "Position": "Guard",
-        "Start": null,
-        "End": null,
-        "Points": "7.6 PPG (118 games)",
-        "Rebounds": "3.9 RPG",
-        "Assists": "1.2 APG",
+        "Start": "2003",
+        "End": "2007",
         "Honors": [
-          "Lehigh (118 games), 7.6 PPG, 3.9 RPG",
-          "Then coaching (Fordham, Villanova)",
-          "Sources: sports-reference.com/cbb/players/kyle-neptune-1.html; sports-reference.com/cbb/coaches/kyle-neptune-1.html"
-        ]
+          "Member of Lehigh's 2004 NCAA tournament team"
+        ],
+        "Notes": "Years filled from the infobox college field (Lehigh 2003-2007); the prior 7.6 PPG / 118 games / 3.9 RPG / 1.2 APG are not stated in the article and were removed."
       }
     ],
     "Compensation": {
       "AnnualSalary": "$1.1M (2022, first year) -> $1.7M (2023) -> $1.79M (FY2024, 990)",
       "Extras": "Highest-paid Villanova employee (FY2024); succeeded Jay Wright (retired 2022)"
-    }
+    },
+    "ReviewNote": "[Round 11] Playing years FILLED from the infobox college field (Lehigh 2003-2007 — the prior block had the school with null years); the prior 7.6 PPG / 118 games / 3.9 RPG / 1.2 APG are not stated in the article and were removed; the stated 2004 NCAA tournament membership is added. Sources trimmed 9 -> 5 real URLs (annotation strings dropped)."
   },
   {
     "School": "Wagner",
