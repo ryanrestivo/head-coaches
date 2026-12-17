@@ -41933,19 +41933,28 @@
       {
         "Team": "UNC Greensboro",
         "Position": null,
-        "Start": null,
-        "End": null,
-        "Notes": "Southern Conference Freshman of the Year + All-Freshman team; a year later a third-team all-conference selection"
+        "Start": "2013",
+        "End": "2015",
+        "Honors": [
+          "Southern Conference Freshman of the Year (2014)",
+          "All-Freshman team",
+          "Third-team all-conference selection a year later"
+        ],
+        "Notes": "Years filled from the infobox college field (2013-2015)."
       },
       {
         "Team": "Nicholls",
         "Position": null,
-        "Start": null,
-        "End": null,
-        "Notes": "transferred here for his final season of eligibility; second-team all-Southland Conference; led the team in rebounding. Career: 92 games (88 starts), 13.8 ppg, 5 rpg, 3.2 apg"
+        "Start": "2017",
+        "End": "2018",
+        "Honors": [
+          "Second-team all-Southland Conference selection",
+          "Led the team in rebounding"
+        ],
+        "Notes": "Transferred for his final season of eligibility per the article; infobox college field states 2017-2018. Career per sports-reference via the article: 92 games (88 starts), 13.8 PPG / 5 RPG / 3.2 APG."
       }
     ],
-    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2001-2005') was fabricated (impossible years - Saddler was born in 1995) - replaced with the college career the article states (UNC Greensboro: Southern Conference Freshman of the Year; then Nicholls: final season, second-team all-Southland, led the team in rebounding; career 92 games, 13.8 ppg). Years left null (the article does not state them). The Background (prose) is consistent with the article; the Education field is empty (the article does not state a degree) - left as-is. Sources already <=5."
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('St. John's 2001-2005') was fabricated (impossible years - Saddler was born in 1995) - replaced with the college career the article states (UNC Greensboro: Southern Conference Freshman of the Year; then Nicholls: final season, second-team all-Southland, led the team in rebounding; career 92 games, 13.8 ppg). Years left null (the article does not state them). The Background (prose) is consistent with the article; the Education field is empty (the article does not state a degree) - left as-is. Sources already <=5.\n\n[Round 10] Playing years FILLED from the infobox college field (UNC Greensboro 2013-2015, Nicholls 2017-2018 — the prior block had both schools with null years); the article states the honors (SoCon Freshman of the Year 2014 + All-Freshman, third-team all-conference a year later, second-team all-Southland, led team in rebounding) and the career line (92 games / 88 starts / 13.8 PPG / 5 RPG / 3.2 APG) — all kept, none invented. Sources already 4 real URLs — untouched."
   },
   {
     "School": "North Carolina A&T",
