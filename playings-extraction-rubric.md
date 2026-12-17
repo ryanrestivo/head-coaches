@@ -439,3 +439,9 @@ If the coach played at multiple schools:
 - Honor years can be mislabeled even when the honor is real (round 17,
   Gray: "2004-05 All-ACC First Team" vs the article's sophomore-year
   2003-04 First-Team) — re-read which season each honor belongs to.
+- A COMPOSITE team string ("Detroit Mercy + Lamar", "Detroit Mercy; West
+  Liberty") is wrong — one row per school, years per the infobox (round
+  18, Fee); a coaching alma mater is not a playing stop.
+- A family member's playing career is not the subject's (round 18,
+  Schilling: the only player mention is his FATHER Ed Sr. at Butler, HOF
+  2002) — never attribute it; the subject's own silence means `[]`.
