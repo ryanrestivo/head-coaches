@@ -414,3 +414,14 @@ If the coach played at multiple schools:
 - A sentence carrying a `{{cn}}` (citation needed) tag in the article is
   NOT a verified source (round 15, Anderson's master's-degree sentence) —
   uncited claims never enter the entry, however plausible.
+- The infobox and the body can disagree on the SAME span (round 16,
+  Madlock: infobox player_years1 1989-1992 vs body "from 1988 to 1992") —
+  use the infobox span and record both readings in Notes; never average
+  them or pick silently.
+- Semi-pro / overseas stints inside the infobox (round 16, Christian's
+  player_years3 = Sydney City Comets 1988-89) ARE part of the playing
+  career — read every player_years field, not just the first two.
+- A correct span with unverified honors is still a fix (round 16, Barnett:
+  Indiana 2009-2012 is right, but "Sweet 16 (2012)" / "3x Academic
+  All-Big Ten" are not stated) — drop the honors, keep the span, cite the
+  stated figures (49 games, 0.2/0.2/0.1).
