@@ -48785,19 +48785,12 @@
       "https://hcuhuskies.com/staff-directory/craig-doty/391"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Houston Christian (2024-present) — 24-40, 0 NCAA, 0 Southland title (none); earlier career — 2 NJCAA national titles (Rock Valley), 1 NAIA national championship, 1 NCAA D2 regional (Emporia State 2022-23) (Wikipedia + HCU official).",
+    "ReviewNote": "Round 21 (2026-12-24): the Playing block ('St. John's 2019-23, Stats{PPTS 12.5, PGR 4.8, APGS 2.5}') is fabricated — born 1985-08-27 makes a 2019-23 college span impossible. The infobox states player_years1 2005-2009 at Morningside (matching the Education row's Morningside (IA)) → replaced with the stated span; no stat values are stated in the article.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2019,
-        "End": 2023,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Morningside",
+        "Start": "2005",
+        "End": "2009"
       }
     ]
   },
