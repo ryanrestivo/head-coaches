@@ -6374,32 +6374,27 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/John_Groce",
       "http://dailyillini.com/uncategorized/2017/03/11/groce-head-coach-illinois-basketball/",
-      "http://gozips.com/coaches.aspx?rc=396&amp;path=mbball",
-      "http://grfx.cstv.com/photos/schools/ill/sports/m-baskbl/auto_pdf/2014-15/release/release_20141128aaa.pdf",
+      "http://gozips.com/coaches.aspx?rc=396&path=mbball",
       "http://ohiobobcats.cstv.com/sports/m-baskbl/spec-rel/062708aab.html",
-      "https://gozips.com/news/2017/4/6/4_6_2017_3031",
-      "en.wikipedia.org/wiki/John_Groce"
+      "https://gozips.com/news/2017/4/6/4_6_2017_3031"
     ],
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Taylor",
+        "Position": null,
+        "Start": "1991",
+        "End": "1994",
+        "Honors": [],
+        "Notes": "Played basketball at Taylor (NAIA Division II) while attending and graduated in 1994 per the infobox player_years1 and the body. The prior Creighton 2010-2014 entry with Stats contradicted the entry's own Education (Taylor 1994) and the cited article; removed — same correction as the 2026 Charleston entry in round 11."
       }
     ],
     "Compensation": {
       "AnnualSalary": "$925,000 (Akron, 2017-)",
       "Extras": "Prior: Illinois $2.2M (2018); Akron: $400K base + $450K supplemental = $925K; extension through 2030: $650K + $75K retention bonuses (2025, 2028)",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/477, beaconjournal.com (extension details), espn.com (extension details)"
-    }
+    },
+    "ReviewNote": "[Round 13] Playing corrected — the prior Creighton 2010-2014 entry with Stats contradicted the entry's own Education (Taylor 1994) and the cited article; the infobox states Taylor 1991-1994. Sources deduped 7 -> 5 (the Wikipedia article was listed twice; the grfx release PDF dropped)."
   },
   {
     "School": "Alabama A&M",
