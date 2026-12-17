@@ -35402,6 +35402,14 @@
         "Undergraduate College": "Texas",
         "Undergraduate Year": 1995,
         "Undergraduate Degree": "Kinesiology"
+      },
+      {
+        "Undergraduate College": null,
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": "Abilene Christian University",
+        "Graduate Year": 1998,
+        "Graduate Degree": "Master of Education"
       }
     ],
     "HeadCoachingRecords": [
@@ -35427,25 +35435,12 @@
       "sportsdata.usatoday.com (Beard salary, /992)"
     ],
     "ResearchDate": "2026-11-30",
-    "Playing": [
-      {
-        "Team": "Texas",
-        "Position": "n/a",
-        "Start": "1991",
-        "End": "1995",
-        "Points": "n/a",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
-        "Honors": [
-          "B.S. kinesiology (1995)",
-          "Student assistant under Tom Penders"
-        ]
-      }
-    ],
+    "Playing": [],
     "Compensation": {
       "AnnualSalary": "$5.26M (2021-22, first season at Texas)",
       "Extras": "Max bonus $850K; $21M buyout (2022)"
-    }
+    },
+    "ReviewNote": "Round 19 (2026-12-22): the Playing block ('Texas 1991-95') is fabricated — the article states he turned down offers to play college basketball and was a student MANAGER under Tom Penders, and the infobox carries '<!-- Did not play college basketball -->' → Playing []. Education filled with the stated graduate row (Abilene Christian University, MED, '98); the undergrad row (UT Austin BS '95 kinesiology) kept."
   },
   {
     "School": "Texas A&M Corpus Christi",
