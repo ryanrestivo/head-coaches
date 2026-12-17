@@ -61654,31 +61654,24 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/John_Groce",
       "https://www.sports-reference.com/cbb/coaches/john-groce-1.html",
-      "https://cofcsports.com/news/2026/3/30/mens-basketball-john-groce-named-head-coach-of-charleston-basketball",
-      "en.wikipedia.org/wiki/John_Groce",
-      "postandcourier.com (Groce Charleston contract, 2026/4/2)"
+      "https://cofcsports.com/news/2026/3/30/mens-basketball-john-groce-named-head-coach-of-charleston-basketball"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "Taylor",
-        "Position": "— (not specified)",
+        "Position": null,
         "Start": "1991",
         "End": "1994",
-        "Points": "— (no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Taylor 1991-94 (NAIA Div II); played basketball",
-          "Then coaching (Taylor, NC State, Butler, Xavier, Ohio, Illinois, Akron, Charleston)",
-          "Sources: en.wikipedia.org/wiki/John_Groce"
-        ]
+        "Honors": [],
+        "Notes": "Played basketball at Taylor while there and graduated in 1994 per the article; the em-dash placeholder strings ('— (not specified)', '— (no stats)') are replaced with nulls — the infobox states the years 1991-1994 and no position or stats."
       }
     ],
     "Compensation": {
       "AnnualSalary": "$850K base + incentives up to $1M+ (5-yr, 2026)",
       "Extras": "5-yr contract (2026, $850K base); bonuses: $100K NCAA, $50K CAA, $25K 25 wins; auto 1-yr extension for goals"
-    }
+    },
+    "ReviewNote": "[Round 11] Playing VERIFIED for school and years (Taylor 1991-1994 per the infobox player_years1; the article states he played basketball there while attending and graduated in 1994); the em-dash placeholder strings are replaced with nulls. Sources trimmed 5 -> 3 real URLs (the Wikipedia article was listed twice; two annotation strings dropped)."
   },
   {
     "School": "Charlotte",
