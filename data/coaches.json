@@ -46253,8 +46253,11 @@
     "Education": [
       {
         "Undergraduate College": "Wake Forest",
-        "Undergraduate Year": 2006,
-        "Undergraduate Degree": "Communications"
+        "Undergraduate Year": null,
+        "Undergraduate Degree": null,
+        "Graduate College": null,
+        "Graduate Year": null,
+        "Graduate Degree": null
       }
     ],
     "HeadCoachingRecords": [
@@ -46300,9 +46303,7 @@
       "https://en.wikipedia.org/wiki/Justin_Gray_(basketball)",
       "https://www.sports-reference.com/cbb/coaches/justin-gray-1.html",
       "https://www.espn.com/mens-college-basketball/story/_/id/39706937/coastal-carolina-hires-justin-gray-men-basketball-coach",
-      "https://godeacs.com/news/2018/8/28/mens-basketball-justin-gray-joins-deacon-club-staff",
-      "catamountsports.com (Gray bio)",
-      "sports-reference.com/cbb/coaches/justin-gray-1.html"
+      "https://godeacs.com/news/2018/8/28/mens-basketball-justin-gray-joins-deacon-club-staff"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
@@ -46311,17 +46312,20 @@
         "Position": null,
         "Start": "2002",
         "End": "2006",
-        "Points": "16.2 PPG (120 games)",
-        "Rebounds": "n/a",
-        "Assists": "n/a",
+        "Points": "12.7 / 17.0 / 16.0 / 18.2 PPG by season; 1,946 career points",
+        "Rebounds": null,
+        "Assists": null,
         "Honors": [
-          "Wake Forest 2002-06 (4 seasons), 1,946 career points, 16.2 PPG, 2nd all-time in 3PT made (319)",
-          "3x All-ACC; 2004-05 All-ACC First Team (17.0 PPG, backcourt with Chris Paul); 2003 ACC Regular Season Championship",
-          "12-year professional career overseas (Belgium, Czech Republic, Poland, Greece, China, Germany, France, Turkey, etc.)",
-          "Sources: catamountsports.com (Gray bio); sports-reference.com/cbb/coaches/justin-gray-1.html"
-        ]
+          "ACC All-Freshman team",
+          "First-Team All-ACC (sophomore)",
+          "Second-Team All-ACC (junior and senior)",
+          "All-ACC three times",
+          "319 career three-point field goals"
+        ],
+        "Notes": "Per-school averages and totals per the College career section; the career-ranking sentence ('8th all-time in points scored') carries a {{cn}} tag and is NOT used. The prior '16.2 PPG (120 games)' and '2nd all-time in 3PT made' are not stated. Played professionally in 13 countries 2006-2018 per the lead."
       }
-    ]
+    ],
+    "ReviewNote": "[Round 17] Playing corrected — the prior '16.2 PPG (120 games)' and '2nd all-time in 3PT made (319)' are not stated; the College career section states per-school averages (12.7/17.0/16.0/18.2), 1,946 career points, 319 3FGs and the ACC honors (the career-ranking sentence is {{cn}}-tagged and not used); the prior '2004-05 All-ACC First Team' mislabeled the sophomore First-Team honor. Education year/degree not stated -> null. Sources deduped 7 -> 5."
   },
   {
     "School": "New Mexico",
