@@ -50984,32 +50984,32 @@
       "https://pacifictigers.com/sports/mens-basketball/roster/coaches/dave-smart/1237",
       "https://pacific.edu/pacific-newsroom/pacific-names-dave-smart-mens-basketball-head-coach",
       "https://coachesdatabase.com/dave-smart",
-      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/11/24/G7_Jacksonville.pdf",
-      "en.wikipedia.org/wiki/Dave_Smart",
-      "everycollegecoach.com (Smart)",
-      "pacific.edu (Smart bio, 1237)"
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/11/24/G7_Jacksonville.pdf"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "Queen's",
-        "Position": "—",
+        "Position": null,
         "Start": "1991",
         "End": "1994",
-        "Points": "26.6 PPG (career record); 29.4 PPG (1992-93, led Canada); 43 (single-game record)",
-        "Rebounds": "—",
-        "Assists": "—",
+        "Points": "26.6 PPG career average (all-time school record); 29.4 PPG in 1992-93 (led Canada in scoring)",
+        "Rebounds": null,
+        "Assists": null,
         "Honors": [
-          "Queen's 1991-94 (3 seasons, OUA/Canadian), 26.6 PPG (career record); 29.4 PPG (1992-93, led Canada); 43 (single-game record)",
-          "3x first-team OUA All-Star; then coaching (Carleton 13x national champ, Texas Tech asst, Pacific)",
-          "Sources: en.wikipedia.org/wiki/Dave_Smart; everycollegecoach.com (Smart)"
-        ]
+          "All-time school record for career points per game (26.6)",
+          "Highest single-game Queen's scoring mark (43 points)",
+          "Only Queen's player ever to lead Canada in scoring average (1992-93, 29.4 PPG)",
+          "First-team Ontario University Athletics All-Star in all three seasons"
+        ],
+        "Notes": "Three seasons of varsity basketball per the body; the em-dash placeholder strings are replaced with nulls — position and rebound/assist figures are not stated."
       }
     ],
     "Compensation": {
       "AnnualSalary": "(not public — Pacific is private)",
       "Extras": "Hired March 2024 (from Carleton, 13x Canadian national champ); first NCAA head coaching job"
-    }
+    },
+    "ReviewNote": "[Round 13] Playing VERIFIED and completed — the body states all three seasons at Queen's (1991-94), the 26.6 career record, the 43-point single-game mark, the 29.4 PPG 1992-93 Canada-scoring lead and the first-team OUA All-Star honors in all three seasons; the em-dash placeholders are replaced with nulls. Sources trimmed 8 -> 5 real URLs (bare wiki duplicate and two annotation strings dropped)."
   },
   {
     "School": "Pepperdine",
