@@ -61048,26 +61048,20 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Ronald_Nored",
       "https://butlersports.com/sports/mens-basketball/roster/coaches/ronald-nored-12/3887",
-      "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html",
-      "sports-reference.com/cbb/players/ronald-nored-1.html",
-      "espn.com (Nored Butler, 42250)"
+      "https://www.sports-reference.com/cbb/schools/butler/men/coaches.html"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Butler — 6-3 (2026-27, early first season), 0 NCAA, 0 Big East title; as a Butler player — 2x Horizon League Defensive Player of the Year (2010, 2012) (SR + Wikipedia).",
+    "ReviewNote": "Round 20 (2026-12-23): the 2008-2012 Butler span matches the infobox (player_years1 2008-2012) and stays; the career figures (5.8 PPG / 143 games / 7.8 PPG SR / 3.4 RPG / 3.5 APG) and the honors list (2011-12 All-Horizon, 3x Horizon All-Defense, 2x DPOY) are NOT stated in the cited article and were removed; the article DOES state a 5.0 PPG junior average and the sophomore co-DPOY + All-Tournament Team, so those are kept; bare-domain Sources annotation strings trimmed to real URLs.",
     "Playing": [
       {
         "Team": "Butler",
         "Position": "Guard",
         "Start": "2008",
         "End": "2012",
-        "Points": "5.8 PPG (143 games, 4 seasons); 7.8 PPG (SR)",
-        "Rebounds": "3.4 RPG",
-        "Assists": "3.5 APG",
+        "Points": "5.0 PPG (junior season, as stated in the article)",
         "Honors": [
-          "Butler 2008-12 (4 seasons, Horizon), Guard, 5.8 PPG (143 games), 7.8 PPG (SR), 3.4 RPG, 3.5 APG",
-          "2011-12 All-Horizon; 2010 Horizon Tournament; 3x Horizon All-Defense; 2x Horizon DPOY",
-          "Then coaching (Butler)",
-          "Sources: sports-reference.com/cbb/players/ronald-nored-1.html; espn.com (Nored Butler, 42250)"
+          "Horizon League co-Defensive Player of the Year (sophomore season)",
+          "Horizon League All-Tournament Team (sophomore season)"
         ]
       }
     ]
