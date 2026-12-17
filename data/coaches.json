@@ -16170,7 +16170,10 @@
       {
         "Undergraduate College": "Mississippi State",
         "Undergraduate Year": 1982,
-        "Undergraduate Degree": "B.S. Business Administration"
+        "Undergraduate Degree": null,
+        "Graduate College": "Mississippi State",
+        "Graduate Year": 1984,
+        "Graduate Degree": null
       }
     ],
     "PostseasonExperience": [
@@ -16197,31 +16200,33 @@
       "https://en.wikipedia.org/wiki/Kermit_Davis",
       "http://collegebasketball.ap.org/article/middle-tennessee-st-upsets-no-2-seed-michigan-state-90-81",
       "http://www.espn.com/mens-college-basketball/story/_/id/22774472/ole-miss-rebels-officially-name-kermit-davis-coach",
-      "http://www.goblueraiders.com/coaches.aspx?rc=130&amp;path=mbball",
-      "https://news.google.com/newspapers?id=2ZhfAAAAIBAJ&amp;sjid=bTEMAAAAIBAJ&amp;pg=2833%2C113447",
+      "http://www.goblueraiders.com/coaches.aspx?rc=130&path=mbball",
       "https://olemisssports.com/sports/mens-basketball/roster/coaches/kermit-davis/973"
     ],
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
+        "Team": "Phillips County CC",
+        "Position": null,
+        "Start": "1978",
+        "End": "1980",
+        "Notes": "Two years per the infobox player_years1, before transferring; the prior single Mississippi State entry omitted this stint."
+      },
+      {
         "Team": "Mississippi State",
         "Position": "Guard",
         "Start": "1980",
         "End": "1982",
-        "Points": "0.9 PPG (14 games)",
-        "Rebounds": "0.1 RPG",
-        "Assists": "0.5 APG",
-        "Honors": [
-          "2 years at Mississippi State (SEC)",
-          "Sources: sports-reference.com/cbb/players/kermit-davis-1.html"
-        ]
+        "Honors": [],
+        "Notes": "Hometown transfer per the infobox player_years2 and the body; the prior 0.9 PPG (14 games) values and the Honors garbage strings ('2 years at Mississippi State (SEC)', 'Sources: sports-reference…') are not stated and were removed."
       }
     ],
     "Compensation": {
       "AnnualSalary": "$3,152,500 (2022-23, Ole Miss)",
       "Extras": "$2.75M (2021) → $3.05M (2022) → $3.15M (2023); contract extension through 2025",
       "Sources": "clarionledger.com (contract details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2566, olemisssports.com (staff directory)"
-    }
+    },
+    "ReviewNote": "[Round 18] Playing completed — the prior single Mississippi State entry omitted the infobox's first stint (Phillips County CC 1978-80); the unsourced 0.9 PPG values and the Honors garbage strings removed. Education: the body states a bachelor's in 1982 and a master's in 1984 (field not stated -> null); the prior 'B.S. Business Administration' degree is not stated and was set to null. Sources trimmed 6 -> 5."
   },
   {
     "School": "Missouri St.",
