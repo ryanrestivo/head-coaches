@@ -11173,21 +11173,8 @@
       "Extras": "5-yr $10.7M contract (2024): $755K (2018) → $829K (2019) → $1.35M (2023) → $2.3M (2024); highest-paid employee in CSU system",
       "Sources": "nbcsandiego.com (contract details), axios.com (salary details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1592"
     },
-    "Playing": [
-      {
-        "Team": "None (non-playing role at University of Minnesota)",
-        "Position": "N/A",
-        "Start": null,
-        "End": null,
-        "Notes": [
-          "Did not play college basketball",
-          "Worked at his father Jim Dutcher's office (Head Coach, University of Minnesota 1975-1986)",
-          "Began coaching career at Apple Valley (MN) High School after graduating",
-          "Bachelors degree from University of Minnesota (1985)"
-        ]
-      }
-    ],
-    "ReviewNote": "Compensation from ProPublica Form 990 (Fiserv/CSU system data, 2017-2024 salary progression). Playing career: non-playing role at University of Minnesota; coaching career started at Apple Valley HS after graduation in 1985."
+    "Playing": [],
+    "ReviewNote": "Compensation from ProPublica Form 990 (Fiserv/CSU system data, 2017-2024 salary progression). Playing career: non-playing role at University of Minnesota; coaching career started at Apple Valley HS after graduation in 1985.\n\n[Round 9] Playing set to [] — the article's infobox leaves player_years/player_team blank and the page carries the editor comment \"no indication he played basketball\"; the prior note's Apple Valley HS and father's-office bullets are not stated in the article and were removed, and its \"Bachelors ... (1985)\" contradicted the infobox's Minnesota '82 (Education already records 1982)."
   },
   {
     "School": "San Jose St.",
