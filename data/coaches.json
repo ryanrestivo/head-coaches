@@ -57824,27 +57824,21 @@
       "https://en.wikipedia.org/wiki/Kory_Barnett",
       "https://www.sports-reference.com/cbb/coaches/kory-barnett-1.html",
       "https://everycollegecoach.com/coaches/kory-barnett/",
-      "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/oruathletics.com/documents/2026-11-10/2026-27_MBB_Game_Notes_TU.pdf",
-      "oruathletics.com (Barnett ORU bio, 638)",
-      "oruathletics.com (Barnett staff, 276)",
-      "oruathletics.com (Barnett ORU bio, 764)"
+      "https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/oruathletics.com/documents/2026-11-10/2026-27_MBB_Game_Notes_TU.pdf"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Oral Roberts (2025-26) — 10-23, Summit tournament (beat Kansas City, lost to North Dakota State), 0 NCAA, 0 Summit title; earlier as assistant — 4x NCAA Sweet Sixteen (2012-13 Indiana, 2013-14/2014-15/2016-17 UCLA), 2x First Four (2017-18 UCLA, 2022-23 Nevada), 1x First Round (2023-24 Nevada) (ORU media guide).",
+    "ReviewNote": "Postseason: as HC at Oral Roberts (2025-26) — 10-23, Summit tournament (beat Kansas City, lost to North Dakota State), 0 NCAA, 0 Summit title; earlier as assistant — 4x NCAA Sweet Sixteen (2012-13 Indiana, 2013-14/2014-15/2016-17 UCLA), 2x First Four (2017-18 UCLA, 2022-23 Nevada), 1x First Round (2023-24 Nevada) (ORU media guide).\n\n[Round 16] Playing corrected — the span (Indiana 2009-2012) is right per the infobox, but the em-dash placeholders and the unverified honors are not stated in the article; the stated figures are 49 games at 0.2 PPG / 0.2 RPG / 0.1 APG (preferred walk-on). Sources trimmed 7 -> 4 real URLs (three oruathletics annotation strings dropped).",
     "Playing": [
       {
         "Team": "Indiana",
-        "Position": "— (not specified)",
+        "Position": null,
         "Start": "2009",
         "End": "2012",
-        "Points": "— (Sweet 16 in senior year, no stats)",
-        "Rebounds": "—",
-        "Assists": "—",
-        "Honors": [
-          "Indiana 2009-12 (4 seasons, Big Ten); Sweet 16 (2012); 3x Academic All-Big Ten; Big Ten Sportsmanship Award nominee",
-          "Then coaching (Indiana GA, UCLA, Nevada, West Virginia, Oral Roberts)",
-          "Sources: oruathletics.com (Barnett ORU bio, 638); oruathletics.com (Barnett staff, 276)"
-        ]
+        "Points": "0.2 PPG (49 games)",
+        "Rebounds": "0.2",
+        "Assists": "0.1",
+        "Honors": [],
+        "Notes": "Preferred walk-on per the Playing career section; the 49-game / 0.2-0.2-0.1 figures are stated there with a sports-reference citation. The prior em-dash placeholders and the unverified honors ('Sweet 16 (2012)', '3x Academic All-Big Ten', 'Big Ten Sportsmans...') are not stated in the article and were removed."
       }
     ],
     "Compensation": {
