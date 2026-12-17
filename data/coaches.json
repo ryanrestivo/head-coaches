@@ -9765,11 +9765,12 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Ferrum College",
-        "Position": null,
-        "Start": null,
-        "End": null,
-        "Notes": "played point guard; averaged 13.3 points per game by his senior year (Wikipedia). Years left null - the article does not state them"
+        "Team": "Ferrum",
+        "Position": "Guard",
+        "Start": "1991",
+        "End": "1995",
+        "Honors": [],
+        "Notes": "College playing career per the infobox player_years1 (1991-1995) and the Playing career section, which states he averaged 13.3 points per game by his senior year. The round-4 block left the years null claiming the article does not state them — the infobox does; filled."
       }
     ],
     "Compensation": {
@@ -9777,7 +9778,7 @@
       "Extras": "$1.35M base + $1.95M supplemental; up to $1.15M incentives; contract through 2030 (2-yr auto extensions after 2024 Final Four); buyout $6.75M",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1538, wral.com (contract details), axios.com (salary ranking)"
     },
-    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was fabricated (impossible years + fake Stats - Keatts was a Hargrave/Louisville coach at that time) - replaced with the college playing career the article states (Ferrum College: point guard; averaged 13.3 ppg by his senior year; years not stated). The Background is consistent with the article (Southwestern Michigan, Hargrave two stints, Marshall, Louisville, UNC Wilmington, N.C. State); the article notes his Hargrave record was 262-17 over two stints (the entry's Hargrave stint records are blank) + a January 2014 promotion to Louisville associate head coach - both flagged, not changed. The N.C. State '223-141 combined college career' record could not be verified from the article's record section; left as-is. Sources already <=5."
+    "ReviewNote": "Round-4 accuracy cross-check (2026-12-15): the Playing block ('Creighton 2010-2014') was fabricated (impossible years + fake Stats - Keatts was a Hargrave/Louisville coach at that time) - replaced with the college playing career the article states (Ferrum College: point guard; averaged 13.3 ppg by his senior year; years not stated). The Background is consistent with the article (Southwestern Michigan, Hargrave two stints, Marshall, Louisville, UNC Wilmington, N.C. State); the article notes his Hargrave record was 262-17 over two stints (the entry's Hargrave stint records are blank) + a January 2014 promotion to Louisville associate head coach - both flagged, not changed. The N.C. State '223-141 combined college career' record could not be verified from the article's record section; left as-is. Sources already <=5.\n\n[Round 15] Playing completed — the prior block left the years null claiming the article does not state them, but the infobox player_years1 states Ferrum 1991-1995 (Guard per player_positions) and the body states the 13.3 PPG senior-year average; years + position filled. Sources already 5 real URLs — untouched."
   },
   {
     "School": "New Mexico",
