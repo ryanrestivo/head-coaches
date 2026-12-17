@@ -465,3 +465,19 @@ If the coach played at multiple schools:
     loop bundles all fixes into the first commit (round 19 hit this:
     488210d carried all five under one label, reverted by 9f80895 and
     redone one-commit-per-coach). Write + commit + push INSIDE the loop.
+- Round 20 (Nored, Calhoun, Acker, Bradds, Beard-2016):
+  - A CORRECT span with unstated career figures is still a fix (Nored:
+    2008-12 Butler matches the infobox, but 5.8 PPG / 143 games /
+    honors list are not in the article) — trim the figures, KEEP the
+    stated ones (his 5.0 PPG junior average + sophomore co-DPOY stay).
+  - The round-12/19 sibling sweep extends across (name, year) entries of
+    the same person: Calhoun 2024 Utah St. still carried the 2000-02 span
+    + unstated figures the 2017 Youngstown St. fix had corrected, and
+    Beard 2016 Texas Tech still carried the Miami block the 2021 Texas
+    fix had cleared.
+  - An impossible FUTURE span (Bradds "St. John's 2071-75") vs born
+    1994 is the strongest fabrication signal; when the article states the
+    school but NO calendar years (no player_years in the infobox), fill
+    the school and leave years null — never extrapolate.
+  - Bare-domain annotation strings inside Sources ("sports-reference.com/
+    cbb/players/...") get trimmed to real URLs in the same commit.
