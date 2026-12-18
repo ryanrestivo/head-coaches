@@ -1,0 +1,113 @@
+[
+  {
+    "source_file": "games/LeMoyne_Binghamton_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": "Men's Basketball",
+    "parties": [
+      "Le Moyne College",
+      "Binghamton University"
+    ],
+    "home_school": "Le Moyne College",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Thu Dec 03 2026",
+      "date_iso": "2026-12-03",
+      "time": "7:00 PM",
+      "venue": "Thomas J. Niland Athletic Complex",
+      "court": "Ted Grant Court",
+      "officials": "As Assigned by the Northeast Confrence",
+      "complimentary_tickets": 60
+    },
+    "rights_holder_home": "Le Moyne College",
+    "terms": {
+      "cancellation_fee_raw": "10,000",
+      "force_majeure_raw": "Ten thousand dollars ($10,000)"
+    },
+    "signatures": [
+      {
+        "party": "Le Moyne College",
+        "role": "Athletic Representative",
+        "name": "Eric MacCaull",
+        "title": "Senior Associate Athletic Director",
+        "date_raw": "Mon Aug 03 2026",
+        "head_coach_name": "Nate Champion"
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Gavin Knickerbocker",
+        "title": "Purchasing Assistant",
+        "date_raw": null,
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes; every field in vision_check was then verified against a 200-300 dpi render of the page before the value was trusted",
+      "pages": 1,
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.time",
+        "game.court",
+        "game.complimentary_tickets",
+        "rights_holder_home"
+      ],
+      "vision_verified": {
+        "game.date_raw": {
+          "ocr": null,
+          "verified": "Thu Dec 03 2026",
+          "note": "OCR fused the weekday and month tokens"
+        },
+        "game.date_iso": {
+          "ocr": null,
+          "verified": "2026-12-03"
+        },
+        "game.venue": {
+          "ocr": "Thomas J. Nilend Athletic Complex",
+          "verified": "Thomas J. Niland Athletic Complex"
+        },
+        "game.officials": {
+          "ocr": "As Assigned by the Northeast Confrence",
+          "verified": "As Assigned by the Northeast Confrence",
+          "note": "the misspelling is in the printed document"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "19,000",
+          "verified": "10,000"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": "Ten thousand doflars ($10,080)",
+          "verified": "Ten thousand dollars ($10,000)"
+        },
+        "signatures": {
+          "ocr": "garbled two-column small print",
+          "verified": "see signatures block",
+          "note": "the printed Name/Title/Date lines are only legible at render scale; the Le Moyne representative name is a low-confidence reading of small print"
+        }
+      },
+      "handwritten_annotations": [
+        "LS 21 beside the DATE field",
+        "8/24/26 beside the Binghamton email line"
+      ],
+      "redacted": [
+        "phone number in the Le Moyne signature block"
+      ],
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; the extraction block records machine-read vs verified at a glance."
+    }
+  }
+]
