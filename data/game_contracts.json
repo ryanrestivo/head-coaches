@@ -2771,5 +2771,181 @@
       "template": "Lafayette College Memorandum of Agreement - no signature block and no OFFICIALS field in this scan",
       "money_note": "clause 2: $0 as a guarantee of playing; clause 6: the breaching party owes $20,000 in damages; clause 3: 60 complimentary tickets; a return game at Binghamton in 2027-28 as part of a home-and-home series"
     }
+  },
+  {
+    "source_file": "games/Lehigh_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Lehigh University",
+      "Binghamton University"
+    ],
+    "home_school": "Lehigh University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Tuesday, November 24, 2026",
+      "date_iso": "2026-11-24",
+      "time": "7:00 PM",
+      "venue": "Stabler Arena",
+      "court": null,
+      "officials": "To be assigned by the Patriot League assignor",
+      "complimentary_tickets": 60
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Lehigh University",
+        "role": "Athletic Representative",
+        "name": "Emily Albert",
+        "title": "Associate Director of Athletics",
+        "date_raw": "5/20/2026",
+        "head_coach_name": "Brett Reed"
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Official Representative for Opponent",
+        "name": "Gavin Knickerbocker",
+        "title": "Purchasing Assistant",
+        "date_raw": "7/6/26",
+        "head_coach_name": "Levell Sanders"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Lehigh University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Lehigh University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Lehigh University",
+          "verified": "Lehigh University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tuesday, November 24, 2026",
+          "verified": "Tuesday, November 24, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "7:00 PM",
+          "verified": "7:00 PM",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Stabler Arena",
+          "verified": "Stabler Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "To be assigned by the Patriot League assignor",
+          "verified": "To be assigned by the Patriot League assignor",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 60,
+          "verified": 60,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Lehigh University",
+              "role": "Athletic Representative",
+              "name": "Emily Albert",
+              "title": "Associate Director of Athletics",
+              "date_raw": "5/20/2026",
+              "head_coach_name": "Brett Reed"
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Official Representative for Opponent",
+              "name": "Gavin Knickerbocker",
+              "title": "Purchasing Assistant",
+              "date_raw": "7/6/26",
+              "head_coach_name": "Levell Sanders"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ mark beside the DATE line"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contest is at Stabler Arena (Lehigh's arena) and the document closes an \"End of home/home series\" with Lehigh listed first, so Lehigh hosts",
+      "template": "Lehigh University Memorandum of Agreement",
+      "money_note": "GUARANTEE: No guarantee. - quoted as printed; no cancellation figure in this layout",
+      "signature_confidence": "the opponent head-coach email line reads lwilliams14@binghamton.edu as printed (odd domain for the opponent's coach) - kept as printed"
+    }
   }
 ]
