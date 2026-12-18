@@ -1503,5 +1503,181 @@
       "time_note": "the document prints 6:07 pm - quoted exactly as printed",
       "signature_confidence": "the signature spells Alastair Moore while the printed Name line reads Alistair Moore - the printed line is kept"
     }
+  },
+  {
+    "source_file": "games/Binghamton_Niagara_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Niagara University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Niagara University",
+    "game": {
+      "date_raw": "Saturday, November 8, 2025",
+      "date_iso": "2025-11-08",
+      "time": "2:00 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "Niagara University",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Simon Gray",
+        "title": null,
+        "date_raw": "07/28/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Niagara University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Niagara University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Niagara University",
+          "verified": "Niagara University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Saturday, November 8, 2025",
+          "verified": "Saturday, November 8, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "2:00 pm",
+          "verified": "2:00 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "Niagara University",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Simon Gray",
+              "title": null,
+              "date_raw": "07/28/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "7/16/25 beside the Binghamton date",
+        "07/28/25 beside the Niagara representative"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement states Host Institution: Binghamton University and Visiting Institution: Niagara University",
+      "template": "CCSU game-agreement layout - $50,000 Foreiture Clause; multi-year agreement (year 1 of 2, return game at Niagara in 2026-2027)",
+      "signature_confidence": "the signature reads Simon Gley while the printed Name line reads Simon Gray - the printed line is kept"
+    }
   }
 ]
