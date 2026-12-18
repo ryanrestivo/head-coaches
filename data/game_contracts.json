@@ -3866,5 +3866,181 @@
       "template": "University of Pittsburgh AGREEMENT (page 1 of a multi-page agreement; effective the 1st day of May, 2025) - the scan covers page 1 only, so ticket/money/officials clauses and the signature block are not in this scan",
       "time_note": "the starting time of the Game shall be established by Pitt - printed as such, recorded null"
     }
+  },
+  {
+    "source_file": "games/RIT_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Rochester Institute of Technology"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Rochester Institute of Technology",
+    "game": {
+      "date_raw": "Wednesday, November 5, 2025",
+      "date_iso": "2025-11-05",
+      "time": "6:07 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "2,500"
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": "8/18/25",
+        "head_coach_name": null
+      },
+      {
+        "party": "Rochester Institute of Technology",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Sharon Milici",
+        "title": null,
+        "date_raw": "8/18/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Rochester Institute of Technology"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Rochester Institute of Technology"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Rochester Institute of Technology",
+          "verified": "Rochester Institute of Technology",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Wednesday, November 5, 2025",
+          "verified": "Wednesday, November 5, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "6:07 pm",
+          "verified": "6:07 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "2,500",
+          "verified": "2,500",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": "8/18/25",
+              "head_coach_name": null
+            },
+            {
+              "party": "Rochester Institute of Technology",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Sharon Milici",
+              "title": null,
+              "date_raw": "8/18/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "8/18/25 beside both signature blocks"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement states Host Institution: Binghamton University and Visiting Institution: Rochester Institute of Technology",
+      "template": "CCSU game-agreement layout (Binghamton letterhead) - $2,500 Guarantee and $50,000 Foreiture Clause",
+      "time_note": "the document prints 6:07 pm - quoted exactly as printed",
+      "signature_confidence": "the visiting representative name (Sharon Milici) is read from the signature and printed line - medium confidence; the Binghamton side shows signature only"
+    }
   }
 ]
