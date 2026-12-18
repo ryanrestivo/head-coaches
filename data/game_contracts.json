@@ -2170,5 +2170,147 @@
       "template": "Delaware State University Official Competition Contract - no signature block in this scan; cash amount to the visiting team printed N/A",
       "agreement_date": "made and entered into as of the date of 6/25/2026"
     }
+  },
+  {
+    "source_file": "games/Duquesne_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Duquesne University",
+      "Binghamton University"
+    ],
+    "home_school": "Duquesne University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Saturday, November 14, 2026",
+      "date_iso": "2026-11-14",
+      "time": "TBD",
+      "venue": "UPMC Cooper Fieldhouse",
+      "court": null,
+      "officials": "Assigned by Atlantic 10 Conference",
+      "complimentary_tickets": 50
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "90,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "50,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Duquesne University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Duquesne University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Duquesne University",
+          "verified": "Duquesne University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Saturday, November 14, 2026",
+          "verified": "Saturday, November 14, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "UPMC Cooper Fieldhouse",
+          "verified": "UPMC Cooper Fieldhouse",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Assigned by Atlantic 10 Conference",
+          "verified": "Assigned by Atlantic 10 Conference",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 50,
+          "verified": 50,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and BU initials marks beside the field block"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contest is held at Duquesne's facility (UPMC Cooper Fieldhouse, Pittsburgh) so Duquesne hosts",
+      "template": "Duquesne Intercolligate Athletic Contest Agreement (the document prints \"Intercolligate\") - no signature block in this scan",
+      "money_note": "GUARANTEE $50,000 with no return game; the Cancellation Clause has Duquesne pay Binghamton $90,000 for participation no later than sixty (60) days following the Contest; liquidated damages also $90,000",
+      "agreement_date": "entered into on this 17 day of April, 2026"
+    }
   }
 ]
