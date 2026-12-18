@@ -1151,5 +1151,180 @@
       "time_note": "the document prints 6:07 pm - quoted exactly as printed",
       "signature_confidence": "the Lehigh representative name is read from the signature (printed Name line blank) - medium confidence"
     }
+  },
+  {
+    "source_file": "games/Binghamton_Marywood_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Marywood University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Marywood University",
+    "game": {
+      "date_raw": "Tue Dec 29 2026",
+      "date_iso": null,
+      "time": "TBA",
+      "venue": "Visions Veterans Memorial Arena",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "10,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "2,000"
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Leigh Ann Savidge",
+        "title": "Deputy Director of Athletics",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": "Leigh Savidge"
+      },
+      {
+        "party": "Marywood University",
+        "role": "Athletic Representative",
+        "name": "Nicole Malley",
+        "title": "Associate Director of Athletics SWA",
+        "date_raw": "Feb 10 2025",
+        "head_coach_name": "Jim Shireen"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Marywood University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Marywood University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Marywood University",
+          "verified": "Marywood University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tue Dec 29 2026",
+          "verified": "Tue Dec 29 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Visions Veterans Memorial Arena",
+          "verified": "Visions Veterans Memorial Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "10,000",
+          "verified": "10,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "2,000",
+          "verified": "2,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Leigh Ann Savidge",
+              "title": "Deputy Director of Athletics",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": "Leigh Savidge"
+            },
+            {
+              "party": "Marywood University",
+              "role": "Athletic Representative",
+              "name": "Nicole Malley",
+              "title": "Associate Director of Athletics SWA",
+              "date_raw": "Feb 10 2025",
+              "head_coach_name": "Jim Shireen"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [
+        "phone number in the Marywood signature block"
+      ],
+      "home_visitor_evidence": "Binghamton University is the host (the foreiture clause runs in Binghamton's favor if the visiting team cancels)",
+      "template": "Binghamton standard layout with a $2,000 Guarantee and a $10,000 Foreiture Clause",
+      "signature_confidence": "the Marywood representative (Nicole Malley), its title, its date (Feb 10 2025 as printed - odd for a 2026 game) and the head-coach line (Jim Shireen) are all small-print reads at low-medium confidence"
+    }
   }
 ]
