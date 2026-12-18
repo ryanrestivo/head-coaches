@@ -799,5 +799,180 @@
       "template": "CCSU game-agreement layout - money is a Foreiture Clause ($50,000, document prints \"contest data\" for \"contest date\")",
       "signature_confidence": "the visiting representative printed name read at medium confidence (Thomas Pinvert, matching pinvert@ccsu.edu); the Binghamton side shows signature only"
     }
+  },
+  {
+    "source_file": "games/Binghamton_Elmira_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Elmira College"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Elmira College",
+    "game": {
+      "date_raw": "Monday, December 29, 2025",
+      "date_iso": "2025-12-29",
+      "time": "4:00 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "2,000"
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "Elmira College",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Randie Torgalski",
+        "title": "Assistant AD/ Head Softball Coach",
+        "date_raw": "7-22-25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Elmira College"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Elmira College"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Elmira College",
+          "verified": "Elmira College",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Monday, December 29, 2025",
+          "verified": "Monday, December 29, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "4:00 pm",
+          "verified": "4:00 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "2,000",
+          "verified": "2,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "Elmira College",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Randie Torgalski",
+              "title": "Assistant AD/ Head Softball Coach",
+              "date_raw": "7-22-25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "RJST initials + 7-22-25 beside the visiting representative block"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "Binghamton University is the host (the foreiture clause runs in Binghamton's favor if the visiting team cancels)",
+      "template": "Binghamton standard layout with a Guarantee of $2,000 and a $50,000 Foreiture Clause",
+      "signature_confidence": "the Elmira representative block is legible (Randie Torgalski, Assistant AD/ Head Softball Coach); the Binghamton side shows signature only"
+    }
   }
 ]
