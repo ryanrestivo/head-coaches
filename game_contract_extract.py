@@ -44,6 +44,7 @@ VISION_CHECK_FIELDS = [
     "game.officials",
     "terms.cancellation_fee_raw",
     "terms.force_majeure_raw",
+    "terms.guarantee_raw",
     "signatures[].name",
     "signatures[].title",
     "signatures[].date_raw",
@@ -124,6 +125,11 @@ def extract(pdf_path, dpi=DPI_DEFAULT):
     cancellation_fee_raw = _first(r"cancellation fee of \$([\d,]+)", t)
     force_majeure_raw = _first(
         r"forfeit money in the amount of (.+?) unless", t)
+    # The Financial Considerations clause: "The VISITING TEAM will receive
+    # a flat guarantee of $90,000 for this game." Anchor on the stable
+    # "guarantee of $" fragment (OCR garbles the words around it). MONEY:
+    # never trust this without a cropped vision check (see the skill).
+    guarantee_raw = _first(r"guarantee of \$([\d,]+)", t)
 
     # Signature blocks: after "Approved By:" each party's printed
     # Name/Title/Date lines sit under its signature. Segment the tail on the
@@ -176,6 +182,7 @@ def extract(pdf_path, dpi=DPI_DEFAULT):
         "terms": {
             "cancellation_fee_raw": cancellation_fee_raw,
             "force_majeure_raw": force_majeure_raw,
+            "guarantee_raw": guarantee_raw,
         },
         "signatures": signatures,
         "extraction": {
