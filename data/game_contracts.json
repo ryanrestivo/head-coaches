@@ -4184,5 +4184,146 @@
       "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $30,000 for this game; clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM; clause 5.c: because of the court-side seating configuration in the Carrier Dome, no visiting team cheerleaders, mascots or pep bands will be permitted",
       "date_note": "the ordinal suffix in NOVEMBER 3RD, 2025 is kept in date_raw as printed; date_iso strips it"
     }
+  },
+  {
+    "source_file": "games/Syracuse_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Syracuse University",
+      "Binghamton University"
+    ],
+    "home_school": "Syracuse University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "DECEMBER 22nd, 2026",
+      "date_iso": "2026-12-22",
+      "time": "TBD",
+      "venue": "At Syracuse",
+      "court": null,
+      "officials": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+      "complimentary_tickets": 80
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": "500,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 4,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Syracuse University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Syracuse University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Syracuse University",
+          "verified": "Syracuse University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "DECEMBER 22nd, 2026",
+          "verified": "DECEMBER 22nd, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "At Syracuse",
+          "verified": "At Syracuse",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+          "verified": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 80,
+          "verified": 80,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "500,000",
+          "verified": "500,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [],
+      "home_visitor_evidence": "PLACE is printed \"At Syracuse\" and the VISITING TEAM receives the flat guarantee, so Syracuse hosts",
+      "template": "Syracuse University Men's Basketball Agreement (2026-27) - table layout (DATE/PLACE/TIME); no signature block in this scan",
+      "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $500,000 for this game - printed as such (the 2025 sibling prints $30,000); FLAGGED for review in case the print is an anomaly; clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM",
+      "date_note": "the ordinal suffix in DECEMBER 22nd, 2026 is kept in date_raw as printed; date_iso strips it",
+      "agreement_date": "entered into the 14th day of April 2026"
+    }
   }
 ]
