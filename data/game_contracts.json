@@ -2630,5 +2630,146 @@
       "money_note": "Article 2: the Home Team remits the Visiting Team a fee of $50,000 in a lump sum (invoice required; reducible 50% for public-health mandates); Article 6: a breaching party pays the non-breaching party $50,000; venue at either Capital One Arena or McDonough Gymnasium at the Home Team's sole discretion; Article 4: 100 complimentary tickets (minimum of 40 directly behind the bench) plus an optional 50 on consignment",
       "venue_note": "the venue field records both candidate arenas as printed"
     }
+  },
+  {
+    "source_file": "games/Lafayette_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Lafayette College",
+      "Binghamton University"
+    ],
+    "home_school": "Lafayette College",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Wednesday, November 18th, 2026",
+      "date_iso": "2026-11-18",
+      "time": "TBD",
+      "venue": "Allan P. Kirby Sports Center",
+      "court": null,
+      "officials": null,
+      "complimentary_tickets": 60
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "20,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "0"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Lafayette College",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Lafayette College",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Lafayette College",
+          "verified": "Lafayette College",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Wednesday, November 18th, 2026",
+          "verified": "Wednesday, November 18th, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Allan P. Kirby Sports Center",
+          "verified": "Allan P. Kirby Sports Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 60,
+          "verified": 60,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "20,000",
+          "verified": "20,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "0",
+          "verified": "0",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and a signature mark beside the DATE line"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement designates Lafayette College as HOME TEAM and Binghamton University as VISITING TEAM explicitly; PLACE is Allan P. Kirby Sports Center, Easton, PA",
+      "template": "Lafayette College Memorandum of Agreement - no signature block and no OFFICIALS field in this scan",
+      "money_note": "clause 2: $0 as a guarantee of playing; clause 6: the breaching party owes $20,000 in damages; clause 3: 60 complimentary tickets; a return game at Binghamton in 2027-28 as part of a home-and-home series"
+    }
   }
 ]
