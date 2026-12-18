@@ -109,5 +109,176 @@
       ],
       "notes": "OCR is the only machine path on these scans; the extraction block records machine-read vs verified at a glance."
     }
+  },
+  {
+    "source_file": "games/Army_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Army West Point Athletic Association, Inc.",
+      "Binghamton University"
+    ],
+    "home_school": "Army West Point Athletic Association, Inc.",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Tuesday, December 23, 2025",
+      "date_iso": "2025-12-23",
+      "time": "TBA",
+      "venue": "Crichton Arena",
+      "court": null,
+      "officials": "Referees will be assigned by the Patriot League",
+      "complimentary_tickets": null
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Army West Point Athletic Association, Inc.",
+        "role": "Athletic Representative",
+        "name": "Abigail Forward",
+        "title": "Deputy Athletics Director II General Counsel",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": null
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Catherine Miller",
+        "title": "Purchasing Assistant",
+        "date_raw": null,
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Army West Point Athletic Association, Inc.",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Army West Point Athletic Association, Inc.",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Army West Point Athletic Association, Inc.",
+          "verified": "Army West Point Athletic Association, Inc.",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tuesday, December 23, 2025",
+          "verified": "Tuesday, December 23, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Crichton Arena",
+          "verified": "Crichton Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Referees will be assigned by the Patriot League",
+          "verified": "Referees will be assigned by the Patriot League",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Army West Point Athletic Association, Inc.",
+              "role": "Athletic Representative",
+              "name": "Abigail Forward",
+              "title": "Deputy Athletics Director II General Counsel",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": null
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Catherine Miller",
+              "title": "Purchasing Assistant",
+              "date_raw": null,
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS beside the DATE field"
+      ],
+      "redacted": [
+        "phone number and email in the Army signature block"
+      ],
+      "home_visitor_evidence": "the agreement names Binghamton University as the \"visiting Team\"; Army West Point is the host",
+      "template": "Army memorandum of agreement - no cancellation/force-majeure money clauses and no complimentary-ticket count in this layout",
+      "signature_confidence": "the Binghamton representative name is read from the signature (no printed name line visible) - medium confidence"
+    }
   }
 ]
