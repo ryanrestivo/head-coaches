@@ -3584,5 +3584,146 @@
       "template": "Niagara University Game Contract 2026-27 - no signature block and no officials clause in this scan",
       "money_note": "clause 3: the Visitor pays liquidated damages of $50,000.00 (Fifty Thousand Dollars) if they cancel or fail to appear, due within 60 days after the scheduled date; clause 6: the visiting team receives fifty (50) comp. tickets; clause 4: this completes the series that commenced in the 2025-26 season"
     }
+  },
+  {
+    "source_file": "games/Northwestern_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Northwestern University",
+      "Binghamton University"
+    ],
+    "home_school": "Northwestern University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "November 2, 2026",
+      "date_iso": "2026-11-02",
+      "time": "TBD CST",
+      "venue": "Welsh-Ryan Arena",
+      "court": null,
+      "officials": "Officials will be assigned by the Big Ten Conference.",
+      "complimentary_tickets": 50
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": "105,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 3,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Northwestern University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Northwestern University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Northwestern University",
+          "verified": "Northwestern University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "November 2, 2026",
+          "verified": "November 2, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD CST",
+          "verified": "TBD CST",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Welsh-Ryan Arena",
+          "verified": "Welsh-Ryan Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials will be assigned by the Big Ten Conference.",
+          "verified": "Officials will be assigned by the Big Ten Conference.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 50,
+          "verified": 50,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "105,000",
+          "verified": "105,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS and HK/BU marks beside the game table"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement is with BINGHAMTON UNIVERSITY (\"Opponent\") and the game is at Welsh-Ryan Arena, Evanston, IL (Northwestern's arena), so Northwestern hosts",
+      "template": "Northwestern University Athletics Athletic Competition Agreement - table layout (DAY/DATE/TIME/LOCATION); no signature block in this scan",
+      "money_note": "Article II: compensation of $105,000 to be paid no later than sixty (60) days after the contest; Article III: Opponent shall receive 50 complimentary tickets; DAY printed as Monday"
+    }
   }
 ]
