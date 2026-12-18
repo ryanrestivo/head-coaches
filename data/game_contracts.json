@@ -3089,5 +3089,181 @@
       "money_note": "clause 2: Longwood pays the Host Team $15,000 as a guarantee; a return game at Longwood on November 15, 2025 (14 hotel rooms, payment within ninety (90) days); clause 5: cancelling party pays a fee of $40,000 as a cancellation fee",
       "agreement_date": "made this 17th day of June 2024"
     }
+  },
+  {
+    "source_file": "games/Mercyhurst_Binghamton_2025.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Mercyhurst University",
+      "Binghamton University"
+    ],
+    "home_school": "Mercyhurst University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Sat Dec 20 2025",
+      "date_iso": null,
+      "time": "1:00 PM",
+      "venue": "Mercyhurst Athletic Center",
+      "court": null,
+      "officials": "Assigned by the Northeast Conference",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Mercyhurst University",
+        "role": "Athletic Representative",
+        "name": "Lucas Flevet",
+        "title": "Coordinator of Athletic Operations",
+        "date_raw": "Thu Jun 19 2025",
+        "head_coach_name": null
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Catherine Miller",
+        "title": "Purchasing Assistant",
+        "date_raw": "7/3/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Mercyhurst University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Mercyhurst University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Mercyhurst University",
+          "verified": "Mercyhurst University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Sat Dec 20 2025",
+          "verified": "Sat Dec 20 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "1:00 PM",
+          "verified": "1:00 PM",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Mercyhurst Athletic Center",
+          "verified": "Mercyhurst Athletic Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Assigned by the Northeast Conference",
+          "verified": "Assigned by the Northeast Conference",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Mercyhurst University",
+              "role": "Athletic Representative",
+              "name": "Lucas Flevet",
+              "title": "Coordinator of Athletic Operations",
+              "date_raw": "Thu Jun 19 2025",
+              "head_coach_name": null
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Catherine Miller",
+              "title": "Purchasing Assistant",
+              "date_raw": "7/3/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and HK/BU marks beside the field block"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contest is at Mercyhurst Athletic Center (Mercyhurst's arena) so Mercyhurst hosts",
+      "template": "Mercyhurst University Athletic Contest Agreement",
+      "money_note": "the team that fails to appear will pay the other institution $50,000; Forty (40) complimentary tickets for the Visiting Institution; year 2 of 2 in a multi-year agreement",
+      "signature_confidence": "the Mercyhurst representative name (Lucas Flevet) and the handwritten Binghamton phone/email are small-print reads at medium confidence"
+    }
   }
 ]
