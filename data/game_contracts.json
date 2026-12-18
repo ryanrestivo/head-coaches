@@ -4208,7 +4208,7 @@
     "terms": {
       "cancellation_fee_raw": null,
       "force_majeure_raw": null,
-      "guarantee_raw": "500,000"
+      "guarantee_raw": "90,000"
     },
     "signatures": [],
     "extraction": {
@@ -4308,9 +4308,9 @@
           "note": "verified, no misread"
         },
         "terms.guarantee_raw": {
-          "ocr": "500,000",
-          "verified": "500,000",
-          "note": "verified, no misread"
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior value 500,000 was a money misread; the 400-dpi cropped vision read of clause 4.a shows $90,000 for this game (the figure is underlined in the scan), matching the 2025 sibling's verified $90,000"
         },
         "signatures": {
           "ocr": [],
@@ -4321,7 +4321,7 @@
       "redacted": [],
       "home_visitor_evidence": "PLACE is printed \"At Syracuse\" and the VISITING TEAM receives the flat guarantee, so Syracuse hosts",
       "template": "Syracuse University Men's Basketball Agreement (2026-27) - table layout (DATE/PLACE/TIME); no signature block in this scan",
-      "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $500,000 for this game - printed as such (the 2025 sibling prints $30,000); FLAGGED for review in case the print is an anomaly; clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM",
+      "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $90,000 for this game (vision-verified at 400 dpi; the prior 500,000 reading was a misread, and the 2025 sibling likewise prints $90,000); clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM",
       "date_note": "the ordinal suffix in DECEMBER 22nd, 2026 is kept in date_raw as printed; date_iso strips it",
       "agreement_date": "entered into the 14th day of April 2026"
     }
