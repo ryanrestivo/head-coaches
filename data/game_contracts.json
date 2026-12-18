@@ -3443,5 +3443,146 @@
       "money_note": "$1,000 guarantee paid by Binghamton University to Misericordia University; Description: Exhibition for MU; Regular Season Contest for BU; no complimentary-ticket count and no cancellation figure in this layout",
       "signature_confidence": "the Misericordia representative title is garbled as printed (Men's Soccer&schleduing Coordinator) and kept as printed; the head coach names come from the Head Coach Information / Home Internal Approval blocks (Will Chandler, Men's Basketball Coach)"
     }
+  },
+  {
+    "source_file": "games/Niagara_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Niagara University",
+      "Binghamton University"
+    ],
+    "home_school": "Niagara University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Friday, December 18, 2026",
+      "date_iso": "2026-12-18",
+      "time": "TBD",
+      "venue": "Gallagher Center",
+      "court": null,
+      "officials": null,
+      "complimentary_tickets": 50
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000.00",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Niagara University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Niagara University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Niagara University",
+          "verified": "Niagara University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Friday, December 18, 2026",
+          "verified": "Friday, December 18, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Gallagher Center",
+          "verified": "Gallagher Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 50,
+          "verified": 50,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000.00",
+          "verified": "50,000.00",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and HK/BU marks beside the term lines"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contract names BINGHAMTON UNIVERSITY (\"Visitor\") and the game is at Gallagher Center (Niagara's arena), so Niagara hosts",
+      "template": "Niagara University Game Contract 2026-27 - no signature block and no officials clause in this scan",
+      "money_note": "clause 3: the Visitor pays liquidated damages of $50,000.00 (Fifty Thousand Dollars) if they cancel or fail to appear, due within 60 days after the scheduled date; clause 6: the visiting team receives fifty (50) comp. tickets; clause 4: this completes the series that commenced in the 2025-26 season"
+    }
   }
 ]
