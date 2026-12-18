@@ -2514,7 +2514,7 @@
     "terms": {
       "cancellation_fee_raw": "50,000",
       "force_majeure_raw": null,
-      "guarantee_raw": "50,000"
+      "guarantee_raw": "90,000"
     },
     "signatures": [],
     "extraction": {
@@ -2614,9 +2614,9 @@
           "note": "verified, no misread"
         },
         "terms.guarantee_raw": {
-          "ocr": "50,000",
-          "verified": "50,000",
-          "note": "verified, no misread"
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior 50,000 was a money misread; a 400-dpi vision read of Article 2 shows the Visiting Team is entitled to a fee of $90,000 from the Home Team"
         },
         "signatures": {
           "ocr": [],
@@ -2627,7 +2627,7 @@
       "redacted": [],
       "home_visitor_evidence": "the contract names Binghamton University (\"Visiting Team\") and Georgetown University Men's Basketball Team (\"Home Team\") explicitly",
       "template": "Georgetown University CONTRACT (McDonough Arena letterhead) - no signature block in this scan",
-      "money_note": "Article 2: the Home Team remits the Visiting Team a fee of $50,000 in a lump sum (invoice required; reducible 50% for public-health mandates); Article 6: a breaching party pays the non-breaching party $50,000; venue at either Capital One Arena or McDonough Gymnasium at the Home Team's sole discretion; Article 4: 100 complimentary tickets (minimum of 40 directly behind the bench) plus an optional 50 on consignment",
+      "money_note": "Article 2: the Home Team remits the Visiting Team a fee of $90,000 in a lump sum (invoice required; the prior 50,000 reading was a misread); Article 6: a breaching party pays the non-breaching party $50,000; venue at either Capital One Arena or McDonough Gymnasium at the Home Team's sole discretion; Article 4: 100 complimentary tickets (minimum of 40 directly behind the bench) plus an optional 50 on consignment",
       "venue_note": "the venue field records both candidate arenas as printed"
     }
   },
