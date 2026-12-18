@@ -3265,5 +3265,183 @@
       "money_note": "the team that fails to appear will pay the other institution $50,000; Forty (40) complimentary tickets for the Visiting Institution; year 2 of 2 in a multi-year agreement",
       "signature_confidence": "the Mercyhurst representative name (Lucas Flevet) and the handwritten Binghamton phone/email are small-print reads at medium confidence"
     }
+  },
+  {
+    "source_file": "games/Misericordia_Binghamton_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Misericordia University",
+      "Binghamton University"
+    ],
+    "home_school": "Misericordia University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Wed Nov 11 2026",
+      "date_iso": null,
+      "time": "7:30 PM",
+      "venue": "Misericordia - Anderson Center Gymnasium",
+      "court": null,
+      "officials": "To be provided by the Middle Atlantic Conference",
+      "complimentary_tickets": null
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": "1,000"
+    },
+    "signatures": [
+      {
+        "party": "Misericordia University",
+        "role": "Athletic Representative",
+        "name": "Alistair Moore",
+        "title": "Men's Soccer&schleduing Coordinator",
+        "date_raw": "Thu Apr 30 2026",
+        "head_coach_name": "Will Chandler"
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Gavin Knickerbocker",
+        "title": "Purchasing Assistant",
+        "date_raw": "6/11/26",
+        "head_coach_name": "Levell Sanders"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Misericordia University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Misericordia University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Misericordia University",
+          "verified": "Misericordia University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Wed Nov 11 2026",
+          "verified": "Wed Nov 11 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "7:30 PM",
+          "verified": "7:30 PM",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Misericordia - Anderson Center Gymnasium",
+          "verified": "Misericordia - Anderson Center Gymnasium",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "To be provided by the Middle Atlantic Conference",
+          "verified": "To be provided by the Middle Atlantic Conference",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "1,000",
+          "verified": "1,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Misericordia University",
+              "role": "Athletic Representative",
+              "name": "Alistair Moore",
+              "title": "Men's Soccer&schleduing Coordinator",
+              "date_raw": "Thu Apr 30 2026",
+              "head_coach_name": "Will Chandler"
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Gavin Knickerbocker",
+              "title": "Purchasing Assistant",
+              "date_raw": "6/11/26",
+              "head_coach_name": "Levell Sanders"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and HK/BU marks beside the field block"
+      ],
+      "redacted": [
+        "phone numbers in both signature blocks"
+      ],
+      "home_visitor_evidence": "the contest is at Misericordia - Anderson Center Gymnasium (Misericordia's arena) so Misericordia hosts",
+      "template": "Misericordia University Athletic Contest Agreement (the reverse-order sibling of Binghamton_Misericordia_2025)",
+      "money_note": "$1,000 guarantee paid by Binghamton University to Misericordia University; Description: Exhibition for MU; Regular Season Contest for BU; no complimentary-ticket count and no cancellation figure in this layout",
+      "signature_confidence": "the Misericordia representative title is garbled as printed (Men's Soccer&schleduing Coordinator) and kept as printed; the head coach names come from the Head Coach Information / Home Internal Approval blocks (Will Chandler, Men's Basketball Coach)"
+    }
   }
 ]
