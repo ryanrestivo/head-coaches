@@ -4066,7 +4066,7 @@
     "terms": {
       "cancellation_fee_raw": null,
       "force_majeure_raw": null,
-      "guarantee_raw": "30,000"
+      "guarantee_raw": "90,000"
     },
     "signatures": [],
     "extraction": {
@@ -4166,9 +4166,9 @@
           "note": "verified, no misread"
         },
         "terms.guarantee_raw": {
-          "ocr": "30,000",
-          "verified": "30,000",
-          "note": "verified, no misread"
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior value 30,000 was a money misread; 300-dpi OCR and a 400-dpi cropped vision read of clause 4.a both show $90,000 (the figure is underlined in the scan)"
         },
         "signatures": {
           "ocr": [],
@@ -4181,7 +4181,7 @@
       "redacted": [],
       "home_visitor_evidence": "PLACE is printed \"At Syracuse\" and the VISITING TEAM receives the flat guarantee, so Syracuse hosts",
       "template": "Syracuse University Men's Basketball Agreement (2025-26) - table layout (DATE/PLACE/TIME); no signature block in this scan",
-      "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $30,000 for this game; clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM; clause 5.c: because of the court-side seating configuration in the Carrier Dome, no visiting team cheerleaders, mascots or pep bands will be permitted",
+      "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $90,000 for this game; clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM; clause 5.c: because of the court-side seating configuration in the Carrier Dome, no visiting team cheerleaders, mascots or pep bands will be permitted",
       "date_note": "the ordinal suffix in NOVEMBER 3RD, 2025 is kept in date_raw as printed; date_iso strips it"
     }
   },
