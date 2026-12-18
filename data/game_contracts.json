@@ -2194,7 +2194,7 @@
     "terms": {
       "cancellation_fee_raw": "90,000",
       "force_majeure_raw": null,
-      "guarantee_raw": "50,000"
+      "guarantee_raw": "90,000"
     },
     "signatures": [],
     "extraction": {
@@ -2294,9 +2294,9 @@
           "note": "verified, no misread"
         },
         "terms.guarantee_raw": {
-          "ocr": "50,000",
-          "verified": "50,000",
-          "note": "verified, no misread"
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior 50,000 was a money misread; a 600-dpi vision read of the GUARANTEE line shows $90,000, with no return game (the mark before the figure is a handwritten annotation, not the amount)"
         },
         "signatures": {
           "ocr": [],
@@ -2309,7 +2309,7 @@
       "redacted": [],
       "home_visitor_evidence": "the contest is held at Duquesne's facility (UPMC Cooper Fieldhouse, Pittsburgh) so Duquesne hosts",
       "template": "Duquesne Intercolligate Athletic Contest Agreement (the document prints \"Intercolligate\") - no signature block in this scan",
-      "money_note": "GUARANTEE $50,000 with no return game; the Cancellation Clause has Duquesne pay Binghamton $90,000 for participation no later than sixty (60) days following the Contest; liquidated damages also $90,000",
+      "money_note": "GUARANTEE $90,000 with no return game (600-dpi vision read; the prior 50,000 reading was a misread); the Cancellation Clause has Duquesne pay Binghamton $90,000 for participation no later than sixty (60) days following the Contest; liquidated damages also $90,000",
       "agreement_date": "entered into on this 17 day of April, 2026"
     }
   },
