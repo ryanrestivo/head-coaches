@@ -2029,5 +2029,146 @@
       "home_visitor_evidence": "CONTRADICTORY SOURCE - the body's agreement is between Binghamton University and University of Maryland Eastern Shore while the signature area names Canisius University as Host Institution (Koessler Athletic Center is Canisius's arena); recorded exactly as printed and flagged for review. The HOME TEAM provides 60 complimentary tickets; cancellation sums $75,000 as liquidated damages",
       "template": "Canisius/MTA Department of Athletics agreement - unusual layout (numbered clauses, three signature columns)"
     }
+  },
+  {
+    "source_file": "games/Delaware_State_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Delaware State University",
+      "Binghamton University"
+    ],
+    "home_school": "Delaware State University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD",
+      "date_iso": null,
+      "time": "TBD",
+      "venue": "Memorial Hall Gymnasium",
+      "court": null,
+      "officials": "The officials for said competition shall be assigned by the Home Team's Conference Supervisor of Officials and the guest institution's conference office where appropriate.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Delaware State University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Delaware State University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Delaware State University",
+          "verified": "Delaware State University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD",
+          "verified": "Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Memorial Hall Gymnasium",
+          "verified": "Memorial Hall Gymnasium",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "The officials for said competition shall be assigned by the Home Team's Conference Supervisor of Officials and the guest institution's conference office where appropriate.",
+          "verified": "The officials for said competition shall be assigned by the Home Team's Conference Supervisor of Officials and the guest institution's conference office where appropriate.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "date marks beside the competition-date lines"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "home-and-home series; the 12/18/26 game is at Memorial Hall Gymnasium (Delaware State University) so DSU hosts that game and Binghamton visits; the printed competition-date line is garbled (\"Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD\") and is quoted exactly as printed",
+      "template": "Delaware State University Official Competition Contract - no signature block in this scan; cash amount to the visiting team printed N/A",
+      "agreement_date": "made and entered into as of the date of 6/25/2026"
+    }
   }
 ]
