@@ -3725,5 +3725,146 @@
       "template": "Northwestern University Athletics Athletic Competition Agreement - table layout (DAY/DATE/TIME/LOCATION); no signature block in this scan",
       "money_note": "Article II: compensation of $105,000 to be paid no later than sixty (60) days after the contest; Article III: Opponent shall receive 50 complimentary tickets; DAY printed as Monday"
     }
+  },
+  {
+    "source_file": "games/Pittsburgh_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "University of Pittsburgh",
+      "Binghamton University"
+    ],
+    "home_school": "University of Pittsburgh",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "December 17, 2025",
+      "date_iso": "2025-12-17",
+      "time": null,
+      "venue": "Pitt's home basketball court, in Pittsburgh, Pennsylvania",
+      "court": null,
+      "officials": null,
+      "complimentary_tickets": null
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 7,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "University of Pittsburgh",
+            "Binghamton University"
+          ],
+          "verified": [
+            "University of Pittsburgh",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "University of Pittsburgh",
+          "verified": "University of Pittsburgh",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "December 17, 2025",
+          "verified": "December 17, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Pitt's home basketball court, in Pittsburgh, Pennsylvania",
+          "verified": "Pitt's home basketball court, in Pittsburgh, Pennsylvania",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS mark beside clause 1"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "clause 1 states Pitt shall be the home team for the Game and Binghamton shall be the visiting team, explicitly",
+      "template": "University of Pittsburgh AGREEMENT (page 1 of a multi-page agreement; effective the 1st day of May, 2025) - the scan covers page 1 only, so ticket/money/officials clauses and the signature block are not in this scan",
+      "time_note": "the starting time of the Game shall be established by Pitt - printed as such, recorded null"
+    }
   }
 ]
