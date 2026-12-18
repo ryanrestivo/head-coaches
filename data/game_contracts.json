@@ -2490,5 +2490,145 @@
       "template": "Fairleigh Dickinson University Athletic Contest Agreement (signature block reads \"Fairleigh Dickinson University, Metropolitan Campus\")",
       "money_note": "Cancellation Terms: failure to honor the contract results in a $5,000.00 penalty"
     }
+  },
+  {
+    "source_file": "games/Georgetown_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Georgetown University"
+    ],
+    "home_school": "Georgetown University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "November 12, 2025",
+      "date_iso": "2025-11-12",
+      "time": "TBD",
+      "venue": "Capital One Arena or McDonough Gymnasium",
+      "court": null,
+      "officials": "Officials shall be assigned by the BIG EAST Conference and paid by the Home Team.",
+      "complimentary_tickets": 100
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "50,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Georgetown University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Georgetown University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Georgetown University",
+          "verified": "Georgetown University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "November 12, 2025",
+          "verified": "November 12, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Capital One Arena or McDonough Gymnasium",
+          "verified": "Capital One Arena or McDonough Gymnasium",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the BIG EAST Conference and paid by the Home Team.",
+          "verified": "Officials shall be assigned by the BIG EAST Conference and paid by the Home Team.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 100,
+          "verified": 100,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [],
+      "home_visitor_evidence": "the contract names Binghamton University (\"Visiting Team\") and Georgetown University Men's Basketball Team (\"Home Team\") explicitly",
+      "template": "Georgetown University CONTRACT (McDonough Arena letterhead) - no signature block in this scan",
+      "money_note": "Article 2: the Home Team remits the Visiting Team a fee of $50,000 in a lump sum (invoice required; reducible 50% for public-health mandates); Article 6: a breaching party pays the non-breaching party $50,000; venue at either Capital One Arena or McDonough Gymnasium at the Home Team's sole discretion; Article 4: 100 complimentary tickets (minimum of 40 directly behind the bench) plus an optional 50 on consignment",
+      "venue_note": "the venue field records both candidate arenas as printed"
+    }
   }
 ]
