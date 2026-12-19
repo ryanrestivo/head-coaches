@@ -1,0 +1,4329 @@
+[
+  {
+    "source_file": "games/LeMoyne_Binghamton_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": "Men's Basketball",
+    "parties": [
+      "Le Moyne College",
+      "Binghamton University"
+    ],
+    "home_school": "Le Moyne College",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Thu Dec 03 2026",
+      "date_iso": "2026-12-03",
+      "time": "7:00 PM",
+      "venue": "Thomas J. Niland Athletic Complex",
+      "court": "Ted Grant Court",
+      "officials": "As Assigned by the Northeast Confrence",
+      "complimentary_tickets": 60
+    },
+    "rights_holder_home": "Le Moyne College",
+    "terms": {
+      "cancellation_fee_raw": "10,000",
+      "force_majeure_raw": "Ten thousand dollars ($10,000)"
+    },
+    "signatures": [
+      {
+        "party": "Le Moyne College",
+        "role": "Athletic Representative",
+        "name": "Eric MacCaull",
+        "title": "Senior Associate Athletic Director",
+        "date_raw": "Mon Aug 03 2026",
+        "head_coach_name": "Nate Champion"
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Gavin Knickerbocker",
+        "title": "Purchasing Assistant",
+        "date_raw": null,
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes; every field in vision_check was then verified against a 200-300 dpi render of the page before the value was trusted",
+      "pages": 1,
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.time",
+        "game.court",
+        "game.complimentary_tickets",
+        "rights_holder_home"
+      ],
+      "vision_verified": {
+        "game.date_raw": {
+          "ocr": null,
+          "verified": "Thu Dec 03 2026",
+          "note": "OCR fused the weekday and month tokens"
+        },
+        "game.date_iso": {
+          "ocr": null,
+          "verified": "2026-12-03"
+        },
+        "game.venue": {
+          "ocr": "Thomas J. Nilend Athletic Complex",
+          "verified": "Thomas J. Niland Athletic Complex"
+        },
+        "game.officials": {
+          "ocr": "As Assigned by the Northeast Confrence",
+          "verified": "As Assigned by the Northeast Confrence",
+          "note": "the misspelling is in the printed document"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "19,000",
+          "verified": "10,000"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": "Ten thousand doflars ($10,080)",
+          "verified": "Ten thousand dollars ($10,000)"
+        },
+        "signatures": {
+          "ocr": "garbled two-column small print",
+          "verified": "see signatures block",
+          "note": "the printed Name/Title/Date lines are only legible at render scale; the Le Moyne representative name is a low-confidence reading of small print"
+        }
+      },
+      "handwritten_annotations": [
+        "LS 21 beside the DATE field",
+        "8/24/26 beside the Binghamton email line"
+      ],
+      "redacted": [
+        "phone number in the Le Moyne signature block"
+      ],
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; the extraction block records machine-read vs verified at a glance."
+    }
+  },
+  {
+    "source_file": "games/Army_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Army West Point Athletic Association, Inc.",
+      "Binghamton University"
+    ],
+    "home_school": "Army West Point Athletic Association, Inc.",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Tuesday, December 23, 2025",
+      "date_iso": "2025-12-23",
+      "time": "TBA",
+      "venue": "Crichton Arena",
+      "court": null,
+      "officials": "Referees will be assigned by the Patriot League",
+      "complimentary_tickets": null
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Army West Point Athletic Association, Inc.",
+        "role": "Athletic Representative",
+        "name": "Abigail Forward",
+        "title": "Deputy Athletics Director II General Counsel",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": null
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Catherine Miller",
+        "title": "Purchasing Assistant",
+        "date_raw": null,
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Army West Point Athletic Association, Inc.",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Army West Point Athletic Association, Inc.",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Army West Point Athletic Association, Inc.",
+          "verified": "Army West Point Athletic Association, Inc.",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tuesday, December 23, 2025",
+          "verified": "Tuesday, December 23, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Crichton Arena",
+          "verified": "Crichton Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Referees will be assigned by the Patriot League",
+          "verified": "Referees will be assigned by the Patriot League",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Army West Point Athletic Association, Inc.",
+              "role": "Athletic Representative",
+              "name": "Abigail Forward",
+              "title": "Deputy Athletics Director II General Counsel",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": null
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Catherine Miller",
+              "title": "Purchasing Assistant",
+              "date_raw": null,
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS beside the DATE field"
+      ],
+      "redacted": [
+        "phone number and email in the Army signature block"
+      ],
+      "home_visitor_evidence": "the agreement names Binghamton University as the \"visiting Team\"; Army West Point is the host",
+      "template": "Army memorandum of agreement - no cancellation/force-majeure money clauses and no complimentary-ticket count in this layout",
+      "signature_confidence": "the Binghamton representative name is read from the signature (no printed name line visible) - medium confidence"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Alfred_State_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Alfred State College"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Alfred State College",
+    "game": {
+      "date_raw": "Sat Dec 05 2026",
+      "date_iso": null,
+      "time": "TBA",
+      "venue": "Visions Veterans Memorial Arena",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "10,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Leigh Ann Savidge",
+        "title": "Deputy Director of Athletics",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": "Leigh Savidge"
+      },
+      {
+        "party": "Alfred State College",
+        "role": "Athletic Representative",
+        "name": "Austin Burchiang",
+        "title": "Head Men's Basketball Coach",
+        "date_raw": "Tue Jun 02 2026",
+        "head_coach_name": "Austin Burchiang"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Alfred State College"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Alfred State College"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Alfred State College",
+          "verified": "Alfred State College",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Sat Dec 05 2026",
+          "verified": "Sat Dec 05 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Visions Veterans Memorial Arena",
+          "verified": "Visions Veterans Memorial Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "10,000",
+          "verified": "10,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Leigh Ann Savidge",
+              "title": "Deputy Director of Athletics",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": "Leigh Savidge"
+            },
+            {
+              "party": "Alfred State College",
+              "role": "Athletic Representative",
+              "name": "Austin Burchiang",
+              "title": "Head Men's Basketball Coach",
+              "date_raw": "Tue Jun 02 2026",
+              "head_coach_name": "Austin Burchiang"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [],
+      "home_visitor_evidence": "Binghamton University is the host (the foreiture clause runs in Binghamton's favor if the VISITING team cancels); the opponent signs as visitor",
+      "template": "Binghamton standard layout - money is a Foreiture Clause, not a cancellation fee",
+      "head_coach_evidence": "Binghamton's head coach named in the Home Internal Approval block (Leigh Savidge); the Alfred State representative IS its head men's basketball coach",
+      "signature_confidence": "the Alfred State representative surname read at medium confidence (Austin Burchiang)"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Army_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Army West Point Athletic Association, Inc.",
+      "Binghamton University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Army West Point Athletic Association, Inc.",
+    "game": {
+      "date_raw": "Sat Nov 21 2026",
+      "date_iso": null,
+      "time": "TBA",
+      "venue": "Visions Veterans Memorial Arena",
+      "court": null,
+      "officials": "Referees will be assigned by the Patriot League",
+      "complimentary_tickets": null
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Army West Point Athletic Association, Inc.",
+        "role": "Athletic Representative",
+        "name": "Abigail Forward",
+        "title": "Deputy Athletics Director II General Counsel",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": null
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Catherine Miller",
+        "title": "Purchasing Assistant",
+        "date_raw": null,
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Army West Point Athletic Association, Inc.",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Army West Point Athletic Association, Inc.",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Army West Point Athletic Association, Inc.",
+          "verified": "Army West Point Athletic Association, Inc.",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Sat Nov 21 2026",
+          "verified": "Sat Nov 21 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Visions Veterans Memorial Arena",
+          "verified": "Visions Veterans Memorial Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Referees will be assigned by the Patriot League",
+          "verified": "Referees will be assigned by the Patriot League",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Army West Point Athletic Association, Inc.",
+              "role": "Athletic Representative",
+              "name": "Abigail Forward",
+              "title": "Deputy Athletics Director II General Counsel",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": null
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Catherine Miller",
+              "title": "Purchasing Assistant",
+              "date_raw": null,
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [
+        "phone number and email in the Army signature block"
+      ],
+      "home_visitor_evidence": "filename order and venue (Visions Veterans Memorial Arena is Binghamton's) indicate Binghamton hosts; the agreement names Army West Point as the opposing party - home/visitor read at medium confidence from the venue + filename",
+      "template": "Army memorandum of agreement - no cancellation/force-majeure money clauses and no complimentary-ticket count in this layout",
+      "signature_confidence": "the Binghamton representative name is read from the signature (no printed name line visible) - medium confidence"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_CCSU_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Central Connecticut State University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Central Connecticut State University",
+    "game": {
+      "date_raw": "Saturday, December 13, 2025",
+      "date_iso": "2025-12-13",
+      "time": "4:00 pm - This is the second game in a doubleheader. Teams will be provided a minimum of 30-minutes warm-up time.",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "Central Connecticut State University",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Thomas Pinvert",
+        "title": null,
+        "date_raw": "8/10/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Central Connecticut State University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Central Connecticut State University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Central Connecticut State University",
+          "verified": "Central Connecticut State University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Saturday, December 13, 2025",
+          "verified": "Saturday, December 13, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "4:00 pm - This is the second game in a doubleheader. Teams will be provided a minimum of 30-minutes warm-up time.",
+          "verified": "4:00 pm - This is the second game in a doubleheader. Teams will be provided a minimum of 30-minutes warm-up time.",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "Central Connecticut State University",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Thomas Pinvert",
+              "title": null,
+              "date_raw": "8/10/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "8/10/25 beside the visiting representative signature",
+        "RJST-like initials mark at left"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement states Host Institution: Binghamton University and Visiting Institution: Central Connecticut State University",
+      "template": "CCSU game-agreement layout - money is a Foreiture Clause ($50,000, document prints \"contest data\" for \"contest date\")",
+      "signature_confidence": "the visiting representative printed name read at medium confidence (Thomas Pinvert, matching pinvert@ccsu.edu); the Binghamton side shows signature only"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Elmira_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Elmira College"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Elmira College",
+    "game": {
+      "date_raw": "Monday, December 29, 2025",
+      "date_iso": "2025-12-29",
+      "time": "4:00 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "2,000"
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "Elmira College",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Randie Torgalski",
+        "title": "Assistant AD/ Head Softball Coach",
+        "date_raw": "7-22-25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Elmira College"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Elmira College"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Elmira College",
+          "verified": "Elmira College",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Monday, December 29, 2025",
+          "verified": "Monday, December 29, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "4:00 pm",
+          "verified": "4:00 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "2,000",
+          "verified": "2,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "Elmira College",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Randie Torgalski",
+              "title": "Assistant AD/ Head Softball Coach",
+              "date_raw": "7-22-25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "RJST initials + 7-22-25 beside the visiting representative block"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "Binghamton University is the host (the foreiture clause runs in Binghamton's favor if the visiting team cancels)",
+      "template": "Binghamton standard layout with a Guarantee of $2,000 and a $50,000 Foreiture Clause",
+      "signature_confidence": "the Elmira representative block is legible (Randie Torgalski, Assistant AD/ Head Softball Coach); the Binghamton side shows signature only"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Lehigh_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Lehigh University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Lehigh University",
+    "game": {
+      "date_raw": "Tuesday, December 2, 2025",
+      "date_iso": "2025-12-02",
+      "time": "6:07 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "Lehigh University",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Steve Selfort",
+        "title": null,
+        "date_raw": "7/23/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Lehigh University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Lehigh University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Lehigh University",
+          "verified": "Lehigh University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tuesday, December 2, 2025",
+          "verified": "Tuesday, December 2, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "6:07 pm",
+          "verified": "6:07 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "Lehigh University",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Steve Selfort",
+              "title": null,
+              "date_raw": "7/23/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "7/23/25 beside the Lehigh signature",
+        "date scribbles beside the Binghamton signatures"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement states Host Institution: Binghamton University and Visiting Institution: Lehigh University",
+      "template": "CCSU game-agreement layout - $50,000 Foreiture Clause; multi-year agreement (year 1 of 2, return game at Lehigh in 2026-2027)",
+      "time_note": "the document prints 6:07 pm - quoted exactly as printed",
+      "signature_confidence": "the Lehigh representative name is read from the signature (printed Name line blank) - medium confidence"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Marywood_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Marywood University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Marywood University",
+    "game": {
+      "date_raw": "Tue Dec 29 2026",
+      "date_iso": null,
+      "time": "TBA",
+      "venue": "Visions Veterans Memorial Arena",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "10,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "2,000"
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Leigh Ann Savidge",
+        "title": "Deputy Director of Athletics",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": "Leigh Savidge"
+      },
+      {
+        "party": "Marywood University",
+        "role": "Athletic Representative",
+        "name": "Nicole Malley",
+        "title": "Associate Director of Athletics SWA",
+        "date_raw": "Feb 10 2025",
+        "head_coach_name": "Jim Shireen"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Marywood University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Marywood University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Marywood University",
+          "verified": "Marywood University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tue Dec 29 2026",
+          "verified": "Tue Dec 29 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Visions Veterans Memorial Arena",
+          "verified": "Visions Veterans Memorial Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "10,000",
+          "verified": "10,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "2,000",
+          "verified": "2,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Leigh Ann Savidge",
+              "title": "Deputy Director of Athletics",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": "Leigh Savidge"
+            },
+            {
+              "party": "Marywood University",
+              "role": "Athletic Representative",
+              "name": "Nicole Malley",
+              "title": "Associate Director of Athletics SWA",
+              "date_raw": "Feb 10 2025",
+              "head_coach_name": "Jim Shireen"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [
+        "phone number in the Marywood signature block"
+      ],
+      "home_visitor_evidence": "Binghamton University is the host (the foreiture clause runs in Binghamton's favor if the visiting team cancels)",
+      "template": "Binghamton standard layout with a $2,000 Guarantee and a $10,000 Foreiture Clause",
+      "signature_confidence": "the Marywood representative (Nicole Malley), its title, its date (Feb 10 2025 as printed - odd for a 2026 game) and the head-coach line (Jim Shireen) are all small-print reads at low-medium confidence"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Misericordia_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Misericordia University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Misericordia University",
+    "game": {
+      "date_raw": "Wednesday, November 19, 2025",
+      "date_iso": "2025-11-19",
+      "time": "6:07 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "2,000"
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "Misericordia University",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Alistair Moore",
+        "title": null,
+        "date_raw": "7/31/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Misericordia University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Misericordia University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Misericordia University",
+          "verified": "Misericordia University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Wednesday, November 19, 2025",
+          "verified": "Wednesday, November 19, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "6:07 pm",
+          "verified": "6:07 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "2,000",
+          "verified": "2,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "Misericordia University",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Alistair Moore",
+              "title": null,
+              "date_raw": "7/31/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "7/17/25 beside the Binghamton date",
+        "7/31/25 beside the Misericordia representative"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement states Host Institution: Binghamton University and Visiting Institution: Misericordia University",
+      "template": "CCSU game-agreement layout - $2,000 Guarantee and $50,000 Foreiture Clause",
+      "time_note": "the document prints 6:07 pm - quoted exactly as printed",
+      "signature_confidence": "the signature spells Alastair Moore while the printed Name line reads Alistair Moore - the printed line is kept"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Niagara_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Niagara University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Niagara University",
+    "game": {
+      "date_raw": "Saturday, November 8, 2025",
+      "date_iso": "2025-11-08",
+      "time": "2:00 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "Niagara University",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Simon Gray",
+        "title": null,
+        "date_raw": "07/28/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Niagara University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Niagara University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Niagara University",
+          "verified": "Niagara University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Saturday, November 8, 2025",
+          "verified": "Saturday, November 8, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "2:00 pm",
+          "verified": "2:00 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "Niagara University",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Simon Gray",
+              "title": null,
+              "date_raw": "07/28/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "7/16/25 beside the Binghamton date",
+        "07/28/25 beside the Niagara representative"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement states Host Institution: Binghamton University and Visiting Institution: Niagara University",
+      "template": "CCSU game-agreement layout - $50,000 Foreiture Clause; multi-year agreement (year 1 of 2, return game at Niagara in 2026-2027)",
+      "signature_confidence": "the signature reads Simon Gley while the printed Name line reads Simon Gray - the printed line is kept"
+    }
+  },
+  {
+    "source_file": "games/Binghamton_Rider_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Rider University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Rider University",
+    "game": {
+      "date_raw": "Sun Nov 08 2026",
+      "date_iso": null,
+      "time": "TBA",
+      "venue": "Visions Veterans Memorial Arena",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "10,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Leigh Ann Savidge",
+        "title": "Deputy Director of Athletics",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": "Leigh Savidge"
+      },
+      {
+        "party": "Rider University",
+        "role": "Athletic Representative",
+        "name": "Kevin Turchia",
+        "title": "SR Associate AD-External Operations and Development-SWA",
+        "date_raw": "Mon Jun 29 2026",
+        "head_coach_name": "Kevin Baggatt"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Rider University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Rider University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Rider University",
+          "verified": "Rider University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Sun Nov 08 2026",
+          "verified": "Sun Nov 08 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Visions Veterans Memorial Arena",
+          "verified": "Visions Veterans Memorial Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "10,000",
+          "verified": "10,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Leigh Ann Savidge",
+              "title": "Deputy Director of Athletics",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": "Leigh Savidge"
+            },
+            {
+              "party": "Rider University",
+              "role": "Athletic Representative",
+              "name": "Kevin Turchia",
+              "title": "SR Associate AD-External Operations and Development-SWA",
+              "date_raw": "Mon Jun 29 2026",
+              "head_coach_name": "Kevin Baggatt"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [
+        "phone number in the Rider signature block"
+      ],
+      "home_visitor_evidence": "Binghamton University is the host (the foreiture clause runs in Binghamton's favor if the visiting team cancels)",
+      "template": "Binghamton standard layout - $10,000 Foreiture Clause",
+      "signature_confidence": "the Rider representative (Kevin Turchia), its title and the head-coach line (Kevin Baggatt) are small-print reads at low-medium confidence"
+    }
+  },
+  {
+    "source_file": "games/Canisius_MTE_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "University of Maryland Eastern Shore"
+    ],
+    "home_school": "Canisius University",
+    "visitor_school": null,
+    "game": {
+      "date_raw": "Saturday, November 22nd, 2025",
+      "date_iso": "2025-11-22",
+      "time": "TBD",
+      "venue": "Koessler Athletic Center",
+      "court": null,
+      "officials": "Assigned by and paid for by Canisius University.",
+      "complimentary_tickets": 60
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "75,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Purchasing Assistant (signature area)",
+        "name": "Catherine Miller",
+        "title": "Purchasing Assistant",
+        "date_raw": null,
+        "head_coach_name": null
+      },
+      {
+        "party": "University of Maryland Eastern Shore",
+        "role": "Director of Athletics (or designee)",
+        "name": null,
+        "title": "Director of Athletics (or designee)",
+        "date_raw": null,
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "University of Maryland Eastern Shore"
+          ],
+          "verified": [
+            "Binghamton University",
+            "University of Maryland Eastern Shore"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Canisius University",
+          "verified": "Canisius University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Saturday, November 22nd, 2025",
+          "verified": "Saturday, November 22nd, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Koessler Athletic Center",
+          "verified": "Koessler Athletic Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Assigned by and paid for by Canisius University.",
+          "verified": "Assigned by and paid for by Canisius University.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 60,
+          "verified": 60,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "75,000",
+          "verified": "75,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Purchasing Assistant (signature area)",
+              "name": "Catherine Miller",
+              "title": "Purchasing Assistant",
+              "date_raw": null,
+              "head_coach_name": null
+            },
+            {
+              "party": "University of Maryland Eastern Shore",
+              "role": "Director of Athletics (or designee)",
+              "name": null,
+              "title": "Director of Athletics (or designee)",
+              "date_raw": null,
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "4-22-2025 under the Binghamton block",
+        "date marks beside the signatures"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "CONTRADICTORY SOURCE - the body's agreement is between Binghamton University and University of Maryland Eastern Shore while the signature area names Canisius University as Host Institution (Koessler Athletic Center is Canisius's arena); recorded exactly as printed and flagged for review. The HOME TEAM provides 60 complimentary tickets; cancellation sums $75,000 as liquidated damages",
+      "template": "Canisius/MTA Department of Athletics agreement - unusual layout (numbered clauses, three signature columns)"
+    }
+  },
+  {
+    "source_file": "games/Delaware_State_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Delaware State University",
+      "Binghamton University"
+    ],
+    "home_school": "Delaware State University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD",
+      "date_iso": null,
+      "time": "TBD",
+      "venue": "Memorial Hall Gymnasium",
+      "court": null,
+      "officials": "The officials for said competition shall be assigned by the Home Team's Conference Supervisor of Officials and the guest institution's conference office where appropriate.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Delaware State University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Delaware State University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Delaware State University",
+          "verified": "Delaware State University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD",
+          "verified": "Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Memorial Hall Gymnasium",
+          "verified": "Memorial Hall Gymnasium",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "The officials for said competition shall be assigned by the Home Team's Conference Supervisor of Officials and the guest institution's conference office where appropriate.",
+          "verified": "The officials for said competition shall be assigned by the Home Team's Conference Supervisor of Officials and the guest institution's conference office where appropriate.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "date marks beside the competition-date lines"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "home-and-home series; the 12/18/26 game is at Memorial Hall Gymnasium (Delaware State University) so DSU hosts that game and Binghamton visits; the printed competition-date line is garbled (\"Home and Home 12/18/26, @ Binghamton Univ. 2027-2026 TBD\") and is quoted exactly as printed",
+      "template": "Delaware State University Official Competition Contract - no signature block in this scan; cash amount to the visiting team printed N/A",
+      "agreement_date": "made and entered into as of the date of 6/25/2026"
+    }
+  },
+  {
+    "source_file": "games/Duquesne_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Duquesne University",
+      "Binghamton University"
+    ],
+    "home_school": "Duquesne University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Saturday, November 14, 2026",
+      "date_iso": "2026-11-14",
+      "time": "TBD",
+      "venue": "UPMC Cooper Fieldhouse",
+      "court": null,
+      "officials": "Assigned by Atlantic 10 Conference",
+      "complimentary_tickets": 50
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "90,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "90,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Duquesne University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Duquesne University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Duquesne University",
+          "verified": "Duquesne University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Saturday, November 14, 2026",
+          "verified": "Saturday, November 14, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "UPMC Cooper Fieldhouse",
+          "verified": "UPMC Cooper Fieldhouse",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Assigned by Atlantic 10 Conference",
+          "verified": "Assigned by Atlantic 10 Conference",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 50,
+          "verified": 50,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior 50,000 was a money misread; a 600-dpi vision read of the GUARANTEE line shows $90,000, with no return game (the mark before the figure is a handwritten annotation, not the amount)"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and BU initials marks beside the field block"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contest is held at Duquesne's facility (UPMC Cooper Fieldhouse, Pittsburgh) so Duquesne hosts",
+      "template": "Duquesne Intercolligate Athletic Contest Agreement (the document prints \"Intercolligate\") - no signature block in this scan",
+      "money_note": "GUARANTEE $90,000 with no return game (600-dpi vision read; the prior 50,000 reading was a misread); the Cancellation Clause has Duquesne pay Binghamton $90,000 for participation no later than sixty (60) days following the Contest; liquidated damages also $90,000",
+      "agreement_date": "entered into on this 17 day of April, 2026"
+    }
+  },
+  {
+    "source_file": "games/FDU_Binghamton_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Fairleigh Dickinson University",
+      "Binghamton University"
+    ],
+    "home_school": "Fairleigh Dickinson University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Mon Nov 30 2026",
+      "date_iso": null,
+      "time": "TBA",
+      "venue": "Bogota Savings Bank Center",
+      "court": null,
+      "officials": "Assigned by NEC",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "5,000.00",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Fairleigh Dickinson University",
+        "role": "Athletic Representative",
+        "name": "Cathy Liggett",
+        "title": "Deputy Athletic Director, SWA",
+        "date_raw": "Mon Apr 27 2026",
+        "head_coach_name": null
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Gavin Knickerbocker",
+        "title": "Purchasing Assistant",
+        "date_raw": null,
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Fairleigh Dickinson University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Fairleigh Dickinson University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Fairleigh Dickinson University",
+          "verified": "Fairleigh Dickinson University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Mon Nov 30 2026",
+          "verified": "Mon Nov 30 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBA",
+          "verified": "TBA",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Bogota Savings Bank Center",
+          "verified": "Bogota Savings Bank Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Assigned by NEC",
+          "verified": "Assigned by NEC",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "5,000.00",
+          "verified": "5,000.00",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Fairleigh Dickinson University",
+              "role": "Athletic Representative",
+              "name": "Cathy Liggett",
+              "title": "Deputy Athletic Director, SWA",
+              "date_raw": "Mon Apr 27 2026",
+              "head_coach_name": null
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Gavin Knickerbocker",
+              "title": "Purchasing Assistant",
+              "date_raw": null,
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and BU initials marks beside the field block",
+        "6/11/26 handwritten beside the Binghamton phone line"
+      ],
+      "redacted": [
+        "phone number in the Fairleigh Dickinson signature block"
+      ],
+      "home_visitor_evidence": "the contest is at Bogota Savings Bank Center (Fairleigh Dickinson's arena, Hackensack NJ) and the Future Commitment line says FDU will return the game to Binghamton in 2027-28, so FDU hosts this game",
+      "template": "Fairleigh Dickinson University Athletic Contest Agreement (signature block reads \"Fairleigh Dickinson University, Metropolitan Campus\")",
+      "money_note": "Cancellation Terms: failure to honor the contract results in a $5,000.00 penalty"
+    }
+  },
+  {
+    "source_file": "games/Georgetown_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Georgetown University"
+    ],
+    "home_school": "Georgetown University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "November 12, 2025",
+      "date_iso": "2025-11-12",
+      "time": "TBD",
+      "venue": "Capital One Arena or McDonough Gymnasium",
+      "court": null,
+      "officials": "Officials shall be assigned by the BIG EAST Conference and paid by the Home Team.",
+      "complimentary_tickets": 100
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "90,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Georgetown University"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Georgetown University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Georgetown University",
+          "verified": "Georgetown University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "November 12, 2025",
+          "verified": "November 12, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Capital One Arena or McDonough Gymnasium",
+          "verified": "Capital One Arena or McDonough Gymnasium",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the BIG EAST Conference and paid by the Home Team.",
+          "verified": "Officials shall be assigned by the BIG EAST Conference and paid by the Home Team.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 100,
+          "verified": 100,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior 50,000 was a money misread; a 400-dpi vision read of Article 2 shows the Visiting Team is entitled to a fee of $90,000 from the Home Team"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [],
+      "home_visitor_evidence": "the contract names Binghamton University (\"Visiting Team\") and Georgetown University Men's Basketball Team (\"Home Team\") explicitly",
+      "template": "Georgetown University CONTRACT (McDonough Arena letterhead) - no signature block in this scan",
+      "money_note": "Article 2: the Home Team remits the Visiting Team a fee of $90,000 in a lump sum (invoice required; the prior 50,000 reading was a misread); Article 6: a breaching party pays the non-breaching party $50,000; venue at either Capital One Arena or McDonough Gymnasium at the Home Team's sole discretion; Article 4: 100 complimentary tickets (minimum of 40 directly behind the bench) plus an optional 50 on consignment",
+      "venue_note": "the venue field records both candidate arenas as printed"
+    }
+  },
+  {
+    "source_file": "games/Lafayette_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Lafayette College",
+      "Binghamton University"
+    ],
+    "home_school": "Lafayette College",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Wednesday, November 18th, 2026",
+      "date_iso": "2026-11-18",
+      "time": "TBD",
+      "venue": "Allan P. Kirby Sports Center",
+      "court": null,
+      "officials": null,
+      "complimentary_tickets": 60
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "20,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "0"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Lafayette College",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Lafayette College",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Lafayette College",
+          "verified": "Lafayette College",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Wednesday, November 18th, 2026",
+          "verified": "Wednesday, November 18th, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Allan P. Kirby Sports Center",
+          "verified": "Allan P. Kirby Sports Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 60,
+          "verified": 60,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "20,000",
+          "verified": "20,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "0",
+          "verified": "0",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and a signature mark beside the DATE line"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement designates Lafayette College as HOME TEAM and Binghamton University as VISITING TEAM explicitly; PLACE is Allan P. Kirby Sports Center, Easton, PA",
+      "template": "Lafayette College Memorandum of Agreement - no signature block and no OFFICIALS field in this scan",
+      "money_note": "clause 2: $0 as a guarantee of playing; clause 6: the breaching party owes $20,000 in damages; clause 3: 60 complimentary tickets; a return game at Binghamton in 2027-28 as part of a home-and-home series"
+    }
+  },
+  {
+    "source_file": "games/Lehigh_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Lehigh University",
+      "Binghamton University"
+    ],
+    "home_school": "Lehigh University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Tuesday, November 24, 2026",
+      "date_iso": "2026-11-24",
+      "time": "7:00 PM",
+      "venue": "Stabler Arena",
+      "court": null,
+      "officials": "To be assigned by the Patriot League assignor",
+      "complimentary_tickets": 60
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Lehigh University",
+        "role": "Athletic Representative",
+        "name": "Emily Albert",
+        "title": "Associate Director of Athletics",
+        "date_raw": "5/20/2026",
+        "head_coach_name": "Brett Reed"
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Official Representative for Opponent",
+        "name": "Gavin Knickerbocker",
+        "title": "Purchasing Assistant",
+        "date_raw": "7/6/26",
+        "head_coach_name": "Levell Sanders"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Lehigh University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Lehigh University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Lehigh University",
+          "verified": "Lehigh University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tuesday, November 24, 2026",
+          "verified": "Tuesday, November 24, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "7:00 PM",
+          "verified": "7:00 PM",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Stabler Arena",
+          "verified": "Stabler Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "To be assigned by the Patriot League assignor",
+          "verified": "To be assigned by the Patriot League assignor",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 60,
+          "verified": 60,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Lehigh University",
+              "role": "Athletic Representative",
+              "name": "Emily Albert",
+              "title": "Associate Director of Athletics",
+              "date_raw": "5/20/2026",
+              "head_coach_name": "Brett Reed"
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Official Representative for Opponent",
+              "name": "Gavin Knickerbocker",
+              "title": "Purchasing Assistant",
+              "date_raw": "7/6/26",
+              "head_coach_name": "Levell Sanders"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ mark beside the DATE line"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contest is at Stabler Arena (Lehigh's arena) and the document closes an \"End of home/home series\" with Lehigh listed first, so Lehigh hosts",
+      "template": "Lehigh University Memorandum of Agreement",
+      "money_note": "GUARANTEE: No guarantee. - quoted as printed; no cancellation figure in this layout",
+      "signature_confidence": "the opponent head-coach email line reads lwilliams14@binghamton.edu as printed (odd domain for the opponent's coach) - kept as printed"
+    }
+  },
+  {
+    "source_file": "games/Longwood_Binghamton_2024.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Longwood University",
+      "Binghamton University"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Longwood University",
+    "game": {
+      "date_raw": "Tuesday, November 19th, 2024",
+      "date_iso": "2024-11-19",
+      "time": "TBD",
+      "venue": "on the campus of Binghamton University",
+      "court": null,
+      "officials": "Game officials shall be assigned and compensated by Binghamton and the America East Conference for the game in 2024. Game officials shall be assigned and compensated by Longwood and the Big South Conference for the return game in 2025.",
+      "complimentary_tickets": 50
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "40,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "15,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Longwood University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Longwood University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Longwood University",
+          "verified": "Longwood University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Tuesday, November 19th, 2024",
+          "verified": "Tuesday, November 19th, 2024",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "on the campus of Binghamton University",
+          "verified": "on the campus of Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Game officials shall be assigned and compensated by Binghamton and the America East Conference for the game in 2024. Game officials shall be assigned and compensated by Longwood and the Big South Conference for the return game in 2025.",
+          "verified": "Game officials shall be assigned and compensated by Binghamton and the America East Conference for the game in 2024. Game officials shall be assigned and compensated by Longwood and the Big South Conference for the return game in 2025.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 50,
+          "verified": 50,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "40,000",
+          "verified": "40,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "15,000",
+          "verified": "15,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS mark beside the Guarantee & Return Game clause"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement names Longwood University (\"Visiting Institution\") and Binghamton University (\"Host Team\") explicitly; Location: on the campus of Binghamton University",
+      "template": "Longwood University Basketball Agreement for Competition - no signature block in this scan",
+      "money_note": "clause 2: Longwood pays the Host Team $15,000 as a guarantee; a return game at Longwood on November 15, 2025 (14 hotel rooms, payment within ninety (90) days); clause 5: cancelling party pays a fee of $40,000 as a cancellation fee",
+      "agreement_date": "made this 17th day of June 2024"
+    }
+  },
+  {
+    "source_file": "games/Mercyhurst_Binghamton_2025.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Mercyhurst University",
+      "Binghamton University"
+    ],
+    "home_school": "Mercyhurst University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Sat Dec 20 2025",
+      "date_iso": null,
+      "time": "1:00 PM",
+      "venue": "Mercyhurst Athletic Center",
+      "court": null,
+      "officials": "Assigned by the Northeast Conference",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [
+      {
+        "party": "Mercyhurst University",
+        "role": "Athletic Representative",
+        "name": "Lucas Flevet",
+        "title": "Coordinator of Athletic Operations",
+        "date_raw": "Thu Jun 19 2025",
+        "head_coach_name": null
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Catherine Miller",
+        "title": "Purchasing Assistant",
+        "date_raw": "7/3/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Mercyhurst University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Mercyhurst University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Mercyhurst University",
+          "verified": "Mercyhurst University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Sat Dec 20 2025",
+          "verified": "Sat Dec 20 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "1:00 PM",
+          "verified": "1:00 PM",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Mercyhurst Athletic Center",
+          "verified": "Mercyhurst Athletic Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Assigned by the Northeast Conference",
+          "verified": "Assigned by the Northeast Conference",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Mercyhurst University",
+              "role": "Athletic Representative",
+              "name": "Lucas Flevet",
+              "title": "Coordinator of Athletic Operations",
+              "date_raw": "Thu Jun 19 2025",
+              "head_coach_name": null
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Catherine Miller",
+              "title": "Purchasing Assistant",
+              "date_raw": "7/3/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and HK/BU marks beside the field block"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contest is at Mercyhurst Athletic Center (Mercyhurst's arena) so Mercyhurst hosts",
+      "template": "Mercyhurst University Athletic Contest Agreement",
+      "money_note": "the team that fails to appear will pay the other institution $50,000; Forty (40) complimentary tickets for the Visiting Institution; year 2 of 2 in a multi-year agreement",
+      "signature_confidence": "the Mercyhurst representative name (Lucas Flevet) and the handwritten Binghamton phone/email are small-print reads at medium confidence"
+    }
+  },
+  {
+    "source_file": "games/Misericordia_Binghamton_2026.pdf",
+    "document_type": "ATHLETIC CONTEST AGREEMENT",
+    "sport": null,
+    "parties": [
+      "Misericordia University",
+      "Binghamton University"
+    ],
+    "home_school": "Misericordia University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Wed Nov 11 2026",
+      "date_iso": null,
+      "time": "7:30 PM",
+      "venue": "Misericordia - Anderson Center Gymnasium",
+      "court": null,
+      "officials": "To be provided by the Middle Atlantic Conference",
+      "complimentary_tickets": null
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": "1,000"
+    },
+    "signatures": [
+      {
+        "party": "Misericordia University",
+        "role": "Athletic Representative",
+        "name": "Alistair Moore",
+        "title": "Men's Soccer&schleduing Coordinator",
+        "date_raw": "Thu Apr 30 2026",
+        "head_coach_name": "Will Chandler"
+      },
+      {
+        "party": "Binghamton University",
+        "role": "Athletic Representative",
+        "name": "Gavin Knickerbocker",
+        "title": "Purchasing Assistant",
+        "date_raw": "6/11/26",
+        "head_coach_name": "Levell Sanders"
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Misericordia University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Misericordia University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Misericordia University",
+          "verified": "Misericordia University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Wed Nov 11 2026",
+          "verified": "Wed Nov 11 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "7:30 PM",
+          "verified": "7:30 PM",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Misericordia - Anderson Center Gymnasium",
+          "verified": "Misericordia - Anderson Center Gymnasium",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "To be provided by the Middle Atlantic Conference",
+          "verified": "To be provided by the Middle Atlantic Conference",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "1,000",
+          "verified": "1,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Misericordia University",
+              "role": "Athletic Representative",
+              "name": "Alistair Moore",
+              "title": "Men's Soccer&schleduing Coordinator",
+              "date_raw": "Thu Apr 30 2026",
+              "head_coach_name": "Will Chandler"
+            },
+            {
+              "party": "Binghamton University",
+              "role": "Athletic Representative",
+              "name": "Gavin Knickerbocker",
+              "title": "Purchasing Assistant",
+              "date_raw": "6/11/26",
+              "head_coach_name": "Levell Sanders"
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and HK/BU marks beside the field block"
+      ],
+      "redacted": [
+        "phone numbers in both signature blocks"
+      ],
+      "home_visitor_evidence": "the contest is at Misericordia - Anderson Center Gymnasium (Misericordia's arena) so Misericordia hosts",
+      "template": "Misericordia University Athletic Contest Agreement (the reverse-order sibling of Binghamton_Misericordia_2025)",
+      "money_note": "$1,000 guarantee paid by Binghamton University to Misericordia University; Description: Exhibition for MU; Regular Season Contest for BU; no complimentary-ticket count and no cancellation figure in this layout",
+      "signature_confidence": "the Misericordia representative title is garbled as printed (Men's Soccer&schleduing Coordinator) and kept as printed; the head coach names come from the Head Coach Information / Home Internal Approval blocks (Will Chandler, Men's Basketball Coach)"
+    }
+  },
+  {
+    "source_file": "games/Niagara_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Niagara University",
+      "Binghamton University"
+    ],
+    "home_school": "Niagara University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "Friday, December 18, 2026",
+      "date_iso": "2026-12-18",
+      "time": "TBD",
+      "venue": "Gallagher Center",
+      "court": null,
+      "officials": null,
+      "complimentary_tickets": 50
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000.00",
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 2,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Niagara University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Niagara University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Niagara University",
+          "verified": "Niagara University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Friday, December 18, 2026",
+          "verified": "Friday, December 18, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Gallagher Center",
+          "verified": "Gallagher Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 50,
+          "verified": 50,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000.00",
+          "verified": "50,000.00",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS ZZ and HK/BU marks beside the term lines"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the contract names BINGHAMTON UNIVERSITY (\"Visitor\") and the game is at Gallagher Center (Niagara's arena), so Niagara hosts",
+      "template": "Niagara University Game Contract 2026-27 - no signature block and no officials clause in this scan",
+      "money_note": "clause 3: the Visitor pays liquidated damages of $50,000.00 (Fifty Thousand Dollars) if they cancel or fail to appear, due within 60 days after the scheduled date; clause 6: the visiting team receives fifty (50) comp. tickets; clause 4: this completes the series that commenced in the 2025-26 season"
+    }
+  },
+  {
+    "source_file": "games/Northwestern_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Northwestern University",
+      "Binghamton University"
+    ],
+    "home_school": "Northwestern University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "November 2, 2026",
+      "date_iso": "2026-11-02",
+      "time": "TBD CST",
+      "venue": "Welsh-Ryan Arena",
+      "court": null,
+      "officials": "Officials will be assigned by the Big Ten Conference.",
+      "complimentary_tickets": 50
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": "105,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 3,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Northwestern University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Northwestern University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Northwestern University",
+          "verified": "Northwestern University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "November 2, 2026",
+          "verified": "November 2, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD CST",
+          "verified": "TBD CST",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Welsh-Ryan Arena",
+          "verified": "Welsh-Ryan Arena",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials will be assigned by the Big Ten Conference.",
+          "verified": "Officials will be assigned by the Big Ten Conference.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 50,
+          "verified": 50,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "105,000",
+          "verified": "105,000",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS and HK/BU marks beside the game table"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement is with BINGHAMTON UNIVERSITY (\"Opponent\") and the game is at Welsh-Ryan Arena, Evanston, IL (Northwestern's arena), so Northwestern hosts",
+      "template": "Northwestern University Athletics Athletic Competition Agreement - table layout (DAY/DATE/TIME/LOCATION); no signature block in this scan",
+      "money_note": "Article II: compensation of $105,000 to be paid no later than sixty (60) days after the contest; Article III: Opponent shall receive 50 complimentary tickets; DAY printed as Monday"
+    }
+  },
+  {
+    "source_file": "games/Pittsburgh_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "University of Pittsburgh",
+      "Binghamton University"
+    ],
+    "home_school": "University of Pittsburgh",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "December 17, 2025",
+      "date_iso": "2025-12-17",
+      "time": null,
+      "venue": "Pitt's home basketball court, in Pittsburgh, Pennsylvania",
+      "court": null,
+      "officials": null,
+      "complimentary_tickets": null
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": null
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 7,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "University of Pittsburgh",
+            "Binghamton University"
+          ],
+          "verified": [
+            "University of Pittsburgh",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "University of Pittsburgh",
+          "verified": "University of Pittsburgh",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "December 17, 2025",
+          "verified": "December 17, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Pitt's home basketball court, in Pittsburgh, Pennsylvania",
+          "verified": "Pitt's home basketball court, in Pittsburgh, Pennsylvania",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS mark beside clause 1"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "clause 1 states Pitt shall be the home team for the Game and Binghamton shall be the visiting team, explicitly",
+      "template": "University of Pittsburgh AGREEMENT (page 1 of a multi-page agreement; effective the 1st day of May, 2025) - the scan covers page 1 only, so ticket/money/officials clauses and the signature block are not in this scan",
+      "time_note": "the starting time of the Game shall be established by Pitt - printed as such, recorded null"
+    }
+  },
+  {
+    "source_file": "games/RIT_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Binghamton University",
+      "Rochester Institute of Technology"
+    ],
+    "home_school": "Binghamton University",
+    "visitor_school": "Rochester Institute of Technology",
+    "game": {
+      "date_raw": "Wednesday, November 5, 2025",
+      "date_iso": "2025-11-05",
+      "time": "6:07 pm",
+      "venue": "Events Center",
+      "court": null,
+      "officials": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+      "complimentary_tickets": 40
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": "50,000",
+      "force_majeure_raw": null,
+      "guarantee_raw": "2,500"
+    },
+    "signatures": [
+      {
+        "party": "Binghamton University",
+        "role": "Signature (name not printed)",
+        "name": null,
+        "title": null,
+        "date_raw": "8/18/25",
+        "head_coach_name": null
+      },
+      {
+        "party": "Rochester Institute of Technology",
+        "role": "Official Representative for Visiting Institution",
+        "name": "Sharon Milici",
+        "title": null,
+        "date_raw": "8/18/25",
+        "head_coach_name": null
+      }
+    ],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 1,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Binghamton University",
+            "Rochester Institute of Technology"
+          ],
+          "verified": [
+            "Binghamton University",
+            "Rochester Institute of Technology"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Rochester Institute of Technology",
+          "verified": "Rochester Institute of Technology",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "Wednesday, November 5, 2025",
+          "verified": "Wednesday, November 5, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "6:07 pm",
+          "verified": "6:07 pm",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "Events Center",
+          "verified": "Events Center",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "verified": "Officials shall be assigned by the America East Conference or other assigner where appropriate, and compensated by the host institution.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 40,
+          "verified": 40,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": "50,000",
+          "verified": "50,000",
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "2,500",
+          "verified": "2,500",
+          "note": "verified, no misread"
+        },
+        "signatures": {
+          "ocr": [
+            {
+              "party": "Binghamton University",
+              "role": "Signature (name not printed)",
+              "name": null,
+              "title": null,
+              "date_raw": "8/18/25",
+              "head_coach_name": null
+            },
+            {
+              "party": "Rochester Institute of Technology",
+              "role": "Official Representative for Visiting Institution",
+              "name": "Sharon Milici",
+              "title": null,
+              "date_raw": "8/18/25",
+              "head_coach_name": null
+            }
+          ],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "8/18/25 beside both signature blocks"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "the agreement states Host Institution: Binghamton University and Visiting Institution: Rochester Institute of Technology",
+      "template": "CCSU game-agreement layout (Binghamton letterhead) - $2,500 Guarantee and $50,000 Foreiture Clause",
+      "time_note": "the document prints 6:07 pm - quoted exactly as printed",
+      "signature_confidence": "the visiting representative name (Sharon Milici) is read from the signature and printed line - medium confidence; the Binghamton side shows signature only"
+    }
+  },
+  {
+    "source_file": "games/Syracuse_Binghamton_2025.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Syracuse University",
+      "Binghamton University"
+    ],
+    "home_school": "Syracuse University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "NOVEMBER 3RD, 2025",
+      "date_iso": "2025-11-03",
+      "time": "TBD",
+      "venue": "At Syracuse",
+      "court": null,
+      "officials": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+      "complimentary_tickets": 80
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": "90,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 5,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Syracuse University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Syracuse University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Syracuse University",
+          "verified": "Syracuse University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "NOVEMBER 3RD, 2025",
+          "verified": "NOVEMBER 3RD, 2025",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "At Syracuse",
+          "verified": "At Syracuse",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+          "verified": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 80,
+          "verified": 80,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior value 30,000 was a money misread; 300-dpi OCR and a 400-dpi cropped vision read of clause 4.a both show $90,000 (the figure is underlined in the scan)"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [
+        "LS mark beside the Financial Considerations clause"
+      ],
+      "redacted": [],
+      "home_visitor_evidence": "PLACE is printed \"At Syracuse\" and the VISITING TEAM receives the flat guarantee, so Syracuse hosts",
+      "template": "Syracuse University Men's Basketball Agreement (2025-26) - table layout (DATE/PLACE/TIME); no signature block in this scan",
+      "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $90,000 for this game; clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM; clause 5.c: because of the court-side seating configuration in the Carrier Dome, no visiting team cheerleaders, mascots or pep bands will be permitted",
+      "date_note": "the ordinal suffix in NOVEMBER 3RD, 2025 is kept in date_raw as printed; date_iso strips it"
+    }
+  },
+  {
+    "source_file": "games/Syracuse_Binghamton_2026.pdf",
+    "document_type": null,
+    "sport": null,
+    "parties": [
+      "Syracuse University",
+      "Binghamton University"
+    ],
+    "home_school": "Syracuse University",
+    "visitor_school": "Binghamton University",
+    "game": {
+      "date_raw": "DECEMBER 22nd, 2026",
+      "date_iso": "2026-12-22",
+      "time": "TBD",
+      "venue": "At Syracuse",
+      "court": null,
+      "officials": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+      "complimentary_tickets": 80
+    },
+    "rights_holder_home": null,
+    "terms": {
+      "cancellation_fee_raw": null,
+      "force_majeure_raw": null,
+      "guarantee_raw": "90,000"
+    },
+    "signatures": [],
+    "extraction": {
+      "method": "tesseract OCR at 200 dpi + field regexes",
+      "pages": 4,
+      "vision_check": [
+        "game.date_raw",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "signatures[].name",
+        "signatures[].title",
+        "signatures[].date_raw"
+      ],
+      "notes": "OCR is the only machine path on these scans; every field in vision_check must be confirmed against a rendered page before the value is trusted.",
+      "machine_read": [
+        "source_file",
+        "document_type",
+        "sport",
+        "parties",
+        "home_school",
+        "visitor_school",
+        "game.date_raw",
+        "game.date_iso",
+        "game.time",
+        "game.venue",
+        "game.court",
+        "game.officials",
+        "game.complimentary_tickets",
+        "rights_holder_home",
+        "terms.cancellation_fee_raw",
+        "terms.force_majeure_raw",
+        "terms.guarantee_raw"
+      ],
+      "vision_verified": {
+        "parties": {
+          "ocr": [
+            "Syracuse University",
+            "Binghamton University"
+          ],
+          "verified": [
+            "Syracuse University",
+            "Binghamton University"
+          ],
+          "note": "verified, no misread"
+        },
+        "home_school": {
+          "ocr": "Syracuse University",
+          "verified": "Syracuse University",
+          "note": "verified, no misread"
+        },
+        "visitor_school": {
+          "ocr": "Binghamton University",
+          "verified": "Binghamton University",
+          "note": "verified, no misread"
+        },
+        "game.date_raw": {
+          "ocr": "DECEMBER 22nd, 2026",
+          "verified": "DECEMBER 22nd, 2026",
+          "note": "verified, no misread"
+        },
+        "game.time": {
+          "ocr": "TBD",
+          "verified": "TBD",
+          "note": "verified, no misread"
+        },
+        "game.venue": {
+          "ocr": "At Syracuse",
+          "verified": "At Syracuse",
+          "note": "verified, no misread"
+        },
+        "game.court": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "game.officials": {
+          "ocr": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+          "verified": "The officials for the contest shall be assigned by The Atlantic Coast Conference.",
+          "note": "verified, no misread"
+        },
+        "game.complimentary_tickets": {
+          "ocr": 80,
+          "verified": 80,
+          "note": "verified, no misread"
+        },
+        "terms.cancellation_fee_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.force_majeure_raw": {
+          "ocr": null,
+          "verified": null,
+          "note": "verified, no misread"
+        },
+        "terms.guarantee_raw": {
+          "ocr": "90,000",
+          "verified": "90,000",
+          "note": "prior value 500,000 was a money misread; the 400-dpi cropped vision read of clause 4.a shows $90,000 for this game (the figure is underlined in the scan), matching the 2025 sibling's verified $90,000"
+        },
+        "signatures": {
+          "ocr": [],
+          "verified": "see signatures block"
+        }
+      },
+      "handwritten_annotations": [],
+      "redacted": [],
+      "home_visitor_evidence": "PLACE is printed \"At Syracuse\" and the VISITING TEAM receives the flat guarantee, so Syracuse hosts",
+      "template": "Syracuse University Men's Basketball Agreement (2026-27) - table layout (DATE/PLACE/TIME); no signature block in this scan",
+      "money_note": "clause 4.a: the VISITING TEAM will receive a flat guarantee of $90,000 for this game (vision-verified at 400 dpi; the prior 500,000 reading was a misread, and the 2025 sibling likewise prints $90,000); clause 5.b: the HOME TEAM will provide 80 complimentary tickets for the VISITING TEAM",
+      "date_note": "the ordinal suffix in DECEMBER 22nd, 2026 is kept in date_raw as printed; date_iso strips it",
+      "agreement_date": "entered into the 14th day of April 2026"
+    }
+  }
+]
