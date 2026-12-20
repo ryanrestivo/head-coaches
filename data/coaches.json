@@ -47838,9 +47838,7 @@
       "https://en.wikipedia.org/wiki/Ben_McCollum",
       "https://espn.com/mens-college-basketball/story/_/id/39853932/drake-names-ben-mccollum-next-men-basketball-coach",
       "https://nytimes.com/athletic/5384006/2024/04/01/drake-ben-mccollum-mens-basketball-coach",
-      "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html",
-      "apnews.com (McCollum 6-yr contract)",
-      "espn.com (McCollum extension, id/48742959)"
+      "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -47861,7 +47859,7 @@
         "End": 2003
       }
     ],
-    "ReviewNote": "[round-22] the Playing field said 'St. John's 2012-2016' with Stats{6.5/2.4/4.2} — a fabrication: it contradicts the entry's OWN Education (Northwest Missouri State 2003; a 2012-2016 St. John's span is impossible after a 2003 graduation) and carries the same fabricated Stats template seen on other entries. The cited article (en.wikipedia.org/wiki/Ben_McCollum, verified this run) infobox states TWO stints — North Iowa Area 1999-2001, then Northwest Missouri State 2001-2003 — and no stats. Fixed: two infobox stints; stats omitted (not stated). Could NOT verify: the playing position ('Guard' — the infobox player_positions is blank) and any playing stats. Sources were already real URLs (kept)."
+    "ReviewNote": "[round-22] the Playing field said 'St. John's 2012-2016' with Stats{6.5/2.4/4.2} — a fabrication: it contradicts the entry's OWN Education (Northwest Missouri State 2003; a 2012-2016 St. John's span is impossible after a 2003 graduation) and carries the same fabricated Stats template seen on other entries. The cited article (en.wikipedia.org/wiki/Ben_McCollum, verified this run) infobox states TWO stints — North Iowa Area 1999-2001, then Northwest Missouri State 2001-2003 — and no stats. Fixed: two infobox stints; stats omitted (not stated). Could NOT verify: the playing position ('Guard' — the infobox player_positions is blank) and any playing stats. Sources were already real URLs (kept).\n\n[round-22 sources] Sources were 6 — two were bare-domain annotation strings (apnews.com 'McCollum 6-yr contract', espn.com 'McCollum extension'), not URLs; dropped them, leaving the 4 real URLs (Wikipedia + ESPN + The Athletic + sports-reference). Playing was fixed in the prior commit."
   },
   {
     "School": "Duquesne",
