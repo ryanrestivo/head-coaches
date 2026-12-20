@@ -47857,18 +47857,19 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "North Iowa Area",
         "Position": "Guard",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 1999,
+        "End": 2001
+      },
+      {
+        "Team": "Northwest Missouri State",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2003
       }
-    ]
+    ],
+    "ReviewNote": "[round-22] the Playing field said 'St. John's 2012-2016' with Stats{6.5/2.4/4.2} — a fabrication: it contradicts the entry's OWN Education (Northwest Missouri State 2003; a 2012-2016 St. John's span is impossible after a 2003 graduation) and carries the same fabricated Stats template seen on other entries. The cited article (en.wikipedia.org/wiki/Ben_McCollum, verified this run) infobox states TWO stints — North Iowa Area 1999-2001, then Northwest Missouri State 2001-2003 — and no stats. Fixed: two infobox stints; stats omitted (not stated). Could NOT verify: the playing position ('Guard' — the infobox player_positions is blank) and any playing stats. Sources were already real URLs (kept)."
   },
   {
     "School": "Duquesne",
