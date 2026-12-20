@@ -12744,16 +12744,17 @@
       {
         "Team": "Oral Roberts",
         "Position": "Forward",
-        "Start": 1983,
-        "End": 1987,
-        "Stats": {
-          "PPTS": 10.0,
-          "PGR": 3.0,
-          "APGS": 3.0
-        },
-        "Notes": "Oral Roberts (1983-84) + Alabama (1984-87); 3x NCAA Sweet Sixteen"
+        "Start": "1983",
+        "End": "1984"
+      },
+      {
+        "Team": "Alabama",
+        "Position": "Forward",
+        "Start": "1984",
+        "End": "1987"
       }
-    ]
+    ],
+    "ReviewNote": "[round-22] the Playing field carried ONE composite 'Oral Roberts' row spanning 1983-1987 with an unverified Stats{10.0/3.0/3.0} and a '3x NCAA Sweet Sixteen' honor. The cited article (en.wikipedia.org/wiki/Mark_Gottfried, verified this run) has NO playing-career section; its infobox states TWO stints — Oral Roberts 1983-1984, then Alabama 1984-1987. Fixed: split into the two infobox stints; the unverified stats were omitted (the article states none); the 'Sweet Sixteen' honor was removed (a coaching accomplishment, not a playing one). Could NOT verify from the cited article: the playing position ('Forward'), any playing stats, and the Education row (Alabama 1987, Communications degree — the infobox education field is blank); those were left as-is. Sources were already 5 real URLs (kept)."
   },
   {
     "School": "Charlotte",
