@@ -40026,18 +40026,13 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "Maryland",
         "Position": "Guard",
-        "Start": 2015,
-        "End": 2019,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 1992,
+        "End": 1996
       }
-    ]
+    ],
+    "ReviewNote": "[round-23] the Playing field said \"St. John's 2015-2019\" with Stats{6.5/2.4/4.2} — a fabrication: the cited article (en.wikipedia.org/wiki/Duane_Simpkins, verified this run) infobox states ONE stint, Maryland 1992-1996, and no stats. Fixed: Playing = Maryland 1992-1996 (stats omitted, not stated). Could NOT verify: the playing position ('Guard' — the infobox player_positions is blank) and the Education (the entry is []; the infobox education is blank); kept as-is. Sources were already 4 real URLs (kept)."
   },
   {
     "School": "Arkansas St.",
