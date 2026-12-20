@@ -19014,7 +19014,6 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Nate_Oats_(basketball)",
       "http://ubbulls.com/sports/mbkb/2014-15/releases/20150409blnaj3",
       "http://ubbulls.com/sports/mbkb/2015-16/releases/20160518me5frl",
       "http://www.buffalonews.com/20130619/ub_hoops_hires_oats_as_assistant.html",
@@ -19029,18 +19028,13 @@
     },
     "Playing": [
       {
-        "Team": "Oklahoma State",
+        "Team": "Maranatha Baptist",
         "Position": "Guard",
-        "Start": 1995,
-        "End": 1999,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.0,
-          "APGS": 3.8
-        },
-        "Notes": "4 years at Oklahoma State"
+        "Start": 1993,
+        "End": 1997
       }
-    ]
+    ],
+    "ReviewNote": "[round-22] the Playing field said 'Oklahoma State 1995-1999' with Stats{5.2/2.0/3.8} — contradicted by the entry's OWN Education (Maranatha Baptist 1997) and by the cited article. The article cited in Sources[0] ('Nate_Oats_(basketball)') is a dead link; the resolving article is 'Nate_Oats' (already present in Sources, verified this run), whose infobox states Maranatha Baptist 1993-1997 and no stats. Fixed: Playing = Maranatha Baptist 1993-1997 (stats omitted, not stated); the dead Sources[0] was dropped (the real article was already listed). Could NOT verify: the playing position ('Guard' — the infobox player_positions is blank) and any playing stats. The four pre-existing hire-release/news Sources were kept."
   },
   {
     "School": "Appalachian St.",
