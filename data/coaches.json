@@ -55895,9 +55895,7 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Ben_McCollum",
       "https://storage.googleapis.com/hawkeyesports-prod/2025/11/12/HbX2EHHnhWz2anmxkY9lIaZsN9vW2R4dDX9v3nIw.pdf",
-      "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html",
-      "apnews.com (McCollum 6-yr contract)",
-      "espn.com (McCollum extension, id/48742959)"
+      "https://sports-reference.com/cbb/coaches/ben-mccollum-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -55906,18 +55904,19 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "North Iowa Area",
         "Position": "Guard",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 1999,
+        "End": 2001
+      },
+      {
+        "Team": "Northwest Missouri State",
+        "Position": "Guard",
+        "Start": 2001,
+        "End": 2003
       }
-    ]
+    ],
+    "ReviewNote": "[round-22] sibling sweep — same fabricated 'St. John's 2012-2016 Stats{6.5,2.4,4.2}' block as the 2024 entry, impossible after his own Northwest Missouri State 2003 graduation. Fixed to the infobox truth (North Iowa Area 1999-2001 + Northwest Missouri State 2001-2003; no stats stated). Sources trimmed 5 to 3 — dropped two bare-domain annotation strings (apnews.com, espn.com); kept the Wikipedia article + the Hawkeyes PDF + the coaching record. Could NOT verify: the playing position and any playing stats."
   },
   {
     "School": "La Salle",
