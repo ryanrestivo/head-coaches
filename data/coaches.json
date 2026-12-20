@@ -47053,18 +47053,13 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "Hanover",
         "Position": "Forward",
-        "Start": 2004,
-        "End": 2008,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 1995,
+        "End": 1999
       }
-    ]
+    ],
+    "ReviewNote": "[round-23] the Playing field said \"St. John's 2004-2008\" with Stats{12.5/4.8/2.5} — a fabrication: the cited article (en.wikipedia.org/wiki/Micah_Shrewsberry, verified this run) infobox states ONE stint, Hanover 1995-1999, and no stats; the entry's OWN Education (Hanover 1999) also corroborates Hanover, not St. John's. Fixed: Playing = Hanover 1995-1999 (stats omitted, not stated). Could NOT verify: the playing position ('Forward' — the infobox player_positions is blank) and the Education degree ('Physical Education' — the infobox education is blank); kept as-is. Sources were already 4 real URLs (kept)."
   },
   {
     "School": "Portland",
