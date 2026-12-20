@@ -48034,20 +48034,8 @@
       "https://goeags.com/news/2024/4/12/mens-basketball-dan-monson-named-mens-basketballs-head-coach.aspx"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2013,
-        "End": 2017,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-23] the Playing field said \"St. John's 2013-2017\" with Stats{12.5/4.8/2.5} — a fabrication (a 1961-born coach cannot be a 2013-2017 college player). The cited article (en.wikipedia.org/wiki/Dan_Monson, verified this run) states via an infobox editor comment 'Did not play college basketball; played football instead' AND the body 'played college football ... as a receiver for the Idaho Vandals' — he played FOOTBALL, not basketball. Fixed: Playing = [] (the article states no basketball playing career). The Education (Idaho 1985) matches the infobox 'Idaho (1985)' — kept. Sources were already 3 real URLs (kept)."
   },
   {
     "School": "Florida A&M",
