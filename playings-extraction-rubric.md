@@ -5,6 +5,61 @@ Extract college playing career data for each head coach from Wikipedia, sports-r
 
 ---
 
+## Accuracy rounds — how we detect and fix fabricated entries (the procedure)
+
+The seed data's `Playing` field is systematically fabricated (11 of 15 samples carried
+the invented template in rounds 2-3, and every round since has found it or a close
+relative). This section is the rulebook for an accuracy round; the round-by-round
+sections below are the case law and evidence. Work the steps in order.
+
+**Step 1 — Join, don't guess.** Join on `(Coach Name, Year)`; the CSV is ground truth
+for the join. Fetch the article the ENTRY ITSELF cites — not a bare-title guess. A bare
+title can be a disambig page, a no-article redirect, or a different person; resolve
+titles with the opensearch API before declaring an entry unfetchable, and check BOTH the
+bare and `(basketball)` variants before dropping either.
+
+**Step 2 — Detect the fabrication.** A `Playing` block is fabricated when ANY of these
+hold (structure is the signal, not any single number):
+- a `Stats:{PPTS,PGR,APGS}` sub-object — the invented template (round 19: it also sits
+  on entries whose years are NOT age-impossible);
+- impossible years — a span the coach's age cannot contain: far-future (2049+, 2070+),
+  before birth, or after the entry's OWN Education graduation year (check `birth_date`
+  AND the Education year; rounds 10, 22);
+- a school that contradicts the entry's OWN Education/Background (round 22);
+- the same template copy-pasted across coaches — identical stat values + the same wrong
+  school under different `(name, year)` entries (round 22);
+- a composite team string ("Detroit Mercy + Lamar"), a family member's career attributed
+  to the subject (round 18), or a sport that is not basketball — the article states the
+  subject played baseball/football, so there is NO basketball `Playing` (round 23).
+
+**Step 3 — Fix to the article's truth. Never invent, never extrapolate.**
+- `Playing`: rebuild from the infobox `player_years1/2/3` + `player_team1/2/3` — read
+  EVERY stint (overseas / semi-pro count, round 16/21). Where the article states NO
+  basketball playing career (blank player fields + a "did not play" editor comment, or a
+  different sport), set `Playing` to `[]` + a ReviewNote — a verified-empty is a result,
+  not a miss (round 13/23). Where it states years but no stats, keep the years and omit
+  `Stats`. Where it states a school but no years (`player_years = ?`), keep the school
+  with `Start`/`End` null (round 7). An alma mater is not a playing career (round 21).
+- `Sources`: ≤5 REAL URLs actually read. Drop dead links, bare-domain annotation strings
+  ("espn.com (Gates extension, ...)"), scheme-less duplicates, and articles about a
+  different person (round 7/22). A dead cited title whose real title is already listed →
+  drop the dead one, do not add a duplicate (round 22).
+- `Education`: the infobox `education` beats a bare-string value; an unstated year/degree
+  becomes `null` while the stated school stays (round 10/12).
+- `Honors`: college awards/records only — no prose, no sources, no coaching honors
+  mislabeled as playing (round 14/22). Post-college pro lines go in `Notes` (round 11).
+- `ReviewNote`: APPEND, check first — never blind-overwrite. State what was wrong, what
+  was fixed, and what could NOT be verified (round 3/4).
+
+**Step 4 — Verify + sweep.** `python3 -m json.tool` valid; ONE commit per coach (label
+"Year School Coach Name"), author `Ryan Restivo <ryan.restivo@gmail.com>`; push and
+confirm `local HEAD == origin/<branch>`; STOP on any failure. Then sweep every other
+`(name, year)` entry carrying the same Coach Name for the same block — the sibling sweep
+(round 13/20). Name over-cap / judgment-call trims for Ryan instead of forcing a drop of
+a real source (round 22).
+
+---
+
 ## Schema
 
 ```json
@@ -523,3 +578,21 @@ If the coach played at multiple schools:
     the infobox's two stints (Oral Roberts 1983-84, Alabama 1984-87) — one
     row per school (round 18) — plus a COACHING honor ("3x NCAA Sweet
     Sixteen") mislabeled inside a Playing block.
+- Round 23 (Pastner, Dambrot, Shrewsberry, Simpkins, Monson):
+  - A `Playing` block can be a DIFFERENT SPORT, not basketball: Dambrot's
+    article states he played BASEBALL (third base) at Akron, and Monson's
+    infobox editor comment states "Did not play college basketball; played
+    football instead" (the body: football receiver at Idaho) — neither has
+    a basketball `Playing` → `[]` + a ReviewNote (not a fillable stint). A
+    verified-empty is a result, not a miss (round 13).
+  - The entry's OWN Education school corroborates the infobox `player_team`
+    against a fabricated block (Pastner's Education Arizona vs "Creighton";
+    Shrewsberry's Education Hanover vs "St. John's") — cross-check the
+    Education against the infobox before fixing.
+  - A bare-domain annotation Source duplicating a real URL already listed
+    ("unlvrebels.com (Pastner UNLV bio, 4019)" vs the real unlvrebels.com
+    URL) → drop the annotation in the SAME commit as the Playing fix (the
+    round-22 dedupe rule).
+  - Name, don't force: Dambrot's Sources are 6 real URLs (one over the ≤5
+    cap) — all real, so NOT trimmed on an unverifiable "which to drop"
+    assumption; named for Ryan (the round-22 rule).
