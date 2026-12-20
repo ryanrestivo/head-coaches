@@ -1,0 +1,246 @@
+{
+  "generated_date": "2026-12-09",
+  "total_coaches": 3,
+  "source": "PDF contracts in contracts/ directory",
+  "coaches": [
+    {
+      "name": "Levell Sanders",
+      "title": "Head Men's Basketball Coach",
+      "school": "Binghamton University",
+      "term_start": "April 9, 2026",
+      "term_end": "March 31, 2029",
+      "annual_salary": "$361,691",
+      "vehicle_allowance": "$6,000",
+      "bonus_terms": [
+        {
+          "type": "NCAA Eligibility (90-99%)",
+          "amount": "$2,500"
+        },
+        {
+          "type": "NCAA Eligibility (100%)",
+          "amount": "$3,500",
+          "note": "Max $3,500"
+        },
+        {
+          "type": "Retention (90-99%)",
+          "amount": "$2,500"
+        },
+        {
+          "type": "Retention (100%)",
+          "amount": "$3,500",
+          "note": "Max $3,500"
+        },
+        {
+          "type": "4-year APR (960+)",
+          "amount": "$3,000"
+        },
+        {
+          "type": "4-year APR (975+)",
+          "amount": "$5,000",
+          "note": "Max $5,000"
+        },
+        {
+          "type": "Team GPA ≥ 3.0",
+          "amount": "$5,000"
+        },
+        {
+          "type": "20-win season",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Conference Coach of Year",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Regular season conference champs",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Conference Tourney Champs/NCAA Automatic Qual",
+          "amount": "$10,000"
+        },
+        {
+          "type": "NIT post-season",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Each NIT post-season win",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Each win over Top 25 opponent",
+          "amount": "$2,500"
+        }
+      ]
+    },
+    {
+      "name": "James A. Ferry",
+      "title": "Head Men's Basketball Coach",
+      "school": "UMBC",
+      "term_start": "April 15, 2026",
+      "term_end": "April 14, 2030",
+      "annual_salary": "$435,000",
+      "salary_schedule": [
+        {
+          "period": "April 15, 2026 - April 14, 2027",
+          "amount": "$435,000"
+        },
+        {
+          "period": "April 15, 2027 - April 14, 2028",
+          "amount": "$440,000"
+        },
+        {
+          "period": "April 15, 2028 - April 14, 2029",
+          "amount": "$445,000"
+        },
+        {
+          "period": "April 15, 2029 - April 14, 2030",
+          "amount": "$450,000"
+        }
+      ],
+      "vehicle_allowance": "$6,000",
+      "bonus_terms": [
+        {
+          "type": "Conference Regular Season",
+          "amount": "$10,000"
+        },
+        {
+          "type": "NCAA Tournament Appearance",
+          "amount": "$15,000"
+        },
+        {
+          "type": "NCAA Tournament - Round of 32",
+          "amount": "$25,000"
+        },
+        {
+          "type": "NCAA Tournament - Sweet 16",
+          "amount": "$25,000"
+        },
+        {
+          "type": "NCAA Tournament - Elite 8",
+          "amount": "$25,000"
+        },
+        {
+          "type": "NCAA Tournament - Final Four",
+          "amount": "$25,000"
+        },
+        {
+          "type": "NCAA Tournament - Championship",
+          "amount": "$25,000"
+        },
+        {
+          "type": "Conference Coach of the Year",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Guarantee Game Win ($50K+ payout)",
+          "amount": "$2,500 per win"
+        },
+        {
+          "type": "Academic APR = 1,000",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Retention Bonus Pool",
+          "amount": "$25,000 per year"
+        },
+        {
+          "type": "Attendance Bonus Pool",
+          "amount": "$12,500"
+        },
+        {
+          "type": "Conference Tourney/20-wins",
+          "amount": "2 additional contract years ($15K salary increase each)"
+        },
+        {
+          "type": "Annual Budget Allocation",
+          "amount": "$10,000"
+        }
+      ]
+    },
+    {
+      "name": "Chris Markwood",
+      "title": "Head Men's Basketball Coach",
+      "school": "University of Maine",
+      "term_start": "January 1, 2025",
+      "term_end": "June 30, 2030",
+      "annual_salary": "$200,000",
+      "salary_schedule": [
+        {
+          "period": "FY25 (Jan 1, 2025-June 30, 2025)",
+          "amount": "$200,000"
+        },
+        {
+          "period": "FY26 (July 1, 2025-June 30, 2026)",
+          "amount": "$215,000"
+        },
+        {
+          "period": "FY27 (July 1, 2026-June 30, 2027)",
+          "amount": "$230,000"
+        },
+        {
+          "period": "FY28 (July 1, 2027-June 30, 2028)",
+          "amount": "$245,000"
+        },
+        {
+          "period": "FY29 (July 1, 2028-June 30, 2029)",
+          "amount": "$260,000"
+        },
+        {
+          "period": "FY30 (July 1, 2029-June 30, 2030)",
+          "amount": "$275,000"
+        }
+      ],
+      "bonus_terms": [
+        {
+          "type": "Conference Regular Season",
+          "amount": "$10,000"
+        },
+        {
+          "type": "NCAA Tournament Appearance",
+          "amount": "$15,000"
+        },
+        {
+          "type": "NCAA Tournament - Round of 32",
+          "amount": "$25,000"
+        },
+        {
+          "type": "NCAA Tournament - Sweet 16",
+          "amount": "$25,000"
+        },
+        {
+          "type": "NCAA Tournament - Final Four",
+          "amount": "$25,000"
+        },
+        {
+          "type": "NCAA Tournament - Championship",
+          "amount": "$25,000"
+        },
+        {
+          "type": "Academic APR = 1,000",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Retention Bonus Pool",
+          "amount": "$25,000 per year"
+        },
+        {
+          "type": "Attendance Bonus Pool",
+          "amount": "$12,500"
+        },
+        {
+          "type": "Conference Coach of Year (AP COY/Naismith Award)",
+          "amount": "$5,000"
+        },
+        {
+          "type": "Guarantee Game Win ($50K+ payout)",
+          "amount": "$2,500 per win"
+        },
+        {
+          "type": "Team Bonus - America East Title/20 wins",
+          "amount": "2 additional contract years ($15K salary increase each)"
+        }
+      ]
+    }
+  ]
+}
