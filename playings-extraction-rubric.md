@@ -495,3 +495,31 @@ If the coach played at multiple schools:
   - When the entry's stats are placeholder em-dash strings ("— (no
     stats)"), the split fix omits the stat keys entirely — never leave
     the placeholders behind.
+- Round 22 (Gottfried, Oats, Gates, McCollum, Bennett):
+  - The SAME fabricated Stats template can be copy-pasted across different
+    coaches: McCollum 2012-2016 and Bennett 2070-2074 BOTH carried
+    "St. John's ... Stats{PPTS:6.5, PGR:2.4, APGS:4.2} ... 4 years at St.
+    Johns". Identical stat values + the same wrong school under different
+    (name, year) entries = one fabrication template; each entry is still
+    fixed individually from ITS OWN cited article.
+  - The entry's OWN Education graduation year is an impossibility check
+    alongside `birth_date` (round 10): McCollum's "St. John's 2012-2016"
+    is impossible after his own Education's Northwest Missouri State 2003
+    graduation.
+  - School/Year can be CORRECT while `Playing` is fabricated: Bennett's
+    infobox confirms the entry (current_team Arizona State, 2026-present;
+    Saint Mary's 2001-2026) — only the Playing field was fake. Verify the
+    whole entry; never assume the CSV-derived School/Year is wrong just
+    because Playing is.
+  - A dead cited wiki title whose REAL title is already in Sources → drop
+    the dead one, do not add a duplicate (Oats: "Nate_Oats_(basketball)"
+    dead; "Nate_Oats" already listed).
+  - `Sources` can carry a DIFFERENT coach's page (Gates: a gophersports.com
+    "Armon Gates" roster page), a wedding-inspiration blog (blackbride.com),
+    and bare-domain annotation strings — trim to ≤5 real URLs (Gates went
+    10 → 5). A same-surname different-person page is the round-7 Ingelsby
+    class.
+  - A composite row fix (Gottfried): one "Oral Roberts 1983-1987" row vs
+    the infobox's two stints (Oral Roberts 1983-84, Alabama 1984-87) — one
+    row per school (round 18) — plus a COACHING honor ("3x NCAA Sweet
+    Sixteen") mislabeled inside a Playing block.
