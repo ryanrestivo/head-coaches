@@ -60555,18 +60555,19 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "Mesa Community College",
         "Position": "Guard",
-        "Start": 2070,
-        "End": 2074,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 1980,
+        "End": 1982
+      },
+      {
+        "Team": "UC San Diego",
+        "Position": "Guard",
+        "Start": 1983,
+        "End": 1985
       }
-    ]
+    ],
+    "ReviewNote": "[round-22] the Playing field said 'St. John's 2070-2074' — impossible FUTURE years (the strongest fabrication signal) with Stats{6.5/2.4/4.2}, the same template as other entries. The cited article (en.wikipedia.org/wiki/Randy_Bennett, verified this run) infobox states TWO stints — Mesa Community College 1980-1982, then UC San Diego 1983-1985 (position Guard) — and confirms the entry's School/Year (current_team Arizona State, 2026-present; Saint Mary's 2001-2026). Fixed: two infobox stints; stats omitted (not stated); position Guard (stated by the infobox). Could NOT verify: the Education graduation year (UC San Diego 1986 — the infobox education is blank; the infobox playing span ends 1985); left as-is. Sources were already real URLs (kept, incl. thesundevils.com corroborating the Arizona State entry)."
   },
   {
     "School": "Ball St.",
