@@ -7835,20 +7835,8 @@
       "Extras": "7-yr contract: ~$1M/yr; prior: Akron $600K (2016)",
       "Sources": "beaconjournal.com (contract details), post-gazette.com (salary details), sportskeeda.com (contract details)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.5,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-23] the Playing field said 'Creighton 2010-2014' with Stats{5.2/2.5/4.5} — a fabrication (a 1958-born coach cannot be a 2010-2014 college player). The cited article (en.wikipedia.org/wiki/Keith_Dambrot, verified this run) states he played BASEBALL (third base) on the Akron Zips — not basketball — and that his father Sid Dambrot and uncle Irwin Dambrot played basketball (not the subject). Fixed: Playing = [] (the article states no basketball playing career). The Education (Akron 1982) matches the infobox \"Akron ('82)\" — kept. Named, not forced: the Sources are 6 real URLs (one over the <=5 cap) — not trimmed; your call which to drop."
   },
   {
     "School": "Eastern Washington",
