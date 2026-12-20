@@ -20011,39 +20011,31 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Dennis_Gates_(basketball)",
+      "https://en.wikipedia.org/wiki/Dennis_Gates",
       "https://abc17news.com/news/2025/03/20/mizzou-falls-victim-to-an-upset-season-comes-to-an-close-in-first-round-of-ncaa-tournament/",
-      "https://blackbride.com/inspiration/modern-upscale-san-francisco-wedding/",
       "https://ftw.usatoday.com/2017/01/grayson-allen-duke-shove-florida-state-coach-loose-ball-video",
-      "https://gophersports.com/sports/mens-basketball/roster/coaches/armon-gates/3782",
       "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx",
-      "en.wikipedia.org/wiki/Dennis_Gates",
-      "espn.com (Gates extension, /35831726)",
-      "sports-reference.com/cbb/players/dennis-gates-1.html",
-      "calbears.com (Gates bio, 208187367)"
+      "https://sports-reference.com/cbb/players/dennis-gates-1.html"
     ],
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
         "Team": "California",
         "Position": "Guard",
-        "Start": "1999",
+        "Start": "1998",
         "End": "2002",
-        "Points": "3.8 PPG (114 games, 4 seasons)",
-        "Rebounds": "1.2 RPG",
-        "Assists": "1.3 APG",
         "Honors": [
-          "California 1999-2002 (4 seasons, Pac-10), 3.8 PPG (114 games), 1.2 RPG, 1.3 APG",
-          "1999 NIT championship (Cal); NCAA Tournament 2001, 2002; Pete Newell Award (best defensive player, 2002); Pac-10 Medal (2002); Most Inspirational Player (2001)",
-          "Then coaching (Marquette, Florida St., Missouri, etc.)",
-          "Sources: sports-reference.com/cbb/players/dennis-gates-1.html; calbears.com (Gates bio, 208187367)"
-        ]
+          "Two-time first-team All-Academic selection (Pac-10)",
+          "Member of Cal's 2002 NCAA tournament team"
+        ],
+        "Notes": "Graduated in three years; played his senior season as a master's degree candidate."
       }
     ],
     "Compensation": {
       "AnnualSalary": "$550K/yr (Cleveland State, highest-paid in Horizon League)",
       "Extras": "6-yr deal (2021), est. $3.2M total; prior 5-yr (2019)"
-    }
+    },
+    "ReviewNote": "[round-22] the Playing field said 'California 1999-2002' with unverified numbers (3.8 PPG / 114 games / 1.2 RPG / 1.3 APG) and an honors list (1999 NIT championship, Pete Newell Award, Pac-10 Medal, 'Most Inspirational') that the cited article does not state. The article's Playing-career section (verified this run) states: California, a two-time first-team All-Academic selection (Pac-10), graduated in three years (senior season as a master's degree candidate), and a member of Cal's 2002 NCAA tournament team; the infobox states California 1998-2002. Fixed: years corrected to 1998-2002; the unverified stat keys were omitted; honors trimmed to the two stated ones. Sources trimmed from 10 to 5 — dropped the dead '(basketball)' wiki title, a blackbride.com wedding-inspiration link, a gophersports.com 'Armon Gates' page (a different coach), and two bare-domain annotation strings (espn.com, calbears.com); kept the verified Wikipedia article + the four pre-existing real article URLs. Could NOT verify: the Education degree ('B.A. Sociology' — the article states 'graduated in three years' but no major; the infobox education is blank) and the playing position; left as-is."
   },
   {
     "School": "Elon",
