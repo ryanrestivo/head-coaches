@@ -38635,16 +38635,11 @@
       "Missouri: 2022-23 NCAA round of 32 (first SEC Tournament semifinals in program history); 2024-25 and 2025-26 NCAA Tournaments (round of 64) (Mizzou official + Wikipedia + SR)"
     ],
     "Sources": [
-      "https://mutigers.com/staff/dennis-gates",
-      "https://mutigers.com/news/2022/03/22/dennis-gates-named-mizzou-mens-basketball-head-coach",
-      "https://csuvikings.com/news/2022/3/22/3_22_2022_1912",
       "https://en.wikipedia.org/wiki/Dennis_Gates",
+      "https://mutigers.com/news/2022/03/22/dennis-gates-named-mizzou-mens-basketball-head-coach",
       "https://www.sports-reference.com/cbb/coaches/dennis-gates-1.html",
-      "https://csuvikings.com/news/2019/7/26/7_26_2019_1640.aspx",
-      "en.wikipedia.org/wiki/Dennis_Gates",
-      "espn.com (Gates extension, /35831726)",
-      "sports-reference.com/cbb/players/dennis-gates-1.html",
-      "calbears.com (Gates bio, 208187367)"
+      "https://csuvikings.com/news/2022/3/22/3_22_2022_1912",
+      "https://mutigers.com/staff/dennis-gates"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -38655,19 +38650,16 @@
       {
         "Team": "California",
         "Position": "Guard",
-        "Start": "1999",
+        "Start": "1998",
         "End": "2002",
-        "Points": "3.8 PPG (114 games, 4 seasons)",
-        "Rebounds": "1.2 RPG",
-        "Assists": "1.3 APG",
         "Honors": [
-          "California 1999-2002 (4 seasons, Pac-10), 3.8 PPG (114 games), 1.2 RPG, 1.3 APG",
-          "1999 NIT championship (Cal); NCAA Tournament 2001, 2002; Pete Newell Award (best defensive player, 2002); Pac-10 Medal (2002); Most Inspirational Player (2001)",
-          "Then coaching (Marquette, Florida St., Missouri, etc.)",
-          "Sources: sports-reference.com/cbb/players/dennis-gates-1.html; calbears.com (Gates bio, 208187367)"
-        ]
+          "Two-time first-team All-Academic selection (Pac-10)",
+          "Member of Cal's 2002 NCAA tournament team"
+        ],
+        "Notes": "Graduated in three years; played his senior season as a master's degree candidate."
       }
-    ]
+    ],
+    "ReviewNote": "[round-22] sibling sweep — same fabricated Playing block as the 2019 entry (California 1999-2002 with unverified 3.8 PPG / 114 games / 1.2 RPG / 1.3 APG and an honors list the cited article does not state). Fixed to the infobox truth (California 1998-2002; two-time first-team All-Academic Pac-10; 2002 NCAA tournament team; graduated in three years, senior season as a master's candidate). Sources trimmed 10 to 5 — dropped a scheme-less duplicate wiki link, an espn.com and a calbears.com bare-domain annotation, a bare sports-reference players URL, and the 2019 csuvikings item (least relevant to this 2022 Missouri entry); kept the verified Wikipedia article + the Mizzou hire release + the coaching record + the 2022 Cleveland State item + the Mizzou staff bio. Could NOT verify: the Education degree and the playing position."
   },
   {
     "School": "Nebraska Omaha",
