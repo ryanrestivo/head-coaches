@@ -1249,23 +1249,20 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 2013,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 6.2,
-          "PGR": 2.8,
-          "APGS": 3.1
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Ithaca",
+        "Position": null,
+        "Start": 1996,
+        "End": 2000,
+        "Stats": null,
+        "Notes": null
       }
     ],
     "Compensation": {
       "AnnualSalary": "$541,135 (FY2025, Drexel)",
       "Extras": "$496K (FY2021) → $531K (FY2022) → $506K (FY2023) → $515K (FY2024) → $541K (FY2025); 11th highest-paid Drexel employee; prior: Miami (assistant)",
       "Sources": "990finder.civildefenseinstitute.org (990 filings), thetriangle.org (salary details), furp.org (990 details)"
-    }
+    },
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Ithaca — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "George Washington",
