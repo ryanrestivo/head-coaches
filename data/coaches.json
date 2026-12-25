@@ -59897,19 +59897,23 @@
       "https://woffordterriers.com/sports/mens-basketball/roster/coaches/kevin-giltner/1438"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Wofford (2025-26) — 19-13, No. 2 seed in SoCon Tournament, 0 NCAA, 0 SoCon title; as Wofford player (2008-12) — 5-time SoCon champion; the program won SoCon titles + NCAA in 2014-15 (#12 seed) & 2018-19 (7-seed, 2nd round) under prior coaches (Wikipedia + Wofford official).",
+    "ReviewNote": "Postseason: as HC at Wofford (2025-26) — 19-13, No. 2 seed in SoCon Tournament, 0 NCAA, 0 SoCon title; as Wofford player (2008-12) — 5-time SoCon champion; the program won SoCon titles + NCAA in 2014-15 (#12 seed) & 2018-19 (7-seed, 2nd round) under prior coaches (Wikipedia + Wofford official).\n\n[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2069-2073 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox; the cited article is this coach's (current_team Wofford matches the entry); position/stats null where the article states none.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2069,
-        "End": 2073,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Wofford",
+        "Position": null,
+        "Start": 2008,
+        "End": 2012,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Keflavík",
+        "Position": null,
+        "Start": 2012,
+        "End": 2013,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
