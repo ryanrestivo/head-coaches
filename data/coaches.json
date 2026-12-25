@@ -55646,23 +55646,19 @@
       "https://en.wikipedia.org/wiki/Darian_DeVries"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Indiana (2025-26) — 18-14 (9-11 Big Ten), Big Ten tournament Second Round, 0 NCAA, 0 Big Ten title (SR + IU).",
+    "ReviewNote": "Postseason: as HC at Indiana (2025-26) — 18-14 (9-11 Big Ten), Big Ten tournament Second Round, 0 NCAA, 0 Big Ten title (SR + IU).\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists Northern Iowa — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Compensation": {
       "AnnualSalary": "$550K base + $3.7M supplemental (2025-26) -> $4.1M supplemental (2029-30); 6-yr $27M deal",
       "Extras": "6-yr $27M (through 2030-31); $550K base + $3.7M supplemental (+$100K/yr); signing bonus $50K + $25K moving; buyout back $10M (decreasing); Indiana paid his $4.6M WVU buyout"
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 2003,
-        "End": 2007,
-        "Stats": {
-          "PPTS": 12.8,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Northern Iowa",
+        "Position": null,
+        "Start": 1994,
+        "End": 1998,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
