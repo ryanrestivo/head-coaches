@@ -10748,19 +10748,23 @@
       "Extras": "5-yr contract + extension through 2023: $170K base + $80K supplemental; + Nike promotional appearances; then Texas Tech assistant: $425K/yr",
       "Sources": "midmajormadness.com (salary database), oregonlive.com (extension details), lubbockonline.com (Texas Tech salary)"
     },
-    "ReviewNote": "Postseason: Portland State 63-57 (2017-21), 0 NCAA/Big Sky title; 2017-18 CollegeInsider.com (CBI) bid (Utah State official + SR).",
+    "ReviewNote": "Postseason: Portland State 63-57 (2017-21), 0 NCAA/Big Sky title; 2017-18 CollegeInsider.com (CBI) bid (Utah State official + SR).\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists Snow, Southern Utah — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Snow",
+        "Position": null,
+        "Start": 1991,
+        "End": 1993,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Southern Utah",
+        "Position": null,
+        "Start": 1993,
+        "End": 1995,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
