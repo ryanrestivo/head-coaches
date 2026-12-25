@@ -51994,20 +51994,8 @@
       "https://ovcsports.com/news/2024/3/27/shulman-named-ut-martin-head-mens-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2032,
-        "End": 2036,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing set to []: the cited article states 'Did not play basketball'; the prior block (St. John's 2032-2036 Stats{...}) was impossible (far-future years). Verified-empty is a result, not a miss."
   },
   {
     "School": "USC",
