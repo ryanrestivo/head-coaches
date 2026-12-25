@@ -2171,18 +2171,23 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Point Guard",
-        "Start": 1972,
-        "End": 1976,
-        "Stats": {
-          "PPTS": 12.8,
-          "PGR": 3.5,
-          "APGS": 4.8
-        },
-        "Notes": "4 years at Creighton; then played 1 year in NBA"
+        "Team": "Butler",
+        "Position": null,
+        "Start": 1997,
+        "End": 2001,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Huntsville Flight",
+        "Position": null,
+        "Start": 2002,
+        "End": 2003,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Butler, Huntsville Flight — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "NJIT",
