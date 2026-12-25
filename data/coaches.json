@@ -21328,18 +21328,15 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 1993,
-        "End": 1997,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Eastern Oregon",
+        "Position": null,
+        "Start": 1996,
+        "End": 1998,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Eastern Oregon — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Kennesaw St.",
