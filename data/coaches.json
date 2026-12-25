@@ -50037,18 +50037,15 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2027,
-        "End": 2031,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Vermont",
+        "Position": null,
+        "Start": 1982,
+        "End": 1985,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2027-2031 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: Vermont 1982-1985; position/stats null where the article states none."
   },
   {
     "School": "Michigan",
