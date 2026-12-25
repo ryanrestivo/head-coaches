@@ -2258,18 +2258,23 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2008,
-        "End": 2012,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.6,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Princeton",
+        "Position": null,
+        "Start": 1985,
+        "End": 1986,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Monmouth",
+        "Position": null,
+        "Start": 1988,
+        "End": 1990,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Princeton, Monmouth — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "New Mexico St.",
