@@ -2667,18 +2667,23 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2013,
-        "End": 2017,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.5,
-          "APGS": 3.8
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Mesa State",
+        "Position": null,
+        "Start": 1995,
+        "End": 1996,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Western State",
+        "Position": null,
+        "Start": 1997,
+        "End": 2000,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Mesa State, Western State — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Oklahoma St.",
