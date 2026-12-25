@@ -2537,23 +2537,20 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.3,
-          "APGS": 4.1
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Eastern Kentucky",
+        "Position": null,
+        "Start": 2001,
+        "End": 2002,
+        "Stats": null,
+        "Notes": null
       }
     ],
     "Compensation": {
       "AnnualSalary": "$332,000 (South Alabama, 2018-2020) → $400,000 (2020-24)",
       "Extras": "$332K (2018-20, original contract) → $400K (2020-24, ext.); prior: Nicholls head coach (2016-18, Southland co-champ 2018), Clemson assistant (Brad Brownell staff); then South Alabama (4 seasons, 2 20-win seasons)",
       "Sources": "al.com (salary + extension details), usajaguars.com (hiring details)"
-    }
+    },
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Eastern Kentucky — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Northern Colorado",
