@@ -49710,19 +49710,23 @@
       "https://sunbeltsports.org/news/2024/6/20/sun-belt-welcomes-four-new-mens-basketball-coaches-for-2024-25-campaign.aspx"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Marshall — 44-31 (2024-present), 0 NCAA, 0 Sun Belt title (SR + Marshall official).",
+    "ReviewNote": "Postseason: verified NONE at Marshall — 44-31 (2024-present), 0 NCAA, 0 Sun Belt title (SR + Marshall official).\n\n[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2024-2028 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: Tennessee 1996-1997 (Guard); Marshall 1998-2001 (Guard); position/stats null where the article states none.",
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "Tennessee",
         "Position": "Guard",
-        "Start": 2024,
-        "End": 2028,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 1996,
+        "End": 1997,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Marshall",
+        "Position": "Guard",
+        "Start": 1998,
+        "End": 2001,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
