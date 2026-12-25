@@ -57431,19 +57431,15 @@
       "https://unfospreys.com/sports/mens-basketball/roster/coaches/bobby-kennen/1540"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at North Florida (2025-26) — 7-25, 5-13 ASUN (11th), 0 NCAA, 0 ASUN title (none); earlier as UNF assistant/AHC — 3x ASUN reg-champs, ASUN title 2014-15, first-ever NCAA tournament (2015) (UNF official + Wikipedia).",
+    "ReviewNote": "Postseason: as HC at North Florida (2025-26) — 7-25, 5-13 ASUN (11th), 0 NCAA, 0 ASUN title (none); earlier as UNF assistant/AHC — 3x ASUN reg-champs, ASUN title 2014-15, first-ever NCAA tournament (2015) (UNF official + Wikipedia).\n\n[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2058-2062 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox; the cited article is this coach's (current_team North Florida matches the entry); position/stats null where the article states none.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2058,
-        "End": 2062,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Palm Beach Atlantic",
+        "Position": null,
+        "Start": 1989,
+        "End": 1993,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
