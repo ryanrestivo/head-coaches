@@ -30961,19 +30961,15 @@
       "https://uiwcardinals.com/sports/mens-basketball/roster/coaches/tony-barbee/3043"
     ],
     "ResearchDate": "2026-11-29",
-    "ReviewNote": "Three D1 head-coaching stops, each with a source-printed per-stop total from the Wikipedia record table: UTEP 82-52 (.612, seasons 14-17/19-14/23-14/26-7 sum exactly), Auburn 49-75 (.395, 11-20/15-16/9-23/14-16 sum exactly), Central Michigan 49-75 (.395, 7-23/10-21/18-14/14-17 sum exactly). The table's own 'Total: 180-202' line corroborates all three (the infobox's 166-185 overall is stale/inconsistent - I used the per-stop lines, which the seasons back up). Named CMU head coach April 23, 2021 per the official CMU PR (verified 200); CSV row 'Previous = Kentucky / Associate Head Coach' - the Wikipedia infobox lists Kentucky 2014-21 as assistant and the CMU PR says 'last seven seasons as a member of John Calipari's staff'; I used 'Assistant Coach' to match the infobox/CSV (the article calls his 2014-15 role 'Special Assistant'). Fired April 3, 2025 (ESPN). Post-2025: Incarnate Word assistant (Oct 2025) and Murray State associate head coach (2026-present) per the Wikipedia infobox, corroborated by his live UIW staff bio (200). Postseason per the record table's Postseason column (all at UTEP): CBI first round 2007-08, CBI runner-up 2008-09 (official PR: 'CBI Final'), NCAA first round 2009-10; no postseason lines for Auburn or CMU seasons. Education discrepancy: the article narrative says 'He graduated in 1993 with a degree in Sports Management' (UMass) but the infobox says 'University of Massachusetts Amherst (1998)' - I used the narrative's 1993 + Sports Management and flag the 1998 infobox date for Ryan to decide. Memphis stint years: infobox 2000-2006, article 'starting in the 2000-01 season', official PR says 'coached from 2001-06' - I used 2000-2006 (infobox) - flag if you prefer 2001. UMass 1995-98 stint: GA (1995-96) then assistant; recorded as one Assistant Coach stint per the infobox. Sources verified from this IP: official CMU PR (200), Wikipedia (200), ESPN firing (202 redirect, real URL), UIW staff bio (200); the old UTEP 2006 hire PR (utepathletics.cstv.com) is dead and the UIW 2025 news release 404s - excluded.",
+    "ReviewNote": "Three D1 head-coaching stops, each with a source-printed per-stop total from the Wikipedia record table: UTEP 82-52 (.612, seasons 14-17/19-14/23-14/26-7 sum exactly), Auburn 49-75 (.395, 11-20/15-16/9-23/14-16 sum exactly), Central Michigan 49-75 (.395, 7-23/10-21/18-14/14-17 sum exactly). The table's own 'Total: 180-202' line corroborates all three (the infobox's 166-185 overall is stale/inconsistent - I used the per-stop lines, which the seasons back up). Named CMU head coach April 23, 2021 per the official CMU PR (verified 200); CSV row 'Previous = Kentucky / Associate Head Coach' - the Wikipedia infobox lists Kentucky 2014-21 as assistant and the CMU PR says 'last seven seasons as a member of John Calipari's staff'; I used 'Assistant Coach' to match the infobox/CSV (the article calls his 2014-15 role 'Special Assistant'). Fired April 3, 2025 (ESPN). Post-2025: Incarnate Word assistant (Oct 2025) and Murray State associate head coach (2026-present) per the Wikipedia infobox, corroborated by his live UIW staff bio (200). Postseason per the record table's Postseason column (all at UTEP): CBI first round 2007-08, CBI runner-up 2008-09 (official PR: 'CBI Final'), NCAA first round 2009-10; no postseason lines for Auburn or CMU seasons. Education discrepancy: the article narrative says 'He graduated in 1993 with a degree in Sports Management' (UMass) but the infobox says 'University of Massachusetts Amherst (1998)' - I used the narrative's 1993 + Sports Management and flag the 1998 infobox date for Ryan to decide. Memphis stint years: infobox 2000-2006, article 'starting in the 2000-01 season', official PR says 'coached from 2001-06' - I used 2000-2006 (infobox) - flag if you prefer 2001. UMass 1995-98 stint: GA (1995-96) then assistant; recorded as one Assistant Coach stint per the infobox. Sources verified from this IP: official CMU PR (200), Wikipedia (200), ESPN firing (202 redirect, real URL), UIW staff bio (200); the old UTEP 2006 hire PR (utepathletics.cstv.com) is dead and the UIW 2025 news release 404s - excluded.\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists UMass — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 2001,
-        "End": 2005,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "UMass",
+        "Position": null,
+        "Start": 1989,
+        "End": 1993,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
