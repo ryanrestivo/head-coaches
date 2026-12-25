@@ -14333,18 +14333,31 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 3.5,
-          "APGS": 3.1
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Bakersfield College",
+        "Position": null,
+        "Start": 1989,
+        "End": 1990,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Ventura",
+        "Position": null,
+        "Start": 1990,
+        "End": 1992,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Cal State Bakersfield",
+        "Position": null,
+        "Start": 1992,
+        "End": 1994,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Bakersfield College, Ventura, Cal State Bakersfield — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Georgia",
