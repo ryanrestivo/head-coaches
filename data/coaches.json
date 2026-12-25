@@ -53976,19 +53976,15 @@
       "https://sports-reference.com/cbb/coaches/doug-davenport-1.html"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Bellarmine — 18-25 (2025-present), 0 NCAA, 0 ASun title (SR + Bellarmine official).",
+    "ReviewNote": "Postseason: verified NONE at Bellarmine — 18-25 (2025-present), 0 NCAA, 0 ASun title (SR + Bellarmine official).\n\n[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2042-2046 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox; the cited article is this coach's (current_team Bellarmine matches the entry); position/stats null where the article states none.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2042,
-        "End": 2046,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Bellarmine",
+        "Position": null,
+        "Start": 2006,
+        "End": 2010,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
