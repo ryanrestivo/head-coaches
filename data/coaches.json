@@ -40782,18 +40782,15 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2024,
-        "End": 2028,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "VMI",
+        "Position": null,
+        "Start": 2003,
+        "End": 2007,
+        "Stats": null,
+        "Notes": "Walk-on who earned a scholarship; two-year starter and captain."
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2024-2028 row with Stats was fabricated — impossible years (a 2023 hire born 1984 cannot play 2024-2028) and a school contradicting the article. Infobox states VMI 2003-2007; Position/Stats not stated in the article, none invented. Sources (4 real URLs) kept."
   },
   {
     "School": "George Mason",
