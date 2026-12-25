@@ -40923,18 +40923,15 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2025,
-        "End": 2029,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Madonna",
+        "Position": null,
+        "Start": 2005,
+        "End": 2009,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2025-2029 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: Madonna 2005-2009; position/stats null where the article states none."
   },
   {
     "School": "Georgia Tech",
