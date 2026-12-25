@@ -56906,20 +56906,8 @@
       "AnnualSalary": "$3.0M (2025-26, $400K base + $2.6M supplemental) -> $3.2M (2026-27, after raise)",
       "Extras": "6-yr deal (through 2031-32); $400K base + $2.6M supplemental (+$100K/yr); 17th highest Big Ten pay; $100K raise (2025 ext)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Creighton"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article states no college playing career (infobox editor note 'Did not play college basketball'). Removed the fabricated Creighton playing row."
   },
   {
     "School": "Murray St.",
