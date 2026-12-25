@@ -53017,18 +53017,15 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2035,
-        "End": 2039,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Bethel",
+        "Position": null,
+        "Start": 1993,
+        "End": 1997,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2035-2039 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: Bethel 1993-1997; position/stats null where the article states none."
   },
   {
     "School": "West Virginia",
