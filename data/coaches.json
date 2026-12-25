@@ -49834,18 +49834,23 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2025,
-        "End": 2029,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "North Carolina Central",
+        "Position": null,
+        "Start": 1984,
+        "End": 1988,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Swan Hill Flyers",
+        "Position": null,
+        "Start": 1990,
+        "End": 1991,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2025-2029 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: North Carolina Central 1984-1988; Swan Hill Flyers 1990-1991; position/stats null where the article states none."
   },
   {
     "School": "Mercer",
