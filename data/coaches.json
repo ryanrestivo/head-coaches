@@ -50828,18 +50828,15 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2090,
-        "End": 2094,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Old Dominion",
+        "Position": null,
+        "Start": 1991,
+        "End": 1995,
+        "Stats": null,
+        "Notes": "All-CAA honors as a senior; 1,166 career points in 111 games; played professionally in Portugal, Hong Kong, Finland and the Dominican Republic after college."
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2090-2094 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox: Old Dominion 1991-1995; position null where the article states none; Notes carry the article's stated honors/totals. Identity: the cited article is 'Mike Jones' (born 1973), the Old Dominion head coach — same person as the entry's 'Mike K. Jones'."
   },
   {
     "School": "Pacific",
