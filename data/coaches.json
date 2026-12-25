@@ -38714,18 +38714,15 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 1993,
-        "End": 1997,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Omaha",
+        "Position": null,
+        "Start": 1989,
+        "End": 1992,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Omaha — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "New Mexico St.",
