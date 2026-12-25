@@ -6219,18 +6219,39 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Kentucky",
+        "Position": null,
+        "Start": 1994,
+        "End": 1998,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Rockford Lightning",
+        "Position": null,
+        "Start": 1998,
+        "End": 1999,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Dakota Wizards",
+        "Position": null,
+        "Start": 1998,
+        "End": 1999,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Cincinnati Stuff",
+        "Position": null,
+        "Start": 1999,
+        "End": 2001,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Kentucky, Rockford Lightning, Dakota Wizards, Cincinnati Stuff — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Akron",
