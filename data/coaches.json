@@ -5609,23 +5609,36 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 6.2,
-          "PGR": 2.4,
-          "APGS": 4.8
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "San Jacinto",
+        "Position": null,
+        "Start": 1983,
+        "End": 1985,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Wichita State",
+        "Position": null,
+        "Start": 1985,
+        "End": 1988,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "DTV Charlottenburg",
+        "Position": null,
+        "Start": 1988,
+        "End": 1989,
+        "Stats": null,
+        "Notes": null
       }
     ],
     "Compensation": {
       "AnnualSalary": "$294,000 (UT Rio Grande Valley, 2016-2024)",
       "Extras": "5-yr contract (2016-2024): $250K (initial) → $294K (later); + 100% of youth camp proceeds; max bonus $54K; buyout: 100% of remaining $1.47M",
       "Sources": "utrgvrider.com (hiring details), csnbbs.com (salary database), goutrgv.com (hiring details)"
-    }
+    },
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists San Jacinto, Wichita State, DTV Charlottenburg — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "UTSA",
