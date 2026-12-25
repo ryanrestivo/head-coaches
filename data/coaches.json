@@ -53183,20 +53183,8 @@
       "https://catamountsports.com/sports/2020/7/14/mensbasketball-coaching-record.aspx"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2036,
-        "End": 2040,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing set to []: the cited article's infobox carries the editor comment 'Did not play college basketball'; the prior block (St. John's 2036-2040 Stats{...}) was impossible (far-future years). Verified-empty is a result, not a miss."
   },
   {
     "School": "Western Kentucky",
