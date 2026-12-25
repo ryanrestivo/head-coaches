@@ -53552,19 +53552,23 @@
       "https://gowyo.com/staff-directory/sundance-wicks/1455"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at Wyoming (2024-present) — 30-35, NIT First Round 2025-26, 0 NCAA, 0 MWC title; as Wyoming assistant (2020-23) — 2022 NCAA (25-9, first at-large since 2002); earlier at Green Bay — Horizon COY + Joe B. Hall National COY 2023-24 (Wikipedia + Wyoming official).",
+    "ReviewNote": "Postseason: as HC at Wyoming (2024-present) — 30-35, NIT First Round 2025-26, 0 NCAA, 0 MWC title; as Wyoming assistant (2020-23) — 2022 NCAA (25-9, first at-large since 2002); earlier at Green Bay — Horizon COY + Joe B. Hall National COY 2023-24 (Wikipedia + Wyoming official).\n\n[round-24 verification 2026-12-25] Playing corrected (sibling sweep — same person as the 2023 Green Bay entry, same fabricated block St. John's 2026-2030 Stats{...}): rebuilt from the article's infobox; position/stats null where the article states none.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2026,
-        "End": 2030,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Northern State",
+        "Position": null,
+        "Start": 1999,
+        "End": 2003,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Södertälje Kings",
+        "Position": null,
+        "Start": 2003,
+        "End": 2004,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
