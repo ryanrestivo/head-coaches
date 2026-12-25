@@ -41030,18 +41030,23 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2026,
-        "End": 2030,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Northern State",
+        "Position": null,
+        "Start": 1999,
+        "End": 2003,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Södertälje Kings",
+        "Position": null,
+        "Start": 2003,
+        "End": 2004,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2026-2030 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: Northern State 1999-2003; Södertälje Kings 2003-2004; position/stats null where the article states none."
   },
   {
     "School": "High Point",
