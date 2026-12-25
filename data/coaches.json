@@ -53479,18 +53479,23 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
+        "Team": "South Dakota State",
         "Position": "Guard",
-        "Start": 2038,
-        "End": 2042,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Start": 2007,
+        "End": 2011,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "USC Heidelberg",
+        "Position": "Guard",
+        "Start": 2011,
+        "End": 2013,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2038-2042 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: South Dakota State 2007-2011 (Guard); USC Heidelberg 2011-2013 (Guard); position/stats null where the article states none. Identity note: the cited article is spelled 'Clint_Sargent' (same person — school/years match)."
   },
   {
     "School": "Wyoming",
