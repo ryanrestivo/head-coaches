@@ -15078,19 +15078,15 @@
       "Extras": "Prior: $800K/yr as CFO of private equity firm; took $32K job at Longwood (~2016); now earns $150K; led Longwood to first-ever NCAA D-I tournament appearance (2022)",
       "Sources": "cnbc.com (career details), x.com/darrenrovell (salary comparison), crown.org (current salary)"
     },
-    "ReviewNote": "Postseason: CBI quarterfinals 2018-19 & 2020-21 (first D1 postseason); Big South reg+tourney champ + NCAA 2021-22; Big South tourney champ + NCAA 2023-24; Big South Coach of the Year 2021-22 (Wikipedia + SR + UVA official).",
+    "ReviewNote": "Postseason: CBI quarterfinals 2018-19 & 2020-21 (first D1 postseason); Big South reg+tourney champ + NCAA 2021-22; Big South tourney champ + NCAA 2023-24; Big South Coach of the Year 2021-22 (Wikipedia + SR + UVA official).\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists Hampden–Sydney — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2008,
-        "End": 2012,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Hampden–Sydney",
+        "Position": null,
+        "Start": 1992,
+        "End": 1996,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
