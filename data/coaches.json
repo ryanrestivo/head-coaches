@@ -10516,23 +10516,20 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "South Carolina",
+        "Position": null,
+        "Start": 2000,
+        "End": 2004,
+        "Stats": null,
+        "Notes": null
       }
     ],
     "Compensation": {
       "AnnualSalary": "$3,000,000 (Oklahoma State, 2021-2028)",
       "Extras": "7-yr extension (2021-2028): $1.73M (2020) → $3M (2021-28); up to $500K bonuses; buyout: $8M (2024) → $6.67M (2025)",
       "Sources": "okstate.com (extension details), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/676, eu.oklahoman.com (buyout details)"
-    }
+    },
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists South Carolina — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Oral Roberts",
