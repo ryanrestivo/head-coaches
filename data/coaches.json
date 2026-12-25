@@ -35286,19 +35286,15 @@
       "https://tommiesports.com/news/2026-11-18/mens-basketball-tommies-host-semo-nov-19-travel-to-milwaukee-nov-21"
     ],
     "ResearchDate": "2026-11-30",
-    "ReviewNote": "Row interpretation: 'Head Coach (Transitioned to D1)' - no new hire involved; Tauer (HC since 2011) led the program from the DIII MIAC into the D1 Summit League for 2021-22. The row captures that transition event.",
+    "ReviewNote": "Row interpretation: 'Head Coach (Transitioned to D1)' - no new hire involved; Tauer (HC since 2011) led the program from the DIII MIAC into the D1 Summit League for 2021-22. The row captures that transition event.\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists St. Thomas — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 1992,
-        "End": 1996,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "St. Thomas",
+        "Position": null,
+        "Start": 1991,
+        "End": 1995,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
