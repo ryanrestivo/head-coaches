@@ -41307,18 +41307,31 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 1993,
-        "End": 1997,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Alabama",
+        "Position": null,
+        "Start": 2000,
+        "End": 2004,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Kentucky Reach",
+        "Position": null,
+        "Start": 2004,
+        "End": 2005,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Huntsville Flight",
+        "Position": null,
+        "Start": 2004,
+        "End": 2005,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Alabama, Kentucky Reach, Huntsville Flight — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Lafayette",
