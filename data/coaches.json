@@ -41222,18 +41222,15 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 1992,
-        "End": 1996,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.0,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "Tulsa",
+        "Position": null,
+        "Start": 2008,
+        "End": 2011,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Tulsa — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Iona",
