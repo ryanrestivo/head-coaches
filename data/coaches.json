@@ -50507,20 +50507,8 @@
       "https://www.sports-reference.com/cbb/coaches/stacy-hollowell-1.html"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2028,
-        "End": 2032,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2028-2032) was impossible — far-future years for a coach born 1975. The cited article's infobox carries no player fields and the body states no playing career (Education/graduation only). A hire-release title calls him 'NAIA National Champion', but the article does not state a playing career — set to [] and named for Ryan rather than filled from the epithet."
   },
   {
     "School": "Ohio St.",
