@@ -7962,18 +7962,39 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "California",
+        "Position": null,
+        "Start": 1999,
+        "End": 2002,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Fresno State",
+        "Position": null,
+        "Start": 2003,
+        "End": 2004,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "BSW Weert",
+        "Position": null,
+        "Start": 2005,
+        "End": 2006,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Donar",
+        "Position": null,
+        "Start": 2006,
+        "End": 2007,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists California, Fresno State, BSW Weert, Donar — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Florida A&M",
