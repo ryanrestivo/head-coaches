@@ -51347,19 +51347,15 @@
       "https://hornetsports.com/staff-directory/michael-czepil/236"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as INTERIM HC at Sacramento State (2024-25) — Big Sky Conference Tournament, 0 NCAA, 0 Big Sky title (Sacramento State official + Wikipedia).",
+    "ReviewNote": "Postseason: as INTERIM HC at Sacramento State (2024-25) — Big Sky Conference Tournament, 0 NCAA, 0 Big Sky title (Sacramento State official + Wikipedia).\n\n[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2030-2034 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox; position/stats null where the article states none.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2030,
-        "End": 2034,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Nicholls",
+        "Position": null,
+        "Start": 2005,
+        "End": 2009,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
