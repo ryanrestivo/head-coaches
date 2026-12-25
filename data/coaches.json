@@ -20134,21 +20134,8 @@
       "Extras": "$336K (Elon, 2019) → $410K (2020) → $421K (2021); prior: Ohio State assistant (2017-19, Chris Holtmann staff, 2 NCAA Tournaments), Duke director of basketball operations (2002-08, 2001 national championship, 2 Final Fours), Indiana student assistant (1994-98, Bob Knight staff); then Elon (2 seasons, 2019-21)",
       "Sources": "furp.org (Form 990 data), elonphoenix.com (hiring details)"
     },
-    "ReviewNote": "Postseason: verified NONE at Elon per SR + Elon official — 33-52 (2019-22), 0 NCAA, 0 CAA title. (Wikipedia's 'NCAA Tournament Champion' rows for 2019-20/2020-21 are erroneous — contradict the 33-52 record and the CREG/CTRN/NCAA=0 totals.)",
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 1978,
-        "End": 1982,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
-      }
-    ]
+    "ReviewNote": "Postseason: verified NONE at Elon per SR + Elon official — 33-52 (2019-22), 0 NCAA, 0 CAA title. (Wikipedia's 'NCAA Tournament Champion' rows for 2019-20/2020-21 are erroneous — contradict the 33-52 record and the CREG/CTRN/NCAA=0 totals.)\n\nCreighton cross-check (2026-12-24): the cited article states no college playing career (infobox editor note 'Did not play college basketball'). Removed the fabricated Creighton playing row.",
+    "Playing": []
   },
   {
     "School": "Evansville",
