@@ -49974,18 +49974,23 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2026,
-        "End": 2030,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "College of Wooster",
+        "Position": null,
+        "Start": 2003,
+        "End": 2005,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Embry-Riddle",
+        "Position": null,
+        "Start": 2005,
+        "End": 2008,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2026-2030 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox; position/stats null where the article states none."
   },
   {
     "School": "Mercyhurst",
