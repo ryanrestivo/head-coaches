@@ -10940,19 +10940,15 @@
       "Extras": "~$700K-800K/yr (highest paid MAAC coach); prior: Villanova assistant (Jay Wright staff)",
       "Sources": "wtnh.com (salary reports), poughkeepsiejournal.com (salary comparison), theqbsn.com (contract reports)"
     },
-    "ReviewNote": "Postseason: verified NONE at Quinnipiac — 86-93 (2017-23), 0 NCAA/NIT/CBI/CIT and 0 MAAC titles (SR + Wikipedia).",
+    "ReviewNote": "Postseason: verified NONE at Quinnipiac — 86-93 (2017-23), 0 NCAA/NIT/CBI/CIT and 0 MAAC titles (SR + Wikipedia).\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists Villanova — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Villanova",
+        "Position": null,
+        "Start": 2003,
+        "End": 2006,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
