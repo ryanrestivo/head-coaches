@@ -53280,20 +53280,8 @@
       "https://www.sports-reference.com/cbb/coaches/hank-plona-1.html"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2037,
-        "End": 2041,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2037-2041) was impossible — far-future years for a coach born 1985. The cited article states NO playing career (infobox carries no player fields; the body has no letter/playing/captain mention; Education is Providence '07). Set Playing to [] — the article states no playing career."
   },
   {
     "School": "William & Mary",
