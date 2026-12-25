@@ -58991,19 +58991,15 @@
       "https://storage.googleapis.com/san-jose-state-prod/2026-11-11/pDdkJQzNxgvWLx0bJxfAo8LKur4uACObCz3qN4Xu.pdf"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: as HC at UC Riverside (2025-26) — 10-22, 0 NCAA, 0 Big West title (none); earlier at Cal State San Bernardino — NCAA D2 Final Four + CCAA champion 2023-24, NCAA D2 Second Round 2024-25 (Wikipedia + San Jose State media guide).",
+    "ReviewNote": "Postseason: as HC at UC Riverside (2025-26) — 10-22, 0 NCAA, 0 Big West title (none); earlier at Cal State San Bernardino — NCAA D2 Final Four + CCAA champion 2023-24, NCAA D2 Second Round 2024-25 (Wikipedia + San Jose State media guide).\n\n[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2066-2070 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox; the cited article is this coach's (current_team UC Riverside matches the entry); position/stats null where the article states none.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2066,
-        "End": 2070,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "UC Davis",
+        "Position": null,
+        "Start": 1999,
+        "End": 2004,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
