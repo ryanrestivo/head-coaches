@@ -2825,23 +2825,36 @@
     ],
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 3.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Hardin–Simmons",
+        "Position": null,
+        "Start": 1982,
+        "End": 1983,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Independence CC",
+        "Position": null,
+        "Start": 1983,
+        "End": 1984,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Kansas State",
+        "Position": null,
+        "Start": 1984,
+        "End": 1986,
+        "Stats": null,
+        "Notes": null
       }
     ],
     "Compensation": {
       "AnnualSalary": "$5,400,000 (2026, Illinois)",
       "Extras": "6-yr $18M contract (2017-2023) → extended through 2026: $3.4M base (2021) → $4.6M (2023) → $4.7M (2024) → $4.8M (2025) → $5.4M (2026); + up to $1.075M bonuses; buyout $32.7M; prior: OSU $2.76M (2018)",
       "Sources": "sports.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1443, en.wikipedia.org (contract details), sports.yahoo.com (guaranteed pay details)"
-    }
+    },
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Hardin–Simmons, Independence CC, Kansas State — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "Pacific",
