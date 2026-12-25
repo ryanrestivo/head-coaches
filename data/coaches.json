@@ -5068,16 +5068,12 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.8
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "UC Davis",
+        "Position": null,
+        "Start": 2001,
+        "End": 2005,
+        "Stats": null,
+        "Notes": null
       }
     ],
     "Compensation": {
@@ -5085,7 +5081,7 @@
       "Extras": "$400K base + $25K radio & talent + $25K promotional & fundraising; 5-yr contract",
       "Sources": "espn.com (contract details), abc3340.com (contract details), al.com (salary breakdown)"
     },
-    "ReviewNote": "Postseason: UAB C-USA quarterfinals 2016-17 & 2017-18, semifinals 2018-19 & 2019-20; CBI first round 2018-19 & 2019-20 (UAB official + SR). No NCAA at UAB."
+    "ReviewNote": "Postseason: UAB C-USA quarterfinals 2016-17 & 2017-18, semifinals 2018-19 & 2019-20; CBI first round 2018-19 & 2019-20 (UAB official + SR). No NCAA at UAB.\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists UC Davis — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "UCF",
