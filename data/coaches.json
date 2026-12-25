@@ -6722,19 +6722,15 @@
       "Extras": "5-yr $1.875M contract; buyout: $1M (yr 1), $500K (yr 2), $300K (yr 3), $200K (yr 4), $100K (yr 5); prior: Louisville assistant",
       "Sources": "kasu.org (contract details), arkansasonline.com (contract details), midmajormadness.com (salary database)"
     },
-    "ReviewNote": "Postseason: verified NONE at Arkansas State — 82-100 (2017-23), 0 NCAA, 0 Sun Belt titles (SR).",
+    "ReviewNote": "Postseason: verified NONE at Arkansas State — 82-100 (2017-23), 0 NCAA, 0 Sun Belt titles (SR).\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists St. Thomas (FL) — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "St. Thomas (FL)",
+        "Position": null,
+        "Start": 1994,
+        "End": 1998,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
