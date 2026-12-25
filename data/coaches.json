@@ -59083,18 +59083,15 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2067,
-        "End": 2071,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "UC San Diego",
+        "Position": null,
+        "Start": 2004,
+        "End": 2008,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2067-2071 Stats{...}) was not supported by the cited article (impossible years / invented Stats template). Rebuilt from the article's infobox; the cited article is this coach's (current_team UC San Diego matches the entry); position/stats null where the article states none."
   },
   {
     "School": "UNLV",
