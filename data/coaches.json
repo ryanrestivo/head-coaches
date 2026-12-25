@@ -53633,18 +53633,15 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2039,
-        "End": 2043,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Northern Kentucky",
+        "Position": "Point guard",
+        "Start": 2009,
+        "End": 2013,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior St. John's 2039-2043 Stats{...} entry was not supported by the cited article (fabricated — impossible years and/or invented Stats template). Rebuilt from the article's infobox: Northern Kentucky 2009-2013 (Point guard); position/stats null where the article states none."
   },
   {
     "School": "Alabama A&M",
