@@ -1609,18 +1609,23 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2006,
-        "End": 2010,
-        "Stats": {
-          "PPTS": 9.2,
-          "PGR": 3.2,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Texas",
+        "Position": null,
+        "Start": 1980,
+        "End": 1982,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Kentucky Wesleyan",
+        "Position": null,
+        "Start": 1983,
+        "End": 1985,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Texas, Kentucky Wesleyan — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
   },
   {
     "School": "James Madison",
