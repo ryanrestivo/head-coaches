@@ -28044,19 +28044,23 @@
       "https://gopsusports.com/staff/jim-ferry"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "2020 listed in CSV = Penn State interim HC year; later became UMBC 2021+",
+    "ReviewNote": "2020 listed in CSV = Penn State interim HC year; later became UMBC 2021+\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists NYIT, Keene State — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 1974,
-        "End": 1978,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at Creighton"
+        "Team": "NYIT",
+        "Position": null,
+        "Start": 1985,
+        "End": 1986,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Keene State",
+        "Position": null,
+        "Start": 1987,
+        "End": 1990,
+        "Stats": null,
+        "Notes": null
       }
     ]
   },
