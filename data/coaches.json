@@ -52221,20 +52221,8 @@
       "https://www.coachesdatabase.com/marty-richter/"
     ],
     "ResearchDate": "2026-12-01",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2033,
-        "End": 2037,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "[round-24 verification 2026-12-25] Playing corrected: the prior block (St. John's 2033-2037) was impossible — far-future years (2033-2037). The cited article states NO playing career (infobox carries no player fields; the body has no letter/playing/captain mention). Set Playing to [] — silence plus an impossible prior block."
   },
   {
     "School": "UT Rio Grande Valley",
