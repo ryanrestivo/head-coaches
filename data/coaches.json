@@ -54879,23 +54879,26 @@
     "Sources": [
       "https://denverpioneers.com/sports/mens-basketball/roster/coaches/tim-bergstraser/1069",
       "https://en.wikipedia.org/wiki/Tim_Bergstraser",
-      "https://denverpioneers.com/staff-directory/tim-bergstraser/595"
+      "https://denverpioneers.com/staff-directory/tim-bergstraser/595",
+      "https://scsuhuskies.com/sports/mens-basketball/roster/tim-bergstraser/226",
+      "http://basketball.realgm.com/player/Tim-Bergstraser/Summary/70213"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2045,
-        "End": 2049,
+        "Team": "St. Cloud State",
+        "Position": "Center",
+        "Start": 2009,
+        "End": 2013,
         "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
+          "PPTS": 9.6,
+          "PGR": 5.8,
+          "APGS": 0.6
         },
-        "Notes": "4 years at St. Johns"
+        "Notes": "All-NSIC Second Team (2012); helped Huskies to 2009-10 NCAA Final Four; career cut short by ACL injury after 2011-12"
       }
-    ]
+    ],
+    "ReviewNote": "Playing-accuracy fix (2026-12-25): removed fabricated entry 'St. John's, Forward, 2045-2049, Stats{PPTS 12.5/PGR 4.8/APGS 2.5}' - impossible years (2045-49) + school contradicts the entry's own St. Cloud State education + stat block matches the repo-wide fabricated template. Verified real career: St. Cloud State, Center, 2009-2013. Sources: cited Wikipedia (infobox player_years1='2009-2013', player_team1='St. Cloud State Huskies'); scsuhuskies.com roster (Position: Center, 6-6/235; 2009-10 34 GP, 2010-11 medical redshirt, 2011-12 All-NSIC Second Team + NSIC Player of the Week, 12.8 PPG/7.5 RPG; 2012-13); RealGM (NCAA DII career 9.6 PPG / 5.8 RPG / 0.6 APG; 1x NSIC All-Second Team 2012); Denver Pioneers bio (2009-10 NCAA Final Four; career cut short by third ACL injury after 2011-12). Stats scope: RealGM career line = 47 GP (2011-13 seasons); full career spanned 81 games (2009-10 not in RealGM total; 2010-11 redshirt). Position + Stats verified from these sources."
   },
   {
     "School": "Drake",
