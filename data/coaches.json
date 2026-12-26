@@ -10121,42 +10121,78 @@
     "Year": 2017,
     "Background": [
       {
-        "Organization": "Oklahoma (assistant)",
-        "Role": "Assistant",
-        "Start": "2013",
+        "Organization": "Texas Tech",
+        "Role": "Director of Operations",
+        "Start": "1999",
+        "End": "2001"
+      },
+      {
+        "Organization": "Northeastern JC",
+        "Role": "Assistant Coach",
+        "Start": "2001",
+        "End": "2003"
+      },
+      {
+        "Organization": "Midland College",
+        "Role": "Assistant Coach",
+        "Start": "2003",
+        "End": "2004"
+      },
+      {
+        "Organization": "Midland College",
+        "Role": "Head Coach",
+        "Start": "2004",
+        "End": "2009"
+      },
+      {
+        "Organization": "Midwestern State",
+        "Role": "Head Coach",
+        "Start": "2009",
+        "End": "2011"
+      },
+      {
+        "Organization": "Baylor",
+        "Role": "Assistant Coach",
+        "Start": "2011",
+        "End": "2016"
+      },
+      {
+        "Organization": "Arkansas State",
+        "Role": "Head Coach",
+        "Start": "2016",
         "End": "2017"
-      },
-      {
-        "Organization": "North Texas",
-        "Role": "Head Coach",
-        "Start": "2017",
-        "End": "2020"
-      },
-      {
-        "Organization": "Clemson",
-        "Role": "Assistant",
-        "Start": "2020",
-        "End": "2025"
-      },
-      {
-        "Organization": "Georgia Tech",
-        "Role": "Head Coach",
-        "Start": "2025",
-        "End": null
       }
     ],
     "HeadCoachingRecords": [
       {
-        "Organization": "North Texas",
+        "Organization": "Midland College",
         "Role": "Head Coach",
-        "Start": "2017",
-        "End": "2020"
+        "Start": "2004",
+        "End": "2009",
+        "Record": "142-32",
+        "WinPct": 0.8161,
+        "Wins": 142,
+        "Losses": 32
       },
       {
-        "Organization": "Georgia Tech",
+        "Organization": "Midwestern State",
         "Role": "Head Coach",
-        "Start": "2025",
-        "End": null
+        "Start": "2009",
+        "End": "2011",
+        "Record": "55-12",
+        "WinPct": 0.8209,
+        "Wins": 55,
+        "Losses": 12
+      },
+      {
+        "Organization": "Arkansas State",
+        "Role": "Head Coach",
+        "Start": "2016",
+        "End": "2017",
+        "Record": "20-12",
+        "WinPct": 0.625,
+        "Wins": 20,
+        "Losses": 12
       }
     ],
     "Education": [
@@ -10205,30 +10241,21 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Grant_Mccasland",
-      "https://en.wikibooks.org/wiki/Special:Search/Grant_Mccasland",
-      "https://en.wikiquote.org/wiki/Special:Search/Grant_Mccasland",
-      "https://en.wikisource.org/wiki/Special:Search/Grant_Mccasland",
-      "https://en.wikiversity.org/wiki/Special:Search/Grant_Mccasland",
+      "https://en.wikipedia.org/wiki/Grant_McCasland",
       "https://meangreensports.com/news/2017/3/13/Grant_McCasland_Named_Mean_Green_Basketball_Coach",
       "https://baylorbears.com/documents/download/2009/4/24/_bay_m_baskbl__McCasland.pdf",
       "https://www.sports-reference.com/cbb/coaches/grant-mccasland-1.html",
       "https://texastech.com/sports/mens-basketball/roster/coaches/grant-mccasland/3890"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: North Texas C-USA regular-season champ 2019-20 & 2021-22; C-USA tournament champ 2020-21; NCAA 2020-21 (beat Purdue, first in UNT history); NIT Champion 2022-23; as Baylor assistant — NIT Championship 2012-13 (SR + Texas Tech official).",
+    "ReviewNote": "Postseason: North Texas C-USA regular-season champ 2019-20 & 2021-22; C-USA tournament champ 2020-21; NCAA 2020-21 (beat Purdue, first in UNT history); NIT Champion 2022-23; as Baylor assistant — NIT Championship 2012-13 (SR + Texas Tech official).\n\n[2026-12-26 accuracy pass]\nFixed (2026-12-26 accuracy pass): Background was a DIFFERENT coach's career (Oklahoma assistant 2013-17 / Clemson assistant 2020-25 / Georgia Tech HC 2025 -- none are McCasland's) and HeadCoachingRecords listed Georgia Tech 2025; both rebuilt from the verified Wikipedia infobox coaching/admin career + the cited meangreensports hire release (Texas Tech dir. of ops 1999-2001; Northeastern JC assistant 2001-03; Midland College assistant 2003-04 then HC 2004-09; Midwestern State HC 2009-11; Baylor assistant 2011-16; Arkansas State HC 2016-17). Playing was a fabricated Creighton 2010-14 block with a Stats{PPTS,PGR,APGS} sub-object -- age-impossible (born Oct 1976; a Baylor assistant 2011-16 at the time) and the exact fabrication template this repo flags; replaced with Baylor 1995-99 Point guard per the Wikipedia infobox (the cited hire release states no playing stats/honors). Sources trimmed from 9 to 5 real URLs: three Special:Search junk links removed and the dead lowercase 'Grant_Mccasland' title (a no-article page) swapped for the real 'Grant_McCasland'; meangreensports + Wikipedia verified this run, baylorbears/sports-reference/texastech are pre-existing. DISCREPANCY FLAGGED (not resolved): the Wikipedia infobox gives Midland 142-32 / Midwestern State 55-12, while the 2016/2023 siblings' cited sources (astateredwolves / texastech) give 143-32 / 56-12 -- a one-win source disagreement; this entry uses the Wikipedia figures it verified. Playing honors (Academic All-Big 12 HM) and the graduate degree (Texas Tech 2001 M.S.) are verified via the sibling's astateredwolves source but are not stated in this entry's own cited sources, so they are not restated here.",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.5,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Baylor",
+        "Position": "Point guard",
+        "Start": 1995,
+        "End": 1999,
+        "Notes": "Per the Wikipedia infobox (playing career 1995-1999 Baylor, point guard). The cited 2017 hire release states no playing statistics or honors -- omitted, not invented."
       }
     ],
     "Compensation": {
