@@ -55384,23 +55384,37 @@
       "https://en.wikipedia.org/wiki/Flynn_Clayman",
       "https://sports-reference.com/cbb/coaches/flynn-clayman-2.html",
       "https://coachesdatabase.com/flynn-clayman",
-      "https://usatoday.com/story/sports/ncaab/bigsouth/2026/03/19/flynn-clayman-high-point-basketball-coach-record-wisconsin-march-madness/89237359007"
+      "https://usatoday.com/story/sports/ncaab/bigsouth/2026/03/19/flynn-clayman-high-point-basketball-coach-record-wisconsin-march-madness/89237359007",
+      "https://troytrojans.com/sports/mens-basketball/roster/flynn-clayman/1127"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2048,
-        "End": 2052,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Colorado State",
+        "Position": null,
+        "Start": 2007,
+        "End": 2009,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "Troy",
+        "Position": "Forward",
+        "Start": 2009,
+        "End": 2011,
+        "Stats": null,
+        "Notes": null
+      },
+      {
+        "Team": "BC Dinamo Tbilisi",
+        "Position": null,
+        "Start": 2012,
+        "End": 2013,
+        "Stats": null,
+        "Notes": null
       }
-    ]
+    ],
+    "ReviewNote": "Playing-accuracy fix (2026-12-25): removed fabricated entry 'St. John's, Guard, 2048-2052, Stats{PPTS 6.5/PGR 2.4/APGS 4.2}, \"4 years at St. Johns\"' - impossible years (2048-52) + school contradicts the entry's own Colorado State; Troy education + template stat block. Verified real career from cited Wikipedia (en.wikipedia.org/wiki/Flynn_Clayman; identity confirmed: current_team High Point, born 1988, education Colorado State; Troy): Colorado State 2007-2009, Troy 2009-2011, BC Dinamo Tbilisi 2012-2013 (professional club, Georgia). Troy position corrected Guard->Forward per troytrojans.com roster (F, 6-8, Venice HS, Los Angeles). College playing stats not cleanly found in consulted sources -> Stats null (honest gap). UNRESOLVED (flagged, NOT asserted): hoopshd.com season-preview interview (https://hoopshd.com/2025-09-10/season-preview-hoopshd-interviews-new-high-point-head-coach-flynn-clayman/) states he then played 1 year at University of the Cumberlands ('led the nation with...'), conflicting with the infobox's BC Dinamo Tbilisi 2012-13; cited infobox used, conflict flagged for review."
   },
   {
     "School": "IU Indy (IUPUI)",
