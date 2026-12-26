@@ -53828,21 +53828,8 @@
       "https://fanstake.com/schools/arkansas-state/college-mens-basketball/2025/coaches"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Arkansas State — 28-14 (2025-present), 0 NCAA, 0 Sun Belt title (SR + Wikipedia).",
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2041,
-        "End": 2045,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "ReviewNote": "Postseason: verified NONE at Arkansas State — 28-14 (2025-present), 0 NCAA, 0 Sun Belt title (SR + Wikipedia).\n\nPlaying-accuracy fix (2026-12-25): removed fabricated entry 'St. John's, Forward, 2041-2045, Stats{PPTS 12.5/PGR 4.8/APGS 2.5}, \"4 years at St. Johns\"'. Fabrication signals: impossible years (coach born 1985 - would be 56-60 in 2041-45) + school contradicts the entry's own University of South Florida education + stat block matches the repo-wide fabricated template. The cited Wikipedia article (en.wikipedia.org/wiki/Ryan_Pannone) states no playing career: no infobox player_years/player_team, no body mention. Playing set to [] per rubric (article states none). NOT a verified did-not-play - flagged in case a real playing career exists unsourced.",
+    "Playing": []
   },
   {
     "School": "Auburn",
