@@ -57267,18 +57267,25 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2057,
-        "End": 2061,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Albany Great Danes",
+        "Position": null,
+        "Start": 1991,
+        "End": 1995
+      },
+      {
+        "Team": "Plymouth Raiders",
+        "Position": null,
+        "Start": 1995,
+        "End": 1996
+      },
+      {
+        "Team": "Cardiff Phoenix",
+        "Position": null,
+        "Start": 1996,
+        "End": 1997
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'St. John's 2057-2061' block (impossible future years; fabrication template) with the verified stints from this entry's cited Wikipedia infobox (Ted_Hotaling - current_team New Haven matches): Albany Great Danes 1991-95, then Plymouth Raiders 1995-96 and Cardiff Phoenix 1996-97 (overseas stints are part of the playing career). Position is not stated; left null rather than invented."
   },
   {
     "School": "New Mexico",
