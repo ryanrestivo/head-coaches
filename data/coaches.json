@@ -57879,19 +57879,13 @@
       "https://smumustangs.com/sports/mens-basketball/roster/coaches/zach-chu/6772"
     ],
     "ResearchDate": "2026-12-01",
-    "ReviewNote": "Postseason: verified NONE at Radford — 17-19 (2025-26), 0 NCAA, 0 Big South title (SR + Wikipedia).",
+    "ReviewNote": "Postseason: verified NONE at Radford — 17-19 (2025-26), 0 NCAA, 0 Big South title (SR + Wikipedia).\n\nPlaying: replaced the fabricated 'St. John's 2059-2063' block (impossible future years; fabrication template) with the verified Richmond Spiders 2011-2015 stint from this entry's cited Wikipedia infobox (Zach_Chu - current_team Radford matches this entry). Position and career stats are not stated; left null/omitted rather than invented.",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2059,
-        "End": 2063,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Richmond Spiders",
+        "Position": null,
+        "Start": 2011,
+        "End": 2015
       }
     ]
   },
