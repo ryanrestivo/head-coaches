@@ -57189,18 +57189,13 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2056,
-        "End": 2060,
-        "Stats": {
-          "PPTS": 6.5,
-          "PGR": 2.4,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "East Tennessee State Buccaneers",
+        "Position": null,
+        "Start": 1998,
+        "End": 2002
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'St. John's 2056-2060 Stats{6.5,2.4,4.2}' block (impossible future years; the copy-pasted fabrication template) with the verified East Tennessee State Buccaneers 1998-2002 stint from this entry's cited Wikipedia infobox (Jon_Perry - current_team Navy matches this entry). Position and career stats are not stated in the cited infobox; left null/omitted rather than invented."
   },
   {
     "School": "New Haven",
