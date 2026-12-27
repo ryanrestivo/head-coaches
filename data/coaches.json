@@ -58182,18 +58182,13 @@
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2061,
-        "End": 2065,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
+        "Team": "Ursinus Bears",
+        "Position": null,
+        "Start": 1980,
+        "End": 1984
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'St. John's 2061-2065 Stats{12.5,4.8,2.5}' block (impossible future years; fabrication template) with the verified Ursinus Bears 1980-1984 stint from this entry's cited Wikipedia infobox (Steve_Donahue - current_team Saint Joseph's matches; the entry's own Education row Ursinus 1984 corroborates). Position is not stated; left null rather than invented."
   },
   {
     "School": "Samford",
