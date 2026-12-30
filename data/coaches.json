@@ -917,19 +917,14 @@
         "School": "Denver"
       }
     ],
-    "ReviewNote": "Postseason: Denver 48-94 (2016-21), no NCAA/NIT/CBI/CIT and no Summit title; only the 2018 Summit League tournament (1 win over Oral Roberts) (Wikipedia + Denver Post).",
+    "ReviewNote": "Postseason: Denver 48-94 (2016-21), no NCAA/NIT/CBI/CIT and no Summit title; only the 2018 Summit League tournament (1 win over Oral Roberts) (Wikipedia + Denver Post).\nPlaying: replaced the fabricated 'Grambling State 2014-2018 Stats{12.4,4.1,3.9}' block (age-impossible — born January 1983; Grambling State is not an ACC member, so the '2017-18 ACC Tournament champion' note is impossible) with the article-body-verified Denver 2002-2005 stint; the body also states post-college pro stints (BK Riga, Latvia; Kouvot, Finland), kept in Notes. The infobox carries no player fields. Position not stated; left null.",
     "Playing": [
       {
-        "Team": "Grambling State",
-        "Position": "Forward",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 12.4,
-          "PGR": 4.1,
-          "APGS": 3.9
-        },
-        "Notes": "2017-18 ACC Tournament champion (Grambling State 77-66 at #4 Georgia Tech); played at Grambling (HBCU)"
+        "Team": "Denver",
+        "Position": null,
+        "Start": 2002,
+        "End": 2005,
+        "Notes": "Played professionally after college with BK Riga (Latvian Basketball League) and Kouvot (Finnish Korisliiga)"
       }
     ]
   },
