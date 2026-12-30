@@ -25438,20 +25438,8 @@
       "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard",
       "Sources": []
     },
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1989,
-        "End": 1992,
-        "Stats": {
-          "PPTS": 10.2,
-          "PGR": 3.5,
-          "APGS": 2.8
-        },
-        "Notes": "4 years at St. John's"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Playing: removed the fabricated 'St. John's 1989-1992 Stats{10.2,3.5,2.8}' block (fabrication template). The cited Wikipedia article (TJ_Otzelberger) states NO playing career — no infobox player fields and no body mention — so no verified replacement exists; Playing set to [] rather than invent one (verified-empty is a result, not a miss). Sibling sweep of the 2016 South Dakota St. fix — same fabricated block, same verified-empty result."
   },
   {
     "School": "Utah Valley",
