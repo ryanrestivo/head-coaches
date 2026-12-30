@@ -3408,8 +3408,7 @@
       "https://smutigers.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
       "https://illinoisstate.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
       "https://www.northtexasknights.com/sports/mens-basketball/roster/coaches/tim-jankovich/",
-      "https://smumustangs.com/sports/mens-basketball/roster/coaches/tim-jankovich/4203",
-      "https://en.wikipedia.org/wiki/Tim_Jankovich"
+      "https://smumustangs.com/sports/mens-basketball/roster/coaches/tim-jankovich/4203"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -3426,18 +3425,19 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Point Guard",
-        "Start": 1986,
-        "End": 1989,
-        "Stats": {
-          "PPTS": 12.8,
-          "PGR": 3.2,
-          "APGS": 5.0
-        },
-        "Notes": "4 years at St. John's; 1989-1990 NBA (Cavaliers)"
+        "Team": "Washington State Cougars",
+        "Position": null,
+        "Start": 1977,
+        "End": 1978
+      },
+      {
+        "Team": "Kansas State Wildcats",
+        "Position": null,
+        "Start": 1979,
+        "End": 1982
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'St. John's 1986-1989 Stats{12.8,3.2,5.0}' block (age-impossible — born June 1959, would have been 27-30; the '1989-1990 NBA (Cavaliers)' note is not in any cited source) with the verified Washington State Cougars 1977-1978 + Kansas State Wildcats 1979-1982 stints from the cited Wikipedia infobox (Tim_Jankovich; the entry's Education row — Kansas State 1982 — corroborates). Position not stated; left null. Sources: deduplicated the repeated wiki URL (same page listed twice = one source); 5 real URLs remain."
   },
   {
     "School": "Saint Louis",
