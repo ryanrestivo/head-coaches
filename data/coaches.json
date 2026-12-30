@@ -5042,23 +5042,18 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Florida State",
-        "Position": "Guard",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 10.5,
-          "PGR": 2.6,
-          "APGS": 3.8
-        },
-        "Notes": "Four years at Florida State"
+        "Team": "Duke Blue Devils",
+        "Position": null,
+        "Start": 1982,
+        "End": 1986
       }
     ],
     "Compensation": {
       "AnnualSalary": "$2,100,000 (2025-26, UCF)",
       "Extras": "3-yr extension (2026-2029): $2.5M (2026-27), $2.6M (2027-28), $2.7M (2028-29); up to $1.45M bonus cap; 75% buyout",
       "Sources": "on3.com (extension details), orlandosentinel.com (extension details), sportsdata.usatoday.com (2025-26 salary)"
-    }
+    },
+    "ReviewNote": "Playing: replaced the fabricated 'Florida State 2012-2016 Stats{10.5,2.6,3.8}' block (age-impossible — born September 1963, would have been 49-53) with the verified Duke Blue Devils 1982-1986 stint from the cited article's infobox college field (Johnny_Dawkins; 2× Consensus first-team All-American 1985/1986). Position not stated for the college stint beyond career_position (ambiguous); left null. Sources: 5 real URLs (within cap)."
   },
   {
     "School": "UMBC",
