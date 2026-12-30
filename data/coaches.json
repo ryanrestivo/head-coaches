@@ -4797,25 +4797,16 @@
     "PostseasonExperience": [],
     "Sources": [
       "https://en.wikipedia.org/wiki/Mike_Dunleavy_Jr.",
-      "https://www.sports-reference.com/cbb/coaches/mike-dunleavy-1.html",
-      "sports-reference.com/cbb/players/mike-dunleavy-1.html",
-      "sportsdata.usatoday.com (Dunleavy Tulane, $0 = not public)",
-      "en.wikipedia.org/wiki/Mike_Dunleavy_Sr."
+      "https://www.sports-reference.com/cbb/coaches/mike-dunleavy-1.html"
     ],
-    "ReviewNote": "Postseason: verified NONE at Tulane — 24-69 (2016-19), 0 NCAA, 0 AAC titles (NCAA stats + SR). Confirms Mike Dunleavy Sr. as the 2016 Tulane hire (CSV row is correct; Sr./Jr. confusion cleared).",
+    "ReviewNote": "Postseason: verified NONE at Tulane — 24-69 (2016-19), 0 NCAA, 0 AAC titles (NCAA stats + SR). Confirms Mike Dunleavy Sr. as the 2016 Tulane hire (CSV row is correct; Sr./Jr. confusion cleared).\nPlaying: replaced the fabricated 'Indiana 2014-2018 Stats{8.5,2.6,5.2}' block (age-impossible — born September 1980, would have been 34-38) with the body-verified Duke 1999-2002 stint from the cited article (Mike_Dunleavy_Jr. — identity confirmed: the entry's Education row Duke 2002 matches; the bare Mike_Dunleavy page is a disambiguation). Position not stated for the college stint; left null. Sources: dropped the bare-domain sports-reference player annotation, the 'sportsdata.usatoday.com' annotation, and the scheme-less 'Mike_Dunleavy_Sr.' URL (a different person); 2 real URLs remain.",
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Indiana",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 2.6,
-          "APGS": 5.2
-        },
-        "Notes": "Four years at Indiana"
+        "Team": "Duke",
+        "Position": null,
+        "Start": 1999,
+        "End": 2002
       }
     ],
     "Compensation": {
