@@ -62909,18 +62909,19 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Point Guard",
-        "Start": 1986,
-        "End": 1989,
-        "Stats": {
-          "PPTS": 13.5,
-          "PGR": 3.0,
-          "APGS": 4.8
-        },
-        "Notes": "4 years at St. John's; 1989-1990 NBA (Cavaliers)"
+        "Team": "Missouri Tigers",
+        "Position": "Point guard",
+        "Start": 1989,
+        "End": 1990
+      },
+      {
+        "Team": "Kentucky Wildcats",
+        "Position": "Point guard",
+        "Start": 1991,
+        "End": 1994
       }
-    ]
+    ],
+    "ReviewNote": "Playing: sibling sweep of the 2016 Saint Louis fix — replaced the fabricated 'St. John's 1986-1989 Stats{13.5,3.0,4.8}' block (the cited Wikipedia infobox states Missouri 1989-1990 + Kentucky 1991-1994; the St. John's block and its '1989-1990 NBA (Cavaliers)' note appear in no cited source) with the verified Missouri Tigers + Kentucky Wildcats stints."
   },
   {
     "School": "Louisiana Monroe",
