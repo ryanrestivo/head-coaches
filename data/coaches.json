@@ -44084,8 +44084,7 @@
       "https://www.newsday.com/sports/college/college-basketball/virginia-basketball-coach-ryan-odom-b72278",
       "https://barttorvik.com/coach-history.php?coach=Ryan%20Odom",
       "https://www.hoopshq.com/conferences/ryan-odom-virginia",
-      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach",
-      "virginiasports.com (Odom bio, 2026-27)"
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-12-01",
     "Compensation": {
@@ -44097,18 +44096,11 @@
       {
         "Team": "Hampden-Sydney",
         "Position": "Point Guard",
-        "Start": "1992",
-        "End": "1996",
-        "Points": "— (no per-game stats)",
-        "Rebounds": "—",
-        "Assists": "4th in assists; all-time 3PG leader",
-        "Honors": [
-          "Hampden-Sydney 1992-96 (4 seasons, NCAA Div III), Point Guard; team captain (SR); all-time 3-point leader; 2x NCAA Div III Tournament",
-          "Then coaching (Charlotte, Lenoir-Rhyne, UMBC, Utah State, VCU, Virginia)",
-          "Sources: virginiasports.com (Odom bio, 2026-27)"
-        ]
+        "Start": 1992,
+        "End": 1996
       }
-    ]
+    ],
+    "ReviewNote": "Playing: sibling sweep of the 2016 UMBC fix — the Hampden-Sydney 1992-1996 span and Point Guard position were correct, but the em-dash placeholder stat strings were removed entirely and the Honors array — prose + coaching history + a sources line rather than honors — was dropped. Sources: dropped the 'virginiasports.com (Odom bio, 2026-27)' annotation; 5 real URLs remain (within cap)."
   },
   {
     "School": "Valparaiso",
