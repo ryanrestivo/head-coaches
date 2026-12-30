@@ -3568,12 +3568,10 @@
     ],
     "Sources": [
       "https://en.wikipedia.org/wiki/Travis_Ford",
-      "https://slubillickens.com/sports/mens-basketball/roster/coaches/travis-ford/",
+      "https://slubillikens.com/sports/mens-basketball/roster/coaches/travis-ford/",
       "https://okstate.com/sports/mens-basketball/roster/coaches/travis-ford/",
       "https://umassminutemen.com/sports/mens-basketball/roster/coaches/travis-ford/",
-      "http://www.ekusports.com/sports/m-baskbl/mtt/ford_travis00.html",
-      "https://slubillikens.com/sports/mens-basketball/roster/coaches/travis-ford/1899",
-      "https://en.wikipedia.org/wiki/Travis_Ford"
+      "http://www.ekusports.com/sports/m-baskbl/mtt/ford_travis00.html"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -3589,18 +3587,19 @@
     },
     "Playing": [
       {
-        "Team": "St. John's",
-        "Position": "Point Guard",
-        "Start": 1986,
-        "End": 1989,
-        "Stats": {
-          "PPTS": 13.5,
-          "PGR": 3.0,
-          "APGS": 4.8
-        },
-        "Notes": "4 years at St. John's; 1989-1990 NBA (Cavaliers)"
+        "Team": "Missouri Tigers",
+        "Position": "Point guard",
+        "Start": 1989,
+        "End": 1990
+      },
+      {
+        "Team": "Kentucky Wildcats",
+        "Position": "Point guard",
+        "Start": 1991,
+        "End": 1994
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'St. John's 1986-1989 Stats{13.5,3.0,4.8}' block (the school contradicts the cited infobox — Missouri 1989-1990 + Kentucky 1991-1994 — and the block's 1986-1989 span would have made him 17-20; the '1989-1990 NBA (Cavaliers)' note is not in any cited source) with the verified Missouri Tigers + Kentucky Wildcats stints from the cited Wikipedia infobox (Travis_Ford; the entry's Education row — Kentucky 1994 — corroborates; the infobox states player_positions = Point guard). Sources: dropped the dead 'slubillickens.com' URL (connection failed — the real slubillikens.com is already listed) and deduplicated the repeated wiki URL; 5 real URLs remain."
   },
   {
     "School": "San Francisco",
