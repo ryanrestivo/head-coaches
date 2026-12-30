@@ -1322,18 +1322,25 @@
     ],
     "Playing": [
       {
-        "Team": "Marquette",
+        "Team": "Michigan State Spartans",
         "Position": "Guard",
-        "Start": 2004,
-        "End": 2008,
-        "Stats": {
-          "PPTS": 9.5,
-          "PGR": 3.1,
-          "APGS": 3.8
-        },
-        "Notes": "Four years at Marquette under Mike Miller"
+        "Start": 2005,
+        "End": 2007
+      },
+      {
+        "Team": "Vermont Catamounts",
+        "Position": "Guard",
+        "Start": 2008,
+        "End": 2010
+      },
+      {
+        "Team": "Hapoel Afula",
+        "Position": "Guard",
+        "Start": 2010,
+        "End": 2011
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'Marquette 2004-2008 Stats{9.5,3.1,3.8}' block (wrong school — the entry's own Education row is Vermont 2009; 'Four years at Marquette under Mike Miller' is not in any cited source) with the verified Michigan State Spartans 2005-2007 + Vermont Catamounts 2008-2010 + Hapoel Afula 2010-2011 stints from the cited Wikipedia infobox (Maurice_Joseph — the overseas stint counts); the infobox states player_positions = Guard, so Position is filled rather than null."
   },
   {
     "School": "Georgia Tech",
