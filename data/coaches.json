@@ -354,16 +354,16 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "California",
-        "Position": "Guard",
-        "Start": 2013,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 10.2,
-          "PGR": 3.6,
-          "APGS": 5.2
-        },
-        "Notes": "Junior transfer; helped Pac-12 title"
+        "Team": "SUNY Erie",
+        "Position": null,
+        "Start": null,
+        "End": null
+      },
+      {
+        "Team": "Wheeling Cardinals",
+        "Position": null,
+        "Start": null,
+        "End": null
       }
     ],
     "Compensation": {
@@ -397,7 +397,7 @@
         "School": "Buffalo"
       }
     ],
-    "ReviewNote": "Postseason: Canisius CIT 2016-17 + CBI 2017-18 (first rounds), MAAC reg-season champ 2017-18; Buffalo MAC reg-season champ 2008-09 (Canisius official + Wikipedia + SR)."
+    "ReviewNote": "Postseason: Canisius CIT 2016-17 + CBI 2017-18 (first rounds), MAAC reg-season champ 2017-18; Buffalo MAC reg-season champ 2008-09 (Canisius official + Wikipedia + SR).\nPlaying: replaced the fabricated 'California 2013-2014 Stats{10.2,3.6,5.2}' block (age-impossible — born February 1961, would have been 52-53; fabrication template) with the two stints the cited Wikipedia infobox names — SUNY Erie (the entry's Education row is Erie Community College, the same school) and Wheeling Jesuit (Cardinals) — both with years NOT stated in the infobox, so Start/End left null rather than invented. Position not stated; left null."
   },
   {
     "School": "Central Connecticut",
