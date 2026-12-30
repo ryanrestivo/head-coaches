@@ -3143,16 +3143,11 @@
     ],
     "Playing": [
       {
-        "Team": "UCLA",
-        "Position": "Point Guard",
-        "Start": 1980,
-        "End": 1984,
-        "Stats": {
-          "PPTS": 10.5,
-          "PGR": 2.8,
-          "APGS": 4.5
-        },
-        "Notes": "1981 NBA Champion; Coach John Wooden's star PG"
+        "Team": "Wisconsin–Stevens Point",
+        "Position": null,
+        "Start": 1981,
+        "End": 1985,
+        "Notes": "Averaged 13.5 points, 3.8 rebounds and 3.8 assists per game in four seasons; shot 58.9% from the floor. Post-college NBA career per the article: 1,274 games, 15,586 points (12.2 ppg, 5.6 apg)."
       }
     ],
     "Compensation": {
@@ -3161,7 +3156,7 @@
       "Sources": "projects.propublica.org (Form 990 data), portlandtribune.com (hiring details)"
     },
     "PostseasonExperience": [],
-    "ReviewNote": "Postseason: verified NONE at Portland — 43-103 (2016-21), no NCAA/NIT/CBI/CIT and no WCC title (Wikipedia + SR + NBC)."
+    "ReviewNote": "Postseason: verified NONE at Portland — 43-103 (2016-21), no NCAA/NIT/CBI/CIT and no WCC title (Wikipedia + SR + NBC).\nPlaying: replaced the fabricated 'UCLA 1980-1984 Stats{10.5,2.8,4.5}' block (the '1981 NBA Champion; Coach John Wooden's star PG' note appears in no cited source and the UCLA school contradicts the article's stated Stevens Point career) with the infobox college-field-verified Wisconsin–Stevens Point 1981-1985 stint + the body's stated averages; the body's stated NBA career figures (1,274 games, 15,586 points) are kept in Notes per the pro-lines convention. Position not stated; left null."
   },
   {
     "School": "Rutgers",
