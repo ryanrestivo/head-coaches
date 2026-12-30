@@ -4213,23 +4213,24 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Florida",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 7.2,
-          "PGR": 2.4,
-          "APGS": 4.8
-        },
-        "Notes": "Four years at Florida"
+        "Team": "California",
+        "Position": null,
+        "Start": 1992,
+        "End": 1993
+      },
+      {
+        "Team": "Kansas",
+        "Position": null,
+        "Start": 1994,
+        "End": 1997
       }
     ],
     "Compensation": {
       "AnnualSalary": "~$525,000 (UAB, 2015) → ~$3.1M avg (Stanford, 2016-20)",
       "Extras": "$525K/yr at UAB (2012-16); Stanford: ~$3.1M avg over contract; prior: Kansas + UNC assistant (Roy Williams staff, 5 Final Fours, 2 titles)",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/300 (UAB salary), mercurynews.com (Stanford contract details)"
-    }
+    },
+    "ReviewNote": "Playing: replaced the fabricated 'Florida 2014-2018 Stats{7.2,2.4,4.8}' block (age-impossible — born April 1974, would have been 40-44) with the verified California 1992-1993 + Kansas 1994-1997 stints from the cited Wikipedia infobox (Jerod_Haase; the same stints the 2026 UNC Greensboro sibling entry already carries). Team names match the verified sibling's form. Position not stated; left null. Sources: 6 real URLs — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Stephen F. Austin",
