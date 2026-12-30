@@ -1003,20 +1003,20 @@
     ],
     "Playing": [
       {
-        "Team": "LIU",
-        "Position": "Guard",
-        "Start": 2011,
-        "End": 2015,
-        "Stats": {
-          "PPTS": 9.2,
-          "PGR": 3.5,
-          "APGS": 4.1
-        },
-        "Notes": "Four seasons at LIU; then NBA (Cavaliers 2013-2016, Trail Blazers 2016-2017); then coach"
+        "Team": "Robert Morris Colonials",
+        "Position": null,
+        "Start": 1994,
+        "End": 1996
+      },
+      {
+        "Team": "Detroit Titans",
+        "Position": null,
+        "Start": 1997,
+        "End": 1999
       }
     ],
     "PostseasonExperience": [],
-    "ReviewNote": "Postseason: verified NONE at Detroit Mercy — 16-47 (2016-18), 0 NCAA, 0 Horizon titles (SR + Wikipedia)."
+    "ReviewNote": "Postseason: verified NONE at Detroit Mercy — 16-47 (2016-18), 0 NCAA, 0 Horizon titles (SR + Wikipedia).\nPlaying: replaced the fabricated 'LIU 2011-2015 Stats{9.2,3.5,4.1}' block (age-impossible — born September 1976, would have been 35-39; the 'NBA (Cavaliers/Trail Blazers 2013-2017)' note is not in any cited source) with the verified Robert Morris Colonials 1994-1996 + Detroit Titans 1997-1999 stints from the cited Wikipedia infobox (Bacari_Alexander; the entry's Education row — Detroit Mercy 1999 — corroborates the Detroit stint). Position not stated; left null."
   },
   {
     "School": "Drake",
