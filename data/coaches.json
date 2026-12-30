@@ -2351,8 +2351,7 @@
       "http://golobos.com/coaches.aspx?rc=533",
       "https://www.abqjournal.com/985951",
       "https://www.enmu.edu/about/news-and-events/enmu-news/general-news/3150-dr-paul-weir-appointed-eastern-new-mexico-university-director-of-athletics",
-      "https://nmstatesports.com/news/2016/4/26/mens-basketball-paul-weir-named-25th-nm-state-basketball-coach.aspx",
-      "https://en.wikipedia.org/wiki/Paul_Weir"
+      "https://nmstatesports.com/news/2016/4/26/mens-basketball-paul-weir-named-25th-nm-state-basketball-coach.aspx"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -2375,18 +2374,13 @@
     },
     "Playing": [
       {
-        "Team": "Alabama State",
-        "Position": "Guard",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 7.8,
-          "PGR": 2.8,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Alabama State; 2016-17: 38-9 season with teams first NCAA bid"
+        "Team": "York Lions",
+        "Position": "Point guard",
+        "Start": 1998,
+        "End": 1999
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'Alabama State 2012-2016 Stats{7.8,2.8,4.5}' block (age-impossible — born June 1979, would have been 33-37; the '38-9 season' note is a coaching record, not playing) with the verified York Lions 1998-1999 stint from the cited Wikipedia infobox (Paul_Weir_(basketball); the entry's Education row — York University 2004 — names the same school). Sources: dropped the bare 'Paul_Weir' URL — that page is about a different person (a Scottish boxer); the (basketball) article is the cited one. 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Nicholls St.",
