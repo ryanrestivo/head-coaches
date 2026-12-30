@@ -1807,16 +1807,10 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Arkansas",
-        "Position": "Forward",
-        "Start": 2003,
-        "End": 2007,
-        "Stats": {
-          "PPTS": 9.8,
-          "PGR": 4.2,
-          "APGS": 2.8
-        },
-        "Notes": "4 years at Arkansas; then played in Europe"
+        "Team": "Auburn Tigers",
+        "Position": null,
+        "Start": 1993,
+        "End": 1997
       }
     ],
     "Compensation": {
@@ -1825,7 +1819,7 @@
       "Sources": "nwaonline.com (salary details), en.wikipedia.org (current position)"
     },
     "PostseasonExperience": [],
-    "ReviewNote": "Postseason: verified NONE at Little Rock — 22-42 (2016-18), 0 NCAA, 0 Sun Belt titles (SR + Wikipedia)."
+    "ReviewNote": "Postseason: verified NONE at Little Rock — 22-42 (2016-18), 0 NCAA, 0 Sun Belt titles (SR + Wikipedia).\nPlaying: replaced the fabricated 'Arkansas 2003-2007 Stats{9.8,4.2,2.8}' block (age-impossible — born April 1974, would have been 29-33) with the verified Auburn Tigers 1993-1997 stint from the cited Wikipedia infobox (Wes_Flanigan; the entry's Education row — Auburn 1997 — corroborates). Position not stated; left null."
   },
   {
     "School": "Memphis",
