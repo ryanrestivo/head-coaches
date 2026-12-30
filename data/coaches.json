@@ -5223,29 +5223,23 @@
       "http://www.umbcretrievers.com/sports/mbkb/2015-16/releases/20160330o02ktb",
       "http://www2.hokiesports.com/mbasketball/mbb05mg.pdf",
       "https://247sports.com/college/virginia/article/virginia-basketballs-season-ends-in-heartbreak-the-culture-and-foundation-remains-278684326/",
-      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach",
-      "virginiasports.com (Odom bio, 2026-27)"
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Patriots",
-        "Position": "Forward",
-        "Start": 2008,
-        "End": 2011,
-        "Stats": {
-          "PPTS": 12.8,
-          "PGR": 3.8,
-          "APGS": 2.5
-        },
-        "Notes": "Three years at UMass, four-time D1 standout"
+        "Team": "Hampden–Sydney Tigers",
+        "Position": "Point guard",
+        "Start": 1992,
+        "End": 1996
       }
     ],
     "Compensation": {
       "AnnualSalary": "$3.25M (2025-26, first year) -> $4.15M (2026-27, extension)",
       "Extras": "Contract through 2032; $500K base + $2.25M supplemental + $1.4M licensing; +$100K/yr; Win R64 $25K; buyout scales $15M-> $2M",
       "Sources": []
-    }
+    },
+    "ReviewNote": "Playing: replaced the fabricated 'Patriots 2008-2011 Stats{12.8,3.8,2.5}' block (age-impossible — born July 1974, would have been 34-37; 'Patriots' is not a school) with the verified Hampden–Sydney Tigers 1992-1996 stint from the cited Wikipedia infobox (Ryan_Odom; the infobox states player_positions = Point guard and the body states he was a four-year starting point guard + team captain). Sources: dropped the 'virginiasports.com (Odom bio, 2026-27)' annotation; 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "UNLV",
