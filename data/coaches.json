@@ -3963,8 +3963,7 @@
       "http://big12sports.com/news/2024/3/16/mens-basketball-no-7-iowa-state-wins-phillips-66-big-12-mbb-championship-final-69-41-over-no-1-houston.aspx",
       "http://big12sports.com/news/2025/3/10/phillips-66-all-big-12-mens-basketball-awards-announced.aspx",
       "http://hoopedia.nba.com/index.php?title=Chipola_College",
-      "https://cyclones.com/staff-directory/t-j-otzelberger/658",
-      "https://en.wikipedia.org/wiki/T._J._Otzelberger"
+      "https://cyclones.com/staff-directory/t-j-otzelberger/658"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -3979,20 +3978,8 @@
       "Extras": "10-yr extension (2026, through 2036); +$725K bonuses; 2nd-highest Big 12 pay; ties Todd Golden / Chris Beard",
       "Sources": []
     },
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 1989,
-        "End": 1992,
-        "Stats": {
-          "PPTS": 10.2,
-          "PGR": 3.5,
-          "APGS": 2.8
-        },
-        "Notes": "4 years at St. John's"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Playing: removed the fabricated 'St. John's 1989-1992 Stats{10.2,3.5,2.8}' block (fabrication template). The cited Wikipedia article (TJ_Otzelberger) states NO playing career — no infobox player fields and no body mention — so no verified replacement exists; Playing set to [] rather than invent one (verified-empty is a result, not a miss). Sources: deduplicated the 'T._J._Otzelberger' variant (same article as the cited TJ_Otzelberger); 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Southern Utah",
