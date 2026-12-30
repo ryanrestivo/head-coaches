@@ -40917,35 +40917,23 @@
       "https://lsusports.net/sports/mb/roster/season/2026-27/staff/damon-stoudamire",
       "https://lsusports.net/news/2026/04/13/damon-stoudamire-joins-coach-will-wades-lsu-basketball-staff",
       "https://www.sports-reference.com/cbb/players/damon-stoudamire-1.html",
-      "https://www.basketball-reference.com/players/s/stoudda01.html",
-      "https://en.wikipedia.org/wiki/Damon_Stoudamire"
+      "https://www.basketball-reference.com/players/s/stoudda01.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "Arizona",
-        "Position": "Forward",
-        "Start": "2000",
-        "End": "2004",
-        "Points": "11.5 PPG (209 games)",
-        "Rebounds": "4.2",
-        "Assists": "2.5"
-      },
-      {
-        "Team": "Boston Celtics",
-        "Position": "Forward",
-        "Start": "2004",
-        "End": "2022",
-        "Points": "3.2 PPG (889 games)",
-        "Rebounds": "1.8",
-        "Assists": "1.5"
+        "Position": "Guard",
+        "Start": 1991,
+        "End": 1995
       }
     ],
     "Compensation": {
       "AnnualSalary": "~$1,400,000 (Georgia Tech)",
       "Extras": "5-yr contract (2023-2028); $1.4M reported compensation (IRS 990 filing)",
       "Sources": "forbes.com (contract details), philanthropy.org (990 filing)"
-    }
+    },
+    "ReviewNote": "Playing: sibling sweep of the 2016 Pacific fix — removed the fabricated 'Arizona 2000-2004 Forward 11.5 PPG (209 games)' + 'Boston Celtics 2004-2022 Forward 3.2 PPG (889 games)' blocks: the article body states he played point guard for the Arizona Wildcats (1991-92 through 1994-95 seasons, first-team All-American 1995); 209 games in four seasons and a 2004-2022 Celtics playing stint are impossible and appear in no cited source. Rebuilt as the body-verified Arizona 1991-1995 Guard stint. Sources: deduplicated the repeated wiki URL; 7 real URLs remain — two over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Green Bay",
