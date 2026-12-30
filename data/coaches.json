@@ -53318,24 +53318,19 @@
     "Sources": [
       "https://en.wikipedia.org/wiki/Brian_Earl",
       "https://tribeathletics.com/sports/mens-basketball/roster/coaches/brian-earl/3742",
-      "https://sports-reference.com/cbb/coaches/brian-earl-1.html",
-      "sports-reference.com/cbb/players/brian-earl-1.html"
+      "https://sports-reference.com/cbb/coaches/brian-earl-1.html"
     ],
     "ResearchDate": "2026-12-01",
     "Playing": [
       {
         "Team": "Princeton",
-        "Position": "Guard",
+        "Position": null,
         "Start": 1995,
         "End": 1999,
-        "Stats": {
-          "PPTS": 9.5,
-          "PGR": 3.2,
-          "APGS": 4.1
-        },
-        "Notes": "1999 Ivy League Player of the Year; scored 1,428 career points in 163 games"
+        "Notes": "Ivy League Player of the Year (1999); scored 1,428 career points (fifth all-time at Princeton)"
       }
-    ]
+    ],
+    "ReviewNote": "Playing: sibling sweep of the 2016 Cornell fix — the fabricated Stats{9.5,3.2,4.1} sub-object and the unstated '163 games' figure were removed. The Princeton 1995-1999 span is confirmed by the cited Wikipedia infobox (Brian_Earl); the kept Notes carry only stated facts — Ivy League Player of the Year (1999) and 1,428 career points (fifth all-time at Princeton). Position not stated in the article; left null rather than invented. Sources: dropped the bare-domain 'sports-reference.com/cbb/players' annotation; 3 real URLs remain (within cap)."
   },
   {
     "School": "Wright St.",
