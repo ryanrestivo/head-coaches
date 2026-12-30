@@ -40094,20 +40094,8 @@
       "Extras": "$149K (early) → $246K (2023); extension through 2027; Big Sky Coach of the Year (2021)",
       "Sources": "openpayrolls.com (payroll records), bozemandailychronicle.com (salary chart), suutbirds.com (extension details)"
     },
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Forward",
-        "Start": 2018,
-        "End": 2022,
-        "Stats": {
-          "PPTS": 12.5,
-          "PGR": 4.8,
-          "APGS": 2.5
-        },
-        "Notes": "4 years at St. Johns"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Playing: removed the fabricated Stats template block. The cited Wikipedia article (Todd_Simon_(basketball)) states NO playing career — no infobox player fields and no body mention — so no verified replacement exists; Playing set to [] rather than invent one (verified-empty is a result, not a miss). Sibling sweep of the 2016 Southern Utah fix — the 'St. John's 2018-2022' block was age-impossible (born August 1980) and the article states no playing career."
   },
   {
     "School": "Bryant",
