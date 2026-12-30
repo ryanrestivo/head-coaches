@@ -1127,19 +1127,19 @@
     ],
     "Playing": [
       {
-        "Team": "UMass",
-        "Position": "Point Guard",
-        "Start": 2012,
-        "End": 2016,
-        "Stats": {
-          "PPTS": 6.8,
-          "PGR": 2.8,
-          "APGS": 5.2
-        },
-        "Notes": "One season at UMass"
+        "Team": "University of Wisconsin–Waukesha",
+        "Position": null,
+        "Start": 1984,
+        "End": 1986
+      },
+      {
+        "Team": "Winona State Warriors",
+        "Position": null,
+        "Start": 1986,
+        "End": 1988
       }
     ],
-    "ReviewNote": "Data added: Jeff Rutter"
+    "ReviewNote": "Data added: Jeff Rutter\nPlaying: replaced the fabricated 'UMass 2012-2016 Stats{6.8,2.8,5.2}' block (age-impossible — born January 1965, would have been 47-51) with the verified University of Wisconsin-Waukesha 1984-1986 + Winona State Warriors 1986-1988 stints from the cited Wikipedia infobox (Jeff_Rutter; the entry's Education row — Winona State 1988 — corroborates). Position not stated; left null."
   },
   {
     "School": "Drexel",
