@@ -3843,23 +3843,18 @@
     ],
     "Playing": [
       {
-        "Team": "Duke",
-        "Position": "Guard",
-        "Start": 2006,
-        "End": 2010,
-        "Stats": {
-          "PPTS": 9.5,
-          "PGR": 2.8,
-          "APGS": 6.1
-        },
-        "Notes": "Four years at Duke; 2010 NBA Drafted"
+        "Team": "Carnegie Mellon Tartans",
+        "Position": null,
+        "Start": 1981,
+        "End": 1984
       }
     ],
     "Compensation": {
       "AnnualSalary": "~$1,200,000 (Santa Clara, 2016-2029)",
       "Extras": "Prior: Arizona State $1.2M (2013) → $1.8M (2014); Santa Clara: 5-yr extension (2025) through 2030; 187-129 record in 10 seasons",
       "Sources": "sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/team/1292, santaclarabroncos.com (extension details)"
-    }
+    },
+    "ReviewNote": "Playing: replaced the fabricated 'Duke 2006-2010 Stats{9.5,2.8,6.1}' block (age-impossible — born February 1963, would have been 43-47; the '2010 NBA Drafted' note is not in any cited source) with the verified Carnegie Mellon Tartans 1981-1984 stint from the cited Wikipedia infobox (Herb_Sendek; the entry's Education row — Carnegie Mellon 1985 — corroborates the school). Position not stated; left null."
   },
   {
     "School": "South Dakota St.",
