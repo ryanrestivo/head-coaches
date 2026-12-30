@@ -3039,23 +3039,24 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
+        "Team": "Southwestern Illinois College",
+        "Position": null,
+        "Start": 1978,
+        "End": 1979
+      },
+      {
         "Team": "Purdue",
-        "Position": "Guard",
+        "Position": null,
         "Start": 1979,
-        "End": 1982,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.0,
-          "APGS": 3.5
-        },
-        "Notes": "1 year at Belleville JC, 3 years at Purdue"
+        "End": 1982
       }
     ],
     "Compensation": {
       "AnnualSalary": "$2,500,000 (Pittsburgh, 2017-18, fired)",
       "Extras": "6-yr contract; fired March 2018; ~$2.5M total comp (FY 2017-18, 990 filing); prior: Vanderbilt $2.06M-2.24M (2013-2016)",
       "Sources": "utimes.pitt.edu (990 filings), sportsdata.usatoday.com/ncaa/salaries/mens-basketball/coach/2587"
-    }
+    },
+    "ReviewNote": "Playing: the fabricated Stats{5.5,2.0,3.5} sub-object was removed; the Purdue 1979-1982 span is confirmed by the cited Wikipedia infobox, and the infobox's first stint — Southwestern Illinois College 1978-1979 (the 'Belleville JC' of the prior note) — is now an explicit row. Position not stated; left null."
   },
   {
     "School": "Portland",
