@@ -4512,23 +4512,18 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Florida",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 8.2,
-          "PGR": 2.8,
-          "APGS": 5.5
-        },
-        "Notes": "Four years at Florida"
+        "Team": "TCU Horned Frogs",
+        "Position": null,
+        "Start": 1983,
+        "End": 1987
       }
     ],
     "Compensation": {
       "AnnualSalary": "$3,512,107 (2022-23, TCU)",
       "Extras": "$4,365,321 (2025-26, TCU — private school, from tax filing)",
       "Sources": "marketwatch.com (2022-23 salary), on3.com (2023 salary), boydsbets.com (2025-26 salary)"
-    }
+    },
+    "ReviewNote": "Playing: replaced the fabricated 'Florida 2014-2018 Stats{8.2,2.8,5.5}' block (age-impossible — born November 1965, would have been 48-52) with the verified TCU Horned Frogs 1983-1987 stint from the cited article's infobox college field + body (he led the Southwest Conference in assists as a senior; drafted 7th round 1987 by the Washington Bullets). The infobox carries no player_years fields; career_position left null (ambiguous coach/playing field). Sources: 5 real URLs (within cap)."
   },
   {
     "School": "Tennessee Martin",
