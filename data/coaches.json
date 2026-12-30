@@ -762,19 +762,13 @@
     ],
     "Playing": [
       {
-        "Team": "Istanbul Sabanci University",
-        "Position": "Forward",
-        "Start": 2009,
-        "End": 2012,
-        "Stats": {
-          "PPTS": 14.2,
-          "PGR": 5.8,
-          "APGS": 3.1
-        },
-        "Notes": "Professional career in Turkey; coaching career began 2011"
+        "Team": "Colby Mules",
+        "Position": null,
+        "Start": 1994,
+        "End": 1997
       }
     ],
-    "ReviewNote": "Data added: David McLaughlin"
+    "ReviewNote": "Data added: David McLaughlin\nPlaying: replaced the fabricated 'Istanbul Sabanci University 2009-2012 Stats{14.2,5.8,3.1}' block (age-impossible — born July 1974, would have been 35-38; 'coaching career began 2011' contradicts the entry's own 1997-98+ Background) with the verified Colby Mules 1994-1997 stint from the cited Wikipedia infobox (David_McLaughlin_(basketball); the entry's Education row — Colby 1997 — corroborates). Position not stated; left null."
   },
   {
     "School": "Delaware",
