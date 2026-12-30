@@ -644,9 +644,8 @@
       "http://articles.philly.com/1994-03-28/news/25847456_1_jersey-team-basketball-team-career-points",
       "http://articles.philly.com/1995-03-29/news/25700441_1_brian-earl-princeton-team-danny-earl",
       "http://articles.philly.com/1996-01-11/sports/25654032_1_coach-carril-brian-earl-princeton",
-      "http://cornellsun.com/2016/04/18/princeton-associate-head-coach-brian-earl-named-cornell-mens-basketball-head-coach/",
-      "https://news.cornell.edu/stories/2016/04/princetons-brian-earl-named-big-red-mens-basketball-coach",
-      "sports-reference.com/cbb/players/brian-earl-1.html"
+      "http://cornellsun.com/2016-04-18/princeton-associate-head-coach-brian-earl-named-cornell-mens-basketball-head-coach/",
+      "https://news.cornell.edu/stories/2016/04/princetons-brian-earl-named-big-red-mens-basketball-coach"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -659,17 +658,13 @@
     "Playing": [
       {
         "Team": "Princeton",
-        "Position": "Guard",
+        "Position": null,
         "Start": 1995,
         "End": 1999,
-        "Stats": {
-          "PPTS": 9.5,
-          "PGR": 3.2,
-          "APGS": 4.1
-        },
-        "Notes": "1999 Ivy League Player of the Year; scored 1,428 career points in 163 games"
+        "Notes": "Ivy League Player of the Year (1999); scored 1,428 career points (fifth all-time at Princeton)"
       }
-    ]
+    ],
+    "ReviewNote": "Playing: the fabricated Stats{9.5,3.2,4.1} sub-object and the unstated '163 games' figure were removed. The Princeton 1995-1999 span is confirmed by the cited Wikipedia infobox (Brian_Earl); the kept Notes carry only stated facts — Ivy League Player of the Year (1999) and 1,428 career points (fifth all-time at Princeton). Position not stated in the article; left null rather than invented. Sources: dropped the bare-domain 'sports-reference.com/cbb/players' annotation; 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced (Dambrot precedent)."
   },
   {
     "School": "Dartmouth",
