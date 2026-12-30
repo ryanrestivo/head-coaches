@@ -5600,7 +5600,6 @@
       "https://kilj.com/steve-henson-takes-head-coaching-mantle-of-sccs-mens-basketball-program/",
       "https://soonersports.com/news/2013/5/20/208803376",
       "https://www.basketball-reference.com/players/h/hensost01.html",
-      "https://en.wikipedia.org/wiki/Steve_Henson_(basketball)",
       "https://en.wikipedia.org/wiki/Steve_Henson_(basketball)"
     ],
     "ResearchDate": "2026-09-05",
@@ -5611,18 +5610,14 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Kansas State Wildcats",
+        "Position": null,
+        "Start": 1986,
+        "End": 1990,
+        "Notes": "All-Big Eight first team (1989); Kansas State's all-time leader in assists. Post-college NBA career per the article: six seasons (Bucks, Hawks, Hornets, Trail Blazers, Pistons); 238 games, 3.1 ppg."
       }
-    ]
+    ],
+    "ReviewNote": "Playing: replaced the fabricated 'Creighton 2010-2014 Stats{5.5,2.4,4.5}' block (age-impossible — born February 1968, would have been 42-46) with the verified Kansas State Wildcats 1986-1990 stint from the cited article's infobox college field + body (Steve_Henson; All-Big Eight first team 1989, all-time assists leader); the body's stated NBA career is kept in Notes per the pro-lines convention. Position left null (career_position ambiguous). Sources: deduplicated the repeated 'Steve_Henson_(basketball)' URL; 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Vanderbilt",
