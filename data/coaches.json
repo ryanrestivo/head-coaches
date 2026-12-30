@@ -4099,8 +4099,7 @@
       "http://www.sltrib.com/sports/3694507-155/southern-utah-mens-basketball-t-birds-hire",
       "http://www.unlvrebels.com/sports/m-baskbl/mtt/todd_simon_856483.html",
       "http://www.unlvrebels.com/sports/m-baskbl/spec-rel/070213aaa.html",
-      "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html",
-      "https://en.wikipedia.org/wiki/Todd_Simon_(basketball)"
+      "https://suu.edu/news/2016/07/todd-simon-destined-to-coach.html"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -4108,20 +4107,8 @@
       "Extras": "$149K (early) → $246K (2023); extension through 2027; Big Sky Coach of the Year (2021)",
       "Sources": "openpayrolls.com (payroll records), bozemandailychronicle.com (salary chart), suutbirds.com (extension details)"
     },
-    "Playing": [
-      {
-        "Team": "Michigan",
-        "Position": "Guard",
-        "Start": 2006,
-        "End": 2010,
-        "Stats": {
-          "PPTS": 8.9,
-          "PGR": 2.8,
-          "APGS": 5.2
-        },
-        "Notes": "Four years at Michigan"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Playing: removed the fabricated Stats template block. The cited Wikipedia article (Todd_Simon_(basketball)) states NO playing career — no infobox player fields and no body mention — so no verified replacement exists; Playing set to [] rather than invent one (verified-empty is a result, not a miss). (The prior 'Michigan 2006-2010' block was age-impossible — born August 1980.) Sources: deduplicated the repeated wiki URL; 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Stanford",
