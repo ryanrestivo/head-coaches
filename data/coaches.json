@@ -2121,8 +2121,7 @@
       "http://www.horizonleague.org/blog/milwaukee-hires-lavall-jordan-as-mens-basketball-head-coach",
       "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html",
       "https://milwaukeecourieronline.com/index.php/2016/10/28/family-provides-focus-for-new-uwm-basketball-coach/",
-      "http://mkepanthers.com/sports/mens-basketball/roster/coaches/lavall-jordan/180",
-      "sports-reference.com/cbb/coaches/lavall-jordan-1.html"
+      "http://mkepanthers.com/sports/mens-basketball/roster/coaches/lavall-jordan/180"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -2140,22 +2139,18 @@
     "Playing": [
       {
         "Team": "Butler",
-        "Position": null,
+        "Position": "Guard",
         "Start": 1997,
-        "End": 2001,
-        "Stats": null,
-        "Notes": null
+        "End": 2001
       },
       {
         "Team": "Huntsville Flight",
-        "Position": null,
+        "Position": "Guard",
         "Start": 2002,
-        "End": 2003,
-        "Stats": null,
-        "Notes": null
+        "End": 2003
       }
     ],
-    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Butler, Huntsville Flight — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Butler, Huntsville Flight — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).\nSources: trimmed the bare-domain 'sports-reference.com/cbb/coaches' annotation; Position filled 'Guard' per the infobox player_positions (the Butler/Huntsville stints were already correct). 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "NJIT",
