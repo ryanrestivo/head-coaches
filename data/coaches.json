@@ -554,7 +554,6 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Jim_Engles (Wikipedia)",
       "http://web1.ncaa.org/stats/StatsSrv/careercoach",
       "http://www.nydailynews.com/sports/college/jim-engles-leaving-njit-takes-columbia-article-1.2585444",
       "https://www.washingtonpost.com/wp-dyn/content/article/2009/12/20/AR2009122002125.html",
@@ -571,19 +570,13 @@
     ],
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Forward",
-        "Start": 2002,
-        "End": 2007,
-        "Stats": {
-          "PPTS": 10.1,
-          "PGR": 3.8,
-          "APGS": 2.7
-        },
-        "Notes": "Four-year starter; 2009-10 Big East champion and National Elite Eight (26-10 record as starting point guard); then NBA (2007-2017)"
+        "Team": "Dickinson Red Devils",
+        "Position": null,
+        "Start": 1986,
+        "End": 1990
       }
     ],
-    "ReviewNote": "Data added: Jim Engles"
+    "ReviewNote": "Data added: Jim Engles\nPlaying: replaced the fabricated 'Creighton 2002-2007 Stats{10.1,3.8,2.7}' block (age-impossible — born August 1968, would have been 34-39; the '2009-10 Big East champion / National Elite Eight / NBA 2007-2017' notes are not in any cited source) with the verified Dickinson Red Devils 1986-1990 stint from the cited Wikipedia infobox (the entry's own Education row — Dickinson 1990 — corroborates). Identity: the bare Jim_Engles article is the same person — coach_sport1 = Basketball and coach teams Wagner/Rider/Columbia/NJIT match this entry's Background exactly (the infobox's current_title 'Director of Golf' is a later role). Position not stated; left null. Sources: dropped the malformed 'Jim_Engles (Wikipedia)' entry (the real Jim_Engles wiki URL is already listed); 5 real URLs remain."
   },
   {
     "School": "Cornell",
