@@ -3699,9 +3699,7 @@
       "https://core.ac.uk/download/pdf/289237672.pdf",
       "https://usfdons.com/news/2016/3/30/kyle-smith-named-head-mens-basketball-coach-Kyle-Smith-USF-Columbia.aspx",
       "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/420",
-      "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/633",
-      "en.wikipedia.org/wiki/Kyle_Smith_(basketball)",
-      "sports-reference.com (Kyle Smith coaching)"
+      "https://usfdons.com/sports/mens-basketball/roster/coaches/kyle-smith/633"
     ],
     "ResearchDate": "2026-09-05",
     "Education": [
@@ -3712,16 +3710,10 @@
     ],
     "Playing": [
       {
-        "Team": "Texas Tech",
-        "Position": "Guard",
-        "Start": 2014,
-        "End": 2018,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.5,
-          "APGS": 5.2
-        },
-        "Notes": "Four years at Texas Tech"
+        "Team": "Hamilton College (New York)",
+        "Position": null,
+        "Start": 1987,
+        "End": 1991
       }
     ],
     "Compensation": {
@@ -3737,7 +3729,7 @@
         "School": "San Francisco"
       }
     ],
-    "ReviewNote": "Postseason: San Francisco 2016-17 CBI First Round (Wikipedia + U.S.F. official). 63-40 at USF; no WCC title or NCAA."
+    "ReviewNote": "Postseason: San Francisco 2016-17 CBI First Round (Wikipedia + U.S.F. official). 63-40 at USF; no WCC title or NCAA.\nPlaying: replaced the fabricated 'Texas Tech 2014-2018 Stats{5.5,2.5,5.2}' block (age-impossible — born June 1969, would have been 45-49) with the verified Hamilton College (New York) 1987-1991 stint from the cited Wikipedia infobox (Kyle_Smith_(basketball); the entry's Education row — Hamilton College 1992 — names the same school). Position not stated; left null. Sources: dropped the scheme-less duplicate wiki URL and the 'sports-reference.com (Kyle Smith coaching)' annotation; 7 real URLs remain — two over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Santa Clara",
