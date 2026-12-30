@@ -2924,23 +2924,18 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Iowa",
+        "Team": "Arizona",
         "Position": "Guard",
-        "Start": 2011,
-        "End": 2015,
-        "Stats": {
-          "PPTS": 6.7,
-          "PGR": 2.6,
-          "APGS": 4.8
-        },
-        "Notes": "Four years at Iowa; then assistant coach at Chicago State"
+        "Start": 1991,
+        "End": 1995
       }
     ],
     "Compensation": {
       "AnnualSalary": "$546,123 (FY2019, Pacific)",
       "Extras": "$520K (FY2020) → $589K (FY2021) → $335K (FY2022, outgoing); extension through 2026; now at Arkansas",
       "Sources": "projects.propublica.org (990 filings), azdesertswarm.com (extension details)"
-    }
+    },
+    "ReviewNote": "Playing: replaced the fabricated 'Iowa 2011-2015 Stats{6.7,2.6,4.8}' block — the article body states he played point guard for the Arizona Wildcats (1991-92 through 1994-95 seasons listed; first-team All-American 1995), and the Iowa block plus its 'assistant coach at Chicago State' note appear in no cited source. Rebuilt as the body-verified Arizona 1991-1995 stint. The infobox carries no player fields. Sources: 7 real URLs — two over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Pittsburgh",
