@@ -8280,11 +8280,10 @@
       "http://butlersports.com/news/2017/6/12/mens-basketball-butlermbb-tabs-lavall-jordan-as-head-coach.aspx",
       "http://collegebasketball.ap.org/article/milwaukee-hires-michigan-assistant-lavall-jordan-coach",
       "http://mkepanthers.com/coaches.aspx?rc=180&amp;path=mbball",
-      "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html",
-      "sports-reference.com/cbb/coaches/lavall-jordan-1.html"
+      "http://www.bizjournals.com/milwaukee/news/2016/04/07/uwm-hires-michigan-assistant-lavall-jordan-to.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "94-98 (.490) is Jordan's COMBINED head-coaching career at Milwaukee (2016-17) + Butler (2017-22); per-stint split not given by source.\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists Butler, Huntsville Flight — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).",
+    "ReviewNote": "94-98 (.490) is Jordan's COMBINED head-coaching career at Milwaukee (2016-17) + Butler (2017-22); per-stint split not given by source.\n\nCreighton cross-check (2026-12-24): the cited article's infobox lists Butler, Huntsville Flight — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none).\nSources: trimmed the bare-domain 'sports-reference.com/cbb/coaches' annotation; Position filled 'Guard' per the infobox player_positions (the Butler/Huntsville stints were already correct). 5 real URLs remain (within cap).",
     "Compensation": {
       "AnnualSalary": "$350,000 (Milwaukee, 2016-17)",
       "Extras": "$350K/yr (Milwaukee, 1 season) + buyout clause (activated when left for Butler); now at Butler (2017-)",
@@ -8293,19 +8292,15 @@
     "Playing": [
       {
         "Team": "Butler",
-        "Position": null,
+        "Position": "Guard",
         "Start": 1997,
-        "End": 2001,
-        "Stats": null,
-        "Notes": null
+        "End": 2001
       },
       {
         "Team": "Huntsville Flight",
-        "Position": null,
+        "Position": "Guard",
         "Start": 2002,
-        "End": 2003,
-        "Stats": null,
-        "Notes": null
+        "End": 2003
       }
     ]
   },
