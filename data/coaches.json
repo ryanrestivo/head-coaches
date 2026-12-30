@@ -35901,8 +35901,7 @@
       "https://www.capitalgazette.com/2021-04-05/ryan-odom-who-led-umbc-mens-basketball-to-historic-ncaa-tournament-upset-leaving-for-utah-state/",
       "https://virginiasports.com/staff/ryan-odom",
       "https://www.ksl.com/article/sports/utah-state-aggies/utah-state-names-umbcs-ryan-odom-as-new-mens-basketball-coach/50140411",
-      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach",
-      "virginiasports.com (Odom bio, 2026-27)"
+      "https://virginiasports.com/news/2025/03/22/ryan-odom-named-dean-and-markel-families-mens-head-basketball-coach"
     ],
     "ResearchDate": "2026-11-30",
     "Compensation": {
@@ -35914,18 +35913,11 @@
       {
         "Team": "Hampden-Sydney",
         "Position": "Point Guard",
-        "Start": "1992",
-        "End": "1996",
-        "Points": "— (no per-game stats)",
-        "Rebounds": "—",
-        "Assists": "4th in assists; all-time 3PG leader",
-        "Honors": [
-          "Hampden-Sydney 1992-96 (4 seasons, NCAA Div III), Point Guard; team captain (SR); all-time 3-point leader; 2x NCAA Div III Tournament",
-          "Then coaching (Charlotte, Lenoir-Rhyne, UMBC, Utah State, VCU, Virginia)",
-          "Sources: virginiasports.com (Odom bio, 2026-27)"
-        ]
+        "Start": 1992,
+        "End": 1996
       }
-    ]
+    ],
+    "ReviewNote": "Playing: sibling sweep of the 2016 UMBC fix — the Hampden-Sydney 1992-1996 span and Point Guard position were correct, but the em-dash placeholder stat strings ('— (no per-game stats)', '—') were removed entirely (never leave placeholders behind) and the Honors array — which carried prose, the coaching history, and a sources line rather than honors — was dropped. Sources: dropped the 'virginiasports.com (Odom bio, 2026-27)' annotation; 7 real URLs remain — two over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Western Michigan",
