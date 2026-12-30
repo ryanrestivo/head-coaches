@@ -4338,8 +4338,7 @@
       "https://12thman.com/news/2025/4/6/mens-basketball-mcmillan-adds-keller-to-texas-am-coaching-staff",
       "https://collegebasketball.ap.org/article/stephen-f-austin-gets-postseason-bans-agrees-sanctions",
       "https://collegebasketball.ap.org/article/stephen-f-austin-stuns-no-1-duke-85-83-ot",
-      "https://hoopdirt.com/official-kyle-keller-selected-as-head-mens-basketball-coach-at-stephen-f-austin",
-      "https://en.wikipedia.org/wiki/Kyle_Keller_(basketball)"
+      "https://hoopdirt.com/official-kyle-keller-selected-as-head-mens-basketball-coach-at-stephen-f-austin"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -4347,20 +4346,8 @@
       "Extras": "~$347K (2018); prior: Texas A&M assistant, Kansas assistant (Bill Self), Oklahoma State assistant",
       "Sources": "openpayrolls.com (payroll records), sfajacks.com (hiring details)"
     },
-    "Playing": [
-      {
-        "Team": "Mississippi State",
-        "Position": "Guard",
-        "Start": 2015,
-        "End": 2019,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 5.0
-        },
-        "Notes": "Four years at Mississippi State"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": "Playing: removed the fabricated 'Mississippi State 2015-2019 Stats{5.8,2.4,5.0}' block (age-impossible — born January 1968, would have been 47-51). The cited Wikipedia article (Kyle_Keller_(basketball)) states NO playing career — no infobox player fields and no body mention — so no verified replacement exists; Playing set to [] rather than invent one (verified-empty is a result, not a miss). Sources: deduplicated the repeated wiki URL; 6 real URLs remain — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Stony Brook",
