@@ -234,19 +234,13 @@
         "School": "Clemson"
       }
     ],
-    "ReviewNote": "Postseason: Army 2020-21 CBI Quarterfinal (Wikipedia + SR). 98-112 in 7 Army seasons, otherwise no NCAA or Patriot title.",
+    "ReviewNote": "Postseason: Army 2020-21 CBI Quarterfinal (Wikipedia + SR). 98-112 in 7 Army seasons, otherwise no NCAA or Patriot title.\nPlaying: replaced the fabricated 'UNLV 2010-2011 Stats{8.5,2.4,3.6}' block (age-impossible — born June 1971, would have been 39-40; fabrication template) with the verified Emory and Henry Wasps 1989-1993 stint from the cited Wikipedia infobox (Jimmy_Allen_(basketball); the entry's own Education row — Emory & Henry 1993 B.S. — corroborates). Position not stated; left null.",
     "Playing": [
       {
-        "Team": "UNLV",
-        "Position": "Point Guard",
-        "Start": 2010,
-        "End": 2011,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 2.4,
-          "APGS": 3.6
-        },
-        "Notes": "One season at UNLV after transferring from a DII school; helped lead 55-24 season"
+        "Team": "Emory and Henry Wasps",
+        "Position": null,
+        "Start": 1989,
+        "End": 1993
       }
     ]
   },
