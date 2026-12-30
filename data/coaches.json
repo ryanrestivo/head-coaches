@@ -14620,23 +14620,18 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Louisville",
-        "Position": "Point Guard",
-        "Start": 1978,
-        "End": 1982,
-        "Stats": {
-          "PPTS": 11.5,
-          "PGR": 3.2,
-          "APGS": 5.4
-        },
-        "Notes": "4 years at Louisville; then played for 2 teams in NBA"
+        "Team": "High Point Panthers",
+        "Position": null,
+        "Start": 1969,
+        "End": 1973
       }
     ],
     "Compensation": {
       "AnnualSalary": "$1,067,471 (FY2019, High Point)",
       "Extras": "5-yr contract; $794K (2018) → $1.07M (2019-21) → $2.4M (2022, buyout); lifetime $6.5M; prior: Memphis $15.45M 5-yr (fired after 2 yrs, owed $3.25M/yr)",
       "Sources": "projects.propublica.org (990 filings), furp.org (990 details), apnews.com (Memphis contract details)"
-    }
+    },
+    "ReviewNote": "Playing: replaced the fabricated 'Louisville 1978-1982 Stats{11.5,3.2,5.4}' block (age-impossible — born June 1951, would have been 27-31; the '2 teams in NBA' note is not in any cited source) with the verified High Point Panthers 1969-1973 stint from the cited Wikipedia infobox (Tubby_Smith; the entry's own Education row — High Point 1973 — corroborates). Position not stated; left null. Sources: 6 real URLs — one over the ≤5 cap, all real, named rather than forced."
   },
   {
     "School": "Incarnate Word",
