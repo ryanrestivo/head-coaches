@@ -11113,19 +11113,49 @@
       "Extras": "~$276K (SJSU, 2017-22); ~$23K monthly base + ~$10K monthly supplemental; prior: 11 NCAA Division I post-season appearances in 18 seasons as assistant; then SJSU (4 seasons, 2017-21, fired 2021, 20-93 career)",
       "Sources": "247sports.com (salary details), sjsuspartans.com (hiring details)"
     },
-    "ReviewNote": "Postseason: verified NONE as SJSU head coach — 20-93 (2017-21), 0 NCAA, 0 MWC titles (SR + SJSU); over 24 assistant/associate seasons he made 5 NCAA + 5 NIT appearances (Tarleton official).",
+    "ReviewNote": "Postseason: verified NONE as SJSU head coach — 20-93 (2017-21), 0 NCAA, 0 MWC titles (SR + SJSU); over 24 assistant/associate seasons he made 5 NCAA + 5 NIT appearances (Tarleton official). [round 25] Playing fabricated block 'Georgia State 1996-2000 Stats{PPTS:9.8,PGR:2.6,APGS:4.2}' replaced with the article's stated six stints: Fordham 1988-1992 (college) + Long Island Surf / Yakima Sun Kings / Grand Rapids Hoops / Sioux Falls Skyforce / Sicc BPA Jesi (pro/overseas) — infobox player_years/player_team + body; Stats key omitted (the article states a 12.8 PPG senior average, not career stat values). The fabricated school (Georgia State) contradicts the entry's OWN Education row (Fordham); the fabricated years (1996-2000) are impossible — born 1970, Fordham 1988-1992.",
     "Playing": [
       {
-        "Team": "Georgia State",
-        "Position": "Guard",
-        "Start": 1996,
-        "End": 2000,
-        "Stats": {
-          "PPTS": 9.8,
-          "PGR": 2.6,
-          "APGS": 4.2
-        },
-        "Notes": "4 years at Georgia State"
+        "Team": "Fordham",
+        "Position": "Guard / point guard",
+        "Start": 1988,
+        "End": 1992,
+        "Notes": "As a senior averaged 12.8 points per game and led Fordham to its fourth NCAA tournament appearance (as stated in the article)."
+      },
+      {
+        "Team": "Long Island Surf",
+        "Position": null,
+        "Start": 1992,
+        "End": 1993,
+        "Notes": "Professional (CBA)."
+      },
+      {
+        "Team": "Yakima Sun Kings",
+        "Position": null,
+        "Start": 1992,
+        "End": 1993,
+        "Notes": "Professional (CBA)."
+      },
+      {
+        "Team": "Grand Rapids Hoops",
+        "Position": null,
+        "Start": 1993,
+        "End": 1993,
+        "Notes": "Professional (CBA)."
+      },
+      {
+        "Team": "Sioux Falls Skyforce",
+        "Position": null,
+        "Start": 1993,
+        "End": 1994,
+        "Notes": "Professional (CBA)."
+      },
+      {
+        "Team": "Sicc BPA Jesi",
+        "Position": null,
+        "Start": 1997,
+        "End": 1999,
+        "Notes": "Professional (Italy)."
       }
     ]
   },
