@@ -7029,10 +7029,7 @@
       "https://naismithtrophy.com/2024-werner-ladder-naismith-college-coach-of-the-year-finalists/",
       "https://thecourier.com/news/376904/ap-source-findlay-high-graduate-paris-heading-to-south-carolina/",
       "https://gamecocksonline.com/news/2024/10/29/gamecocks-host-paris-alma-mater-in-exhibition-wednesday",
-      "sportsdata.usatoday.com (Paris salary, /3094)",
-      "boydsbets.com (2026-27 salaries)",
-      "woosterathletics.com (Paris '96, 10_28_2024_127)",
-      "sports-reference.com/cbb/coaches/lamont-paris-1.html"
+      "https://sports-reference.com/cbb/coaches/lamont-paris-1.html"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -7050,7 +7047,7 @@
         "Notes": null
       }
     ],
-    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Wooster — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Wooster — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none). [round 25] NON-URL-SOURCE fix: trimmed the three bare-domain annotation Sources ('sportsdata.usatoday.com (Paris salary, /3094)', 'boydsbets.com (2026-27 salaries)', 'woosterathletics.com (Paris '96, 10_28_2024_127)') — research-tool notes, not sources (round 5). Promoted the prefix-stripped 'sports-reference.com/cbb/coaches/lamont-paris-1.html' to a real https:// URL (a genuine cited page). Playing field re-verified: Wooster 1992-1996 (the Creighton cross-check fix is correct)."
   },
   {
     "School": "Cleveland St.",
