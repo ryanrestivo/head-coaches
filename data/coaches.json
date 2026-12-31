@@ -8883,8 +8883,7 @@
       "http://www.espn.com/mens-college-basketball/story/_/id/26192669",
       "http://www.richmond.com/sports/college/basketball/will-wade-hired-as-new-vcu-coach-replacing-shaka-smart/article_6e8a0c25-1f5c-5f59-843a-af8180848a9c.html",
       "http://www.wrcbtv.com/story/22235138/will-wade-named-utc-mens-basketball-coach",
-      "https://lsusports.net/roster/coach/will-wade",
-      "lsusports.net (Wade bio: 'Alma Mater Clemson (2005)')"
+      "https://lsusports.net/roster/coach/will-wade"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -8892,20 +8891,8 @@
       "Extras": "$400K base + $3.6M-4.1M supplemental (escalating); up to $900K post-season incentives + $150K coaching recognition; 7-yr contract through 2033",
       "Sources": "ath-ems.lsu.edu (employment agreement), wbrz.com (contract details)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.5,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": " [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.2,PGR:2.5,APGS:4.5}' replaced with a verified-empty [] — the article (born 1982-11-26, Clemson '05) states no playing career (no infobox player_years/player_team fields; the body never mentions one). The fabricated years (2010-2014) are impossible — born 1982, coaching since 2005. Trimmed the bare-domain annotation Source 'lsusports.net (Wade bio: Alma Mater Clemson (2005))' (a research-tool note, not a source — round 5)."
   },
   {
     "School": "Louisville",
