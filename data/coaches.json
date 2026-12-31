@@ -8970,11 +8970,10 @@
       "https://en.wikipedia.org/wiki/David_Padgett",
       "https://www.sports-reference.com/cbb/coaches/david-padgett-1.html",
       "https://news.louisville.edu/news/university-louisville-names-david-padgett-acting-mens-basketball-coach",
-      "sports-reference.com/cbb/players/david-padgett-1.html",
-      "basketball.realgm.com (Padgett)"
+      "sports-reference.com/cbb/players/david-padgett-1.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: as interim HC — Louisville 2017-18 NIT quarterfinals (22-14); as Louisville assistant/DBO — NCAA Elite Eight 2014-15 (Wikipedia + Louisville official).",
+    "ReviewNote": "Postseason: as interim HC — Louisville 2017-18 NIT quarterfinals (22-14); as Louisville assistant/DBO — NCAA Elite Eight 2014-15 (Wikipedia + Louisville official). [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.5,PGR:2.4,APGS:4.3}' replaced with the article's stated two college stints: Kansas 2003-2004 + Louisville 2005-2008 (undrafted 2008; pro in the Canary Islands 2008-2010); Stats key omitted (the article states no college stat values). Trimmed the bare-domain annotation Source 'basketball.realgm.com (Padgett)'. NOTE FOR RYAN: the entry's Background is ALSO wrong — it lists 'Louisville (player) Player 1990-1993' + 'Duke Head Coach 2000-2016' + 'Providence Head Coach 2016-2017', but the article states the career was IUPUI assistant 2011-2014 / Louisville DBO 2014-2015 / Louisville assistant 2015-2017 / Louisville INTERIM HC 2017-2018 (born 1985). The Background was NOT rebuilt here — that is a larger change than the flagged Playing/Sources fixes; named for Ryan to verify.",
     "Compensation": {
       "AnnualSalary": "$800,000 (Louisville, 2017-18)",
       "Extras": "1-yr contract: $400K base + $400K media appearances; + bonuses: $25K (top 20), $25K (S16), $50K (F4), $50K (National Title), $25K-50K (GPA); potential earnings $1M+",
@@ -8982,16 +8981,18 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Kansas",
+        "Position": null,
+        "Start": 2003,
+        "End": 2004,
+        "Notes": null
+      },
+      {
+        "Team": "Louisville",
+        "Position": null,
+        "Start": 2005,
+        "End": 2008,
+        "Notes": null
       }
     ]
   },
