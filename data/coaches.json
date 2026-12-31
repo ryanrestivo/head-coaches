@@ -8328,13 +8328,13 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Donte_Jackson",
+      "https://en.wikipedia.org/wiki/Donte_Jackson_(basketball)",
       "https://aamusports.com/sports/mens-basketball/roster/coaches/donte-jackson/949",
       "https://www.sports-reference.com/cbb/coaches/donte-jackson-1.html",
       "https://www.rustonleader.com/sports/donte-jackson-leaves-gsu-alabama-am"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: Grambling SWAC regular-season champ 2017-18 / 2022-23 / 2023-24; SWAC tournament champ 2023-24; NCAA 2023-24 First Four win over Montana State (first in school history) (SR + Ruston Leader).",
+    "ReviewNote": "Postseason: Grambling SWAC regular-season champ 2017-18 / 2022-23 / 2023-24; SWAC tournament champ 2023-24; NCAA 2023-24 First Four win over Montana State (first in school history) (SR + Ruston Leader). [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.8,PGR:2.4,APGS:4.5}' replaced with the article's stated two stints: Milwaukee 1997-1998 + Central State 1999-2002 (infobox player_years/player_team + body); Stats key omitted (the article states no college stat values). The fabricated years (2010-2014) are impossible — born 1979, coaching since 2003. Cited article swapped from the bare Donte_Jackson (a disambiguation page) to the real Donte_Jackson_(basketball).",
     "Compensation": {
       "AnnualSalary": "$120,000 (Grambling St., 2017) → $130,000 (2021-23)",
       "Extras": "$120K (Grambling St., 2017) → $127.6K (2019) → $130K (2021-23); prior: Houston assistant (2013-17, Kelvin Sampson staff, 2016 Sweet 16), then Grambling St. (4 seasons, 2017-21, SWAC championship 2017-18, beat Georgia Tech 2017-18, 11-game winning streak)",
@@ -8342,16 +8342,18 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Milwaukee",
+        "Position": null,
+        "Start": 1997,
+        "End": 1998,
+        "Notes": null
+      },
+      {
+        "Team": "Central State",
+        "Position": null,
+        "Start": 1999,
+        "End": 2002,
+        "Notes": null
       }
     ]
   },
