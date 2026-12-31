@@ -11294,20 +11294,8 @@
       "Extras": "~$155K/yr at Eastern (2011-17); Seattle U: undisclosed (2017-); ext. through 2023",
       "Sources": "spokesman.com (Eastern salary), seattletimes.com (contract extension)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 1997,
-        "End": 2001,
-        "Stats": {
-          "PPTS": 7.5,
-          "PGR": 2.8,
-          "APGS": 4.5
-        },
-        "Notes": "4 years at Creighton"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": " [round 25] Playing fabricated block 'Creighton 1997-2001 Stats{PPTS:7.5,PGR:2.8,APGS:4.5}' replaced with a verified-empty [] — the article (born 1967-05-05, Azusa Pacific) states no playing career (no infobox player_years/player_team fields; the body never mentions one). The fabricated years (1997-2001) are impossible — born 1967, coaching since 1987."
   },
   {
     "School": "South Florida",
