@@ -9118,13 +9118,13 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Jack_Owens",
+      "https://en.wikipedia.org/wiki/Jack_Owens_(basketball)",
       "https://miamiredhawks.com/sports/mens-basketball/roster/coaches/jack-owens/315",
       "https://depaulbluedemons.com/sports/mens-basketball/roster/coaches/jack-owens/669",
       "https://www.sports-reference.com/cbb/coaches/jack-owens-1.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: Miami (OH) 70-83 (2017-22), no MAC title; 2017-18 CBI First Round (first postseason in 7 years) (DePaul official + SR).",
+    "ReviewNote": "Postseason: Miami (OH) 70-83 (2017-22), no MAC title; 2017-18 CBI First Round (first postseason in 7 years) (DePaul official + SR). [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.5,PGR:2.4,APGS:4.3}' replaced with the article's stated three stints: Murray State 1995-1996 + Howard CC 1996-1997 + Eastern Illinois 1997-1999 (infobox player_years/player_team + body); Stats key omitted (the article states no college stat values). The fabricated years (2010-2014) are impossible — born 1977, coaching since 2000. Cited article swapped from the bare Jack_Owens (a disambiguation page) to the real Jack_Owens_(basketball).",
     "Compensation": {
       "AnnualSalary": "$350,000 (Miami OH, 2017-2022)",
       "Extras": "5-yr contract: $350K/yr; up to $326K max bonus; buyout $700K",
@@ -9132,16 +9132,25 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Murray State",
+        "Position": null,
+        "Start": 1995,
+        "End": 1996,
+        "Notes": null
+      },
+      {
+        "Team": "Howard CC",
+        "Position": null,
+        "Start": 1996,
+        "End": 1997,
+        "Notes": null
+      },
+      {
+        "Team": "Eastern Illinois",
+        "Position": null,
+        "Start": 1997,
+        "End": 1999,
+        "Notes": null
       }
     ]
   },
