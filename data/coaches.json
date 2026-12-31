@@ -8608,25 +8608,17 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Archie_Miller",
-      "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)",
-      "cjonline.com (Miller URI hire, 7097919001)",
-      "independentri.com (Miller status)"
+      "https://en.wikipedia.org/wiki/Archie_Miller_(basketball)"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 → Indiana 2014-2018 → Memphis 2018-2021 is well-documented; specific records/titles not extracted — flagged for Ryan to verify.",
+    "ReviewNote": "Article exists but no dedicated coaching-career table on the section I could parse. UMass 2008-2014 → Indiana 2014-2018 → Memphis 2018-2021 is well-documented; specific records/titles not extracted — flagged for Ryan to verify. [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.5,PGR:2.4,APGS:4.5}' replaced with the article's stated career: NC State 1998-2002 point guard (ended his career among the school's leaders in FT%, 3P% and total 3PM); Stats key omitted (the article states no stat values). The fabricated years (2010-2014) are impossible — born 1978, coaching since 2003. Dropped the bare Archie_Miller disambig citation (the real Archie_Miller_(basketball) stays) + trimmed the two bare-domain annotation Sources.",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "NC State",
+        "Position": "Point guard",
+        "Start": 1998,
+        "End": 2002,
+        "Notes": "Ended his career among NC State's leaders in free-throw percentage, three-point field goal percentage, and total three-pointers (as stated in the article)."
       }
     ],
     "Compensation": {
