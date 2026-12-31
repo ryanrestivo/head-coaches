@@ -10935,27 +10935,13 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Scott_Pera_(basketball)",
       "https://riceowls.com/sports/mens-basketball/roster/coaches/scott-pera/1773",
       "https://en.wikipedia.org/wiki/Scott%20Pera",
       "https://sports-reference.com/cbb/coaches/scott-pera-1.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: as HC — Rice CBI first round 2021-22, CBI quarterfinals 2022-23; as Rice assistant — CBI quarterfinals 2016-17 (Wikipedia + SR + Rice official). 96-127, no C-USA/AAC title or NCAA.",
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ]
+    "ReviewNote": "Postseason: as HC — Rice CBI first round 2021-22, CBI quarterfinals 2022-23; as Rice assistant — CBI quarterfinals 2016-17 (Wikipedia + SR + Rice official). 96-127, no C-USA/AAC title or NCAA. [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.5,PGR:2.4,APGS:4.3}' replaced with a verified-empty [] — the article (born 1967-08-27) states no playing career (infobox player_years/player_team BLANK + the education field carries the editor comment '<!-- Did not play college basketball -->'). The fabricated years (2010-2014) are impossible — born 1967, coaching since 1992. Dead cited link Scott_Pera_(basketball) dropped (no article with that exact name); the real article is the bare Scott%20Pera, already in Sources.",
+    "Playing": []
   },
   {
     "School": "San Diego St.",
