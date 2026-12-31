@@ -9380,19 +9380,14 @@
       "https://mutigers.com/staff/cuonzo-martin"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Wikipedia TOC has a Coaching career section I couldn't extract cleanly (Purdue, Missouri State, Tennessee, California, Missouri are the documented stints per TOC). Specific year-ranges for Missouri (2013-17) need verification.",
+    "ReviewNote": "Wikipedia TOC has a Coaching career section I couldn't extract cleanly (Purdue, Missouri State, Tennessee, California, Missouri are the documented stints per TOC). Specific year-ranges for Missouri (2013-17) need verification. [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.5,PGR:2.4,APGS:4.3}' replaced with the article's stated career: Purdue 1991-1995 (infobox college field; player_yearsN absent); Stats key omitted (the article states no college stat values); pro lines (NBA draft 1995 + 1995-1998 pro) in Notes (round 11). The fabricated years (2010-2014) are impossible — born 1971, coaching since 1999. NOTE FOR RYAN: the entry's Background is ALSO wrong — it lists 'Arizona Head Coach 2017-2024', but the article states the career was West Lafayette HS assistant 1999-2000 / Purdue assistant 2000-2007 / Purdue assoc. HC 2007-2008 / Missouri State 2008-2011 / Tennessee 2011-2014 / California 2014-2017 / Missouri 2017-2022 / Missouri State 2024-present (Martin was never Arizona's HC). The Background was NOT rebuilt here — that is a larger change than the flagged Playing fix; named for Ryan to verify.",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Purdue",
+        "Position": null,
+        "Start": 1991,
+        "End": 1995,
+        "Notes": "NBA draft 1995: 2nd round, 57th overall pick (Atlanta Hawks). Pro career 1995-1998: Vancouver Grizzlies, Grand Rapids Mackers, Milwaukee Bucks, Ciro Avellino (as stated in the article)."
       }
     ],
     "Compensation": {
