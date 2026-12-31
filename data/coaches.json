@@ -10742,20 +10742,8 @@
       "Extras": "5-yr contract (2019-2024) extended to 2030; +$10K-15K APR bonuses + postseason bonuses (NCAA/NIT/Sun Belt)",
       "Sources": "s3.us-east-2.amazonaws.com (contract PDF), openpayrolls.com (2025 salary)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": " [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.5,PGR:2.4,APGS:4.3}' replaced with a verified-empty [] — the article (born 1980-02-01, Clemson '02) states no playing career (no infobox player_years/player_team fields; the body opens with 'Coaching career'; the only 'college basketball' mention is the lead describing him as a coach). The fabricated years (2010-2014) are impossible — born 1980, coaching since 2002."
   },
   {
     "School": "Quinnipiac",
