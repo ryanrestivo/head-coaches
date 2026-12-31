@@ -9915,9 +9915,7 @@
       "http://www.bgsufalcons.com/news/2015/4/2/MBB_0402150226.aspx",
       "http://www.toledoblade.com/local/2015/04/03/BGSU-fires-Chris-Jans.html",
       "https://web.archive.org/web/20140416191726/http://toledoblade.typepad.com/falconfodder/mens-basketball/",
-      "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763",
-      "wikipedia.org/wiki/Chris_Jans",
-      "https://en.wikipedia.org/wiki/Chris_Jans"
+      "https://nmstatesports.com/sports/mens-basketball/roster/coaches/chris-jans/763"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -9935,7 +9933,7 @@
         "Notes": null
       }
     ],
-    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Loras — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Loras — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none). [round 25] NON-URL-SOURCE fix: dropped the prefix-stripped duplicate 'wikipedia.org/wiki/Chris_Jans' + the full duplicate of the first entry (the real https://en.wikipedia.org/wiki/Chris_Jans entry stays once). Playing field re-verified against the article's infobox: player_years 1987-1991, player_team Loras — the round-24 fix is correct; no Playing change needed."
   },
   {
     "School": "North Texas",
