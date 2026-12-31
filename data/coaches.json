@@ -7407,9 +7407,7 @@
       "http://www.cbssports.com/collegebasketball/eye-on-college-basketball/25108922/alabama-fires-anthony-grant",
       "http://www.cstv.com/sports/m-baskbl/stories/041806aao.html",
       "http://www.nba.com/thunder/news/coaching_staff_150629",
-      "https://daytonflyers.com/sports/mens-basketball/roster/coaches/anthony-grant/5807",
-      "en.wikipedia.org/wiki/Anthony_Grant_(basketball)",
-      "rolltide.com (Grant bio, 86)"
+      "https://daytonflyers.com/sports/mens-basketball/roster/coaches/anthony-grant/5807"
     ],
     "ResearchDate": "2026-09-05",
     "Compensation": {
@@ -7427,7 +7425,7 @@
         "Notes": null
       }
     ],
-    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Dayton — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none)."
+    "ReviewNote": "Creighton cross-check (2026-12-24): the cited article's infobox lists Dayton — not Creighton. Removed the fabricated Creighton playing row; recorded the infobox career (Position/Stats null — not stated in the article; years null where the infobox states none). [round 25] NON-URL-SOURCE fix: dropped the prefix-stripped duplicate 'en.wikipedia.org/wiki/Anthony_Grant_(basketball)' (the real https:// entry stays) + the bare-domain annotation 'rolltide.com (Grant bio, 86)' (a research-tool note, not a source — round 5). Playing field re-verified against the article's infobox: player_years 1983-1987, player_team Dayton — the round-24 fix is correct; no Playing change needed."
   },
   {
     "School": "Drake",
