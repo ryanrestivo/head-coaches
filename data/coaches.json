@@ -9217,7 +9217,7 @@
       "https://www.sports-reference.com/cbb/coaches/pat-baldwin-1.html"
     ],
     "ResearchDate": "2026-09-05",
-    "ReviewNote": "Postseason: verified NONE at Milwaukee — 57-92 (2017-22), 0 NCAA, 0 MAC titles (SR + Wikipedia).",
+    "ReviewNote": "Postseason: verified NONE at Milwaukee — 57-92 (2017-22), 0 NCAA, 0 MAC titles (SR + Wikipedia). [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.8,PGR:2.4,APGS:4.5}' replaced with the article's stated three stints: Northwestern 1990-1994 + HKK Brotnjo 1999-2000 + KK Zadar 2000-2001 (infobox player_years/player_team + body: 'played college basketball for the Northwestern Wildcats, and played professionally in Bosnia and Croatia'); Stats key omitted (the article states no stat values). The fabricated years (2010-2014) are impossible — born 1972, coaching since ~2011. NOTE FOR RYAN: the entry's Background is ALSO wrong — it lists 'Marquette Head Coach 1982-2003' + 'Marquette Assistant under Tom Crean 2014-2024', but the article states the career was Missouri State assistant 2011-2013 / Northwestern assistant 2013-2017 / Milwaukee HC 2017-2022 / Georgetown assistant 2022-2023 / Valparaiso assistant 2023-2026 / San Diego assistant 2026-present (the entry conflates an older Pat Baldwin at Marquette). The Background was NOT rebuilt here — that is a larger change than the flagged Playing fix; named for Ryan to verify.",
     "Compensation": {
       "AnnualSalary": "~$350,000 (Milwaukee, 2017-22)",
       "Extras": "5-yr contract (expected); prior: Northwestern assistant; similar to LaVall Jordan's $350K/yr deal",
@@ -9225,16 +9225,25 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Northwestern",
+        "Position": null,
+        "Start": 1990,
+        "End": 1994,
+        "Notes": "Twice led the Big Ten in steals; once led in free-throw percentage (as stated in the article)."
+      },
+      {
+        "Team": "HKK Brotnjo",
+        "Position": null,
+        "Start": 1999,
+        "End": 2000,
+        "Notes": "Professional, Bosnia."
+      },
+      {
+        "Team": "KK Zadar",
+        "Position": null,
+        "Start": 2000,
+        "End": 2001,
+        "Notes": "Professional, Croatia."
       }
     ]
   },
