@@ -5731,19 +5731,14 @@
     },
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.2,
-          "PGR": 2.5,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Valparaiso",
+        "Position": "Point guard",
+        "Start": 1994,
+        "End": 1998,
+        "Notes": "Played at Valparaiso 1994-1998 (No. 24). Pro career 1998-2004: Houston Rockets (1st round, 16th pick, 1998), Chicago Bulls, Charlotte Hornets, New Orleans Hornets, Viola Reggio Calabria, Valencia Basket. 2x MCC Player of the Year (1997, 1998), 3x First-team All-MCC, 3x MCC tournament MVP."
       }
     ],
-    "ReviewNote": "Background corrected: 2005-2006 assistant at Valparaiso, 2006-2011 associate head coach, 2011-2016 head coach (124-49 record), 2016-2019 head coach at Vanderbilt (40-59), 2020- present head coach at Grand Canyon (140-52 record)."
+    "ReviewNote": "Background corrected: 2005-2006 assistant at Valparaiso, 2006-2011 associate head coach, 2011-2016 head coach (124-49 record), 2016-2019 head coach at Vanderbilt (40-59), 2020- present head coach at Grand Canyon (140-52 record). [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.2,PGR:2.5,APGS:4.3}' replaced with the article's stated career: Valparaiso 1994-1998 point guard (No. 24); pro lines (NBA 1998-2004 + overseas) in Notes per round 11; Stats key omitted (the article states no college stats). The fabricated years (2010-2014) are impossible — his own Education row states Valparaiso 1998 and he was already a head coach by 2011."
   },
   {
     "School": "Western Kentucky",
