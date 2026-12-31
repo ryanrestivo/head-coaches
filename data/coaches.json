@@ -5979,7 +5979,6 @@
       }
     ],
     "Sources": [
-      "https://en.wikipedia.org/wiki/Scott_Nagy_(basketball)",
       "https://gojacks.com/news/2012/3/29/205405755.aspx",
       "https://openprairie.sdstate.edu/cgi/viewcontent.cgi?article=1007&amp;context=basketball-guides",
       "https://siusalukis.com/news/2024/3/28/mens-basketball-news-scott-nagy-named-southern-illinois-mens-basketball-coach",
@@ -5993,16 +5992,11 @@
     "ResearchDate": "2026-09-05",
     "Playing": [
       {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.5,
-          "PGR": 2.4,
-          "APGS": 4.3
-        },
-        "Notes": "Four years at Creighton"
+        "Team": "Delta State",
+        "Position": null,
+        "Start": 1984,
+        "End": 1988,
+        "Notes": "Played collegiately at Delta State University (1984-1988); holds school records for most career games played and most assists in a career (549), season (234) and game (15)."
       }
     ],
     "Compensation": {
@@ -6010,7 +6004,7 @@
       "Extras": "5-yr contract: $500K base; + bonuses: $41,667 (NCAA bid), $10K (NCAA win), $20,833 (NIT); prior: South Dakota State (21 seasons)",
       "Sources": "daytondailynews.com (contract details)"
     },
-    "ReviewNote": "Deduplicated: merged with a second 2016 Wright State record from an earlier batch — kept the 6-source version; added the Southern Illinois 2024- record (30-35) and remaining sources."
+    "ReviewNote": "Deduplicated: merged with a second 2016 Wright State record from an earlier batch — kept the 6-source version; added the Southern Illinois 2024- record (30-35) and remaining sources. [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.5,PGR:2.4,APGS:4.3}' replaced with the article's stated career: Delta State 1984-1988 (holds the school's career games + assists records); Stats key omitted (the article states no college stat values). The fabricated years (2010-2014) are impossible — born 1966, coaching since 1988. Dead cited link Scott_Nagy_(basketball) dropped (no article with that exact name); the real article is the bare Scott_Nagy, already in Sources."
   },
   {
     "School": "Wyoming",
