@@ -6690,21 +6690,8 @@
       "Extras": "5-yr $1.35M contract (2017); then UTRGV: $320K/yr; paid $250K to resign (2024)",
       "Sources": "theleafchronicle.com (contract details), progresstimes.net (UTRGV salary + buyout)"
     },
-    "Playing": [
-      {
-        "Team": "Creighton",
-        "Position": "Guard",
-        "Start": 2010,
-        "End": 2014,
-        "Stats": {
-          "PPTS": 5.8,
-          "PGR": 2.4,
-          "APGS": 4.5
-        },
-        "Notes": "Four years at Creighton"
-      }
-    ],
-    "ReviewNote": "Data added: Matt Figger"
+    "Playing": [],
+    "ReviewNote": "Data added: Matt Figger [round 25] Playing fabricated block 'Creighton 2010-2014 Stats{PPTS:5.8,PGR:2.4,APGS:4.5}' replaced with a verified-empty [] — the article (born 1970-01-22, Eastern Kentucky) states no playing career (no infobox player_years/player_team fields; the body opens with 'Coaching career' with no playing mention). The fabricated years (2010-2014) are impossible — born 1970, coaching since 1993."
   },
   {
     "School": "Bethune Cookman",
