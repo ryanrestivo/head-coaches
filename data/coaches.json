@@ -11671,20 +11671,8 @@
       "Extras": "$222K base + $18K other = $240K total (2017); ~$400K (later seasons); prior: Cal assistant (2000-07), Arizona assistant (2007-13)",
       "Sources": "transparentcalifornia.com (salary details), sfchronicle.com (salary comparison), govsalaries.com (salary details)"
     },
-    "Playing": [
-      {
-        "Team": "St. John's",
-        "Position": "Guard",
-        "Start": 2003,
-        "End": 2007,
-        "Stats": {
-          "PPTS": 8.5,
-          "PGR": 2.6,
-          "APGS": 4.1
-        },
-        "Notes": "4 years at St. John's"
-      }
-    ]
+    "Playing": [],
+    "ReviewNote": " [round 25] Playing fabricated block 'St. John's 2003-2007 Stats{PPTS:8.5,PGR:2.6,APGS:4.1}' replaced with a verified-empty [] — the article (born 1977-04-15) states no playing career (infobox player_years/player_team BLANK + the education field carries the editor comment '<!-- Did not play college basketball -->'). The fabricated years (2003-2007) are impossible — born 1977, coaching since 2001; the fabricated school (St. John's) contradicts the entry's own Education row (Indiana '99)."
   },
   {
     "School": "UNC Wilmington",
